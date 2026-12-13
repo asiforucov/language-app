@@ -1,0 +1,171 @@
+{
+  "id": "g-a1-imperatives",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Əmr cümləsi: yol göstərmək",
+  "titleEn": "Imperatives for directions",
+  "summaryAz": "Yol göstərəndə cümləni feillə başlayırıq: Go straight. Turn left. İnkar üçün Don't qoyulur: Don't turn right.",
+  "discovery": {
+    "examples": [
+      { "en": "Go straight.", "az": "Düz get.", "highlight": ["Go"] },
+      { "en": "Turn left at the corner.", "az": "Döngədə sola dön.", "highlight": ["Turn", "left"] },
+      { "en": "Cross the street.", "az": "Küçəni keç.", "highlight": ["Cross"] },
+      { "en": "Don't turn right!", "az": "Sağa dönmə!", "highlight": ["Don't turn"] }
+    ],
+    "questionAz": "Bu cümlələrdə «you» varmı? Hər cümlə hansı sözlə başlayır, inkar isə necə düzəlir?",
+    "answerAz": "«You» yoxdur. Cümlə feillə başlayır: Go, Turn, Cross. İnkarda feilin əvvəlinə Don't qoyulur."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Yol göstərəndə cümləni feillə başlayırıq. Feilə heç nə əlavə etmirik və **you** yazmırıq: **Go. Turn. Cross. Take. Stop.**"
+    },
+    {
+      "kind": "p",
+      "textAz": "Dostuna da, yad adama da (və ya bir neçə nəfərə də) eyni cümləni deyirik. Azərbaycanca «dön» və «dönün» ayrıdır, ingiliscədə isə ikisi üçün də **Turn** işlənir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Go straight.** Düz get.",
+        "**Turn left.** Sola dön. **Turn right.** Sağa dön.",
+        "**Cross the street.** Küçəni keç.",
+        "**Take the second street on the left.** Soldan ikinci küçəyə dön.",
+        "**Stop at the traffic light.** İşıqforda dayan."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Addımları ardıcıllıqla de. **First**, **then** və **next** sıranı göstərir: **First, go straight. Then turn left.**"
+    },
+    {
+      "kind": "p",
+      "textAz": "**left** və **right** hərəkət feilindən sonra tək sözdür: **Turn left.** Burada «to» və «the» yoxdur. Yeri deyəndə isə üç söz lazımdır: **on the left**."
+    },
+    {
+      "kind": "example",
+      "en": "Turn left. The bank is on the left.",
+      "az": "Sola dön. Bank sol tərəfdədir.",
+      "highlight": "on the left"
+    },
+    {
+      "kind": "p",
+      "textAz": "Hərəkətin yolunu göstərən kiçik sözlər də var. Onlar feildən sonra gəlir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Go past the school.** Məktəbin yanından keç.",
+        "**Walk along the street.** Küçə boyu get.",
+        "**Go across the bridge.** Körpüdən keç.",
+        "**Go to the bank.** Banka get."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkar üçün feilin əvvəlinə **Don't** qoyuruq: **Don't turn right. Don't cross here. Don't stop.** «Not turn» və «No turn» demirik."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Yol göstərəndə əmr cümləsi adi haldır, kobud sayılmır. Amma yol soruşanda əmr yox, sual ver: **Excuse me, how do I get to the museum?**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "Sualda **do** yadından çıxmasın: **How do I get to the museum?** «How I get to the museum?» demə."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «küçəni keç» iki sözdür. İngiliscədə üç söz lazımdır: **Cross the street.** «Cross street» demə."
+    }
+  ],
+  "forms": {
+    "caption": "Yol göstərən əmrlər",
+    "columns": ["Feil", "Təsdiq", "İnkar"],
+    "rows": [
+      ["go", "Go straight.", "Don't go straight."],
+      ["turn", "Turn left.", "Don't turn left."],
+      ["cross", "Cross the street.", "Don't cross here."],
+      ["take", "Take the first street.", "Don't take the first street."],
+      ["stop", "Stop at the traffic light.", "Don't stop here."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Sola dön.",
+      "en": "Turn left.",
+      "noteAz": "Azərbaycanca «sola» -a şəkilçisi ilə düzəlir. İngiliscədə «left» tək sözdür: «to» və «the» lazım deyil."
+    },
+    {
+      "az": "Solda.",
+      "en": "On the left.",
+      "noteAz": "«-da» şəkilçisi ingiliscədə üç söz olur: on the left. «the» yadından çıxmasın."
+    },
+    {
+      "az": "Dönmə.",
+      "en": "Don't turn.",
+      "noteAz": "«-ma» şəkilçisi ingiliscədə ayrıca söz olur: Don't. Don't isə cümlənin əvvəlində gəlir."
+    },
+    {
+      "az": "Küçəni keç.",
+      "en": "Cross the street.",
+      "noteAz": "Azərbaycanca «küçəni» bir sözdür. İngiliscədə «the street» iki sözdür."
+    },
+    {
+      "az": "Dön. Dönün.",
+      "en": "Turn.",
+      "noteAz": "Azərbaycanca «sən» və «siz» üçün iki forma var. İngiliscədə ikisi üçün də eyni forma işlənir."
+    },
+    {
+      "az": "Muzeyə necə gedim?",
+      "en": "How do I get to the museum?",
+      "noteAz": "Azərbaycanca feil sonda gəlir. İngiliscədə sual sözündən sonra «do» və «I» gəlir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Turn to left.",
+      "right": "Turn left.",
+      "whyAz": "«left» zərfdir. Ondan əvvəl «to» qoyulmur.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "Not turn right.",
+      "right": "Don't turn right.",
+      "whyAz": "İnkar əmrdə feilin əvvəlinə «Don't» qoyulur. «Not» tək işləmir.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "The bank is in left.",
+      "right": "The bank is on the left.",
+      "whyAz": "Yeri deyəndə «on the left» işlənir. «on» və «the» lazımdır.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "Cross street.",
+      "right": "Cross the street.",
+      "whyAz": "Azərbaycanca «küçəni» bir sözdür. İngiliscədə «the» lazımdır.",
+      "tag": "article"
+    },
+    {
+      "wrong": "Go to straight.",
+      "right": "Go straight.",
+      "whyAz": "«straight» zərfdir. Ondan əvvəl «to» qoyulmur.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "How I get to the museum?",
+      "right": "How do I get to the museum?",
+      "whyAz": "Sual sözündən sonra «do» lazımdır.",
+      "tag": "question-form"
+    }
+  ],
+  "related": ["g-a0-imperatives-classroom", "g-a1-prepositions-place", "g-a1-present-simple-questions"],
+  "testYourselfIds": [
+    "ex-a1-13-007",
+    "ex-a1-13-008",
+    "ex-a1-13-009",
+    "ex-a1-13-010",
+    "ex-a1-13-011"
+  ],
+  "taughtIn": ["u-a1-13"]
+}

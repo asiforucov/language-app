@@ -1,0 +1,450 @@
+[
+  {
+    "id": "w-weather", "kind": "word", "lemma": "weather", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈweðər/", "uk": "/ˈweðə/" },
+    "respellAz": { "us": "ˈweðır", "uk": "ˈweðı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hava"],
+        "examples": [
+          { "id": "eg-weather-1", "en": "How's the weather in Baku?", "az": "Bakıda hava necədir?", "highlight": "weather", "cefr": "A1" },
+          { "id": "eg-weather-2", "en": "The weather is nice today.", "az": "Bu gün hava yaxşıdır.", "highlight": "weather", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["nice weather", "the weather today", "the weather in London"],
+    "image": { "kind": "emoji", "value": "1f326", "altAz": "günəş və yağış buludu" },
+    "cognate": "false",
+    "noteAz": "«th» səsində dilin ucu dişlərin arasında olur: «z» və ya «d» demə. Bu sözlə adətən «the» işlənir: the weather.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sunny", "kind": "word", "lemma": "sunny", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈsʌni/", "uk": "/ˈsʌni/" },
+    "respellAz": { "us": "ˈsani" },
+    "senses": [
+      { "n": 1, "meaningAz": ["günəşli"],
+        "examples": [
+          { "id": "eg-sunny-1", "en": "It's sunny in Baku today.", "az": "Bu gün Bakıda hava günəşlidir.", "highlight": "sunny", "cefr": "A1" },
+          { "id": "eg-sunny-2", "en": "It's a sunny day.", "az": "Günəşli gündür.", "highlight": "sunny", "cefr": "A1" }
+        ] }
+    ],
+    "family": ["sun"],
+    "collocations": ["sunny day", "sunny and warm", "sunny morning"],
+    "image": { "kind": "emoji", "value": "2600", "altAz": "günəş" },
+    "cognate": "false",
+    "noteAz": "«sun» + n + y = sunny. Yazılışı: s-u-n-n-y, iki «n» ilə.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cloudy", "kind": "word", "lemma": "cloudy", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈklaʊdi/", "uk": "/ˈklaʊdi/" },
+    "respellAz": { "us": "ˈklaudi" },
+    "senses": [
+      { "n": 1, "meaningAz": ["buludlu"],
+        "examples": [
+          { "id": "eg-cloudy-1", "en": "It's cloudy in London.", "az": "Londonda hava buludludur.", "highlight": "cloudy", "cefr": "A1" },
+          { "id": "eg-cloudy-2", "en": "It's cloudy, but it isn't cold.", "az": "Hava buludludur, amma soyuq deyil.", "highlight": "cloudy", "cefr": "A1" }
+        ] }
+    ],
+    "family": ["cloud"],
+    "collocations": ["cloudy day", "cloudy and windy", "cloudy morning"],
+    "image": { "kind": "emoji", "value": "2601", "altAz": "bulud" },
+    "cognate": "false",
+    "noteAz": "«cloud» + y = cloudy. «ou» səsi «au» kimi oxunur: «ˈklaudi».",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-rainy", "kind": "word", "lemma": "rainy", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈreɪni/", "uk": "/ˈreɪni/" },
+    "respellAz": { "us": "ˈreyni" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yağışlı"],
+        "examples": [
+          { "id": "eg-rainy-1", "en": "It's a rainy day in London.", "az": "Londonda yağışlı gündür.", "highlight": "rainy", "cefr": "A1" },
+          { "id": "eg-rainy-2", "en": "It's cold and rainy.", "az": "Hava soyuq və yağışlıdır.", "highlight": "rainy", "cefr": "A1" }
+        ] }
+    ],
+    "family": ["rain"],
+    "collocations": ["rainy day", "cold and rainy", "rainy morning"],
+    "image": { "kind": "emoji", "value": "1f327", "altAz": "yağış buludu" },
+    "cognate": "false",
+    "noteAz": "«rain» + y = rainy. «ai» səsi «ey» kimi oxunur: «ˈreyni».",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-rain", "kind": "word", "lemma": "rain", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/reɪn/", "uk": "/reɪn/" },
+    "respellAz": { "us": "reyn" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yağış"],
+        "examples": [
+          { "id": "eg-rain-1", "en": "I like rain.", "az": "Yağışı sevirəm.", "highlight": "rain", "cefr": "A1" },
+          { "id": "eg-rain-2", "en": "I don't like rain, but I love snow!", "az": "Yağışı sevmirəm, amma qarı sevirəm!", "highlight": "rain", "cefr": "A1" }
+        ] }
+    ],
+    "family": ["rainy"],
+    "collocations": ["in the rain", "rain and snow", "I like rain"],
+    "image": { "kind": "emoji", "value": "2614", "altAz": "yağış damlaları altında çətir" },
+    "cognate": "false",
+    "noteAz": "«ai» səsi «ey» kimi oxunur: «reyn». Ümumi mənada «the» işlətmirik: I like rain.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-windy", "kind": "word", "lemma": "windy", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈwɪndi/", "uk": "/ˈwɪndi/" },
+    "respellAz": { "us": "ˈwindi" },
+    "senses": [
+      { "n": 1, "meaningAz": ["küləkli"],
+        "examples": [
+          { "id": "eg-windy-1", "en": "Baku is often windy.", "az": "Bakıda tez-tez külək olur.", "highlight": "windy", "cefr": "A1" },
+          { "id": "eg-windy-2", "en": "It's cool and windy today.", "az": "Bu gün hava sərin və küləklidir.", "highlight": "windy", "cefr": "A1" }
+        ] }
+    ],
+    "family": ["wind"],
+    "collocations": ["windy day", "cool and windy", "very windy"],
+    "image": { "kind": "emoji", "value": "1f343", "altAz": "küləkdə uçan yarpaq" },
+    "cognate": "false",
+    "noteAz": "«wind» + y = windy. Birinci hecada «i» qısa deyilir: «ˈwindi». «waynd» demə.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-snowy", "kind": "word", "lemma": "snowy", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈsnoʊi/", "uk": "/ˈsnəʊi/" },
+    "respellAz": { "us": "ˈsnoui" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qarlı"],
+        "examples": [
+          { "id": "eg-snowy-1", "en": "It's cold and snowy today.", "az": "Bu gün hava soyuq və qarlıdır.", "highlight": "snowy", "cefr": "A1" },
+          { "id": "eg-snowy-2", "en": "Is it snowy in London?", "az": "Londonda hava qarlıdır?", "highlight": "snowy", "cefr": "A1" }
+        ] }
+    ],
+    "family": ["snow"],
+    "collocations": ["snowy day", "cold and snowy", "snowy winter"],
+    "image": { "kind": "emoji", "value": "1f328", "altAz": "qar yağan bulud" },
+    "cognate": "false",
+    "noteAz": "«snow» + y = snowy. «ow» səsi «ou» kimi oxunur: «ˈsnoui».",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-snow", "kind": "word", "lemma": "snow", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/snoʊ/", "uk": "/snəʊ/" },
+    "respellAz": { "us": "snou" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qar"],
+        "examples": [
+          { "id": "eg-snow-1", "en": "I love snow!", "az": "Qarı sevirəm!", "highlight": "snow", "cefr": "A1" },
+          { "id": "eg-snow-2", "en": "Snow is cold and white.", "az": "Qar soyuq və ağdır.", "highlight": "Snow", "cefr": "A1" }
+        ] }
+    ],
+    "family": ["snowy"],
+    "collocations": ["white snow", "snow and rain", "love snow"],
+    "image": { "kind": "emoji", "value": "2744", "altAz": "qar dənəsi" },
+    "cognate": "false",
+    "noteAz": "Axırdakı «ow» «ou» kimi oxunur: «snou», «snov» yox. «snow» və «snowy» eyni kökdəndir.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hot", "kind": "word", "lemma": "hot", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/hɑːt/", "uk": "/hɒt/" },
+    "respellAz": { "us": "haat", "uk": "hot" },
+    "senses": [
+      { "n": 1, "meaningAz": ["isti"],
+        "examples": [
+          { "id": "eg-hot-1", "en": "It's very hot today.", "az": "Bu gün hava çox istidir.", "highlight": "hot", "cefr": "A1" },
+          { "id": "eg-hot-2", "en": "I'm hot. Open the window, please.", "az": "Mənə istidir. Pəncərəni aç, zəhmət olmasa.", "highlight": "hot", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["cold"],
+    "collocations": ["very hot", "hot weather", "hot day"],
+    "cognate": "false",
+    "noteAz": "Amerikada «haat», Britaniyada «hot» kimi eşidilir. Axırda «t» aydın deyilir.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cold", "kind": "word", "lemma": "cold", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/koʊld/", "uk": "/kəʊld/" },
+    "respellAz": { "us": "kould" },
+    "senses": [
+      { "n": 1, "meaningAz": ["soyuq"],
+        "examples": [
+          { "id": "eg-cold-1", "en": "It's cold in London today.", "az": "Bu gün Londonda hava soyuqdur.", "highlight": "cold", "cefr": "A1" },
+          { "id": "eg-cold-2", "en": "I'm cold. I need my coat.", "az": "Üşüyürəm. Paltom lazımdır.", "highlight": "cold", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["hot"],
+    "collocations": ["very cold", "cold weather", "cold and rainy"],
+    "cognate": "false",
+    "noteAz": "Üşüyəndə «I'm cold» de. «It's cold» isə havanın soyuq olmasıdır.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-warm", "kind": "word", "lemma": "warm", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/wɔːrm/", "uk": "/wɔːm/" },
+    "respellAz": { "us": "woorm", "uk": "woom" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ilıq", "mülayim isti"],
+        "examples": [
+          { "id": "eg-warm-1", "en": "It's warm and sunny today.", "az": "Bu gün hava ilıq və günəşlidir.", "highlight": "warm", "cefr": "A1" },
+          { "id": "eg-warm-2", "en": "I like warm weather.", "az": "İlıq havanı sevirəm.", "highlight": "warm", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["cool"],
+    "collocations": ["warm and sunny", "warm weather", "a warm coat"],
+    "cognate": "false",
+    "noteAz": "Sıra: cold, cool, warm, hot. «warm» təxminən 20-25 dərəcədir.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cool", "kind": "word", "lemma": "cool", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/kuːl/", "uk": "/kuːl/" },
+    "respellAz": { "us": "kuul" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sərin"],
+        "examples": [
+          { "id": "eg-cool-1", "en": "It's cool and cloudy today.", "az": "Bu gün hava sərin və buludludur.", "highlight": "cool", "cefr": "A1" },
+          { "id": "eg-cool-2", "en": "It's cool in the evening.", "az": "Axşam hava sərindir.", "highlight": "cool", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["warm"],
+    "collocations": ["cool and windy", "cool weather", "cool evening"],
+    "cognate": "false",
+    "noteAz": "Danışıqda «cool» «əla» mənasında da işlənir: Cool song! Hava üçün isə «sərin» deməkdir.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-degree", "kind": "word", "lemma": "degree", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/dɪˈɡriː/", "uk": "/dɪˈɡriː/" },
+    "respellAz": { "us": "diˈqrii" },
+    "forms": { "plural": "degrees" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dərəcə"],
+        "examples": [
+          { "id": "eg-degree-1", "en": "It's 25 degrees today.", "az": "Bu gün hava 25 dərəcədir.", "highlight": "degrees", "cefr": "A1" },
+          { "id": "eg-degree-2", "en": "It's 10 degrees in London.", "az": "Londonda hava 10 dərəcədir.", "highlight": "degrees", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["10 degrees", "20 degrees", "30 degrees"],
+    "image": { "kind": "emoji", "value": "1f321", "altAz": "termometr" },
+    "cognate": "false",
+    "noteAz": "Rəqəmdən sonra «degrees» yazılır: 25 degrees. Vurğu ikinci hecadadır: «diˈqrii».",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-outside", "kind": "word", "lemma": "outside", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˌaʊtˈsaɪd/", "uk": "/ˌaʊtˈsaɪd/" },
+    "respellAz": { "us": "autˈsayd" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çöldə", "bayırda"],
+        "examples": [
+          { "id": "eg-outside-1", "en": "It's cold outside.", "az": "Çöldə hava soyuqdur.", "highlight": "outside", "cefr": "A1" },
+          { "id": "eg-outside-2", "en": "Is it sunny outside?", "az": "Çöldə hava günəşlidir?", "highlight": "outside", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["cold outside", "sunny outside", "go outside"],
+    "cognate": "false",
+    "noteAz": "Azərbaycanca «çöldə» əvvəldə, ingiliscədə isə sonda gəlir: It's cold outside.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-season", "kind": "word", "lemma": "season", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈsiːzən/", "uk": "/ˈsiːzən/" },
+    "respellAz": { "us": "ˈsiizın" },
+    "forms": { "plural": "seasons" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fəsil"],
+        "examples": [
+          { "id": "eg-season-1", "en": "Summer is my favorite season.", "az": "Yay mənim sevimli fəslimdir.", "highlight": "season", "cefr": "A1" },
+          { "id": "eg-season-2", "en": "There are four seasons in a year.", "az": "İldə dörd fəsil var.", "highlight": "seasons", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["favorite season", "four seasons", "the seasons of the year"],
+    "cognate": "partial",
+    "noteAz": "Ortadakı «s» səsi «z» kimi oxunur: «ˈsiizın». Fəsillər: yaz, yay, payız, qış.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-spring", "kind": "word", "lemma": "spring", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/sprɪŋ/", "uk": "/sprɪŋ/" },
+    "respellAz": { "us": "spriŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaz"],
+        "examples": [
+          { "id": "eg-spring-1", "en": "In spring, it's often windy in Baku.", "az": "Yazda Bakıda tez-tez külək olur.", "highlight": "spring", "cefr": "A1" },
+          { "id": "eg-spring-2", "en": "Spring is warm and sunny.", "az": "Yaz ilıq və günəşli olur.", "highlight": "Spring", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in spring", "early spring", "spring weather"],
+    "image": { "kind": "emoji", "value": "1f338", "altAz": "çəhrayı çiçək" },
+    "cognate": "false",
+    "noteAz": "Əvvəldə «s-p-r» birlikdə deyilir: «ispring» yox. «spring» = yaz, «summer» = yay.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-summer", "kind": "word", "lemma": "summer", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈsʌmər/", "uk": "/ˈsʌmə/" },
+    "respellAz": { "us": "ˈsamır", "uk": "ˈsamı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yay"],
+        "examples": [
+          { "id": "eg-summer-1", "en": "It's very hot in Baku in summer.", "az": "Bakıda yayda hava çox istidir.", "highlight": "summer", "cefr": "A1" },
+          { "id": "eg-summer-2", "en": "I swim in the sea in summer.", "az": "Yayda dənizdə üzürəm.", "highlight": "summer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in summer", "hot summer", "summer weather"],
+    "image": { "kind": "emoji", "value": "1f3d6", "altAz": "çimərlik və çətir" },
+    "cognate": "false",
+    "noteAz": "«u» səsi «a» kimi oxunur: «ˈsamır». «summer» = yay, «spring» = yaz.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-autumn", "kind": "word", "lemma": "autumn", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɔːtəm/", "uk": "/ˈɔːtəm/" },
+    "respellAz": { "us": "ˈootım" },
+    "senses": [
+      { "n": 1, "meaningAz": ["payız"],
+        "usukNote": "Amerikada daha çox «fall» deyilir: I like fall.",
+        "examples": [
+          { "id": "eg-autumn-1", "en": "I like autumn. It's cool and sunny.", "az": "Payızı sevirəm. Hava sərin və günəşli olur.", "highlight": "autumn", "cefr": "A1" },
+          { "id": "eg-autumn-2", "en": "The park is nice in autumn.", "az": "Payızda park çox xoş olur.", "highlight": "autumn", "cefr": "A1" }
+        ] }
+    ],
+    "synonyms": ["fall"],
+    "collocations": ["in autumn", "cool autumn", "autumn weather"],
+    "image": { "kind": "emoji", "value": "1f342", "altAz": "düşmüş yarpaq" },
+    "cognate": "false",
+    "noteAz": "Sondakı «n» yazılır, amma deyilmir: «ˈootım». Yazılışı: a-u-t-u-m-n.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-winter", "kind": "word", "lemma": "winter", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈwɪntər/", "uk": "/ˈwɪntə/" },
+    "respellAz": { "us": "ˈwintır", "uk": "ˈwintı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qış"],
+        "examples": [
+          { "id": "eg-winter-1", "en": "It's cold and snowy in winter.", "az": "Qışda hava soyuq və qarlı olur.", "highlight": "winter", "cefr": "A1" },
+          { "id": "eg-winter-2", "en": "I wear a coat in winter.", "az": "Qışda palto geyirəm.", "highlight": "winter", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in winter", "cold winter", "winter weather"],
+    "image": { "kind": "emoji", "value": "26c4", "altAz": "qar adamı" },
+    "cognate": "false",
+    "noteAz": "«w» dodaqları yumrulayaraq deyilir: «ˈwintır». «v» demə.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-coat", "kind": "word", "lemma": "coat", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/koʊt/", "uk": "/kəʊt/" },
+    "respellAz": { "us": "kout" },
+    "forms": { "plural": "coats" },
+    "senses": [
+      { "n": 1, "meaningAz": ["palto"],
+        "examples": [
+          { "id": "eg-coat-1", "en": "My coat is on the sofa.", "az": "Paltom divanın üstündədir.", "highlight": "coat", "cefr": "A1" },
+          { "id": "eg-coat-2", "en": "I need a warm coat.", "az": "Mənə isti palto lazımdır.", "highlight": "coat", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["wear a coat", "a warm coat", "my coat"],
+    "image": { "kind": "emoji", "value": "1f9e5", "altAz": "palto" },
+    "cognate": "false",
+    "noteAz": "«coat» uzun səsdir: «kout». «cat» («kət») ilə qarışdırma.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hat", "kind": "word", "lemma": "hat", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/hæt/", "uk": "/hæt/" },
+    "respellAz": { "us": "hət" },
+    "forms": { "plural": "hats" },
+    "senses": [
+      { "n": 1, "meaningAz": ["papaq", "şlyapa"],
+        "examples": [
+          { "id": "eg-hat-1", "en": "Where is my hat?", "az": "Papağım haradadır?", "highlight": "hat", "cefr": "A1" },
+          { "id": "eg-hat-2", "en": "He wears a hat in winter.", "az": "O, qışda papaq geyir.", "highlight": "hat", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["wear a hat", "a warm hat", "my hat"],
+    "image": { "kind": "emoji", "value": "1f452", "altAz": "lentli şlyapa" },
+    "cognate": "false",
+    "noteAz": "«hat» («hət») ilə «hot» («haat») fərqlidir. İkisini ucadan de.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-boots", "kind": "word", "lemma": "boots", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/buːts/", "uk": "/buːts/" },
+    "respellAz": { "us": "buuts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çəkmə"],
+        "examples": [
+          { "id": "eg-boots-1", "en": "I need warm boots.", "az": "Mənə isti çəkmə lazımdır.", "highlight": "boots", "cefr": "A1" },
+          { "id": "eg-boots-2", "en": "My boots are by the door.", "az": "Çəkmələrim qapının yanındadır.", "highlight": "boots", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["warm boots", "a pair of boots", "wear boots"],
+    "image": { "kind": "emoji", "value": "1f462", "altAz": "çəkmə" },
+    "cognate": "false",
+    "noteAz": "Cüt olduğu üçün «boots» cəmdə deyilir: a pair of boots (bir cüt çəkmə).",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sunglasses", "kind": "word", "lemma": "sunglasses", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈsʌnɡlæsɪz/", "uk": "/ˈsʌnɡlɑːsɪz/" },
+    "respellAz": { "us": "ˈsanqləsiz", "uk": "ˈsanqlaasiz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["günəş eynəyi", "qara eynək"],
+        "examples": [
+          { "id": "eg-sunglasses-1", "en": "Where are my sunglasses?", "az": "Günəş eynəyim haradadır?", "highlight": "sunglasses", "cefr": "A1" },
+          { "id": "eg-sunglasses-2", "en": "I wear sunglasses in summer.", "az": "Yayda günəş eynəyi taxıram.", "highlight": "sunglasses", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["wear sunglasses", "my sunglasses", "a pair of sunglasses"],
+    "image": { "kind": "emoji", "value": "1f576", "altAz": "günəş eynəyi" },
+    "cognate": "false",
+    "noteAz": "«glasses» kimi cəmdə işlənir: Where are my sunglasses?",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-14",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ch-its-going-to-rain", "kind": "chunk", "text": "It's going to rain.", "meaningAz": "Yağış yağacaq.",
+    "function": "predict-evidence", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-its-going-to-rain-1", "en": "Look at those clouds. It's going to rain.", "az": "Bu buludlara bax. Yağış yağacaq.", "highlight": "It's going to rain" },
+      { "id": "eg-its-going-to-rain-2", "en": "Take an umbrella. It's going to rain.", "az": "Çətir götür. Yağış yağacaq.", "highlight": "It's going to rain" }
+    ],
+    "themes": ["nature", "daily"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-were-going-to-be-late", "kind": "chunk", "text": "We're going to be late!", "meaningAz": "Gecikəcəyik!",
+    "function": "predict-evidence", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-were-going-to-be-late-1", "en": "The train is very slow. We're going to be late!", "az": "Qatar çox yavaş gedir. Gecikəcəyik!", "highlight": "We're going to be late" },
+      { "id": "eg-were-going-to-be-late-2", "en": "It's nine o'clock. We're going to be late!", "az": "Saat doqquzdur. Gecikəcəyik!", "highlight": "We're going to be late" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-ill-help-you", "kind": "chunk", "text": "I'll help you.", "meaningAz": "Sənə kömək edərəm.",
+    "function": "offer-help", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ill-help-you-1", "en": "Don't worry. I'll help you.", "az": "Narahat olma. Sənə kömək edərəm.", "highlight": "I'll help you" },
+      { "id": "eg-ill-help-you-2", "en": "I'll help you with the bug.", "az": "Xətanı düzəltməkdə sənə kömək edərəm.", "highlight": "I'll help you" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-ill-get-it", "kind": "chunk", "text": "I'll get it.", "meaningAz": "Mən gətirərəm.",
+    "function": "offer-fetch", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ill-get-it-1", "en": "Can I borrow your charger? Sure, I'll get it.", "az": "Şarj cihazını götürə bilərəm? Əlbəttə, mən gətirərəm.", "highlight": "I'll get it" },
+      { "id": "eg-ill-get-it-2", "en": "The coffee is ready. I'll get it.", "az": "Qəhvə hazırdır. Mən gətirərəm.", "highlight": "I'll get it" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-leave-it-to-me", "kind": "chunk", "text": "Leave it to me.", "meaningAz": "Bunu mənə burax.",
+    "function": "offer-take-over", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-leave-it-to-me-1", "en": "Don't worry about the bug. Leave it to me.", "az": "Xəta üçün narahat olma. Bunu mənə burax.", "highlight": "Leave it to me" },
+      { "id": "eg-leave-it-to-me-2", "en": "The printer is broken? Leave it to me.", "az": "Printer sınıb? Bunu mənə burax.", "highlight": "Leave it to me" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-i-think-it-will-be-fine", "kind": "chunk", "text": "I think it will be fine.", "meaningAz": "Məncə, hər şey yaxşı olacaq.",
+    "function": "predict-opinion", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-think-it-will-be-fine-1", "en": "Don't worry. I think it will be fine.", "az": "Narahat olma. Məncə, hər şey yaxşı olacaq.", "highlight": "I think it will be fine" },
+      { "id": "eg-i-think-it-will-be-fine-2", "en": "I think it will be fine, Emma.", "az": "Məncə, hər şey yaxşı olacaq, Emma.", "highlight": "I think it will be fine" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-it-wont-take-long", "kind": "chunk", "text": "It won't take long.", "meaningAz": "Çox çəkməz.",
+    "function": "predict-reassure", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-it-wont-take-long-1", "en": "Wait here. It won't take long.", "az": "Burada gözlə. Çox çəkməz.", "highlight": "It won't take long" },
+      { "id": "eg-it-wont-take-long-2", "en": "The meeting won't take long.", "az": "İclas çox çəkməz.", "highlight": "won't take long" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-ill-call-you-back", "kind": "chunk", "text": "I'll call you back.", "meaningAz": "Sənə geri zəng edərəm.",
+    "function": "promise-call", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ill-call-you-back-1", "en": "I'm busy now. I'll call you back.", "az": "İndi məşğulam. Sənə geri zəng edərəm.", "highlight": "I'll call you back" },
+      { "id": "eg-ill-call-you-back-2", "en": "Hannah is on the phone. She'll call you back.", "az": "Hannah telefondadır. O, sənə geri zəng edər.", "highlight": "She'll call you back" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-ill-let-you-know", "kind": "chunk", "text": "I'll let you know.", "meaningAz": "Sənə xəbər verərəm.",
+    "function": "promise-inform", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ill-let-you-know-1", "en": "Is the feature ready? I'll let you know.", "az": "Funksiya hazırdır? Sənə xəbər verərəm.", "highlight": "I'll let you know" },
+      { "id": "eg-ill-let-you-know-2", "en": "I'll let you know tomorrow.", "az": "Sabah sənə xəbər verərəm.", "highlight": "I'll let you know" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-i-promise-i-wont-be-late", "kind": "chunk", "text": "I promise I won't be late.", "meaningAz": "Söz verirəm, gecikməyəcəyəm.",
+    "function": "promise", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-promise-i-wont-be-late-1", "en": "Don't worry. I promise I won't be late.", "az": "Narahat olma. Söz verirəm, gecikməyəcəyəm.", "highlight": "I promise I won't be late" },
+      { "id": "eg-i-promise-i-wont-be-late-2", "en": "Marcus says: I promise I won't be late.", "az": "Marcus deyir: Söz verirəm, gecikməyəcəyəm.", "highlight": "I promise I won't be late" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-ill-have-a-coffee", "kind": "chunk", "text": "I'll have a coffee, please.", "meaningAz": "Mənə bir qəhvə, zəhmət olmasa.",
+    "function": "order-decide", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ill-have-a-coffee-1", "en": "The menu looks good. I'll have a coffee, please.", "az": "Menyu yaxşı görünür. Mənə bir qəhvə, zəhmət olmasa.", "highlight": "I'll have a coffee, please" },
+      { "id": "eg-ill-have-a-coffee-2", "en": "I'll have a coffee, and Marcus will have tea.", "az": "Mənə qəhvə, Marcusa isə çay.", "highlight": "I'll have a coffee" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-ill-take-it", "kind": "chunk", "text": "I'll take it.", "meaningAz": "Bunu götürürəm.",
+    "function": "decide-buy", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ill-take-it-1", "en": "This jacket is nice. I'll take it.", "az": "Bu gödəkçə yaxşıdır. Bunu götürürəm.", "highlight": "I'll take it" },
+      { "id": "eg-ill-take-it-2", "en": "The size is right. I'll take it.", "az": "Ölçü düzgündür. Bunu götürürəm.", "highlight": "I'll take it" }
+    ],
+    "themes": ["daily", "money"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-can-i-borrow-your-charger", "kind": "chunk", "text": "Can I borrow your charger?", "meaningAz": "Şarj cihazını götürə bilərəm?",
+    "function": "request-borrow", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-can-i-borrow-your-charger-1", "en": "My battery is low. Can I borrow your charger?", "az": "Batareyam bitir. Şarj cihazını götürə bilərəm?", "highlight": "Can I borrow your charger" },
+      { "id": "eg-can-i-borrow-your-charger-2", "en": "Excuse me, can I borrow your charger?", "az": "Bağışla, şarj cihazını götürə bilərəm?", "highlight": "can I borrow your charger" }
+    ],
+    "themes": ["daily", "it"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-can-you-do-me-a-favor", "kind": "chunk", "text": "Can you do me a favor?", "meaningAz": "Mənə bir köməklik edə bilərsən?",
+    "function": "request-favor", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-can-you-do-me-a-favor-1", "en": "Kamran, can you do me a favor?", "az": "Kamran, mənə bir köməklik edə bilərsən?", "highlight": "can you do me a favor" },
+      { "id": "eg-can-you-do-me-a-favor-2", "en": "Can you do me a favor? I need a pen.", "az": "Mənə bir köməklik edə bilərsən? Qələm lazımdır.", "highlight": "Can you do me a favor" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-10"
+  },
+  {
+    "id": "ch-thats-very-kind-of-you", "kind": "chunk", "text": "That's very kind of you.", "meaningAz": "Çox mehribansan.",
+    "function": "accept-offer", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-thats-very-kind-of-you-1", "en": "I'll lend you my charger. That's very kind of you.", "az": "Şarj cihazımı sənə müvəqqəti verərəm. Çox mehribansan.", "highlight": "That's very kind of you" },
+      { "id": "eg-thats-very-kind-of-you-2", "en": "That's very kind of you, Emma.", "az": "Çox mehribansan, Emma.", "highlight": "That's very kind of you" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a2-10"
+  }
+]

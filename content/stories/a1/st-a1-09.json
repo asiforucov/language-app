@@ -1,0 +1,45 @@
+{
+  "id": "st-a1-09", "level": "A1", "unitId": "u-a1-09", "episode": 9,
+  "titleEn": "Tea for a Tourist", "titleAz": "Turist üçün çay",
+  "characters": ["narrator", "kamran", "leyla"],
+  "pages": [
+    {
+      "scene": { "setting": "Cafe terrace in Baku, a sunny Sunday; Kamran and Leyla sit at a small table; at the next table a tourist with a big backpack looks at a menu", "characters": ["kamran", "leyla"], "mood": "curious", "altAz": "Bazar günüdür. Kamranla Leyla kafenin terasında kiçik masa arxasında oturublar. Yan masada böyük çantalı bir turist əlindəki menyuya baxır." },
+      "paragraphs": [
+        { "id": "st-a1-09-p1", "speaker": "narrator", "en": "It's Sunday. Kamran and Leyla are at a cafe in Baku.", "az": "Bazar günüdür. Kamranla Leyla Bakıda bir kafedədirlər." },
+        { "id": "st-a1-09-p2", "speaker": "narrator", "en": "A tourist is at the next table. She has a menu.", "az": "Yan masada bir turist oturub. Əlində menyu var." },
+        { "id": "st-a1-09-p3", "speaker": "narrator", "en": "She says: \"Excuse me! Do you speak English?\"", "az": "O deyir: «Bağışlayın! İngiliscə danışırsınız?»" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same table; Kamran leans toward the next table and smiles; the tourist points at the menu; Leyla watches with raised eyebrows", "characters": ["kamran", "leyla"], "mood": "warm", "altAz": "Kamran yan masaya doğru əyilib gülümsəyir. Turist menyunu göstərir. Leyla təəccüblə baxır." },
+      "paragraphs": [
+        { "id": "st-a1-09-p4", "speaker": "kamran", "en": "Yes, I do! Can I help you?", "az": "Hə, danışıram! Sizə kömək edə bilərəm?" },
+        { "id": "st-a1-09-p5", "speaker": "narrator", "en": "The tourist says: \"Yes, please! What is good here?\"", "az": "Turist deyir: «Hə, zəhmət olmasa! Burada nə dadlıdır?»" },
+        { "id": "st-a1-09-p6", "speaker": "kamran", "en": "The tea is delicious. Would you like some tea?", "az": "Çay çox dadlıdır. Bir az çay istərdiniz?" },
+        { "id": "st-a1-09-p7", "speaker": "narrator", "en": "She says: \"Yes, I'd like a tea, please!\"", "az": "O deyir: «Hə, bir çay istərdim, zəhmət olmasa!»" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same cafe; a waiter's hand puts two small pear-shaped tea glasses and a plate of cake on the table; Leyla gives Kamran a thumbs up", "characters": ["kamran", "leyla"], "mood": "proud", "altAz": "Ofisiant iki kiçik armudu stəkanda çay və bir boşqab tort gətirir. Leyla Kamrana baş barmağını göstərir." },
+      "paragraphs": [
+        { "id": "st-a1-09-p8", "speaker": "leyla", "en": "Kamran, your English is very good!", "az": "Kamran, ingiliscən çox yaxşıdır!" },
+        { "id": "st-a1-09-p9", "speaker": "kamran", "en": "Thanks, Leyla! Excuse me! Two teas and some cake, please.", "az": "Sağ ol, Leyla! Bağışlayın! İki çay və bir az tort, zəhmət olmasa." },
+        { "id": "st-a1-09-p10", "speaker": "narrator", "en": "The tea is in a small glass. The tourist says: \"It's delicious!\"", "az": "Çay kiçik stəkandadır. Turist deyir: «Çox dadlıdır!»" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same cafe, later; the tourist holds up her tea glass to Kamran; Kamran holds a glass of water with both hands; Leyla laughs", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Turist çay stəkanını Kamrana tərəf qaldırır. Kamran iki əli ilə bir stəkan su tutub. Leyla gülür." },
+      "paragraphs": [
+        { "id": "st-a1-09-p11", "speaker": "leyla", "en": "And you, Kamran? What would you like?", "az": "Bəs sən, Kamran? Sən nə istərdin?" },
+        { "id": "st-a1-09-p12", "speaker": "kamran", "en": "I'd like a coffee and a glass of water. I'm very thirsty!", "az": "Bir qəhvə və bir stəkan su istərdim. Çox susamışam!" },
+        { "id": "st-a1-09-p13", "speaker": "narrator", "en": "The tourist says: \"Thank you, Kamran! You're very kind.\"", "az": "Turist deyir: «Təşəkkür edirəm, Kamran! Çox mehribansınız.»" },
+        { "id": "st-a1-09-p14", "speaker": "kamran", "en": "You're welcome! But I'm a developer, not a waiter!", "az": "Dəyməz! Amma mən proqramçıyam, ofisiant yox!" },
+        { "id": "st-a1-09-p15", "speaker": "leyla", "en": "A very thirsty developer!", "az": "Çox susamış proqramçı!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-09-001", "ex-a1-09-027"],
+  "newWordIds": ["w-cafe", "w-tourist", "w-menu", "w-tea", "w-cake", "w-glass", "w-delicious", "w-thirsty"],
+  "targetForms": ["I'd like", "Would you like some", "Two teas and some cake", "What would you like"]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "g-a2-have-got",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Have got: «var» və «yoxdur»",
+  "titleEn": "Have got (what you've got and what you haven't)",
+  "summaryAz": "Otelə yerləşəndə iki sual eşidəcəksən: «Have you got a reservation?» və «Has the room got Wi-Fi?» İngiliscədə «var» və «yoxdur» demək üçün have got işlənir: «I've got a key card», «The room hasn't got a view». Mənası «I have a key card» ilə eynidir, amma danışıqda, xüsusən Britaniyada, daha çox deyilir. «got» burada keçmiş zaman deyil.",
+  "discovery": {
+    "examples": [
+      { "en": "I've got a reservation for three nights.", "az": "Üç gecəlik rezervasiyam var.", "highlight": ["I've got"] },
+      { "en": "The room hasn't got a view.", "az": "Otağın mənzərəsi yoxdur.", "highlight": ["hasn't got"] },
+      { "en": "Have you got a single room?", "az": "Təkadamlıq otağınız var?", "highlight": ["Have you got"] },
+      { "en": "Yes, we have. No, we haven't.", "az": "Hə, var. Yox, yoxdur.", "highlight": ["Yes, we have", "No, we haven't"] }
+    ],
+    "questionAz": "Azərbaycanca «var» və «yoxdur» deyirik. İngiliscədə bu iki söz hansı sözlərlə deyilir? Sual necə qurulur?",
+    "answerAz": "«Var» = have got: I've got, she's got. «Yoxdur» = haven't got və ya hasn't got. Sualda Have və ya Has əvvələ keçir: Have you got …? Cavab: Yes, I have. və ya No, I haven't."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Artıq **I have a brother** cümləsini bilirsən. İndi eyni mənanı verən ikinci forma var: **I've got a brother.** **have got** = **have**, yəni «var». Danışıqda, xüsusən Britaniyada, çox işlənir."
+    },
+    {
+      "kind": "p",
+      "textAz": "**got** burada keçmiş zaman deyil. **I've got** indiki zamandır və «məndə var» deməkdir. Keçmişdə yalnız **had** deyirik: **I had a room.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Təsdiq:** I, you, we, they + **have got** (qısa forma: **I've got**). He, she, it + **has got** (qısa forma: **she's got**). **I've got a key card. She's got a room.**",
+        "**İnkar:** **haven't got** və ya **hasn't got**. **I haven't got a towel. The room hasn't got a kettle.**",
+        "**Sual:** **Have** və ya **Has** əvvələ keçir, **got** isə qalır. **Have you got Wi-Fi? Has the room got a view?**",
+        "**Qısa cavab:** **Yes, I have. No, I haven't. Yes, it has. No, it hasn't.** Cavabda **got** təkrar olunmur."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "**'s** iki sözün qısaltması ola bilər: **is** və ya **has**. **She's tired** = She is tired. **She's got a key** = She has got a key. Arxasında **got** varsa, **'s** = has."
+    },
+    {
+      "kind": "example",
+      "en": "Have you got a reservation? Yes, I have.",
+      "az": "Rezervasiyanız var? Hə, var.",
+      "highlight": "Have you got"
+    },
+    {
+      "kind": "p",
+      "textAz": "**have got** «var» mənasındadır: otaqda nə var, kimdə nə var, hansı problem var. **The room's got a balcony. I've got a problem.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "Hərəkət bildirəndə **have got** işlətmə. Yemək və istirahət üçün **have** deyirik: **I have breakfast at eight. I have a break.** «I've got breakfast at eight» deyilmir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Do you have got a key?** deyilmir. **have got** ilə **do** işlənmir: **Have you got a key?** və ya **Do you have a key?**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Amerikada çox vaxt **Do you have a reservation?** deyirlər. Britaniyada **Have you got a reservation?** də tez-tez eşidilir. İkisi də düzdür."
+    }
+  ],
+  "forms": {
+    "caption": "Have got: təsdiq, inkar və sual",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I've got a key card.", "I haven't got a key card.", "Have I got a key card?"],
+      ["You've got a reservation.", "You haven't got a reservation.", "Have you got a reservation?"],
+      ["She's got a single room.", "She hasn't got a single room.", "Has she got a single room?"],
+      ["The room's got a view.", "The room hasn't got a view.", "Has the room got a view?"],
+      ["They've got two keys.", "They haven't got two keys.", "Have they got two keys?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Məndə açar kartı var.",
+      "en": "I've got a key card.",
+      "noteAz": "Azərbaycanca «məndə var» deyirik. İngiliscədə «mən» cümləni açır: I've got."
+    },
+    {
+      "az": "Otağın mənzərəsi yoxdur.",
+      "en": "The room hasn't got a view.",
+      "noteAz": "«Yoxdur» ingiliscədə ayrıca söz deyil. haven't və ya hasn't deyirik, got isə qalır."
+    },
+    {
+      "az": "Otaqda Wi-Fi var?",
+      "en": "Has the room got Wi-Fi?",
+      "noteAz": "Azərbaycanca sual «var?» ilə bitir. İngiliscədə Has əvvələ keçir, got isə ortada qalır."
+    },
+    {
+      "az": "Hə, var.",
+      "en": "Yes, it has.",
+      "noteAz": "Qısa cavabda feili təkrar etmirik. Yes, it has. de, got əlavə etmə."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "At me there is a key card.",
+      "right": "I've got a key card.",
+      "whyAz": "«Məndə var» ingiliscəyə sözbəsöz çevrilmir. Sahib olan adam cümlənin əvvəlində olur: I've got.",
+      "tag": "have-there"
+    },
+    {
+      "wrong": "Do you have got a reservation?",
+      "right": "Have you got a reservation?",
+      "whyAz": "have got ilə do işlənmir. Ya Have you got …?, ya Do you have …? de.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "She have got a single room.",
+      "right": "She has got a single room.",
+      "whyAz": "He, she, it ilə has işlənir: She has got, she's got.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "The room haven't got a view.",
+      "right": "The room hasn't got a view.",
+      "whyAz": "Otaq tək bir şeydir (it), ona görə hasn't işlənir.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "I've got breakfast at eight.",
+      "right": "I have breakfast at eight.",
+      "whyAz": "Yemək kimi hərəkətlər üçün have işlənir. have got yalnız «var» mənasındadır.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "Yesterday I had got a room.",
+      "right": "Yesterday I had a room.",
+      "whyAz": "have got keçmişdə işlənmir. Keçmişdə yalnız had deyirik.",
+      "tag": "tense-past"
+    }
+  ],
+  "related": ["g-a1-there-is-are", "g-a1-present-simple-questions", "g-a1-third-person-s"],
+  "testYourselfIds": [
+    "ex-a2-02-006",
+    "ex-a2-02-007",
+    "ex-a2-02-008",
+    "ex-a2-02-011",
+    "ex-a2-02-012"
+  ],
+  "taughtIn": ["u-a2-02"]
+}

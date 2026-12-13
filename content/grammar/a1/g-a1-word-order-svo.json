@@ -1,0 +1,144 @@
+{
+  "id": "g-a1-word-order-svo",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Söz sırası: kim, nə edir, nəyi",
+  "titleEn": "Word order: subject, verb, object",
+  "summaryAz": "Azərbaycanca feil cümlənin sonuna gedir: «Mən qəhvə içirəm.» İngiliscədə feil ikinci yerdədir: kim + nə edir + nəyi. I drink coffee. Yer və vaxt isə axırda gəlir: I drink coffee at home every morning.",
+  "discovery": {
+    "examples": [
+      { "en": "I drink coffee.", "az": "Mən qəhvə içirəm.", "highlight": ["I drink coffee"] },
+      { "en": "Kamran writes code.", "az": "Kamran kod yazır.", "highlight": ["Kamran writes code"] },
+      { "en": "Leyla plays the piano in the studio.", "az": "Leyla studiyada pianoda çalır.", "highlight": ["Leyla plays the piano"] },
+      { "en": "We have a meeting tomorrow.", "az": "Sabah iclasımız var.", "highlight": ["We have a meeting"] }
+    ],
+    "questionAz": "Hər ingilis cümləsində feil harada dayanır? Azərbaycan tərcüməsində feil harada dayanır?",
+    "answerAz": "İngiliscədə feil ikinci yerdədir: I drink, Kamran writes, Leyla plays. Əvvəl kim edir, sonra nə edir, sonra nəyi edir. Azərbaycanca feil cümlənin sonundadır: içirəm, yazır, çalır."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İngilis cümləsinin əsas sırası: **kim + nə edir + nəyi**. **I drink coffee.** **Kamran writes code.** Azərbaycanca feil axırda gəlir: «Mən qəhvə içirəm.» İngiliscədə isə feil ortaya keçir: I **drink** coffee."
+    },
+    {
+      "kind": "p",
+      "textAz": "Yer və vaxt sözləri cümlənin sonunda dayanır, yer vaxtdan əvvəl gəlir: **I drink coffee at home every morning.** Azərbaycanca onlar feildən əvvəl gəlir: «Hər səhər evdə qəhvə içirəm.»"
+    },
+    {
+      "kind": "p",
+      "textAz": "Vaxt sözü cümlənin əvvəlinə də keçə bilər: **Every morning I drink coffee.** **Tomorrow I'm going to practice.** Amma feil və onun «nəyi» yan-yana qalır."
+    },
+    {
+      "kind": "p",
+      "textAz": "Tezlik sözləri (always, usually, sometimes, never) əsas feildən əvvəl gəlir, am / is / are sözündən isə sonra gəlir: **I always drink coffee.** **I'm always tired.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Azərbaycanca feilin sonluğu kimin etdiyini göstərir, ona görə «mən» demək lazım deyil: «Bakıda yaşayıram.» İngiliscədə kim edir sözü həmişə yazılır: **I live in Baku.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "be feili də ortada qalır: **She is a programmer.** Azərbaycanca «O proqramçıdır» cümləsində -dır sözün sonundadır. «She a programmer is» deyilmir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I every day drink coffee**, **I drink every day coffee** və **I coffee drink** deyilmir. Feil və onun «nəyi» bir yerdə qalır, yer və vaxt isə axırda gəlir: **I drink coffee every day.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "**because** və **so** sözündən sonra da eyni qayda işləyir: **because I love music**, **so I play the guitar**. Yenə kim + nə edir + nəyi."
+    },
+    {
+      "kind": "example",
+      "en": "I drink coffee at home every morning.",
+      "az": "Hər səhər evdə qəhvə içirəm.",
+      "highlight": "drink coffee"
+    },
+    {
+      "kind": "example",
+      "en": "Leyla plays the guitar in the studio on Saturday.",
+      "az": "Leyla şənbə günü studiyada gitara çalır.",
+      "highlight": "plays the guitar"
+    }
+  ],
+  "forms": {
+    "caption": "Cümlənin ardıcıllığı: kim, nə edir, nəyi, harada, nə vaxt",
+    "columns": ["Kim", "Nə edir", "Nəyi", "Harada", "Nə vaxt"],
+    "rows": [
+      ["I", "drink", "coffee", "at home", "every morning"],
+      ["Leyla", "plays", "the guitar", "in the studio", "on Saturday"],
+      ["Kamran", "writes", "code", "in Baku", "every day"],
+      ["We", "have", "a meeting", "online", "tomorrow"]
+    ]
+  },
+  "diagram": {
+    "kind": "svo-rails",
+    "params": { "subject": "I", "verb": "drink", "rest": "coffee" }
+  },
+  "azContrast": [
+    {
+      "az": "Mən qəhvə içirəm.",
+      "en": "I drink coffee.",
+      "noteAz": "Azərbaycanca feil axırdadır: qəhvə içirəm. İngiliscədə feil ikinci yerə keçir: I drink coffee."
+    },
+    {
+      "az": "Hər səhər evdə qəhvə içirəm.",
+      "en": "I drink coffee at home every morning.",
+      "noteAz": "Azərbaycanca vaxt və yer əvvəldə dayanır. İngiliscədə əvvəl cümlənin əsası (I drink coffee), sonra yer, sonra vaxt gəlir."
+    },
+    {
+      "az": "Bakıda yaşayıram.",
+      "en": "I live in Baku.",
+      "noteAz": "Azərbaycanca «mən» demək lazım deyil. İngiliscədə I yazılmalıdır. «Bakıda» sözündəki -da şəkilçisi isə ingiliscədə ayrıca söz olur: in Baku."
+    },
+    {
+      "az": "O proqramçıdır.",
+      "en": "She is a programmer.",
+      "noteAz": "Azərbaycanca -dır şəkilçisi sözün sonuna qoşulur. İngiliscədə is ayrıca söz kimi ortaya keçir."
+    },
+    {
+      "az": "Leyla hər gün gitara çalır.",
+      "en": "Leyla plays the guitar every day.",
+      "noteAz": "Azərbaycanca hər gün feildən əvvəl gəlir. İngiliscədə feil və gitara yan-yana qalır, every day isə axırda dayanır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I coffee drink.",
+      "right": "I drink coffee.",
+      "whyAz": "Feil sonda deyil, ikinci yerdədir: kim + nə edir + nəyi.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "I every day drink coffee.",
+      "right": "I drink coffee every day.",
+      "whyAz": "Vaxt sözü feillə «nəyi» arasına girmir, axırda dayanır.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "I drink every day coffee.",
+      "right": "I drink coffee every day.",
+      "whyAz": "Feil və onun «nəyi» yan-yana qalır, vaxt sözü isə axırda gəlir.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "Live in Baku.",
+      "right": "I live in Baku.",
+      "whyAz": "Kim edir sözü buraxılıb. Azərbaycanca feilin sonluğu bunu göstərir, ingiliscədə isə I yazılmalıdır.",
+      "tag": "other"
+    },
+    {
+      "wrong": "She a programmer is.",
+      "right": "She is a programmer.",
+      "whyAz": "is cümlənin sonuna getmir, kim edir sözündən sonra gəlir.",
+      "tag": "word-order"
+    }
+  ],
+  "related": ["g-a1-be-present", "g-a1-present-simple", "g-a1-adverbs-frequency", "g-a1-question-words"],
+  "testYourselfIds": [
+    "ex-a1-20-012",
+    "ex-a1-20-013",
+    "ex-a1-20-031"
+  ],
+  "taughtIn": ["u-a1-20"]
+}

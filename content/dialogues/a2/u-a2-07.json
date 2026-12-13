@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-07-1", "level": "A2", "unitId": "u-a2-07",
+    "scenarioAz": "Cümə günü nahar vaxtıdır, Orbit Labs mətbəxidir. Marcus Kamranla festivallar və məşhur adamlarla görüşlər haqqında söhbət edir.",
+    "scenarioEn": "Friday lunch time in the Orbit Labs kitchen. Marcus chats with Kamran about festivals and meeting famous people.",
+    "setting": "office kitchen",
+    "lines": [
+      { "id": "dl-a2-07-1-l1", "speaker": "marcus", "en": "Kamran, have you ever slept in a tent?", "az": "Kamran, heç çadırda yatmısan?" },
+      { "id": "dl-a2-07-1-l2", "speaker": "kamran", "en": "No, I haven't. I've never tried it. Have you?", "az": "Yox, yatmamışam. Heç vaxt sınamamışam. Bəs sən?", "chunkIds": ["ch-no-i-havent", "ch-ive-never-tried-it"] },
+      { "id": "dl-a2-07-1-l3", "speaker": "marcus", "en": "Yes, I have, many times! We camp at festivals every summer.", "az": "Hə, yatmışam, dəfələrlə! Biz hər yay festivallarda çadırda qalırıq.", "chunkIds": ["ch-yes-i-have"] },
+      { "id": "dl-a2-07-1-l4", "speaker": "kamran", "en": "What was it like?", "az": "Necə idi?", "chunkIds": ["ch-what-was-it-like"] },
+      { "id": "dl-a2-07-1-l5", "speaker": "marcus", "en": "Cold and noisy, but wonderful!", "az": "Soyuq və səs-küylü, amma əla!" },
+      { "id": "dl-a2-07-1-l6", "speaker": "kamran", "en": "Have you ever met a famous person?", "az": "Heç məşhur biri ilə tanış olmusan?", "chunkIds": ["ch-have-you-ever-met-a-famous-person"] },
+      { "id": "dl-a2-07-1-l7", "speaker": "marcus", "en": "Yes, I have! I met a famous singer at a festival in Rome.", "az": "Hə, olmuşam! Romada festivalda məşhur bir müğənni ilə tanış oldum.", "chunkIds": ["ch-yes-i-have"] },
+      { "id": "dl-a2-07-1-l8", "speaker": "kamran", "en": "When did you go there?", "az": "Ora nə vaxt getdin?", "chunkIds": ["ch-when-did-you-go"] },
+      { "id": "dl-a2-07-1-l9", "speaker": "marcus", "en": "Three years ago. She gave me her autograph, but I can't read it!", "az": "Üç il əvvəl. O, mənə avtoqrafını verdi, amma mən onu oxuya bilmirəm!" },
+      { "id": "dl-a2-07-1-l10", "speaker": "kamran", "en": "Marcus, that's a funny story!", "az": "Marcus, bu, gülməli əhvalatdır!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-07-2", "level": "A2", "unitId": "u-a2-07",
+    "scenarioAz": "Axşam video zəngdir. Leyla Bakıdan, Kamran isə Londondan danışır. Leyla ilk festivalına hazırlaşır.",
+    "scenarioEn": "An evening video call. Leyla talks from Baku and Kamran from London. Leyla is getting ready for her first festival.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a2-07-2-l1", "speaker": "leyla", "en": "Kamran, I have news! I'm going to sing at a festival next month.", "az": "Kamran, mənim xəbərim var! Gələn ay bir festivalda oxuyacağam." },
+      { "id": "dl-a2-07-2-l2", "speaker": "kamran", "en": "That's great! Have you ever sung at a festival?", "az": "Əla! Heç festivalda oxumusan?" },
+      { "id": "dl-a2-07-2-l3", "speaker": "leyla", "en": "No, I haven't. I've never sung at a festival.", "az": "Yox, oxumamışam. Heç vaxt festivalda oxumamışam.", "chunkIds": ["ch-no-i-havent"] },
+      { "id": "dl-a2-07-2-l4", "speaker": "kamran", "en": "Me neither!", "az": "Mən də yox!", "chunkIds": ["ch-me-neither"] },
+      { "id": "dl-a2-07-2-l5", "speaker": "leyla", "en": "Kamran, you're a developer!", "az": "Kamran, sən proqramçısan!" },
+      { "id": "dl-a2-07-2-l6", "speaker": "kamran", "en": "True! But Marcus has played at a festival in Berlin.", "az": "Düzdür! Amma Marcus Berlində festivalda çalıb." },
+      { "id": "dl-a2-07-2-l7", "speaker": "leyla", "en": "Has Marcus ever been nervous?", "az": "Marcus heç həyəcanlanıb?" },
+      { "id": "dl-a2-07-2-l8", "speaker": "kamran", "en": "Yes, he has! Once he played a concert on chairs and boxes.", "az": "Hə, həyəcanlanıb! Bir dəfə o, stullarda və qutularda konsert verdi." },
+      { "id": "dl-a2-07-2-l9", "speaker": "leyla", "en": "On chairs and boxes?! What was it like?", "az": "Stullarda və qutularda?! Necə idi?", "chunkIds": ["ch-what-was-it-like"] },
+      { "id": "dl-a2-07-2-l10", "speaker": "kamran", "en": "He says the chairs were terrible, but the audience was wonderful!", "az": "O deyir ki, stullar dəhşətli idi, amma tamaşaçılar əla idi!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

@@ -1,0 +1,153 @@
+{
+  "id": "g-a1-third-person-s",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "He / She / It + -s: «o işləyir»",
+  "titleEn": "Third person -s",
+  "summaryAz": "Azərbaycanca feilin şəkilçisi hər şəxsdə dəyişir: işləyirəm, işləyirsən, işləyir. İngiliscədə yalnız he, she və it ilə feilə -s qoyulur: She works. İnkarda -s feildən çıxır və doesn't sözündə qalır: She doesn't work.",
+  "discovery": {
+    "examples": [
+      { "en": "I work from home.", "az": "Mən evdən işləyirəm.", "highlight": ["work"] },
+      { "en": "She works from home.", "az": "O evdən işləyir.", "highlight": ["works"] },
+      { "en": "Leyla studies music.", "az": "Leyla musiqi üzrə təhsil alır.", "highlight": ["studies"] },
+      { "en": "He has a video call at ten.", "az": "Onun saat onda video zəngi var.", "highlight": ["has"] },
+      { "en": "She doesn't work on Sunday.", "az": "O, bazar günü işləmir.", "highlight": ["doesn't work"] }
+    ],
+    "questionAz": "I work və She works cümlələrinə bax. Feilin sonunda nə dəyişir? Sonuncu cümlədə isə works yox, work yazılıb. Niyə?",
+    "answerAz": "He, she və it ilə feilin sonuna -s əlavə olunur: works, studies, has. I, you, we, they ilə feil dəyişmir: I work. İnkarda doesn't artıq -s daşıyır, ona görə feil əsas formada qalır: She doesn't work."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca şəkilçi hər şəxsdə dəyişir: **işləyirəm**, **işləyirsən**, **işləyir**. İngiliscədə feil demək olar ki, dəyişmir: **I work**, **you work**, **we work**, **they work**. Yalnız **he**, **she**, **it** ilə feilin sonuna **-s** əlavə olunur: **She works.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Çox feil: sadəcə **-s**. work → **works**, call → **calls**, send → **sends**, use → **uses**.",
+        "**-ch**, **-sh**, **-x**, **-s**, **-o** ilə bitən feil: **-es**. teach → **teaches**, fix → **fixes**, go → **goes**, do → **does**.",
+        "Samitdən sonra **-y**: y düşür, **-ies** gəlir. study → **studies**. Saitdən sonra isə yalnız **-s**: say → **says**.",
+        "Qaydasız feil: have → **has**."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkarda **doesn't** + əsas feil işlənir. -s artıq doesn't sözündə var, ona görə feilə yazılmır: **She doesn't work.** **He doesn't have a laptop.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Oxunuş: -s üç cür səslənir. **works**, **checks** sonunda «s» eşidilir. **calls**, **sends**, **studies** sonunda «z» eşidilir. **teaches**, **fixes**, **uses** sonunda «ız» eşidilir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca şəxs feilin sonluğundan bilinir (işləyirəm, işləyir), ona görə ingiliscədə -s şəkilçisini unutmaq asandır. «She work from home» deyilmir: **She works from home.** Hər he, she və ya it sözündən sonra feilin sonuna bax."
+    },
+    {
+      "kind": "warning",
+      "textAz": "doesn't sözündən sonra feilə -s yazma: **She doesn't work.** («She doesn't works» səhvdir.) have də eynidir: **He doesn't have a laptop.** («He doesn't has» yox.)"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual forması (Does she work?) bir az sonra gələcək. İndi təsdiq və inkarı yaxşı öyrən."
+    },
+    {
+      "kind": "example",
+      "en": "She studies music. She doesn't work on Sunday.",
+      "az": "O musiqi üzrə təhsil alır. Bazar günü işləmir.",
+      "highlight": "doesn't work"
+    }
+  ],
+  "forms": {
+    "caption": "Present simple: I / you / we / they və he / she / it",
+    "columns": ["", "I / you / we / they", "he / she / it"],
+    "rows": [
+      ["work", "I work", "She works"],
+      ["call", "We call", "He calls"],
+      ["teach (-es)", "I teach", "She teaches"],
+      ["go (-es)", "They go", "He goes"],
+      ["study (-ies)", "We study", "He studies"],
+      ["have (qaydasız)", "I have", "She has"],
+      ["inkar", "I don't work", "She doesn't work"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "O evdən işləyir.",
+      "en": "She works from home.",
+      "noteAz": "Azərbaycanca «o» həm kişi, həm qadın üçündür. İngiliscədə he və ya she seçməlisən, feil isə hər ikisində -s alır: works."
+    },
+    {
+      "az": "Mən evdən işləyirəm. O evdən işləyir.",
+      "en": "I work from home. She works from home.",
+      "noteAz": "Azərbaycanca şəkilçi dəyişir (-əm / -ir). İngiliscədə yalnız he, she, it feilə -s verir: work → works."
+    },
+    {
+      "az": "O musiqi üzrə təhsil alır.",
+      "en": "She studies music.",
+      "noteAz": "study → studies: samitdən sonra y düşür və -ies gəlir."
+    },
+    {
+      "az": "Onun noutbuku var.",
+      "en": "She has a laptop.",
+      "noteAz": "Azərbaycanca «var» dəyişmir. İngiliscədə have he, she, it ilə has olur."
+    },
+    {
+      "az": "O, bazar günü işləmir.",
+      "en": "She doesn't work on Sunday.",
+      "noteAz": "Azərbaycanca inkar şəkilçisi feilin içindədir: işləmir. İngiliscədə doesn't + əsas feil yazılır: work, works yox."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "She work from home.",
+      "right": "She works from home.",
+      "whyAz": "she ilə feilə -s lazımdır.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "He have a laptop.",
+      "right": "He has a laptop.",
+      "whyAz": "have yalnız I, you, we, they ilə işlənir. he, she, it ilə has deyilir.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "She doesn't works on Sunday.",
+      "right": "She doesn't work on Sunday.",
+      "whyAz": "-s artıq doesn't sözündədir. Ondan sonra feil əsas formada qalır.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "She studys music.",
+      "right": "She studies music.",
+      "whyAz": "Samitdən sonra gələn y düşür, -ies yazılır.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "She don't work on Sunday.",
+      "right": "She doesn't work on Sunday.",
+      "whyAz": "she ilə don't yox, doesn't işlənir.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "I works from home.",
+      "right": "I work from home.",
+      "whyAz": "-s yalnız he, she, it ilə qoyulur. I ilə feil dəyişmir.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "He doesn't has a laptop.",
+      "right": "He doesn't have a laptop.",
+      "whyAz": "doesn't sözündən sonra has yox, have yazılır.",
+      "tag": "do-support"
+    }
+  ],
+  "related": ["g-a1-present-simple", "g-a1-subject-pronouns", "g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a1-06-010",
+    "ex-a1-06-011",
+    "ex-a1-06-012",
+    "ex-a1-06-013",
+    "ex-a1-06-014"
+  ],
+  "taughtIn": ["u-a1-06"]
+}

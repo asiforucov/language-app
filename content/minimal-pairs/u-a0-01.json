@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mp-ae-uh", "contrast": "/æ/ vs /ʌ/", "tag": "listening", "cefr": "A0",
+    "tipAz": "a hərfi cat sözündə «ə» kimi oxunur: kət. u hərfi cut sözündə «a» kimi oxunur: kat. Azərbaycan dilində də ə və a ayrı səslərdir, qulağını bu fərqə alışdır.",
+    "pairs": [
+      { "a": "cat", "b": "cut", "ipaA": "/kæt/", "ipaB": "/kʌt/" },
+      { "a": "cap", "b": "cup", "ipaA": "/kæp/", "ipaB": "/kʌp/" },
+      { "a": "hat", "b": "hut", "ipaA": "/hæt/", "ipaB": "/hʌt/" },
+      { "a": "bag", "b": "bug", "ipaA": "/bæɡ/", "ipaB": "/bʌɡ/" },
+      { "a": "ran", "b": "run", "ipaA": "/ræn/", "ipaB": "/rʌn/" },
+      { "a": "match", "b": "much", "ipaA": "/mætʃ/", "ipaB": "/mʌtʃ/" },
+      { "a": "fan", "b": "fun", "ipaA": "/fæn/", "ipaB": "/fʌn/" },
+      { "a": "bat", "b": "but", "ipaA": "/bæt/", "ipaB": "/bʌt/" },
+      { "a": "track", "b": "truck", "ipaA": "/træk/", "ipaB": "/trʌk/" },
+      { "a": "stack", "b": "stuck", "ipaA": "/stæk/", "ipaB": "/stʌk/" },
+      { "a": "crash", "b": "crush", "ipaA": "/kræʃ/", "ipaB": "/krʌʃ/" },
+      { "a": "hang", "b": "hung", "ipaA": "/hæŋ/", "ipaB": "/hʌŋ/" }
+    ]
+  }
+]

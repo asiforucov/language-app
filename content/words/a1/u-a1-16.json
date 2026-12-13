@@ -1,0 +1,407 @@
+[
+  {
+    "id": "w-stay", "kind": "word", "lemma": "stay", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/steɪ/", "uk": "/steɪ/" },
+    "respellAz": { "us": "stey" },
+    "forms": { "third": "stays", "ing": "staying", "past": "stayed", "pp": "stayed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qalmaq"],
+        "examples": [
+          { "id": "eg-stay-1", "en": "I often stay at home on Sunday.", "az": "Bazar günü tez-tez evdə qalıram.", "highlight": "stay", "cefr": "A1" },
+          { "id": "eg-stay-2", "en": "We stayed at home all day.", "az": "Bütün gün evdə qaldıq.", "highlight": "stayed", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["stay at home", "stay in a hotel", "stay in bed"],
+    "cognate": "false",
+    "noteAz": "stay həm «evdə qalmaq», həm də «oteldə qalmaq» deməkdir: stay in a hotel.",
+    "themes": ["daily", "home"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-relax", "kind": "word", "lemma": "relax", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/rɪˈlæks/", "uk": "/rɪˈlæks/" },
+    "respellAz": { "us": "riˈləks" },
+    "forms": { "third": "relaxes", "ing": "relaxing", "past": "relaxed", "pp": "relaxed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dincəlmək", "rahatlanmaq"],
+        "examples": [
+          { "id": "eg-relax-1", "en": "I relax on the sofa after work.", "az": "İşdən sonra divanda dincəlirəm.", "highlight": "relax", "cefr": "A1" },
+          { "id": "eg-relax-2", "en": "Kamran relaxed with a movie.", "az": "Kamran film izləyib dincəldi.", "highlight": "relaxed", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["relax at home", "relax on the sofa", "relax after work"],
+    "cognate": "partial",
+    "noteAz": "relax sözündə vurğu ikinci hecadadır: re-LAX. Sonu «ks» səsi ilə bitir: «riˈləks».",
+    "themes": ["daily", "home"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-paint", "kind": "word", "lemma": "paint", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/peɪnt/", "uk": "/peɪnt/" },
+    "respellAz": { "us": "peynt" },
+    "forms": { "third": "paints", "ing": "painting", "past": "painted", "pp": "painted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["boyamaq"],
+        "examples": [
+          { "id": "eg-paint-1", "en": "Please paint the door blue.", "az": "Zəhmət olmasa, qapını mavi rəngə boya.", "highlight": "paint", "cefr": "A1" },
+          { "id": "eg-paint-2", "en": "We painted the balcony on Saturday.", "az": "Şənbə günü balkonu boyadıq.", "highlight": "painted", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["paint the door", "paint the wall", "paint the balcony"],
+    "image": { "kind": "emoji", "value": "1f58c", "altAz": "boya fırçası" },
+    "cognate": "false",
+    "noteAz": "paint boya ilə işləməkdir: divarı boyamaq. Qələmlə rəsm çəkmək isə draw deyilir.",
+    "themes": ["home", "daily"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bake", "kind": "word", "lemma": "bake", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/beɪk/", "uk": "/beɪk/" },
+    "respellAz": { "us": "beyk" },
+    "forms": { "third": "bakes", "ing": "baking", "past": "baked", "pp": "baked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sobada bişirmək"],
+        "examples": [
+          { "id": "eg-bake-1", "en": "Nene bakes bread on Sunday.", "az": "Nənə bazar günü çörək bişirir.", "highlight": "bakes", "cefr": "A1" },
+          { "id": "eg-bake-2", "en": "Leyla baked a cake for Kamran.", "az": "Leyla Kamran üçün tort bişirdi.", "highlight": "baked", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["bake a cake", "bake bread"],
+    "image": { "kind": "emoji", "value": "1f9c1", "altAz": "keks" },
+    "cognate": "false",
+    "noteAz": "bake sobada bişirməkdir (tort, çörək). Ümumi «yemək hazırlamaq» isə cook deyilir.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-invite", "kind": "word", "lemma": "invite", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ɪnˈvaɪt/", "uk": "/ɪnˈvaɪt/" },
+    "respellAz": { "us": "inˈvayt" },
+    "forms": { "third": "invites", "ing": "inviting", "past": "invited", "pp": "invited" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dəvət etmək"],
+        "examples": [
+          { "id": "eg-invite-1", "en": "Leyla invites her friends every month.", "az": "Leyla hər ay dostlarını dəvət edir.", "highlight": "invites", "cefr": "A1" },
+          { "id": "eg-invite-2", "en": "We invited our neighbor for tea.", "az": "Qonşumuzu çaya dəvət etdik.", "highlight": "invited", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["invite friends", "invite to the party", "invite for tea"],
+    "cognate": "false",
+    "noteAz": "invite e ilə bitir, ona görə keçmişdə yalnız -d əlavə olunur: invited. Vurğu ikinci hecadadır: in-VITE.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-enjoy", "kind": "word", "lemma": "enjoy", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ɪnˈdʒɔɪ/", "uk": "/ɪnˈdʒɔɪ/" },
+    "respellAz": { "us": "inˈcoy" },
+    "forms": { "third": "enjoys", "ing": "enjoying", "past": "enjoyed", "pp": "enjoyed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["zövq almaq", "xoşuna gəlmək"],
+        "examples": [
+          { "id": "eg-enjoy-1", "en": "I enjoy my free time on Sunday.", "az": "Bazar günü boş vaxtımdan zövq alıram.", "highlight": "enjoy", "cefr": "A1" },
+          { "id": "eg-enjoy-2", "en": "Kamran enjoyed the game.", "az": "Kamran oyundan zövq aldı.", "highlight": "enjoyed", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["enjoy the game", "enjoy the music", "enjoy the weekend"],
+    "cognate": "false",
+    "noteAz": "enjoy feilindən sonra birbaşa isim gəlir: enjoy the game. Vurğu ikinci hecadadır: en-JOY.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-chat", "kind": "word", "lemma": "chat", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/tʃæt/", "uk": "/tʃæt/" },
+    "respellAz": { "us": "çət" },
+    "forms": { "third": "chats", "ing": "chatting", "past": "chatted", "pp": "chatted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["söhbət etmək"],
+        "examples": [
+          { "id": "eg-chat-1", "en": "We often chat online in the evening.", "az": "Axşamlar tez-tez onlayn söhbət edirik.", "highlight": "chat", "cefr": "A1" },
+          { "id": "eg-chat-2", "en": "Kamran and his uncle chatted.", "az": "Kamran və dayısı söhbət etdilər.", "highlight": "chatted", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["chat online", "chat with a friend"],
+    "cognate": "partial",
+    "noteAz": "chat → chatted: sonda t ikilənir. chat onlayn yazışma üçün də işlənir: chat online.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-try", "kind": "word", "lemma": "try", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/traɪ/", "uk": "/traɪ/" },
+    "respellAz": { "us": "tray" },
+    "forms": { "third": "tries", "ing": "trying", "past": "tried", "pp": "tried" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sınamaq", "cəhd etmək"],
+        "examples": [
+          { "id": "eg-try-1", "en": "Try this tea. It's delicious!", "az": "Bu çayı sına. Çox dadlıdır!", "highlight": "Try", "cefr": "A1" },
+          { "id": "eg-try-2", "en": "Leyla tried a new cafe on Sunday.", "az": "Leyla bazar günü yeni kafeni sınadı.", "highlight": "tried", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["try a new cafe", "try this tea", "try again"],
+    "cognate": "false",
+    "noteAz": "try → tried: samitdən sonra y düşür, -ied gəlir. try on (geyinib baxmaq) də eyni feildir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-answer", "kind": "word", "lemma": "answer", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈænsər/", "uk": "/ˈɑːnsə/" },
+    "respellAz": { "us": "ˈənsır", "uk": "ˈaansı" },
+    "forms": { "third": "answers", "ing": "answering", "past": "answered", "pp": "answered" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cavab vermək"],
+        "examples": [
+          { "id": "eg-answer-1", "en": "Please answer the phone.", "az": "Zəhmət olmasa, zəngə cavab ver.", "highlight": "answer", "cefr": "A1" },
+          { "id": "eg-answer-2", "en": "Kamran didn't answer on Saturday.", "az": "Kamran şənbə günü cavab vermədi.", "highlight": "didn't answer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["answer the phone", "answer a call", "answer the door"],
+    "cognate": "false",
+    "noteAz": "answer sözündə w oxunmur: «ˈənsır». Həm feildir (cavab vermək), həm də isimdir (cavab).",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-jog", "kind": "word", "lemma": "jog", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/dʒɑːɡ/", "uk": "/dʒɒɡ/" },
+    "respellAz": { "us": "caaq", "uk": "coq" },
+    "forms": { "third": "jogs", "ing": "jogging", "past": "jogged", "pp": "jogged" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yüngül qaçmaq"],
+        "examples": [
+          { "id": "eg-jog-1", "en": "I jog by the sea on Sunday.", "az": "Bazar günü dənizin kənarında yüngül qaçıram.", "highlight": "jog", "cefr": "A1" },
+          { "id": "eg-jog-2", "en": "Leyla jogged in the park.", "az": "Leyla parkda yüngül qaçdı.", "highlight": "jogged", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["jog in the park", "jog by the sea"],
+    "cognate": "false",
+    "noteAz": "jog → jogged: sonda g ikilənir. run sürətli qaçmaqdır, jog isə yavaş və rahat qaçışdır.",
+    "themes": ["daily", "nature"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-celebrate", "kind": "word", "lemma": "celebrate", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈsɛləbreɪt/", "uk": "/ˈsɛləbreɪt/" },
+    "respellAz": { "us": "ˈselıbreyt" },
+    "forms": { "third": "celebrates", "ing": "celebrating", "past": "celebrated", "pp": "celebrated" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qeyd etmək"],
+        "examples": [
+          { "id": "eg-celebrate-1", "en": "We celebrate Nene's birthday every year.", "az": "Hər il Nənənin ad gününü qeyd edirik.", "highlight": "celebrate", "cefr": "A1" },
+          { "id": "eg-celebrate-2", "en": "Leyla celebrated with her friends.", "az": "Leyla dostları ilə qeyd etdi.", "highlight": "celebrated", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["celebrate a birthday", "celebrate with friends"],
+    "cognate": "false",
+    "noteAz": "celebrate sözündə vurğu birinci hecadadır: CEL-e-brate. Sonu «breyt» kimi oxunur.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-birthday", "kind": "word", "lemma": "birthday", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈbɜːrθdeɪ/", "uk": "/ˈbɜːθdeɪ/" },
+    "respellAz": { "us": "ˈbörθdey", "uk": "ˈböθdey" },
+    "forms": { "plural": "birthdays" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ad günü"],
+        "examples": [
+          { "id": "eg-birthday-1", "en": "Today is Nene's birthday.", "az": "Bu gün Nənənin ad günüdür.", "highlight": "birthday", "cefr": "A1" },
+          { "id": "eg-birthday-2", "en": "My birthday is on Saturday.", "az": "Ad günüm şənbə günüdür.", "highlight": "birthday", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["happy birthday", "birthday party", "birthday gift"],
+    "image": { "kind": "emoji", "value": "1f382", "altAz": "ad günü tortu" },
+    "cognate": "false",
+    "noteAz": "Təbrik belə deyilir: «Happy birthday!» = «Ad günün mübarək!». birthday iki sözdən ibarətdir: birth + day.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-gift", "kind": "word", "lemma": "gift", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ɡɪft/", "uk": "/ɡɪft/" },
+    "respellAz": { "us": "gift" },
+    "forms": { "plural": "gifts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hədiyyə"],
+        "examples": [
+          { "id": "eg-gift-1", "en": "This gift is for Nene.", "az": "Bu hədiyyə Nənə üçündür.", "highlight": "gift", "cefr": "A1" },
+          { "id": "eg-gift-2", "en": "Leyla's gift is a new book.", "az": "Leylanın hədiyyəsi yeni kitabdır.", "highlight": "gift", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["birthday gift", "a small gift", "a gift for Nene"],
+    "image": { "kind": "emoji", "value": "1f381", "altAz": "hədiyyə qutusu" },
+    "cognate": "false",
+    "noteAz": "gift və present eyni mənadadır: hədiyyə. gift daha asandır, çünki present başqa mənalarda da işlənir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-picnic", "kind": "word", "lemma": "picnic", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈpɪknɪk/", "uk": "/ˈpɪknɪk/" },
+    "respellAz": { "us": "ˈpiknik" },
+    "forms": { "plural": "picnics" },
+    "senses": [
+      { "n": 1, "meaningAz": ["piknik"],
+        "examples": [
+          { "id": "eg-picnic-1", "en": "Our picnic is in the park.", "az": "Piknikimiz parkdadır.", "highlight": "picnic", "cefr": "A1" },
+          { "id": "eg-picnic-2", "en": "The picnic was fun!", "az": "Piknik əyləncəli idi!", "highlight": "picnic", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a picnic in the park", "a picnic by the sea"],
+    "image": { "kind": "emoji", "value": "1f9fa", "altAz": "piknik səbəti" },
+    "cognate": "true",
+    "noteAz": "«piknik» bizdə də var, amma ingiliscədə sonda k yox, c yazılır: picnic.",
+    "themes": ["daily", "food"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-beach", "kind": "word", "lemma": "beach", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/biːtʃ/", "uk": "/biːtʃ/" },
+    "respellAz": { "us": "biiç" },
+    "forms": { "plural": "beaches" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çimərlik"],
+        "examples": [
+          { "id": "eg-beach-1", "en": "We walked on the beach.", "az": "Çimərlikdə gəzdik.", "highlight": "beach", "cefr": "A1" },
+          { "id": "eg-beach-2", "en": "The beach is near the hotel.", "az": "Çimərlik otelin yaxınlığındadır.", "highlight": "beach", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on the beach", "walk on the beach"],
+    "image": { "kind": "emoji", "value": "1f3d6", "altAz": "çimərlik və çətir" },
+    "cognate": "false",
+    "noteAz": "beach sözündə «ea» uzun «ii» səsidir: «biiç». sheep sözündəki səslə eynidir.",
+    "themes": ["daily", "nature"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-village", "kind": "word", "lemma": "village", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈvɪlɪdʒ/", "uk": "/ˈvɪlɪdʒ/" },
+    "respellAz": { "us": "ˈvilic" },
+    "forms": { "plural": "villages" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kənd"],
+        "examples": [
+          { "id": "eg-village-1", "en": "Kamran's uncle has a house in the village.", "az": "Kamranın dayısının kənddə evi var.", "highlight": "village", "cefr": "A1" },
+          { "id": "eg-village-2", "en": "The village is quiet in the evening.", "az": "Kənd axşamlar sakit olur.", "highlight": "village", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a small village", "in the village"],
+    "image": { "kind": "emoji", "value": "1f3d8", "altAz": "kənd evləri" },
+    "cognate": "false",
+    "noteAz": "village sözündə sonu «ic» kimi oxunur: «ˈvilic». Şəhər city, kənd isə village deyilir.",
+    "themes": ["daily", "nature"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-neighbor", "kind": "word", "lemma": "neighbor", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈneɪbər/", "uk": "/ˈneɪbə/" },
+    "respellAz": { "us": "ˈneybır", "uk": "ˈneybı" },
+    "forms": { "plural": "neighbors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qonşu"],
+        "usukNote": "Amerikada «neighbor», Britaniyada isə «neighbour» yazılır.",
+        "examples": [
+          { "id": "eg-neighbor-1", "en": "Our neighbor is very kind.", "az": "Qonşumuz çox mehribandır.", "highlight": "neighbor", "cefr": "A1" },
+          { "id": "eg-neighbor-2", "en": "Nene talks with the neighbor.", "az": "Nənə qonşu ilə danışır.", "highlight": "neighbor", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a kind neighbor", "our neighbor"],
+    "cognate": "false",
+    "noteAz": "neighbor sözündə gh səsi yoxdur: «ˈneybır». Vurğu birinci hecadadır: NEIGH-bor.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lazy", "kind": "word", "lemma": "lazy", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈleɪzi/", "uk": "/ˈleɪzi/" },
+    "respellAz": { "us": "ˈleyzi" },
+    "forms": { "comp": "lazier", "sup": "laziest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tənbəl"],
+        "examples": [
+          { "id": "eg-lazy-1", "en": "Sunday was a lazy day.", "az": "Bazar günü tənbəl bir gün idi.", "highlight": "lazy", "cefr": "A1" },
+          { "id": "eg-lazy-2", "en": "I'm lazy on Monday morning.", "az": "Bazar ertəsi səhərlər tənbələm.", "highlight": "lazy", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a lazy day", "a lazy weekend"],
+    "image": { "kind": "emoji", "value": "1f9a5", "altAz": "ağacdan asılan tənbəl heyvan" },
+    "cognate": "false",
+    "noteAz": "lazy və tired fərqlidir: lazy tənbəl, tired isə yorğun deməkdir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-later", "kind": "word", "lemma": "later", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈleɪtər/", "uk": "/ˈleɪtə/" },
+    "respellAz": { "us": "ˈleytır", "uk": "ˈleytı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sonra", "bir az sonra"],
+        "examples": [
+          { "id": "eg-later-1", "en": "See you later!", "az": "Sonra görüşərik!", "highlight": "later", "cefr": "A1" },
+          { "id": "eg-later-2", "en": "Later we cooked dinner together.", "az": "Sonra birlikdə şam yeməyi hazırladıq.", "highlight": "Later", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["see you later", "later today", "a week later"],
+    "cognate": "false",
+    "noteAz": "later daha gec bir vaxtı göstərir. then isə ardıcıllıqdır: First …, then …",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-finally", "kind": "word", "lemma": "finally", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈfaɪnəli/", "uk": "/ˈfaɪnəli/" },
+    "respellAz": { "us": "ˈfaynıli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nəhayət", "axırda"],
+        "examples": [
+          { "id": "eg-finally-1", "en": "Finally, it was Friday!", "az": "Nəhayət, cümə günü gəldi!", "highlight": "Finally", "cefr": "A1" },
+          { "id": "eg-finally-2", "en": "Finally, we relaxed on the sofa.", "az": "Axırda divanda dincəldik.", "highlight": "Finally", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["and finally", "finally home"],
+    "cognate": "false",
+    "noteAz": "finally həm sıranın sonunu göstərir (axırda), həm də uzun gözləmədən sonra «nəhayət» mənasını verir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-together", "kind": "word", "lemma": "together", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/təˈɡɛðər/", "uk": "/təˈɡɛðə/" },
+    "respellAz": { "us": "tıˈgeðır", "uk": "tıˈgeðı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["birlikdə", "bir yerdə"],
+        "examples": [
+          { "id": "eg-together-1", "en": "We cook together on Sunday.", "az": "Bazar günü birlikdə yemək hazırlayırıq.", "highlight": "together", "cefr": "A1" },
+          { "id": "eg-together-2", "en": "Kamran and Leyla cooked together.", "az": "Kamranla Leyla birlikdə yemək hazırladılar.", "highlight": "together", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["work together", "cook together", "play together"],
+    "cognate": "false",
+    "noteAz": "together sözündə vurğu ikinci hecadadır: to-GETH-er. th burada this sözündəki kimi oxunur.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-16",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  }
+]

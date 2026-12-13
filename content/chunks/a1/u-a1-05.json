@@ -1,0 +1,127 @@
+[
+  {
+    "id": "ch-i-get-up-at-seven", "kind": "chunk", "text": "I get up at seven.", "meaningAz": "Saat yeddidə dururam.",
+    "function": "say-routine-time", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["six", "seven", "eight"] }],
+    "examples": [
+      { "id": "eg-i-get-up-at-seven-1", "en": "I get up at six.", "az": "Saat altıda dururam.", "highlight": "get up" },
+      { "id": "eg-i-get-up-at-seven-2", "en": "We get up at eight on Sunday.", "az": "Bazar günü səkkizdə dururuq.", "highlight": "We get up" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-05", "ipaHint": "aɪ ɡet ʌp æt ˈsevən"
+  },
+  {
+    "id": "ch-i-have-breakfast", "kind": "chunk", "text": "I have breakfast at eight.", "meaningAz": "Saat səkkizdə səhər yeməyi yeyirəm.",
+    "function": "say-meal-time", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "meal", "examples": ["breakfast", "lunch", "dinner"] },
+      { "name": "time", "examples": ["eight", "one", "seven"] }
+    ],
+    "examples": [
+      { "id": "eg-i-have-breakfast-1", "en": "We have dinner at seven.", "az": "Saat yeddidə şam yeməyi yeyirik.", "highlight": "have dinner" },
+      { "id": "eg-i-have-breakfast-2", "en": "You have breakfast at half past seven.", "az": "Sən yeddi yarımda səhər yeməyi yeyirsən.", "highlight": "have breakfast" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-i-dont-have-breakfast", "kind": "chunk", "text": "I don't have breakfast.", "meaningAz": "Səhər yeməyi yemirəm.",
+    "function": "say-negative-routine", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "action", "examples": ["have breakfast", "get up early", "sleep at night"] }],
+    "examples": [
+      { "id": "eg-i-dont-have-breakfast-1", "en": "We don't have lunch at home.", "az": "Evdə nahar etmirik.", "highlight": "don't have" },
+      { "id": "eg-i-dont-have-breakfast-2", "en": "I don't get up early.", "az": "Tezdən durmuram.", "highlight": "don't get up" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-05", "ipaHint": "aɪ doʊnt hæv ˈbrekfəst"
+  },
+  {
+    "id": "ch-i-leave-home-at-eight", "kind": "chunk", "text": "I leave home at eight.", "meaningAz": "Saat səkkizdə evdən çıxıram.",
+    "function": "say-leaving-time", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["seven", "eight", "half past eight"] }],
+    "examples": [
+      { "id": "eg-i-leave-home-at-eight-1", "en": "We leave home at half past seven.", "az": "Yeddi yarımda evdən çıxırıq.", "highlight": "leave home" },
+      { "id": "eg-i-leave-home-at-eight-2", "en": "You leave home at nine.", "az": "Sən doqquzda evdən çıxırsan.", "highlight": "leave home" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-i-arrive-at-the-office", "kind": "chunk", "text": "I arrive at the office at nine.", "meaningAz": "Saat doqquzda ofisə çatıram.",
+    "function": "say-arriving", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the office", "the station", "the airport"] }],
+    "examples": [
+      { "id": "eg-i-arrive-at-the-office-1", "en": "We arrive at the station at ten.", "az": "Saat onda stansiyaya çatırıq.", "highlight": "arrive at" },
+      { "id": "eg-i-arrive-at-the-office-2", "en": "I arrive at the airport at five.", "az": "Saat beşdə hava limanına çatıram.", "highlight": "arrive at" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-i-start-at-nine", "kind": "chunk", "text": "I start at nine and finish at six.", "meaningAz": "Saat doqquzda başlayıram, altıda bitirirəm.",
+    "function": "say-schedule", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "start", "examples": ["nine", "ten", "half past nine"] },
+      { "name": "finish", "examples": ["five", "six", "seven"] }
+    ],
+    "examples": [
+      { "id": "eg-i-start-at-nine-1", "en": "We start at ten and finish at five.", "az": "Saat onda başlayırıq, beşdə bitiririk.", "highlight": "start" },
+      { "id": "eg-i-start-at-nine-2", "en": "I start at half past nine.", "az": "Doqquz yarımda başlayıram.", "highlight": "start at" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-i-go-home-at-six", "kind": "chunk", "text": "I go home at six.", "meaningAz": "Saat altıda evə gedirəm.",
+    "function": "say-going-home", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["five", "six", "seven"] }],
+    "examples": [
+      { "id": "eg-i-go-home-at-six-1", "en": "We go home at five on Friday.", "az": "Cümə günü beşdə evə gedirik.", "highlight": "go home" },
+      { "id": "eg-i-go-home-at-six-2", "en": "I go home at seven.", "az": "Saat yeddidə evə gedirəm.", "highlight": "go home" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-i-go-to-bed-at-ten", "kind": "chunk", "text": "I go to bed at ten.", "meaningAz": "Saat onda yatıram.",
+    "function": "say-bedtime", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["ten", "eleven", "twelve"] }],
+    "examples": [
+      { "id": "eg-i-go-to-bed-at-ten-1", "en": "We go to bed at eleven.", "az": "Saat on birdə yatırıq.", "highlight": "go to bed" },
+      { "id": "eg-i-go-to-bed-at-ten-2", "en": "You go to bed late!", "az": "Sən gec yatırsan!", "highlight": "go to bed" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-i-take-a-shower", "kind": "chunk", "text": "I take a shower in the morning.", "meaningAz": "Səhərlər duş qəbul edirəm.",
+    "function": "say-daily-habit", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "part of the day", "examples": ["in the morning", "in the evening", "at night"] }],
+    "examples": [
+      { "id": "eg-i-take-a-shower-1", "en": "I take a shower in the evening.", "az": "Axşamlar duş qəbul edirəm.", "highlight": "take a shower" },
+      { "id": "eg-i-take-a-shower-2", "en": "We take a shower after football.", "az": "Futboldan sonra duş qəbul edirik.", "highlight": "take a shower" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-every-morning", "kind": "chunk", "text": "I have coffee every morning.", "meaningAz": "Hər səhər qəhvə içirəm.",
+    "function": "say-how-often", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["every morning", "every day", "every night"] }],
+    "examples": [
+      { "id": "eg-every-morning-1", "en": "We have breakfast every day.", "az": "Hər gün səhər yeməyi yeyirik.", "highlight": "every day" },
+      { "id": "eg-every-morning-2", "en": "I go to bed at ten every night.", "az": "Hər gecə saat onda yatıram.", "highlight": "every night" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-its-time-for-lunch", "kind": "chunk", "text": "It's time for lunch!", "meaningAz": "Nahar vaxtıdır!",
+    "function": "announce-time-for", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "meal", "examples": ["lunch", "dinner", "bed"] }],
+    "examples": [
+      { "id": "eg-its-time-for-lunch-1", "en": "It's time for dinner!", "az": "Şam yeməyi vaxtıdır!", "highlight": "time for" },
+      { "id": "eg-its-time-for-lunch-2", "en": "It's time for bed!", "az": "Yatmaq vaxtıdır!", "highlight": "time for" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-05"
+  },
+  {
+    "id": "ch-me-too", "kind": "chunk", "text": "Me too!", "meaningAz": "Mən də!",
+    "function": "agree-same", "register": "informal", "cefr": "A1",
+    "examples": [
+      { "id": "eg-me-too-1", "en": "I'm tired. Me too!", "az": "Yorğunam. Mən də!", "highlight": "Me too!" },
+      { "id": "eg-me-too-2", "en": "I get up at seven. Me too!", "az": "Saat yeddidə dururam. Mən də!", "highlight": "Me too!" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-05"
+  }
+]

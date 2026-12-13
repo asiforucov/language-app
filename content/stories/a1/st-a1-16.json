@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-16", "level": "A1", "unitId": "u-a1-16", "episode": 16,
+  "titleEn": "A Lazy Weekend?", "titleAz": "Tənbəl həftə sonu?",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kitchen in Baku, Monday morning; Kamran sits at the table with a cup of tea, yawning; Leyla stands next to him with her bag and headphones around her neck", "characters": ["kamran", "leyla"], "mood": "curious", "altAz": "Bazar ertəsi səhərdir. Kamran mətbəxdə stolun arxasında çay içir və əsnəyir. Leyla çantası ilə onun yanında dayanıb, boynunda qulaqlıq var." },
+      "paragraphs": [
+        { "id": "st-a1-16-p1", "speaker": "narrator", "en": "It was Monday morning. Kamran was very tired.", "az": "Bazar ertəsi səhər idi. Kamran çox yorğun idi." },
+        { "id": "st-a1-16-p2", "speaker": "leyla", "en": "I was at the studio all weekend. What did you do?", "az": "Mən bütün həftə sonu studiyada idim. Sən nə etdin?" },
+        { "id": "st-a1-16-p3", "speaker": "kamran", "en": "Nothing! I stayed at home and relaxed.", "az": "Heç nə! Evdə qaldım və dincəldim." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same kitchen; Leyla points at a blue spot on Kamran's nose and raises one eyebrow; Kamran covers his nose with his hand", "characters": ["kamran", "leyla"], "mood": "playful", "altAz": "Eyni mətbəxdir. Leyla Kamranın burnundakı mavi ləkəni göstərir və bir qaşını qaldırıb. Kamran əli ilə burnunu örtür." },
+      "paragraphs": [
+        { "id": "st-a1-16-p4", "speaker": "leyla", "en": "Relaxed? I called on Saturday. You didn't answer!", "az": "Dincəldin? Şənbə günü zəng etdim. Cavab vermədin!" },
+        { "id": "st-a1-16-p5", "speaker": "kamran", "en": "Sorry! I painted the balcony all day.", "az": "Bağışla! Bütün gün balkonu boyadım." },
+        { "id": "st-a1-16-p6", "speaker": "leyla", "en": "Did Nene help?", "az": "Nənə kömək etdi?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Two small pictures: on the left, Nene sits on the balcony and laughs while Kamran paints the wall blue; on the right, Kamran and his uncle play chess in a garden in the village", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "İki kiçik şəkil var. Solda Nənə balkonda oturub gülür, Kamran isə divarı mavi rəngə boyayır. Sağda Kamran dayısı ilə kənddə, bağda şahmat oynayır." },
+      "paragraphs": [
+        { "id": "st-a1-16-p7", "speaker": "kamran", "en": "No, she didn't. She watched and laughed!", "az": "Yox, kömək etmədi. O, baxıb güldü!" },
+        { "id": "st-a1-16-p8", "speaker": "kamran", "en": "On Sunday I visited my uncle. We played chess and chatted.", "az": "Bazar günü dayıma baş çəkdim. Şahmat oynadıq və söhbət etdik." },
+        { "id": "st-a1-16-p9", "speaker": "leyla", "en": "Did you enjoy the game?", "az": "Oyundan zövq aldın?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same kitchen; Kamran puts his head down on the table; Leyla smiles and holds up her phone", "characters": ["kamran", "leyla"], "mood": "warm", "altAz": "Eyni mətbəxdir. Kamran başını stolun üstünə qoyub, Leyla isə gülümsəyərək telefonunu qaldırıb." },
+      "paragraphs": [
+        { "id": "st-a1-16-p10", "speaker": "kamran", "en": "Yes, I did! Later we cooked together.", "az": "Hə, aldım! Sonra birlikdə yemək hazırladıq." },
+        { "id": "st-a1-16-p11", "speaker": "leyla", "en": "Kamran, you didn't relax. You were busy all weekend!", "az": "Kamran, sən dincəlmədin. Bütün həftə sonu məşğul idin!" },
+        { "id": "st-a1-16-p12", "speaker": "kamran", "en": "I know. Now I need a weekend!", "az": "Bilirəm. İndi mənə bir həftə sonu lazımdır!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-16-001", "ex-a1-16-027", "ex-a1-16-028"],
+  "newWordIds": ["w-stay", "w-relax", "w-answer", "w-paint", "w-chat", "w-enjoy", "w-later", "w-together"],
+  "targetForms": ["What did you do", "I stayed at home", "You didn't answer", "I painted the balcony", "No, she didn't", "Did you enjoy the game", "Yes, I did", "You didn't relax"]
+}

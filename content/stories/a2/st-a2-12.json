@@ -1,0 +1,63 @@
+{
+  "id": "st-a2-12", "level": "A2", "unitId": "u-a2-12", "episode": 12,
+  "titleEn": "Bless You!", "titleAz": "Sağlam ol!",
+  "characters": ["narrator", "kamran", "leyla", "nene", "emma", "marcus"],
+  "pages": [
+    {
+      "scene": { "setting": "Monday morning in Kamran's small room in London; Kamran sits in bed under a blanket with a red nose, a thermometer and a box of tissues on the table; Leyla smiles on the laptop screen and behind her in the Baku kitchen Nene waves a big wooden spoon", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Bazar ertəsi səhərdir, Kamranın kiçik otağıdır. Kamran ədyalın altında çarpayıda oturub, burnu qırmızıdır. Masanın üstündə termometr və kağız dəsmal qutusu var. Noutbukun ekranında Leyla gülümsəyir, onun arxasında Bakıdakı mətbəxdə Nənə böyük taxta qaşığı yelləyir." },
+      "paragraphs": [
+        { "id": "st-a2-12-p1", "speaker": "narrator", "en": "It's Monday morning. Kamran doesn't feel well.", "az": "Bazar ertəsi səhəridir. Kamran özünü yaxşı hiss etmir." },
+        { "id": "st-a2-12-p2", "speaker": "kamran", "en": "My head hurts, and my throat is sore.", "az": "Başım ağrıyır, boğazım da ağrıyır." },
+        { "id": "st-a2-12-p3", "speaker": "narrator", "en": "He sneezes three times. He has a fever, too.", "az": "Kamran üç dəfə asqırır. Qızdırması da var." },
+        { "id": "st-a2-12-p4", "speaker": "leyla", "en": "You look terrible, Kamran! Nene says: stay in bed and drink hot tea with honey.", "az": "Çox pis görünürsən, Kamran! Nənə deyir: yataqda qal və ballı isti çay iç." },
+        { "id": "st-a2-12-p5", "speaker": "kamran", "en": "I can't. It's only a cold, and I have work today.", "az": "Olmaz. Sadəcə soyuqdəymədir, bu gün də işim var." }
+      ]
+    },
+    {
+      "scene": { "setting": "The Orbit Labs office at half past nine; Kamran sits at his desk with a big box of tissues, Marcus rolls his chair away from him, and Emma stands next to Kamran with her notebook and a pen", "characters": ["kamran", "marcus", "emma"], "mood": "funny", "altAz": "Orbit Labs ofisidir, saat doqquz yarımdır. Kamran masasının arxasında oturub, qarşısında böyük kağız dəsmal qutusu var. Marcus kreslosunu Kamrandan bir az kənara çəkib, Emma isə əlində dəftər və qələmlə Kamranın yanında dayanıb." },
+      "paragraphs": [
+        { "id": "st-a2-12-p6", "speaker": "narrator", "en": "At the office, Kamran sneezes ten times.", "az": "Ofisdə Kamran on dəfə asqırır." },
+        { "id": "st-a2-12-p7", "speaker": "marcus", "en": "Bless you! Did you leave your Windows open?", "az": "Sağlam ol! Pəncərələri açıq qoymusan?" },
+        { "id": "st-a2-12-p8", "speaker": "emma", "en": "Kamran, you don't look well. You should go home.", "az": "Kamran, yaxşı görünmürsən. Evə getməlisən." },
+        { "id": "st-a2-12-p9", "speaker": "kamran", "en": "I'm fine. I've got a meeting at ten.", "az": "Yaxşıyam. Saat onda iclasım var." },
+        { "id": "st-a2-12-p10", "speaker": "emma", "en": "You shouldn't work today.", "az": "Bu gün işləməməlisən." },
+        { "id": "st-a2-12-p11", "speaker": "emma", "en": "One: go home. Two: see the pharmacist. Three: sleep.", "az": "Bir: evə get. İki: əczaçıya get. Üç: yat." }
+      ]
+    },
+    {
+      "scene": { "setting": "A small pharmacy near the office; Kamran stands at the counter and looks at a little paper with words that Hannah wrote; behind the counter the pharmacist puts a box of tablets down; shelves with medicine boxes behind her", "characters": ["kamran"], "mood": "calm", "altAz": "Ofisin yaxınlığında kiçik bir aptekdir. Kamran piştaxtanın qarşısında dayanıb və Hannahın söz yazdığı kiçik kağıza baxır. Piştaxtanın arxasında əczaçı bir qutu həb qoyur, arxadakı rəflərdə dərman qutuları düzülüb." },
+      "paragraphs": [
+        { "id": "st-a2-12-p12", "speaker": "narrator", "en": "Hannah calls him. They practice the words for the pharmacy.", "az": "Hannah ona zəng edir. Onlar aptekdə lazım olan sözləri məşq edirlər." },
+        { "id": "st-a2-12-p13", "speaker": "narrator", "en": "Then Kamran goes to the pharmacy. He is nervous.", "az": "Sonra Kamran aptekə gedir. Bir az həyəcanlanır." },
+        { "id": "st-a2-12-p14", "speaker": "kamran", "en": "Good morning. I've got a sore throat and a cough.", "az": "Sabahınız xeyir. Boğazım ağrıyır, öskürəyim də var." },
+        { "id": "st-a2-12-p15", "speaker": "narrator", "en": "The pharmacist asks about his fever. Then she gives him some tablets.", "az": "Əczaçı onun qızdırması barədə soruşur. Sonra ona bir neçə həb verir." },
+        { "id": "st-a2-12-p16", "speaker": "narrator", "en": "She says: Take one tablet three times a day. And you should rest.", "az": "O deyir: Gündə üç dəfə bir həb qəbul edin. Bir də dincəlməlisiniz." }
+      ]
+    },
+    {
+      "scene": { "setting": "Tuesday in Kamran's room; Kamran sits up in bed with a cup of tea with a slice of lemon, a jar of honey and a box of tablets on the table; Leyla and Nene smile on the laptop screen", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Çərşənbə axşamıdır, Kamranın otağıdır. Kamran çarpayıda oturub, masanın üstündə limon dilimli çay fincanı, bal bankası və həb qutusu var. Noutbukun ekranında Leyla və Nənə gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a2-12-p17", "speaker": "narrator", "en": "On Tuesday, Kamran stays in bed and drinks hot tea with honey.", "az": "Çərşənbə axşamı Kamran yataqda qalır və ballı isti çay içir." },
+        { "id": "st-a2-12-p18", "speaker": "leyla", "en": "Nene is here. She asks: Did you drink the tea?", "az": "Nənə də buradadır. O soruşur: Çayı içdin?" },
+        { "id": "st-a2-12-p19", "speaker": "kamran", "en": "Yes, Nene! I'm drinking it. I feel better.", "az": "Hə, Nənə! İçirəm. Özümü daha yaxşı hiss edirəm." },
+        { "id": "st-a2-12-p20", "speaker": "leyla", "en": "Nene says: Honey tea is better than any medicine!", "az": "Nənə deyir: ballı çay hər dərmandan yaxşıdır!" },
+        { "id": "st-a2-12-p21", "speaker": "kamran", "en": "The medicine helps too, Nene!", "az": "Nənə, dərman da kömək edir!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Wednesday morning at the Orbit Labs office; Kamran stands next to his desk and smiles; Marcus puts his hand over his nose and is about to sneeze, and Emma writes a new list in her notebook", "characters": ["kamran", "emma", "marcus"], "mood": "funny", "altAz": "Çərşənbə günü səhər Orbit Labs ofisidir. Kamran masasının yanında dayanıb və gülümsəyir. Marcus əlini burnuna tutub asqırmaq üzrədir, Emma isə dəftərinə yeni siyahı yazır." },
+      "paragraphs": [
+        { "id": "st-a2-12-p22", "speaker": "narrator", "en": "On Wednesday, Kamran goes back to the office. He feels better.", "az": "Çərşənbə günü Kamran ofisə qayıdır. Özünü daha yaxşı hiss edir." },
+        { "id": "st-a2-12-p23", "speaker": "emma", "en": "Welcome back, Kamran! How do you feel?", "az": "Xoş gəldin, Kamran! Özünü necə hiss edirsən?" },
+        { "id": "st-a2-12-p24", "speaker": "kamran", "en": "Better, thanks. The honey tea helped.", "az": "Daha yaxşıyam, sağ ol. Ballı çay kömək etdi." },
+        { "id": "st-a2-12-p25", "speaker": "narrator", "en": "Then Marcus sneezes.", "az": "Sonra Marcus asqırır." },
+        { "id": "st-a2-12-p26", "speaker": "kamran", "en": "Bless you, Marcus! You should go home.", "az": "Sağlam ol, Marcus! Evə getməlisən." },
+        { "id": "st-a2-12-p27", "speaker": "marcus", "en": "I'm fine. It's only a cold!", "az": "Yaxşıyam. Sadəcə soyuqdəymədir!" },
+        { "id": "st-a2-12-p28", "speaker": "narrator", "en": "Emma smiles. She is writing a new list.", "az": "Emma gülümsəyir. O, yeni siyahı yazır." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-12-001", "ex-a2-12-033"],
+  "newWordIds": ["w-throat", "w-sneeze", "w-fever", "w-cough", "w-pharmacist", "w-tablet"],
+  "targetForms": ["Kamran doesn't feel well", "My head hurts, and my throat is sore", "You should go home", "You shouldn't work today", "I've got a sore throat and a cough", "Take one tablet three times a day", "And you should rest", "Bless you", "It's only a cold", "Honey tea is better than any medicine"]
+}

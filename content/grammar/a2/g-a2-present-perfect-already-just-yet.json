@@ -1,0 +1,163 @@
+{
+  "id": "g-a2-present-perfect-already-just-yet",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Artıq, indicə, hələ: «already», «just», «yet»",
+  "titleEn": "Present perfect with already, just and yet",
+  "summaryAz": "İşin vəziyyətini **have/has** + feilin üçüncü forması ilə deyirik. Üç kiçik söz mənanı dəqiqləşdirir. **already** «artıq» deməkdir: **I've already finished.** **just** «indicə» deməkdir: **I've just sent it.** **yet** «hələ» deməkdir və yalnız inkarda və sualda işlənir: **I haven't finished yet.** **Have you finished yet?**",
+  "discovery": {
+    "examples": [
+      { "en": "I've already finished the home page.", "az": "Ana səhifəni artıq bitirmişəm.", "highlight": ["already"] },
+      { "en": "Marcus has just fixed the bug.", "az": "Marcus xətanı indicə düzəldib.", "highlight": ["just"] },
+      { "en": "I haven't started the search page yet.", "az": "Axtarış səhifəsinə hələ başlamamışam.", "highlight": ["yet"] },
+      { "en": "Have you sent the report yet?", "az": "Hesabatı artıq göndərmisən?", "highlight": ["yet"] }
+    ],
+    "questionAz": "Üç sözün cümlədəki yerinə bax. Hansı ikisi **have/has** ilə üçüncü formanın arasındadır, hansı cümlənin sonundadır?",
+    "answerAz": "**already** və **just** **have/has** ilə üçüncü formanın arasında durur: **have already finished**, **has just fixed**. **yet** isə cümlənin sonunda durur və yalnız inkar və sual cümlələrində işlənir."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Bir işin indi vəziyyəti necədir: bitib, ya yox? Bunu **have/has** + üçüncü forma ilə deyirik. Nə vaxt olması vacib deyil, nəticə vacibdir. Üç kiçik söz isə mənanı dəqiqləşdirir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**already** = artıq. Təsdiq cümləsində işlənir və **have/has** ilə üçüncü formanın arasına düşür: **I've already sent it. She has already left.**",
+        "**just** = indicə, elə indi. Çox yaxın keçmişi göstərir və yeri **already** kimidir: **I've just finished. Marcus has just left.**",
+        "**yet** = hələ. Yalnız inkar və sual cümlələrində işlənir və adətən cümlənin sonuna düşür: **I haven't finished yet. Have you finished yet?**",
+        "**Qısa cavab:** **Yes, I have.** / **No, I haven't.** Hələ olmayıbsa, sadəcə **Not yet.** deyə bilərsən.",
+        "**Təəccüb:** sualda **already** də ola bilər. O zaman «bu qədər tez?» mənası verir: **Have you finished already?** Adi sual üçün **yet** işlədirik.",
+        "**Üçüncü forma** feilin üçüncü sütunudur. Qaydalı feillərdə **-ed** əlavə olunur: **finished**, **updated**, **uploaded**. Qaydasız feillər ayrıca öyrənilir: **do → did → done**, **write → wrote → written**, **send → sent**, **put → put → put**.",
+        "**İxtisar:** **I've**, **you've**, **we've**, **they've** burada **have** deməkdir. **He's**, **she's** isə **has** deməkdir: **She's just left.**"
+      ]
+    },
+    {
+      "kind": "example",
+      "en": "Have you finished the report yet? Not yet, but I've already written half.",
+      "az": "Hesabatı bitirmisən? Hələ yox, amma yarısını artıq yazmışam.",
+      "highlight": "I've already written half"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**already** inkar cümləsində işlənmir. «Hələ bitirməmişəm» ingiliscə **I haven't finished yet** olur. **I haven't finished already** deyilmir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**yet** təsdiq cümləsində işlənmir. «Artıq bitirmişəm» ingiliscə **I've already finished** olur. **I've finished yet** deyilmir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**already** və **just** feilin yanında yox, **have** ilə üçüncü formanın arasında durur: **I've just sent it.** **I just have sent it** və **I have sent just it** yanlışdır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Dəqiq vaxt (**yesterday**, **an hour ago**, **on Tuesday**) deyəndə **have** işlənmir: **I sent it an hour ago.** **I've just sent it an hour ago** deyilmir."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Azərbaycanca «hələ» iki şeyi bildirir. «Hələ bitirməmişəm» = **I haven't finished yet**. «Hələ də işləyirəm» = **I'm still working**. **yet** ilə **still** qarışdırma."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**I've already finished it** da, **I've finished it already** də düzdür. Sonda deyəndə, adətən təəccüb və ya bir az səbirsizlik hiss olunur."
+    }
+  ],
+  "forms": {
+    "caption": "already, just və yet: təsdiq, inkar və sual",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I've already finished it.", "I haven't finished it yet.", "Have you finished it yet?"],
+      ["She has already sent it.", "She hasn't sent it yet.", "Has she sent it yet?"],
+      ["Marcus has just left.", "Marcus hasn't left yet.", "Has Marcus left yet?"],
+      ["We've just started.", "We haven't started yet.", "Have you started yet?"],
+      ["They've already updated the app.", "They haven't updated the app yet.", "Have they updated the app yet?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Hesabatı artıq göndərmişəm.",
+      "en": "I've already sent the report.",
+      "noteAz": "Azərbaycanca «artıq» feilin yanında dayanır. İngiliscədə **already** **have** ilə üçüncü formanın arasına düşür: **I've already sent**."
+    },
+    {
+      "az": "Hesabatı hələ göndərməmişəm.",
+      "en": "I haven't sent the report yet.",
+      "noteAz": "«Hələ» inkarda **yet** olur və cümlənin sonuna keçir. **I haven't already sent** deyilmir."
+    },
+    {
+      "az": "Hesabatı göndərmisən?",
+      "en": "Have you sent the report yet?",
+      "noteAz": "Azərbaycanca sual üçün əlavə söz lazım deyil. İngiliscədə **yet** sualı təbii edir: **Have you sent it yet?**"
+    },
+    {
+      "az": "Hesabatı indicə göndərdim.",
+      "en": "I've just sent the report.",
+      "noteAz": "Azərbaycanca keçmiş zamanla deyirik. İngiliscədə **just** ilə **have** işlənir. Vaxt desək, keçmişə qayıdırıq: **I sent it five minutes ago.**"
+    },
+    {
+      "az": "O, hələ də işləyir.",
+      "en": "He's still working.",
+      "noteAz": "«Hələ də» **still** olur. «Hələ bitirməyib» = **hasn't finished yet**, «hələ də işləyir» = **is still working**."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I haven't finished already.",
+      "right": "I haven't finished yet.",
+      "whyAz": "**already** inkarda işlənmir. «Hələ» mənasını **yet** verir.",
+      "tag": "tense-perfect"
+    },
+    {
+      "wrong": "I've finished the report yet.",
+      "right": "I've already finished the report.",
+      "whyAz": "**yet** təsdiq cümləsində işlənmir. Təsdiqdə **already** deyirik.",
+      "tag": "tense-perfect"
+    },
+    {
+      "wrong": "I just have sent the email.",
+      "right": "I've just sent the email.",
+      "whyAz": "**just** **have** ilə üçüncü formanın arasında durur: **have just sent**.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "Have you finished already the report?",
+      "right": "Have you already finished the report?",
+      "whyAz": "**already** feil ilə obyektin arasına düşmür. Üçüncü formadan əvvəl durur.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "I've just sent it five minutes ago.",
+      "right": "I sent it five minutes ago.",
+      "whyAz": "**ago** dəqiq vaxt göstərir. Dəqiq vaxt olanda keçmiş zaman işlənir.",
+      "tag": "tense-perfect"
+    },
+    {
+      "wrong": "She has already finish the task.",
+      "right": "She has already finished the task.",
+      "whyAz": "**has** ilə feilin üçüncü forması işlənir: **finished**.",
+      "tag": "tense-perfect"
+    },
+    {
+      "wrong": "He is yet working.",
+      "right": "He is still working.",
+      "whyAz": "«Hələ də» mənası üçün **still** işlənir. **yet** yalnız inkar və sual cümlələrində olur.",
+      "tag": "vocabulary"
+    },
+    {
+      "wrong": "Marcus have just left.",
+      "right": "Marcus has just left.",
+      "whyAz": "**he**, **she**, **it** və tək adla **has** deyirik.",
+      "tag": "agreement"
+    }
+  ],
+  "related": ["g-a2-present-perfect-experience", "g-a1-past-simple-regular", "g-a1-past-simple-irregular-30"],
+  "testYourselfIds": [
+    "ex-a2-08-010",
+    "ex-a2-08-011",
+    "ex-a2-08-013",
+    "ex-a2-08-016",
+    "ex-a2-08-018"
+  ],
+  "taughtIn": ["u-a2-08"]
+}

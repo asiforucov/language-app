@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-01-1", "level": "A1", "unitId": "u-a1-01",
+    "scenarioAz": "Orbit Labs şirkətinin pulsuz onlayn English Club-ı. Aparıcı Hannah yeni iştirakçılarla tanış olur.",
+    "scenarioEn": "Orbit Labs' free online English Club. The host, Hannah, meets new members.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-01-1-l1", "speaker": "hannah", "en": "Hello and welcome to English Club!", "az": "Salam, English Club-a xoş gəlmisiniz!" },
+      { "id": "dl-a1-01-1-l2", "speaker": "hannah", "en": "I'm Hannah. I'm from London.", "az": "Mən Hannayam. Londondanam.", "chunkIds": ["ch-hi-im", "ch-im-from"] },
+      { "id": "dl-a1-01-1-l3", "speaker": "hannah", "en": "What's your name?", "az": "Adın nədir?" },
+      { "id": "dl-a1-01-1-l4", "speaker": "kamran", "en": "Hi, I'm Kamran.", "az": "Salam, mən Kamranam.", "chunkIds": ["ch-hi-im"] },
+      { "id": "dl-a1-01-1-l5", "speaker": "hannah", "en": "Nice to meet you, Kamran. Where are you from?", "az": "Tanış olmağıma şadam, Kamran. Haradansan?", "chunkIds": ["ch-nice-to-meet-you", "ch-where-are-you-from"] },
+      { "id": "dl-a1-01-1-l6", "speaker": "kamran", "en": "I'm from Baku. It's a city in Azerbaijan.", "az": "Bakıdanam. Bu, Azərbaycanda bir şəhərdir.", "chunkIds": ["ch-im-from"] },
+      { "id": "dl-a1-01-1-l7", "speaker": "hannah", "en": "Oh, Baku! Are you a student?", "az": "O, Bakı! Tələbəsən?" },
+      { "id": "dl-a1-01-1-l8", "speaker": "kamran", "en": "No, I'm not. I'm a developer.", "az": "Xeyr, deyiləm. Proqramçıyam." },
+      { "id": "dl-a1-01-1-l9", "speaker": "hannah", "en": "Very good. Welcome, Kamran!", "az": "Çox yaxşı. Xoş gəlmisən, Kamran!" },
+      { "id": "dl-a1-01-1-l10", "speaker": "kamran", "en": "Thank you. Nice to meet you too.", "az": "Təşəkkür edirəm. Mən də şadam.", "chunkIds": ["ch-nice-to-meet-you-too"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-01-2", "level": "A1", "unitId": "u-a1-01",
+    "scenarioAz": "Səhər, Bakıda. Leyla Kamrandan English Club haqqında soruşur.",
+    "scenarioEn": "Morning in Baku. Leyla asks Kamran about the English Club.",
+    "setting": "kitchen, breakfast",
+    "lines": [
+      { "id": "dl-a1-01-2-l1", "speaker": "leyla", "en": "Good morning, Kamran! How are you?", "az": "Sabahın xeyir, Kamran! Necəsən?", "chunkIds": ["ch-good-morning", "ch-how-are-you"] },
+      { "id": "dl-a1-01-2-l2", "speaker": "kamran", "en": "I'm fine, thanks. And you?", "az": "Yaxşıyam, sağ ol. Bəs sən?", "chunkIds": ["ch-im-fine-thanks"] },
+      { "id": "dl-a1-01-2-l3", "speaker": "leyla", "en": "I'm OK. Is Hannah a teacher?", "az": "Pis deyiləm. Hannah müəllimdir?" },
+      { "id": "dl-a1-01-2-l4", "speaker": "kamran", "en": "No, she isn't. She is a manager.", "az": "Xeyr, deyil. O, menecerdir." },
+      { "id": "dl-a1-01-2-l5", "speaker": "leyla", "en": "Is she from London?", "az": "O, Londondandır?" },
+      { "id": "dl-a1-01-2-l6", "speaker": "kamran", "en": "Yes, she is. She's very nice.", "az": "Bəli. O, çox mehribandır." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-07-1", "level": "A1", "unitId": "u-a1-07",
+    "scenarioAz": "Evdə, axşam. Leyla Kamrandan hansı musiqini sevdiyini soruşur.",
+    "scenarioEn": "At home, in the evening. Leyla asks Kamran what music he likes.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-07-1-l1", "speaker": "leyla", "en": "Kamran, what music do you like?", "az": "Kamran, hansı musiqini sevirsən?", "chunkIds": ["ch-what-music-do-you-like"] },
+      { "id": "dl-a1-07-1-l2", "speaker": "kamran", "en": "I like jazz and pop. Do you like pop?", "az": "Cazı da, popu da sevirəm. Sən popu sevirsən?", "chunkIds": ["ch-do-you-like-jazz"] },
+      { "id": "dl-a1-07-1-l3", "speaker": "leyla", "en": "Yes, I do! I really like pop.", "az": "Hə, sevirəm! Popu çox sevirəm.", "chunkIds": ["ch-yes-i-do", "ch-i-really-like-jazz"] },
+      { "id": "dl-a1-07-1-l4", "speaker": "kamran", "en": "Do you like singing?", "az": "Mahnı oxumağı sevirsən?", "chunkIds": ["ch-do-you-like-jazz"] },
+      { "id": "dl-a1-07-1-l5", "speaker": "leyla", "en": "Yes, I do. I love singing! And you?", "az": "Hə, sevirəm. Mahnı oxumağı çox sevirəm! Bəs sən?", "chunkIds": ["ch-yes-i-do"] },
+      { "id": "dl-a1-07-1-l6", "speaker": "kamran", "en": "No, I don't. But I love listening to music!", "az": "Xeyr, sevmirəm. Amma musiqiyə qulaq asmağı çox sevirəm!", "chunkIds": ["ch-no-i-dont", "ch-i-love-listening-to-music"] },
+      { "id": "dl-a1-07-1-l7", "speaker": "leyla", "en": "Do you like dancing?", "az": "Rəqs etməyi sevirsən?", "chunkIds": ["ch-do-you-like-jazz"] },
+      { "id": "dl-a1-07-1-l8", "speaker": "kamran", "en": "No! I hate dancing!", "az": "Xeyr! Rəqs etməyi heç sevmirəm!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-07-2", "level": "A1", "unitId": "u-a1-07",
+    "scenarioAz": "Onlayn English Club. Hannah Kamrandan musiqi haqqında soruşur.",
+    "scenarioEn": "Online English Club. Hannah asks Kamran about music.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-07-2-l1", "speaker": "hannah", "en": "Kamran, do you play an instrument?", "az": "Kamran, musiqi alətində çalırsan?", "chunkIds": ["ch-do-you-play-an-instrument"] },
+      { "id": "dl-a1-07-2-l2", "speaker": "kamran", "en": "No, I don't. But I love jazz!", "az": "Xeyr, çalmıram. Amma cazı çox sevirəm!", "chunkIds": ["ch-no-i-dont"] },
+      { "id": "dl-a1-07-2-l3", "speaker": "hannah", "en": "Does your sister like jazz?", "az": "Bacın cazı sevir?", "chunkIds": ["ch-does-she-like-rock"] },
+      { "id": "dl-a1-07-2-l4", "speaker": "kamran", "en": "No, she doesn't. Rock is her favorite.", "az": "Xeyr, sevmir. Onun ən sevdiyi musiqi rokdur.", "chunkIds": ["ch-no-she-doesnt"] },
+      { "id": "dl-a1-07-2-l5", "speaker": "hannah", "en": "Does she play an instrument?", "az": "O, musiqi alətində çalır?" },
+      { "id": "dl-a1-07-2-l6", "speaker": "kamran", "en": "Yes, she does. The piano!", "az": "Bəli, çalır. Piano!", "chunkIds": ["ch-yes-she-does"] },
+      { "id": "dl-a1-07-2-l7", "speaker": "hannah", "en": "I play the violin. I love classical music.", "az": "Mən skripkada çalıram. Klassik musiqini çox sevirəm." },
+      { "id": "dl-a1-07-2-l8", "speaker": "kamran", "en": "Really? That's very good!", "az": "Doğrudan? Bu, çox yaxşıdır!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

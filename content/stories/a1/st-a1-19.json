@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-19", "level": "A1", "unitId": "u-a1-19", "episode": 19,
+  "titleEn": "Maybe London?", "titleAz": "Bəlkə London?",
+  "characters": ["narrator", "kamran", "leyla", "nene", "hannah"],
+  "pages": [
+    {
+      "scene": { "setting": "Evening in the flat in Baku; Kamran sits at his laptop and points at the screen; Leyla leans over his shoulder with a cup of tea", "characters": ["kamran", "leyla"], "mood": "excited", "altAz": "Bakıda axşamdır. Kamran noutbukun qarşısında oturub və ekranı göstərir. Leyla çay stəkanı ilə onun çiyninin üstündən baxır." },
+      "paragraphs": [
+        { "id": "st-a1-19-p1", "speaker": "kamran", "en": "Leyla, look! Hannah says the team likes my work.", "az": "Leyla, bax! Hannah deyir ki, komanda mənim işimi bəyənir." },
+        { "id": "st-a1-19-p2", "speaker": "leyla", "en": "Maybe you're going to visit London!", "az": "Bəlkə Londona gedəcəksən!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same flat; a map of London is open on the laptop; Kamran circles one place with his finger; Leyla smiles and points at the screen", "characters": ["kamran", "leyla"], "mood": "dreamy", "altAz": "Eyni mənzildir. Noutbukda London xəritəsi açıqdır. Kamran barmağı ilə bir yeri dairəyə alır, Leyla isə ekrana işarə edib gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a1-19-p3", "speaker": "kamran", "en": "Maybe! Look at the map. This is Camden.", "az": "Bəlkə! Xəritəyə bax. Bu, Camden-dir." },
+        { "id": "st-a1-19-p4", "speaker": "leyla", "en": "What are you going to do there?", "az": "Orada nə edəcəksən?" },
+        { "id": "st-a1-19-p5", "speaker": "kamran", "en": "I'm going to take photos and listen to music!", "az": "Şəkil çəkəcəyəm və musiqi dinləyəcəyəm!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The bedroom door; Nene stands next to a big open suitcase with tea, honey and bread inside; Leyla laughs with her hand over her mouth; Kamran holds his head", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Yataq otağının qapısıdır. Nənə çay, bal və çörək dolu böyük çamadanın yanında dayanıb. Leyla əli ilə ağzını tutub gülür, Kamran isə başını tutub." },
+      "paragraphs": [
+        { "id": "st-a1-19-p6", "speaker": "narrator", "en": "Nene has a big suitcase.", "az": "Nənənin böyük bir çamadanı var." },
+        { "id": "st-a1-19-p7", "speaker": "leyla", "en": "She's going to pack tea, honey and bread!", "az": "O, çay, bal və çörək yığacaq!" },
+        { "id": "st-a1-19-p8", "speaker": "kamran", "en": "But I'm not going to London tomorrow!", "az": "Amma mən sabah Londona getmirəm!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran's laptop shows Hannah on a video call and she smiles; behind Kamran, Nene closes the suitcase and Leyla gives a thumbs up", "characters": ["kamran", "leyla", "hannah", "nene"], "mood": "surprised", "altAz": "Kamranın noutbukunda Hannah ilə video zəngdir, Hannah gülümsəyir. Kamranın arxasında Nənə çamadanı bağlayır, Leyla isə baş barmağını qaldırır." },
+      "paragraphs": [
+        { "id": "st-a1-19-p9", "speaker": "hannah", "en": "Hi, Kamran! Are you free tomorrow at ten?", "az": "Salam, Kamran! Sabah saat onda vaxtın var?" },
+        { "id": "st-a1-19-p10", "speaker": "kamran", "en": "Tomorrow? Yes, I am!", "az": "Sabah? Hə, boşam!" },
+        { "id": "st-a1-19-p11", "speaker": "hannah", "en": "Good! We're going to talk about London.", "az": "Yaxşı! London haqqında danışacağıq." },
+        { "id": "st-a1-19-p12", "speaker": "leyla", "en": "Kamran, you're going to need that suitcase!", "az": "Kamran, bu çamadan sənə lazım olacaq!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-19-001", "ex-a1-19-026", "ex-a1-19-027"],
+  "newWordIds": ["w-maybe", "w-pack", "w-suitcase", "w-tomorrow"],
+  "targetForms": ["Maybe you're going to visit London", "What are you going to do there", "I'm going to take photos", "She's going to pack", "I'm not going to London tomorrow", "Are you free tomorrow", "We're going to talk about London", "you're going to need that suitcase"]
+}

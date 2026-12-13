@@ -1,0 +1,535 @@
+[
+  {
+    "id": "w-rule", "kind": "word", "lemma": "rule", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ruːl/", "uk": "/ruːl/" },
+    "respellAz": { "us": "ruul" },
+    "forms": { "plural": "rules" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qayda"],
+        "examples": [
+          { "id": "eg-rule-1", "en": "The first rule is simple: lock your screen.", "az": "Birinci qayda sadədir: ekranını kilidlə.", "highlight": "rule", "cefr": "A2" },
+          { "id": "eg-rule-2", "en": "It's against the rules to share your password.", "az": "Parolu paylaşmaq qaydalara ziddir.", "highlight": "rules", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["follow the rules", "break a rule", "the rules say", "against the rules"],
+    "cognate": "false",
+    "noteAz": "«Follow the rules» qaydalara əməl etmək, «break a rule» isə qaydanı pozmaq deməkdir.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-badge", "kind": "word", "lemma": "badge", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/bædʒ/", "uk": "/bædʒ/" },
+    "respellAz": { "us": "bəc" },
+    "forms": { "plural": "badges" },
+    "senses": [
+      { "n": 1, "meaningAz": ["giriş kartı", "əməkdaş vəsiqəsi"],
+        "examples": [
+          { "id": "eg-badge-1", "en": "Please wear your badge every day.", "az": "Zəhmət olmasa, giriş kartını hər gün tax.", "highlight": "badge", "cefr": "A2" },
+          { "id": "eg-badge-2", "en": "Visitors get a badge at reception.", "az": "Ziyarətçilər qəbul masasında giriş kartı alır.", "highlight": "badge", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["wear a badge", "a visitor badge", "show your badge"],
+    "image": { "kind": "emoji", "value": "1faaa", "altAz": "şəxsiyyət kartı" },
+    "noteAz": "«Badge» ofisə girmək üçün kartdır. Sondakı «dge» «c» səsini verir: «bəc».",
+    "themes": ["business"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-visitor", "kind": "word", "lemma": "visitor", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈvɪzɪtər/", "uk": "/ˈvɪzɪtə/" },
+    "respellAz": { "us": "ˈvizitır", "uk": "ˈvizitı" },
+    "forms": { "plural": "visitors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ziyarətçi", "qonaq (ofisə gələn)"],
+        "examples": [
+          { "id": "eg-visitor-1", "en": "Every visitor gets a badge at reception.", "az": "Hər ziyarətçi qəbul masasında giriş kartı alır.", "highlight": "visitor", "cefr": "A2" },
+          { "id": "eg-visitor-2", "en": "Our visitor is waiting in the lobby.", "az": "Ziyarətçimiz lobbidə gözləyir.", "highlight": "visitor", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a visitor badge", "visitors only", "have a visitor"],
+    "cognate": "partial",
+    "noteAz": "«Guest» otel və ya ev qonağıdır, «visitor» isə ofisə, muzeyə gələn adamdır. Vurğu birinci hecadadır.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-staff", "kind": "word", "lemma": "staff", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/stæf/", "uk": "/stɑːf/" },
+    "respellAz": { "us": "stəf", "uk": "staaf" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əməkdaşlar", "kollektiv"],
+        "examples": [
+          { "id": "eg-staff-1", "en": "All staff wear a badge in the office.", "az": "Bütün əməkdaşlar ofisdə giriş kartı taxır.", "highlight": "staff", "cefr": "A2" },
+          { "id": "eg-staff-2", "en": "This door is for staff only.", "az": "Bu qapı yalnız əməkdaşlar üçündür.", "highlight": "staff", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["staff only", "all staff", "a member of staff"],
+    "cognate": "false",
+    "noteAz": "«Staff» bütün əməkdaşların ümumi adıdır. Bir nəfər üçün «colleague» və ya «a member of staff» deyirik.",
+    "themes": ["business"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-uniform", "kind": "word", "lemma": "uniform", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈjuːnɪfɔːrm/", "uk": "/ˈjuːnɪfɔːm/" },
+    "respellAz": { "us": "ˈyuunifoorm", "uk": "ˈyuunifoom" },
+    "forms": { "plural": "uniforms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["forma", "geyim forması"],
+        "examples": [
+          { "id": "eg-uniform-1", "en": "Pilots wear a uniform.", "az": "Pilotlar forma geyinir.", "highlight": "uniform", "cefr": "A2" },
+          { "id": "eg-uniform-2", "en": "Do you wear a uniform at work?", "az": "İşdə forma geyinirsən?", "highlight": "uniform", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["wear a uniform", "school uniform", "a blue uniform"],
+    "cognate": "partial",
+    "noteAz": "«Uniform» «yu» səsi ilə başlayır, ona görə «a uniform» deyirik, «an uniform» yox.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-training", "kind": "word", "lemma": "training", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtreɪnɪŋ/", "uk": "/ˈtreɪnɪŋ/" },
+    "respellAz": { "us": "ˈtreyniŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təlim", "məşq"],
+        "examples": [
+          { "id": "eg-training-1", "en": "The security training starts at ten.", "az": "Təhlükəsizlik təlimi saat onda başlayır.", "highlight": "training", "cefr": "A2" },
+          { "id": "eg-training-2", "en": "Every new person does online training.", "az": "Hər yeni əməkdaş onlayn təlim keçir.", "highlight": "training", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["security training", "online training", "do the training"],
+    "cognate": "partial",
+    "noteAz": "«Training» sayılmayan isimdir: «a training» yox, «the training» və ya «some training» deyirik.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-quiz", "kind": "word", "lemma": "quiz", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/kwɪz/", "uk": "/kwɪz/" },
+    "respellAz": { "us": "kwiz" },
+    "forms": { "plural": "quizzes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qısa test", "viktorina"],
+        "examples": [
+          { "id": "eg-quiz-1", "en": "There is a short quiz at the end.", "az": "Sonda qısa test var.", "highlight": "quiz", "cefr": "A2" },
+          { "id": "eg-quiz-2", "en": "Emma made a quiz for the team.", "az": "Emma komanda üçün qısa test hazırlayıb.", "highlight": "quiz", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a short quiz", "pass the quiz", "take a quiz"],
+    "cognate": "false",
+    "noteAz": "«Quiz» qısa sual-cavab testidir. Cəm forması «quizzes» olur: iki «z» yazılır.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pass", "kind": "word", "lemma": "pass", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/pæs/", "uk": "/pɑːs/" },
+    "respellAz": { "us": "pəs", "uk": "paas" },
+    "forms": { "third": "passes", "ing": "passing", "past": "passed", "pp": "passed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["testdən keçmək"],
+        "examples": [
+          { "id": "eg-pass-1", "en": "Kamran passed the test.", "az": "Kamran testdən keçdi.", "highlight": "passed", "cefr": "A2" },
+          { "id": "eg-pass-2", "en": "She passed the quiz on Friday.", "az": "O, cümə günü qısa testdən keçdi.", "highlight": "passed", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["pass a test", "pass the quiz", "pass an exam"],
+    "cognate": "false",
+    "noteAz": "«Pass the test» testdən keçmək deməkdir. Əksi «fail» sözüdür.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fail", "kind": "word", "lemma": "fail", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/feɪl/", "uk": "/feɪl/" },
+    "respellAz": { "us": "feyl" },
+    "forms": { "third": "fails", "ing": "failing", "past": "failed", "pp": "failed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["testdən kəsilmək", "uğursuz olmaq"],
+        "examples": [
+          { "id": "eg-fail-1", "en": "Many people fail the test the first time.", "az": "Çox adam testdən ilk dəfə kəsilir.", "highlight": "fail", "cefr": "A2" },
+          { "id": "eg-fail-2", "en": "I'm afraid I'm going to fail.", "az": "Qorxuram ki, kəsiləcəm.", "highlight": "fail", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["fail a test", "fail the quiz", "fail twice"],
+    "cognate": "false",
+    "noteAz": "«Fail the quiz» qısa testdən kəsilmək deməkdir. Əksi «pass» sözüdür.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-correct", "kind": "word", "lemma": "correct", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/kəˈrekt/", "uk": "/kəˈrekt/" },
+    "respellAz": { "us": "kıˈrekt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["düzgün", "doğru"],
+        "examples": [
+          { "id": "eg-correct-1", "en": "Is this the correct answer?", "az": "Bu düzgün cavabdır?", "highlight": "correct", "cefr": "A2" },
+          { "id": "eg-correct-2", "en": "Your password is correct. You can come in.", "az": "Parolun düzgündür. İçəri keçə bilərsən.", "highlight": "correct", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the correct answer", "That's correct!", "the correct password"],
+    "antonyms": ["wrong"],
+    "cognate": "partial",
+    "noteAz": "«Correct» və «right» oxşardır. «Correct» testlərdə və yazıda, «right» isə danışıqda çox işlənir.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-perfect", "kind": "word", "lemma": "perfect", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈpɜːrfɪkt/", "uk": "/ˈpɜːfɪkt/" },
+    "respellAz": { "us": "ˈpörfikt", "uk": "ˈpöfikt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mükəmməl", "tam düzgün"],
+        "examples": [
+          { "id": "eg-perfect-1", "en": "Nobody is perfect.", "az": "Heç kim mükəmməl deyil.", "highlight": "perfect", "cefr": "A2" },
+          { "id": "eg-perfect-2", "en": "Emma's list is perfect.", "az": "Emmanın siyahısı mükəmməldir.", "highlight": "perfect", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["nobody is perfect", "a perfect day", "perfect English"],
+    "cognate": "partial",
+    "noteAz": "«Perfect» sözündə vurğu birinci hecadadır: PER-fect. «Nobody is perfect» məşhur ifadədir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-note", "kind": "word", "lemma": "note", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/noʊt/", "uk": "/nəʊt/" },
+    "respellAz": { "us": "nout" },
+    "forms": { "plural": "notes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qeyd", "qeyd kağızı"],
+        "examples": [
+          { "id": "eg-note-1", "en": "There is a yellow note on his screen.", "az": "Onun ekranında sarı qeyd kağızı var.", "highlight": "note", "cefr": "A2" },
+          { "id": "eg-note-2", "en": "I take notes in every meeting.", "az": "Hər iclasda qeyd aparıram.", "highlight": "notes", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["take notes", "a yellow note", "leave a note"],
+    "image": { "kind": "emoji", "value": "1f4dd", "altAz": "qeyd kağızı" },
+    "cognate": "false",
+    "noteAz": "«Take notes» qeydlər aparmaq deməkdir. «Note» sözündə «o» uzun oxunur: «nout».",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-allowed", "kind": "word", "lemma": "allowed", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/əˈlaʊd/", "uk": "/əˈlaʊd/" },
+    "respellAz": { "us": "ıˈlaud" },
+    "senses": [
+      { "n": 1, "meaningAz": ["icazəli", "icazə verilən"],
+        "examples": [
+          { "id": "eg-allowed-1", "en": "Visitors are not allowed in the office alone.", "az": "Ziyarətçilərə ofisdə tək qalmaq olmaz.", "highlight": "allowed", "cefr": "A2" },
+          { "id": "eg-allowed-2", "en": "Are we allowed to eat at our desks?", "az": "Masalarımızda yemək olar?", "highlight": "allowed", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["not allowed", "be allowed to", "No phones allowed"],
+    "cognate": "false",
+    "noteAz": "«Not allowed» icazə yoxdur, qadağandır deməkdir. «Are we allowed to…?» «Olar?» soruşmaqdır.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-warning", "kind": "word", "lemma": "warning", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈwɔːrnɪŋ/", "uk": "/ˈwɔːnɪŋ/" },
+    "respellAz": { "us": "ˈwoorniŋ", "uk": "ˈwooniŋ" },
+    "forms": { "plural": "warnings" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xəbərdarlıq"],
+        "examples": [
+          { "id": "eg-warning-1", "en": "The sign is a warning: wet floor.", "az": "Lövhə xəbərdarlıqdır: yaş döşəmə.", "highlight": "warning", "cefr": "A2" },
+          { "id": "eg-warning-2", "en": "This email has a warning at the top.", "az": "Bu e-poçtun yuxarısında xəbərdarlıq var.", "highlight": "warning", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a warning sign", "give a warning", "a warning email"],
+    "image": { "kind": "emoji", "value": "26a0", "altAz": "xəbərdarlıq işarəsi" },
+    "cognate": "false",
+    "noteAz": "«Warning» lövhələrdə və e-poçtlarda tez-tez görünür: «Warning: wet floor».",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lock", "kind": "word", "lemma": "lock", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/lɑːk/", "uk": "/lɒk/" },
+    "respellAz": { "us": "laak", "uk": "lok" },
+    "forms": { "third": "locks", "ing": "locking", "past": "locked", "pp": "locked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kilidləmək"],
+        "examples": [
+          { "id": "eg-lock-1", "en": "Lock your screen when you leave your desk.", "az": "Masandan qalxanda ekranını kilidlə.", "highlight": "Lock", "cefr": "A2" },
+          { "id": "eg-lock-2", "en": "Emma locks the door at night.", "az": "Emma gecələr qapını kilidləyir.", "highlight": "locks", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["lock the door", "lock your screen", "lock your laptop"],
+    "image": { "kind": "emoji", "value": "1f512", "altAz": "bağlı kilid" },
+    "cognate": "false",
+    "noteAz": "«Lock» feil kimi kilidləmək, isim kimi isə kilid deməkdir: «a lock».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-protect", "kind": "word", "lemma": "protect", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/prəˈtekt/", "uk": "/prəˈtekt/" },
+    "respellAz": { "us": "prıˈtekt" },
+    "forms": { "third": "protects", "ing": "protecting", "past": "protected", "pp": "protected" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qorumaq"],
+        "examples": [
+          { "id": "eg-protect-1", "en": "A strong password protects your data.", "az": "Güclü parol məlumatlarını qoruyur.", "highlight": "protects", "cefr": "A2" },
+          { "id": "eg-protect-2", "en": "A good coat protects you from the rain.", "az": "Yaxşı palto səni yağışdan qoruyur.", "highlight": "protects", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["protect your data", "protect yourself", "protect from the rain"],
+    "cognate": "false",
+    "noteAz": "«Protect» sözündə vurğu ikinci hecadadır: pro-TECT. Birinci hecadakı «o» zəif oxunur.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-secret", "kind": "word", "lemma": "secret", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈsiːkrət/", "uk": "/ˈsiːkrɪt/" },
+    "respellAz": { "us": "ˈsiikrıt", "uk": "ˈsiikrit" },
+    "forms": { "plural": "secrets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sirr"],
+        "examples": [
+          { "id": "eg-secret-1", "en": "Your password is a secret.", "az": "Parolun sirdir.", "highlight": "secret", "cefr": "A2" },
+          { "id": "eg-secret-2", "en": "Can you keep a secret?", "az": "Sirri saxlaya bilərsən?", "highlight": "secret", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["keep a secret", "a secret password", "top secret"],
+    "cognate": "false",
+    "noteAz": "«Keep a secret» sirri saxlamaq deməkdir. «Secret» sözündə vurğu birinci hecadadır: SEE-cret.",
+    "themes": ["people", "it"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-private", "kind": "word", "lemma": "private", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈpraɪvət/", "uk": "/ˈpraɪvɪt/" },
+    "respellAz": { "us": "ˈprayvıt", "uk": "ˈprayvit" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şəxsi", "qapalı"],
+        "examples": [
+          { "id": "eg-private-1", "en": "This is a private message. Please don't read it.", "az": "Bu şəxsi mesajdır. Zəhmət olmasa, oxuma.", "highlight": "private", "cefr": "A2" },
+          { "id": "eg-private-2", "en": "The meeting is private.", "az": "İclas qapalıdır.", "highlight": "private", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["private information", "a private message", "a private room"],
+    "cognate": "partial",
+    "noteAz": "«Private» başqasının görməməli olduğu şeydir: «private information».",
+    "themes": ["it", "people"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-data", "kind": "word", "lemma": "data", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdeɪtə/", "uk": "/ˈdeɪtə/" },
+    "respellAz": { "us": "ˈdeytı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məlumat", "verilənlər"],
+        "examples": [
+          { "id": "eg-data-1", "en": "The company keeps its data on a server.", "az": "Şirkət məlumatlarını serverdə saxlayır.", "highlight": "data", "cefr": "A2" },
+          { "id": "eg-data-2", "en": "Protect the data on your laptop.", "az": "Noutbukundakı məlumatları qoru.", "highlight": "data", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["private data", "protect data", "a lot of data"],
+    "cognate": "partial",
+    "noteAz": "Proqramlaşdırmada «data» verilənlər deməkdir. Sayılmayan isim kimi işlənir: «The data is safe».",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-weak", "kind": "word", "lemma": "weak", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/wiːk/", "uk": "/wiːk/" },
+    "respellAz": { "us": "wiik" },
+    "forms": { "comp": "weaker", "sup": "weakest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["zəif"],
+        "examples": [
+          { "id": "eg-weak-1", "en": "A short password is weak.", "az": "Qısa parol zəifdir.", "highlight": "weak", "cefr": "A2" },
+          { "id": "eg-weak-2", "en": "Hackers love weak passwords.", "az": "Hakerlər zəif parolları sevir.", "highlight": "weak", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a weak password", "weak and strong"],
+    "antonyms": ["strong"],
+    "confusableWith": ["w-week"],
+    "cognate": "false",
+    "noteAz": "«Weak» və «week» (həftə) eyni səslənir: wiik. Mənanı cümlədən başa düşürük.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-create", "kind": "word", "lemma": "create", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/kriˈeɪt/", "uk": "/kriˈeɪt/" },
+    "respellAz": { "us": "kriˈeyt" },
+    "forms": { "third": "creates", "ing": "creating", "past": "created", "pp": "created" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaratmaq", "hazırlamaq"],
+        "examples": [
+          { "id": "eg-create-1", "en": "Create a new password today.", "az": "Bu gün yeni parol yarat.", "highlight": "Create", "cefr": "A2" },
+          { "id": "eg-create-2", "en": "Emma created a list for the training.", "az": "Emma təlim üçün siyahı hazırladı.", "highlight": "created", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["create a password", "create a list", "create a plan"],
+    "cognate": "partial",
+    "noteAz": "«Create» sözündə vurğu ikinci hecadadır: cre-ATE. «Cre» hissəsi «kri» kimi oxunur.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hacker", "kind": "word", "lemma": "hacker", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈhækər/", "uk": "/ˈhækə/" },
+    "respellAz": { "us": "ˈhəkır", "uk": "ˈhəkı" },
+    "forms": { "plural": "hackers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["haker"],
+        "examples": [
+          { "id": "eg-hacker-1", "en": "A hacker can read your email.", "az": "Haker e-poçtunu oxuya bilər.", "highlight": "hacker", "cefr": "A2" },
+          { "id": "eg-hacker-2", "en": "Marcus plays a game about a hacker.", "az": "Marcus haker haqqında oyun oynayır.", "highlight": "hacker", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a hacker", "stop a hacker", "hackers are fast"],
+    "cognate": "true",
+    "noteAz": "Azərbaycanca «haker» yazırıq. İngiliscədə «h» səsi aydın çıxır: HAK-er.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fake", "kind": "word", "lemma": "fake", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/feɪk/", "uk": "/feɪk/" },
+    "respellAz": { "us": "feyk" },
+    "senses": [
+      { "n": 1, "meaningAz": ["saxta"],
+        "examples": [
+          { "id": "eg-fake-1", "en": "This email is fake. Don't click the link.", "az": "Bu e-poçt saxtadır. Linki klikləmə.", "highlight": "fake", "cefr": "A2" },
+          { "id": "eg-fake-2", "en": "A fake badge is a big problem.", "az": "Saxta giriş kartı böyük problemdir.", "highlight": "fake", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a fake email", "a fake badge", "fake news"],
+    "antonyms": ["real"],
+    "cognate": "false",
+    "noteAz": "«Fake» saxta deməkdir. «Real» onun əksidir.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-real", "kind": "word", "lemma": "real", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈriːəl/", "uk": "/rɪəl/" },
+    "respellAz": { "us": "ˈriiıl", "uk": "riəl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həqiqi", "əsl"],
+        "examples": [
+          { "id": "eg-real-1", "en": "Is this email real?", "az": "Bu e-poçt həqiqidir?", "highlight": "real", "cefr": "A2" },
+          { "id": "eg-real-2", "en": "The pizza is real. Olivia ordered it.", "az": "Pitsa əsldir. Onu Olivia sifariş edib.", "highlight": "real", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a real person", "real life", "Is it real?"],
+    "antonyms": ["fake"],
+    "cognate": "partial",
+    "noteAz": "«Real» həqiqi, əsl deməkdir. «Fake» isə onun əksidir.",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-strange", "kind": "word", "lemma": "strange", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/streɪndʒ/", "uk": "/streɪndʒ/" },
+    "respellAz": { "us": "streync" },
+    "forms": { "comp": "stranger", "sup": "strangest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qəribə", "şübhəli"],
+        "examples": [
+          { "id": "eg-strange-1", "en": "This email looks strange.", "az": "Bu e-poçt qəribə görünür.", "highlight": "strange", "cefr": "A2" },
+          { "id": "eg-strange-2", "en": "Who is that strange person at the door?", "az": "Qapıdakı o qəribə adam kimdir?", "highlight": "strange", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["look strange", "a strange email", "a strange sound"],
+    "cognate": "false",
+    "noteAz": "«Strange» qəribə və ya şübhəli deməkdir. «Stranger» sözü isə tanımadığın adama deyilir.",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-trust", "kind": "word", "lemma": "trust", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/trʌst/", "uk": "/trʌst/" },
+    "respellAz": { "us": "trast" },
+    "forms": { "third": "trusts", "ing": "trusting", "past": "trusted", "pp": "trusted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["etibar etmək", "güvənmək"],
+        "examples": [
+          { "id": "eg-trust-1", "en": "Don't trust strange emails.", "az": "Qəribə e-poçtlara etibar etmə.", "highlight": "trust", "cefr": "A2" },
+          { "id": "eg-trust-2", "en": "I trust Emma. She never forgets anything.", "az": "Emmaya güvənirəm. O, heç nəyi unutmur.", "highlight": "trust", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["trust me", "trust a friend", "don't trust"],
+    "cognate": "false",
+    "noteAz": "«Trust me» mənə güvən deməkdir. «Trust» sözündə «u» qısa «a» səsini verir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-emergency", "kind": "word", "lemma": "emergency", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ɪˈmɜːrdʒənsi/", "uk": "/ɪˈmɜːdʒənsi/" },
+    "respellAz": { "us": "iˈmörcınsi", "uk": "iˈmöcınsi" },
+    "forms": { "plural": "emergencies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təcili hal", "fövqəladə hal"],
+        "examples": [
+          { "id": "eg-emergency-1", "en": "In an emergency, call nine nine nine.", "az": "Təcili halda 999 nömrəsinə zəng et.", "highlight": "emergency", "cefr": "A2" },
+          { "id": "eg-emergency-2", "en": "Use the stairs in an emergency.", "az": "Təcili halda pilləkəndən istifadə et.", "highlight": "emergency", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["in an emergency", "an emergency exit", "emergency number"],
+    "image": { "kind": "emoji", "value": "1f6a8", "altAz": "təcili siqnal işığı" },
+    "cognate": "partial",
+    "noteAz": "Britaniyada təcili xidmət üçün 999 yığılır, 112 də işləyir. Vurğu ikinci hecadadır: e-MER-gen-cy.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fire", "kind": "word", "lemma": "fire", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/faɪər/", "uk": "/ˈfaɪə/" },
+    "respellAz": { "us": "fayır", "uk": "ˈfayı" },
+    "forms": { "plural": "fires" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yanğın", "od"],
+        "examples": [
+          { "id": "eg-fire-1", "en": "In a fire, use the stairs, not the lift.", "az": "Yanğın zamanı liftdən yox, pilləkəndən istifadə et.", "highlight": "fire", "cefr": "A2" },
+          { "id": "eg-fire-2", "en": "Is there a fire exit on this floor?", "az": "Bu mərtəbədə yanğın çıxışı var?", "highlight": "fire", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a fire exit", "a fire alarm", "in a fire"],
+    "image": { "kind": "emoji", "value": "1f525", "altAz": "alov" },
+    "cognate": "false",
+    "noteAz": "«Fire» yanğın və od deməkdir. «Fire alarm» yanğın siqnalıdır.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-11",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

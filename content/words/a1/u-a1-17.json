@@ -1,0 +1,441 @@
+[
+  {
+    "id": "w-see", "kind": "word", "lemma": "see", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/siː/", "uk": "/siː/" },
+    "respellAz": { "us": "sii" },
+    "forms": { "third": "sees", "ing": "seeing", "past": "saw", "pp": "seen" },
+    "senses": [
+      { "n": 1, "meaningAz": ["görmək"],
+        "examples": [
+          { "id": "eg-see-1", "en": "Can you see the stage from here?", "az": "Buradan səhnəni görə bilirsən?", "highlight": "see", "cefr": "A1" },
+          { "id": "eg-see-2", "en": "We saw a great band last night.", "az": "Dünən gecə əla qrup gördük.", "highlight": "saw", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["see a band", "see a film", "see you later"],
+    "image": { "kind": "emoji", "value": "1f440", "altAz": "gözlər" },
+    "confusableWith": ["w-look"],
+    "cognate": "false",
+    "noteAz": "see gözə görünəni göstərir. Diqqətlə baxmaq look, uzun müddət izləmək isə watch deyilir. Keçmişi: saw.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hear", "kind": "word", "lemma": "hear", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/hɪr/", "uk": "/hɪə/" },
+    "respellAz": { "us": "hir", "uk": "hiə" },
+    "forms": { "third": "hears", "ing": "hearing", "past": "heard", "pp": "heard" },
+    "senses": [
+      { "n": 1, "meaningAz": ["eşitmək"],
+        "examples": [
+          { "id": "eg-hear-1", "en": "Can you hear the band from here?", "az": "Qrupu buradan eşidə bilirsən?", "highlight": "hear", "cefr": "A1" },
+          { "id": "eg-hear-2", "en": "We heard a new song at the club.", "az": "Klubda yeni mahnı eşitdik.", "highlight": "heard", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["hear a song", "hear the band", "hear you well"],
+    "image": { "kind": "emoji", "value": "1f442", "altAz": "qulaq" },
+    "confusableWith": ["w-listen"],
+    "cognate": "false",
+    "noteAz": "hear qulağa gələn səsi bildirir. Diqqətlə qulaq asmaq isə listen deyilir. Keçmiş forma heard «hörd» oxunur, hear kimi yox.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-feel", "kind": "word", "lemma": "feel", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/fiːl/", "uk": "/fiːl/" },
+    "respellAz": { "us": "fiil" },
+    "forms": { "third": "feels", "ing": "feeling", "past": "felt", "pp": "felt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hiss etmək", "özünü hiss etmək"],
+        "examples": [
+          { "id": "eg-feel-1", "en": "I feel nervous before a gig.", "az": "Konsertdən əvvəl özümü həyəcanlı hiss edirəm.", "highlight": "feel", "cefr": "A1" },
+          { "id": "eg-feel-2", "en": "Leyla felt very happy after the gig.", "az": "Leyla konsertdən sonra özünü çox xoşbəxt hiss etdi.", "highlight": "felt", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["feel nervous", "feel happy", "feel tired"],
+    "cognate": "false",
+    "noteAz": "feel sözündən sonra sifət gəlir: feel nervous, feel happy. Keçmişi felt.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-come", "kind": "word", "lemma": "come", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/kʌm/", "uk": "/kʌm/" },
+    "respellAz": { "us": "kam" },
+    "forms": { "third": "comes", "ing": "coming", "past": "came", "pp": "come" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gəlmək"],
+        "examples": [
+          { "id": "eg-come-1", "en": "Please come to my gig on Saturday.", "az": "Zəhmət olmasa, şənbə günü mənim konsertimə gəl.", "highlight": "come", "cefr": "A1" },
+          { "id": "eg-come-2", "en": "Nene came home late last night.", "az": "Nənə dünən gecə evə gec gəldi.", "highlight": "came", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["come home", "come here", "come with me"],
+    "confusableWith": ["w-go"],
+    "antonyms": ["go"],
+    "cognate": "false",
+    "noteAz": "come «gəlmək», go «getmək» deməkdir. Keçmiş forma came «keym» oxunur, come isə «kam».",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-get", "kind": "word", "lemma": "get", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ɡet/", "uk": "/ɡet/" },
+    "respellAz": { "us": "get" },
+    "forms": { "third": "gets", "ing": "getting", "past": "got", "pp": "got" },
+    "senses": [
+      { "n": 1, "meaningAz": ["almaq"],
+        "examples": [
+          { "id": "eg-get-1", "en": "I got a message from Leyla.", "az": "Leyladan mesaj aldım.", "highlight": "got", "cefr": "A1" },
+          { "id": "eg-get-2", "en": "Please get two tickets for me.", "az": "Zəhmət olmasa, mənim üçün iki bilet al.", "highlight": "get", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["çatmaq"],
+        "examples": [
+          { "id": "eg-get-3", "en": "We got home at midnight.", "az": "Gecə yarısı evə çatdıq.", "highlight": "got", "cefr": "A1" },
+          { "id": "eg-get-4", "en": "How do I get to the station?", "az": "Stansiyaya necə çata bilərəm?", "highlight": "get", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["get a message", "get a ticket", "get home", "get there"],
+    "falseFriend": { "trapAz": "Azərbaycanca «get!» (go) kimi səslənir", "noteAz": "İngiliscə get «almaq, çatmaq» deməkdir. Eyni səslənən Azərbaycan sözü «get!» isə «go» mənasındadır." },
+    "cognate": "false",
+    "noteAz": "get «almaq» və «çatmaq» deməkdir. Azərbaycanca «get!» (go) ilə eyni səslənir, amma mənası başqadır. Keçmişi got.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-begin", "kind": "word", "lemma": "begin", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/bɪˈɡɪn/", "uk": "/bɪˈɡɪn/" },
+    "respellAz": { "us": "biˈgin" },
+    "forms": { "third": "begins", "ing": "beginning", "past": "began", "pp": "begun" },
+    "senses": [
+      { "n": 1, "meaningAz": ["başlamaq"],
+        "examples": [
+          { "id": "eg-begin-1", "en": "The class begins at nine.", "az": "Dərs saat doqquzda başlayır.", "highlight": "begins", "cefr": "A1" },
+          { "id": "eg-begin-2", "en": "The concert began at eight.", "az": "Konsert saat səkkizdə başladı.", "highlight": "began", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["begin at nine", "begin late", "begin with a song"],
+    "synonyms": ["start"],
+    "antonyms": ["finish"],
+    "cognate": "false",
+    "noteAz": "begin və start eyni mənadadır. Vurğu ikinci hecadadır: be-GIN. Keçmişi began (i → a).",
+    "themes": ["daily", "music"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tell", "kind": "word", "lemma": "tell", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/tel/", "uk": "/tel/" },
+    "respellAz": { "us": "tel" },
+    "forms": { "third": "tells", "ing": "telling", "past": "told", "pp": "told" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kiməsə demək", "danışmaq"],
+        "examples": [
+          { "id": "eg-tell-1", "en": "Tell me about your weekend.", "az": "Mənə həftə sonundan danış.", "highlight": "Tell", "cefr": "A1" },
+          { "id": "eg-tell-2", "en": "Leyla told a funny story.", "az": "Leyla məzəli hekayə danışdı.", "highlight": "told", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["tell a story", "tell me", "tell Hannah"],
+    "confusableWith": ["w-say"],
+    "cognate": "false",
+    "noteAz": "tell kiməsə deyəndə işlənir: tell me. say isə deyilən sözlə işlənir: say hello. Keçmişi told.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-give", "kind": "word", "lemma": "give", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ɡɪv/", "uk": "/ɡɪv/" },
+    "respellAz": { "us": "giv" },
+    "forms": { "third": "gives", "ing": "giving", "past": "gave", "pp": "given" },
+    "senses": [
+      { "n": 1, "meaningAz": ["vermək"],
+        "examples": [
+          { "id": "eg-give-1", "en": "Please give me the key.", "az": "Zəhmət olmasa, açarı mənə ver.", "highlight": "give", "cefr": "A1" },
+          { "id": "eg-give-2", "en": "Nene gave Leyla a gift.", "az": "Nənə Leylaya hədiyyə verdi.", "highlight": "gave", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["give a gift", "give me", "give Leyla a ticket"],
+    "antonyms": ["take"],
+    "cognate": "false",
+    "noteAz": "give sözündən sonra əvvəl kimə, sonra nəyi yazırıq: give Leyla a gift. Keçmişi gave.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-make", "kind": "word", "lemma": "make", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/meɪk/", "uk": "/meɪk/" },
+    "respellAz": { "us": "meyk" },
+    "forms": { "third": "makes", "ing": "making", "past": "made", "pp": "made" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hazırlamaq", "düzəltmək"],
+        "examples": [
+          { "id": "eg-make-1", "en": "Leyla makes music in the studio.", "az": "Leyla studiyada musiqi hazırlayır.", "highlight": "makes", "cefr": "A1" },
+          { "id": "eg-make-2", "en": "Nene made tea and bread.", "az": "Nənə çay və çörək hazırladı.", "highlight": "made", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["make music", "make tea", "make a cake"],
+    "cognate": "false",
+    "noteAz": "make nəyisə hazırlamaq, düzəltmək deməkdir: make tea, make music. Keçmişi made.",
+    "themes": ["daily", "music"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-forget", "kind": "word", "lemma": "forget", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/fərˈɡet/", "uk": "/fəˈɡet/" },
+    "respellAz": { "us": "fırˈget", "uk": "fıˈget" },
+    "forms": { "third": "forgets", "ing": "forgetting", "past": "forgot", "pp": "forgotten" },
+    "senses": [
+      { "n": 1, "meaningAz": ["unutmaq"],
+        "examples": [
+          { "id": "eg-forget-1", "en": "Don't forget your ticket!", "az": "Biletini unutma!", "highlight": "forget", "cefr": "A1" },
+          { "id": "eg-forget-2", "en": "Leyla forgot the words.", "az": "Leyla mahnının sözlərini unutdu.", "highlight": "forgot", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["forget the words", "forget a ticket", "don't forget"],
+    "cognate": "false",
+    "noteAz": "forget sözündə vurğu ikinci hecadadır: for-GET. Keçmişi forgot. «Unutma!» deyəndə: Don't forget!",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-find", "kind": "word", "lemma": "find", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/faɪnd/", "uk": "/faɪnd/" },
+    "respellAz": { "us": "faynd" },
+    "forms": { "third": "finds", "ing": "finding", "past": "found", "pp": "found" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tapmaq"],
+        "examples": [
+          { "id": "eg-find-1", "en": "I can't find my ticket!", "az": "Biletimi tapa bilmirəm!", "highlight": "find", "cefr": "A1" },
+          { "id": "eg-find-2", "en": "They found two chairs in the front.", "az": "Onlar qabaqda iki stul tapdılar.", "highlight": "found", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["find a chair", "find a key", "find my phone"],
+    "antonyms": ["lose"],
+    "cognate": "false",
+    "noteAz": "find «tapmaq», lose isə «itirmək» deməkdir: bunlar bir-birinin əksidir. Keçmişi found «faund».",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lose", "kind": "word", "lemma": "lose", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/luːz/", "uk": "/luːz/" },
+    "respellAz": { "us": "luuz" },
+    "forms": { "third": "loses", "ing": "losing", "past": "lost", "pp": "lost" },
+    "senses": [
+      { "n": 1, "meaningAz": ["itirmək"],
+        "examples": [
+          { "id": "eg-lose-1", "en": "Don't lose your ticket!", "az": "Biletini itirmə!", "highlight": "lose", "cefr": "A1" },
+          { "id": "eg-lose-2", "en": "Kamran lost his keys yesterday.", "az": "Kamran dünən açarlarını itirdi.", "highlight": "lost", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["lose a key", "lose a phone", "lose a ticket"],
+    "antonyms": ["find"],
+    "cognate": "false",
+    "noteAz": "lose «itirmək» deməkdir. Keçmişi lost: bu sözü «I'm lost» (yolumu itirmişəm) ifadəsindən artıq bilirsən.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-gig", "kind": "word", "lemma": "gig", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ɡɪɡ/", "uk": "/ɡɪɡ/" },
+    "respellAz": { "us": "giq" },
+    "forms": { "plural": "gigs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kiçik konsert", "canlı çıxış"], "register": "informal",
+        "examples": [
+          { "id": "eg-gig-1", "en": "Leyla's band has a gig on Saturday.", "az": "Leylanın qrupunun şənbə günü konserti var.", "highlight": "gig", "cefr": "A1" },
+          { "id": "eg-gig-2", "en": "Her first gig was in a small club.", "az": "Onun ilk konserti kiçik klubda oldu.", "highlight": "gig", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a first gig", "a small gig", "have a gig"],
+    "cognate": "false",
+    "noteAz": "gig rəsmi olmayan sözdür: klubda və ya kafedə kiçik canlı çıxış. Böyük konsert üçün concert deyilir.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-stage", "kind": "word", "lemma": "stage", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/steɪdʒ/", "uk": "/steɪdʒ/" },
+    "respellAz": { "us": "steyc" },
+    "forms": { "plural": "stages" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səhnə"],
+        "examples": [
+          { "id": "eg-stage-1", "en": "There is a piano on the stage.", "az": "Səhnədə piano var.", "highlight": "stage", "cefr": "A1" },
+          { "id": "eg-stage-2", "en": "Leyla came on stage at eight.", "az": "Leyla saat səkkizdə səhnəyə çıxdı.", "highlight": "stage", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on stage", "a small stage", "come on stage"],
+    "falseFriend": { "trapAz": "«staj» sözü ilə qarışdırma", "noteAz": "stage «səhnə» deməkdir. Azərbaycan dilindəki «staj» (təcrübə müddəti) başqa mənadır." },
+    "cognate": "false",
+    "noteAz": "stage «səhnə» deməkdir. «Səhnədə» demək üçün on stage yazılır, the yoxdur: Leyla is on stage.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-crowd", "kind": "word", "lemma": "crowd", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/kraʊd/", "uk": "/kraʊd/" },
+    "respellAz": { "us": "kraud" },
+    "forms": { "plural": "crowds" },
+    "senses": [
+      { "n": 1, "meaningAz": ["izdiham", "tamaşaçılar"],
+        "examples": [
+          { "id": "eg-crowd-1", "en": "There is a big crowd at the station.", "az": "Stansiyada böyük izdiham var.", "highlight": "crowd", "cefr": "A1" },
+          { "id": "eg-crowd-2", "en": "The crowd sang with Leyla.", "az": "Tamaşaçılar Leyla ilə birlikdə oxudu.", "highlight": "crowd", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a big crowd", "the crowd laughed", "a crowd at the station"],
+    "cognate": "false",
+    "noteAz": "crowd bir yerə yığılan çoxlu adamdır. Konsertdə tamaşaçılar mənasında da işlənir: the crowd sang.",
+    "themes": ["music", "people"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-star", "kind": "word", "lemma": "star", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/stɑːr/", "uk": "/stɑː/" },
+    "respellAz": { "us": "staar", "uk": "staa" },
+    "forms": { "plural": "stars" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ulduz", "məşhur ifaçı"],
+        "examples": [
+          { "id": "eg-star-1", "en": "There is a big star on the poster.", "az": "Afişada böyük ulduz var.", "highlight": "star", "cefr": "A1" },
+          { "id": "eg-star-2", "en": "Leyla is a rock star!", "az": "Leyla rok ulduzudur!", "highlight": "star", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a rock star", "a big star", "a star on the poster"],
+    "image": { "kind": "emoji", "value": "2b50", "altAz": "sarı ulduz" },
+    "cognate": "false",
+    "noteAz": "star həm səmadakı ulduz, həm də məşhur musiqiçi və ya aktyordur: a rock star.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-poster", "kind": "word", "lemma": "poster", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈpoʊstər/", "uk": "/ˈpəʊstə/" },
+    "respellAz": { "us": "ˈpoustır", "uk": "ˈpoustı" },
+    "forms": { "plural": "posters" },
+    "senses": [
+      { "n": 1, "meaningAz": ["afişa", "plakat"],
+        "examples": [
+          { "id": "eg-poster-1", "en": "There is a poster on the wall.", "az": "Divarda afişa var.", "highlight": "poster", "cefr": "A1" },
+          { "id": "eg-poster-2", "en": "Kamran saw Leyla's name on the poster.", "az": "Kamran afişada Leylanın adını gördü.", "highlight": "poster", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a concert poster", "on the poster", "a big poster"],
+    "cognate": "partial",
+    "noteAz": "poster konsert, film və ya tədbir afişasıdır. Vurğu birinci hecadadır: POS-ter.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-voice", "kind": "word", "lemma": "voice", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/vɔɪs/", "uk": "/vɔɪs/" },
+    "respellAz": { "us": "voys" },
+    "forms": { "plural": "voices" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səs (insanın səsi)"],
+        "examples": [
+          { "id": "eg-voice-1", "en": "Leyla has a great voice.", "az": "Leylanın əla səsi var.", "highlight": "voice", "cefr": "A1" },
+          { "id": "eg-voice-2", "en": "I lost my voice after the concert.", "az": "Konsertdən sonra səsim batdı.", "highlight": "voice", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a great voice", "a loud voice", "a quiet voice"],
+    "confusableWith": ["w-sound"],
+    "cognate": "false",
+    "noteAz": "voice insanın səsidir (oxuyanda, danışanda). Hər cür səs isə sound deyilir.",
+    "themes": ["music", "people"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-club", "kind": "word", "lemma": "club", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/klʌb/", "uk": "/klʌb/" },
+    "respellAz": { "us": "klab" },
+    "forms": { "plural": "clubs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["klub"],
+        "examples": [
+          { "id": "eg-club-1", "en": "Leyla's band played at a small club.", "az": "Leylanın qrupu kiçik klubda çaldı.", "highlight": "club", "cefr": "A1" },
+          { "id": "eg-club-2", "en": "I go to a chess club on Friday.", "az": "Cümə günü şahmat klubuna gedirəm.", "highlight": "club", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a small club", "a chess club", "an English club"],
+    "cognate": "true",
+    "noteAz": "club həm musiqi klubudur, həm də maraq klubu: a chess club, a music club.",
+    "themes": ["music", "people"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-proud", "kind": "word", "lemma": "proud", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/praʊd/", "uk": "/praʊd/" },
+    "respellAz": { "us": "praud" },
+    "forms": { "comp": "prouder", "sup": "proudest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fəxr edən", "qürur duyan"],
+        "examples": [
+          { "id": "eg-proud-1", "en": "I'm proud of you, Leyla.", "az": "Səninlə fəxr edirəm, Leyla.", "highlight": "proud", "cefr": "A1" },
+          { "id": "eg-proud-2", "en": "Kamran is proud of his sister.", "az": "Kamran bacısı ilə fəxr edir.", "highlight": "proud", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["proud of you", "very proud", "proud of the band"],
+    "cognate": "false",
+    "noteAz": "proud sözündən sonra of yazılır: proud of you. Azərbaycanca «...ilə fəxr edirəm» deyirik.",
+    "themes": ["people"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-amazing", "kind": "word", "lemma": "amazing", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/əˈmeɪzɪŋ/", "uk": "/əˈmeɪzɪŋ/" },
+    "respellAz": { "us": "ıˈmeyziŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["möhtəşəm", "heyrətamiz"],
+        "examples": [
+          { "id": "eg-amazing-1", "en": "The concert was amazing!", "az": "Konsert möhtəşəm idi!", "highlight": "amazing", "cefr": "A1" },
+          { "id": "eg-amazing-2", "en": "She has an amazing voice.", "az": "Onun möhtəşəm səsi var.", "highlight": "amazing", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["an amazing voice", "an amazing night", "amazing music"],
+    "synonyms": ["great"],
+    "cognate": "false",
+    "noteAz": "amazing sözü great sözündən də güclüdür. Vurğu ikinci hecadadır: a-MA-zing.",
+    "themes": ["music", "daily"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-surprise", "kind": "word", "lemma": "surprise", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/sərˈpraɪz/", "uk": "/səˈpraɪz/" },
+    "respellAz": { "us": "sırˈprayz", "uk": "sıˈprayz" },
+    "forms": { "plural": "surprises" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sürpriz"],
+        "examples": [
+          { "id": "eg-surprise-1", "en": "What a surprise!", "az": "Nə sürpriz!", "highlight": "surprise", "cefr": "A1" },
+          { "id": "eg-surprise-2", "en": "Nene has a big surprise for Leyla.", "az": "Nənənin Leyla üçün böyük sürprizi var.", "highlight": "surprise", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a big surprise", "a nice surprise", "What a surprise!"],
+    "cognate": "true",
+    "noteAz": "surprise sözündə vurğu ikinci hecadadır: sur-PRISE. Azərbaycan dilindəki «sürpriz» ilə eyni mənadadır.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-17",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

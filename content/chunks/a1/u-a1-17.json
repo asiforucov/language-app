@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ch-i-went-to-a-concert", "kind": "chunk", "text": "I went to a concert last night.", "meaningAz": "Dünən gecə konsertə getdim.",
+    "function": "say-went-past", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "place", "examples": ["a concert", "the club", "the beach"] },
+      { "name": "time", "examples": ["last night", "on Saturday", "yesterday"] }
+    ],
+    "examples": [
+      { "id": "eg-i-went-to-a-concert-1", "en": "Kamran went to a concert on Saturday.", "az": "Kamran şənbə günü konsertə getdi.", "highlight": "went" },
+      { "id": "eg-i-went-to-a-concert-2", "en": "We went to the beach last Sunday.", "az": "Biz keçən bazar günü çimərliyə getdik.", "highlight": "went" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-17", "ipaHint": "aɪ went tə ə ˈkɑːnsərt læst naɪt"
+  },
+  {
+    "id": "ch-we-had-a-great-time", "kind": "chunk", "text": "We had a great time!", "meaningAz": "Əla vaxt keçirdik!",
+    "function": "say-enjoyed-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "event", "examples": ["at the gig", "at the party", "at the beach"] }],
+    "examples": [
+      { "id": "eg-we-had-a-great-time-1", "en": "Leyla and Kamran had a great time.", "az": "Leyla və Kamran əla vaxt keçirdilər.", "highlight": "had" },
+      { "id": "eg-we-had-a-great-time-2", "en": "I had a great time at the party.", "az": "Məclisdə əla vaxt keçirdim.", "highlight": "had" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-17"
+  },
+  {
+    "id": "ch-we-saw-a-great-band", "kind": "chunk", "text": "We saw a great band.", "meaningAz": "Əla qrup gördük.",
+    "function": "say-saw-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "what", "examples": ["a great band", "a funny film", "a big crowd"] }],
+    "examples": [
+      { "id": "eg-we-saw-a-great-band-1", "en": "Kamran saw Leyla on stage.", "az": "Kamran Leylanı səhnədə gördü.", "highlight": "saw" },
+      { "id": "eg-we-saw-a-great-band-2", "en": "I saw a funny film last night.", "az": "Dünən gecə məzəli film izlədim.", "highlight": "saw" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-17", "ipaHint": "wi sɔː ə ɡreɪt bænd"
+  },
+  {
+    "id": "ch-i-bought-two-tickets", "kind": "chunk", "text": "I bought two tickets online.", "meaningAz": "Onlayn iki bilet aldım.",
+    "function": "say-bought-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["two tickets", "a shirt", "a gift"] }],
+    "examples": [
+      { "id": "eg-i-bought-two-tickets-1", "en": "Kamran bought tickets for the concert.", "az": "Kamran konsert üçün bilet aldı.", "highlight": "bought" },
+      { "id": "eg-i-bought-two-tickets-2", "en": "Nene bought bread in the village.", "az": "Nənə kənddə çörək aldı.", "highlight": "bought" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-17", "ipaHint": "aɪ bɔːt tuː ˈtɪkɪts ˈɑːnlaɪn"
+  },
+  {
+    "id": "ch-we-came-home-late", "kind": "chunk", "text": "We came home very late.", "meaningAz": "Evə çox gec gəldik.",
+    "function": "say-came-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["very late", "at midnight", "at six"] }],
+    "examples": [
+      { "id": "eg-we-came-home-late-1", "en": "Leyla came home at midnight.", "az": "Leyla gecə yarısı evə gəldi.", "highlight": "came" },
+      { "id": "eg-we-came-home-late-2", "en": "Nene came to the club with Kamran.", "az": "Nənə Kamranla birlikdə kluba gəldi.", "highlight": "came" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-17"
+  },
+  {
+    "id": "ch-i-didnt-see-the-band", "kind": "chunk", "text": "I didn't see the band.", "meaningAz": "Qrupu görmədim.",
+    "function": "say-not-saw-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "verb", "examples": ["see the band", "hear the song", "buy a ticket"] }],
+    "examples": [
+      { "id": "eg-i-didnt-see-the-band-1", "en": "Kamran didn't forget the tickets.", "az": "Kamran biletləri unutmadı.", "highlight": "didn't forget" },
+      { "id": "eg-i-didnt-see-the-band-2", "en": "We didn't find the club.", "az": "Klubu tapmadıq.", "highlight": "didn't find" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-17"
+  },
+  {
+    "id": "ch-i-didnt-hear-you", "kind": "chunk", "text": "Sorry, I didn't hear you.", "meaningAz": "Bağışla, səni eşitmədim.",
+    "function": "say-not-heard", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["you", "Leyla", "Kamran"] }],
+    "examples": [
+      { "id": "eg-i-didnt-hear-you-1", "en": "Sorry, I didn't hear Leyla.", "az": "Bağışla, Leylanı eşitmədim.", "highlight": "didn't hear" },
+      { "id": "eg-i-didnt-hear-you-2", "en": "Nene didn't hear the phone.", "az": "Nənə telefonun səsini eşitmədi.", "highlight": "didn't hear" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-17"
+  },
+  {
+    "id": "ch-did-you-go-to-the-concert", "kind": "chunk", "text": "Did you go to the concert?", "meaningAz": "Konsertə getdin?",
+    "function": "ask-went-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the concert", "the club", "the party"] }],
+    "examples": [
+      { "id": "eg-did-you-go-to-the-concert-1", "en": "Did you go to the club on Friday?", "az": "Cümə günü kluba getdin?", "highlight": "Did you go" },
+      { "id": "eg-did-you-go-to-the-concert-2", "en": "Did Leyla go to the studio?", "az": "Leyla studiyaya getdi?", "highlight": "Did Leyla go" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-17", "ipaHint": "dɪd ju ɡoʊ tə ðə ˈkɑːnsərt"
+  },
+  {
+    "id": "ch-where-did-you-go", "kind": "chunk", "text": "Where did you go last night?", "meaningAz": "Dünən gecə hara getdin?",
+    "function": "ask-where-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["last night", "yesterday", "on Sunday"] }],
+    "examples": [
+      { "id": "eg-where-did-you-go-1", "en": "Where did you go on Saturday?", "az": "Şənbə günü hara getdin?", "highlight": "Where did you go" },
+      { "id": "eg-where-did-you-go-2", "en": "Where did Nene go with Kamran?", "az": "Nənə Kamranla hara getdi?", "highlight": "Where did Nene go" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-17"
+  },
+  {
+    "id": "ch-she-sang-my-favorite-song", "kind": "chunk", "text": "She sang my favorite song.", "meaningAz": "O, mənim ən sevdiyim mahnını oxudu.",
+    "function": "say-sang-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "what", "examples": ["my favorite song", "a new song", "a rap song"] }],
+    "examples": [
+      { "id": "eg-she-sang-my-favorite-song-1", "en": "Leyla sang a new song.", "az": "Leyla yeni mahnı oxudu.", "highlight": "sang" },
+      { "id": "eg-she-sang-my-favorite-song-2", "en": "We sang together in the club.", "az": "Klubda birlikdə mahnı oxuduq.", "highlight": "sang" }
+    ],
+    "themes": ["music"], "introducedIn": "u-a1-17", "ipaHint": "ʃi sæŋ maɪ ˈfeɪvərɪt sɔːŋ"
+  },
+  {
+    "id": "ch-i-forgot-my-ticket", "kind": "chunk", "text": "I forgot my ticket!", "meaningAz": "Biletimi unutdum!",
+    "function": "say-forgot-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["my ticket", "my phone", "my keys"] }],
+    "examples": [
+      { "id": "eg-i-forgot-my-ticket-1", "en": "Leyla forgot the words.", "az": "Leyla mahnının sözlərini unutdu.", "highlight": "forgot" },
+      { "id": "eg-i-forgot-my-ticket-2", "en": "Kamran forgot his phone at home.", "az": "Kamran telefonunu evdə unutdu.", "highlight": "forgot" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-17"
+  },
+  {
+    "id": "ch-the-concert-began-at-eight", "kind": "chunk", "text": "The concert began at eight.", "meaningAz": "Konsert saat səkkizdə başladı.",
+    "function": "say-began-past", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "event", "examples": ["The concert", "The class", "The meeting"] },
+      { "name": "time", "examples": ["at eight", "at nine", "late"] }
+    ],
+    "examples": [
+      { "id": "eg-the-concert-began-at-eight-1", "en": "The class began at nine.", "az": "Dərs saat doqquzda başladı.", "highlight": "began" },
+      { "id": "eg-the-concert-began-at-eight-2", "en": "The gig began late.", "az": "Konsert gec başladı.", "highlight": "began" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-17"
+  }
+]

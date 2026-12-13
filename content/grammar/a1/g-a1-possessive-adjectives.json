@@ -1,0 +1,138 @@
+{
+  "id": "g-a1-possessive-adjectives",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Kimin? my, your, his, her, our, their, its",
+  "titleEn": "Possessive adjectives",
+  "summaryAz": "Azərbaycanca «kitabım» sözündə «mənim» şəkilçidir. İngiliscədə ayrıca söz lazımdır: my book. he və she seçimini şey yox, sahib edir: Kamranın bacısı = his sister, Leylanın qardaşı = her brother.",
+  "discovery": {
+    "examples": [
+      { "en": "This is my sister. Her name is Leyla.", "az": "Bu, mənim bacımdır. Onun adı Leyladır.", "highlight": ["my", "Her"] },
+      { "en": "This is my brother. His name is Kamran.", "az": "Bu, mənim qardaşımdır. Onun adı Kamrandır.", "highlight": ["my", "His"] },
+      { "en": "We are a small family. Our grandmother is funny.", "az": "Biz kiçik ailəyik. Bizim nənəmiz məzəlidir.", "highlight": ["Our"] },
+      { "en": "Ali and Hannah are colleagues. Their team is new.", "az": "Əli və Hannah iş yoldaşlarıdır. Onların komandası yenidir.", "highlight": ["Their"] }
+    ],
+    "questionAz": "Birinci və ikinci nümunədə «onun adı» üçün hansı sözlər işlənib? Niyə fərqlidirlər?",
+    "answerAz": "Birində Her, o birində His. Sahib qadındırsa her, kişidirsə his yazılır. Azərbaycanca hər ikisi «onun» olur."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İngiliscədə «mənim kitabım» demək üçün kitaba şəkilçi artırmırıq. Kitabdan əvvəl ayrıca söz qoyuruq: **my book**."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**my** (mənim): my sister",
+        "**your** (sənin, sizin): your name",
+        "**his** (onun, kişi): his brother",
+        "**her** (onun, qadın): her brother",
+        "**its** (onun, əşya və ya heyvan): its team",
+        "**our** (bizim): our family",
+        "**their** (onların): their parents"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Bu sözlər həmişə isimdən əvvəl gəlir və dəyişmir: **my sister**, **my sisters**. Çoxluq üçün onlara s artırılmır."
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca «onun» kişiyə də, qadına da aiddir. İngiliscədə seçim etməlisən: sahib kişidirsə **his**, qadındırsa **her**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Seçimi sahib edir, şeyə baxma. Kamranın bacısı = **his sister** (sahib Kamrandır). Leylanın qardaşı = **her brother** (sahib Leyladır)."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «anam həkimdir» deyəndə «mənim» sözü şəkilçidə gizlənir. İngiliscədə onu unutma: **My mother is a doctor.** «Mother is a doctor» səhvdir."
+    },
+    {
+      "kind": "p",
+      "textAz": "**its** əşya, yer və heyvan üçündür: Orbit Labs is in London. **Its** team is very nice. Diqqət: its apostrofsuz yazılır, **it's** isə it is deməkdir."
+    },
+    {
+      "kind": "example",
+      "en": "Kamran is a developer. His sister is a student.",
+      "az": "Kamran proqramçıdır. Onun bacısı tələbədir.",
+      "highlight": "His sister"
+    }
+  ],
+  "forms": {
+    "caption": "Sahib və onun sözü",
+    "columns": ["Kim?", "Əvəzlik", "Sözü", "Nümunə"],
+    "rows": [
+      ["mən", "I", "my", "my sister"],
+      ["sən, siz", "you", "your", "your name"],
+      ["o (kişi)", "he", "his", "his brother"],
+      ["o (qadın)", "she", "her", "her brother"],
+      ["o (əşya, heyvan)", "it", "its", "its team"],
+      ["biz", "we", "our", "our family"],
+      ["onlar", "they", "their", "their parents"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Mənim bacım",
+      "en": "my sister",
+      "noteAz": "Azərbaycanca şəkilçi var: bacı + m. İngiliscədə ayrıca söz: my + sister."
+    },
+    {
+      "az": "Onun adı Leyladır.",
+      "en": "Her name is Leyla.",
+      "noteAz": "«Onun» cinsə baxmır. İngiliscədə Leyla qadındır, ona görə her."
+    },
+    {
+      "az": "Kamran. Onun bacısı tələbədir.",
+      "en": "Kamran. His sister is a student.",
+      "noteAz": "Bacı qadındır, amma sahib Kamrandır. Sahib kişidir, ona görə his."
+    },
+    {
+      "az": "sənin adın, sizin adınız",
+      "en": "your name",
+      "noteAz": "Azərbaycanca sənin və sizin ayrıdır. İngiliscədə ikisi üçün də your."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Mother is a doctor.",
+      "right": "My mother is a doctor.",
+      "whyAz": "Azərbaycanca «anam» sözündə «mənim» şəkilçidədir. İngiliscədə my ayrıca yazılır.",
+      "tag": "possessive"
+    },
+    {
+      "wrong": "Kamran is a developer. Her sister is a student.",
+      "right": "Kamran is a developer. His sister is a student.",
+      "whyAz": "Sözü sahib seçir: Kamran kişidir. Bacının qadın olması təsir etmir.",
+      "tag": "pronoun-gender"
+    },
+    {
+      "wrong": "Leyla is a student. His brother is a developer.",
+      "right": "Leyla is a student. Her brother is a developer.",
+      "whyAz": "Sahib Leyladır, qadındır. Qardaşın kişi olması təsir etmir.",
+      "tag": "pronoun-gender"
+    },
+    {
+      "wrong": "He name is Ali.",
+      "right": "His name is Ali.",
+      "whyAz": "he «kim?» sualının cavabıdır. «Kimin?» sualı üçün his lazımdır.",
+      "tag": "possessive"
+    },
+    {
+      "wrong": "The cat is on it's bed.",
+      "right": "The cat is on its bed.",
+      "whyAz": "it's yalnız it is deməkdir. Mənsubiyyət üçün apostrofsuz its yazılır.",
+      "tag": "spelling"
+    }
+  ],
+  "related": ["g-a1-subject-pronouns", "g-a1-possessive-s"],
+  "testYourselfIds": [
+    "ex-a1-03-008",
+    "ex-a1-03-009",
+    "ex-a1-03-010",
+    "ex-a1-03-013",
+    "ex-a1-03-015"
+  ],
+  "taughtIn": ["u-a1-03"]
+}

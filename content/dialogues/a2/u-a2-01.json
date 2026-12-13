@@ -1,0 +1,39 @@
+[
+  {
+    "id": "dl-a2-01-1", "level": "A2", "unitId": "u-a2-01",
+    "scenarioAz": "Uçuşdan bir gün əvvəl, Kamranın otağında. Leyla pasport nəzarətindəki əməkdaşı oynayır, Kamran isə hava limanı suallarına hazırlaşır.",
+    "scenarioEn": "The day before the flight, in Kamran's room. Leyla plays the officer and Kamran practices airport questions.",
+    "setting": "bedroom",
+    "lines": [
+      { "id": "dl-a2-01-1-l1", "speaker": "leyla", "en": "OK, I'm the officer. Passport, please.", "az": "Yaxşı, mən pasport nəzarətindəki əməkdaşam. Pasport, zəhmət olmasa." },
+      { "id": "dl-a2-01-1-l2", "speaker": "kamran", "en": "Here you are.", "az": "Buyur.", "chunkIds": ["ch-here-you-are"] },
+      { "id": "dl-a2-01-1-l3", "speaker": "leyla", "en": "Why are you visiting London?", "az": "Londona niyə gəlmisən?", "chunkIds": ["ch-why-are-you-visiting-london"] },
+      { "id": "dl-a2-01-1-l4", "speaker": "kamran", "en": "I'm here for work. I'm staying for three months.", "az": "İş üçün gəlmişəm. Üç ay qalacağam.", "chunkIds": ["ch-im-here-for-work", "ch-how-long-are-you-staying"] },
+      { "id": "dl-a2-01-1-l5", "speaker": "leyla", "en": "Great! Now I'm at the check-in desk. Do you have any bags to check?", "az": "Əla! İndi mən qeydiyyat masasındayam. Təhvil verəcəyin baqaj varmı?", "chunkIds": ["ch-do-you-have-any-bags-to-check"] },
+      { "id": "dl-a2-01-1-l6", "speaker": "kamran", "en": "Yes, one suitcase. Could I have a window seat, please?", "az": "Hə, bir çamadan. Zəhmət olmasa, pəncərənin yanında yer ala bilərəm?", "chunkIds": ["ch-could-i-have-a-window-seat"] },
+      { "id": "dl-a2-01-1-l7", "speaker": "leyla", "en": "Yes, no problem. Boarding starts at half past seven.", "az": "Hə, problem deyil. Minmə saat yeddi yarımda başlayır.", "chunkIds": ["ch-no-problem"] },
+      { "id": "dl-a2-01-1-l8", "speaker": "kamran", "en": "Thank you. Could you tell me where gate twelve is?", "az": "Sağ ol. 12 nömrəli qapının harada olduğunu deyə bilərsən?", "chunkIds": ["ch-excuse-me-could-you-tell-me-where"] },
+      { "id": "dl-a2-01-1-l9", "speaker": "leyla", "en": "Kamran, I'm your sister! I don't know where gate twelve is.", "az": "Kamran, mən sənin bacınam! 12 nömrəli qapının harada olduğunu bilmirəm." },
+      { "id": "dl-a2-01-1-l10", "speaker": "kamran", "en": "OK, OK. Next time I'm going to look for a sign!", "az": "Yaxşı, yaxşı. Gələn dəfə lövhəyə baxacağam!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-01-2", "level": "A2", "unitId": "u-a2-01",
+    "scenarioAz": "Londonda, gəliş zalında. Hannah Kamrana zəng edir və onu qarşılayır.",
+    "scenarioEn": "At Arrivals in London. Hannah calls Kamran to welcome him.",
+    "setting": "phone call",
+    "lines": [
+      { "id": "dl-a2-01-2-l1", "speaker": "hannah", "en": "Hi Kamran! Welcome to London! Did you have a good flight?", "az": "Salam, Kamran! Londona xoş gəlmisən! Uçuşun yaxşı keçdi?" },
+      { "id": "dl-a2-01-2-l2", "speaker": "kamran", "en": "Yes, I did, thanks! I had a window seat.", "az": "Hə, yaxşı keçdi, sağ ol! Pəncərənin yanında yerim vardı.", "chunkIds": ["ch-yes-i-did"] },
+      { "id": "dl-a2-01-2-l3", "speaker": "hannah", "en": "Great! Could you tell me where you are now?", "az": "Əla! İndi harada olduğunu deyə bilərsən?", "chunkIds": ["ch-excuse-me-could-you-tell-me-where"] },
+      { "id": "dl-a2-01-2-l4", "speaker": "kamran", "en": "I'm at Arrivals, next to the big clock.", "az": "Gəliş zalındayam, böyük saatın yanında." },
+      { "id": "dl-a2-01-2-l5", "speaker": "hannah", "en": "Good. A driver is waiting for you. He has a card with your name.", "az": "Yaxşı. Sürücü səni gözləyir. Onda sənin adın yazılmış kart var." },
+      { "id": "dl-a2-01-2-l6", "speaker": "kamran", "en": "Thank you! Could you tell me if the hotel is far?", "az": "Sağ ol! Otelin uzaq olub-olmadığını deyə bilərsən?", "chunkIds": ["ch-could-you-tell-me-if"] },
+      { "id": "dl-a2-01-2-l7", "speaker": "hannah", "en": "I don't know, but the driver knows!", "az": "Bilmirəm, amma sürücü bilir!" },
+      { "id": "dl-a2-01-2-l8", "speaker": "kamran", "en": "OK! Thank you for your help, Hannah.", "az": "Yaxşı! Köməyinə görə sağ ol, Hannah." },
+      { "id": "dl-a2-01-2-l9", "speaker": "hannah", "en": "You're welcome. Your English is great, Kamran!", "az": "Dəyməz. İngilis dilin əladır, Kamran!", "chunkIds": ["ch-youre-welcome"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

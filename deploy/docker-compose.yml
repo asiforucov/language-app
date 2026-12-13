@@ -1,0 +1,19 @@
+services:
+  web:
+    image: ghcr.io/asiforucov/language-app:latest
+    restart: unless-stopped
+    ports:
+      - 127.0.0.1:8081:80
+    depends_on:
+      - auth
+
+  auth:
+    image: node:22-alpine
+    restart: unless-stopped
+    user: node
+    working_dir: /app
+    command: node server.mjs
+    env_file: .env
+    read_only: true
+    volumes:
+      - ./auth:/app:ro

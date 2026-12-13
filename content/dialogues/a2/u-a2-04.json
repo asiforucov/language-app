@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-04-1", "level": "A2", "unitId": "u-a2-04",
+    "scenarioAz": "Orbit Labs ofisinin mətbəxi, saat on. Marcus çay və qəhvə hazırlayır, Emma planını yoxlayır. Kamran onlarla söhbət edir.",
+    "scenarioEn": "The Orbit Labs office kitchen at ten o'clock. Marcus makes tea and coffee, and Emma checks her plan. Kamran chats with them.",
+    "setting": "office kitchen",
+    "lines": [
+      { "id": "dl-a2-04-1-l1", "speaker": "marcus", "en": "Hey, Kamran! Tea or coffee?", "az": "Salam, Kamran! Çay, yoxsa qəhvə?" },
+      { "id": "dl-a2-04-1-l2", "speaker": "kamran", "en": "I prefer tea, please.", "az": "Mən çaya üstünlük verirəm, zəhmət olmasa." },
+      { "id": "dl-a2-04-1-l3", "speaker": "marcus", "en": "Here you are. Now, do you remember my name?", "az": "Buyur. Bəs mənim adımı xatırlayırsan?" },
+      { "id": "dl-a2-04-1-l4", "speaker": "kamran", "en": "Yes, I do. You're Marcus, my mentor.", "az": "Hə, xatırlayıram. Sən Marcussan, mənim mentorumsan." },
+      { "id": "dl-a2-04-1-l5", "speaker": "emma", "en": "Good. Marcus makes good tea and bad jokes.", "az": "Əla. Marcus yaxşı çay dəmləyir, məzəsiz zarafatlar da edir." },
+      { "id": "dl-a2-04-1-l6", "speaker": "kamran", "en": "Emma, what are you working on at the moment?", "az": "Emma, hazırda nə üzərində işləyirsən?", "chunkIds": ["ch-what-are-you-working-on"] },
+      { "id": "dl-a2-04-1-l7", "speaker": "emma", "en": "I'm writing next week's plan. I do it every Friday.", "az": "Gələn həftənin planını yazıram. Bunu hər cümə edirəm." },
+      { "id": "dl-a2-04-1-l8", "speaker": "marcus", "en": "And I'm fixing a bug right now. I fix bugs every day. It's my job!", "az": "Mən isə hazırda bir xətanı düzəldirəm. Hər gün xəta düzəldirəm. Mənim işim budur!" },
+      { "id": "dl-a2-04-1-l9", "speaker": "kamran", "en": "Can I ask a quick question? Do users see this bug?", "az": "Qısa bir sual verə bilərəm? İstifadəçilər bu xətanı görür?", "chunkIds": ["ch-can-i-ask-a-quick-question"] },
+      { "id": "dl-a2-04-1-l10", "speaker": "marcus", "en": "Sometimes. Ask me anything, Kamran. No worries!", "az": "Bəzən. Nə istəsən soruş, Kamran. Problem deyil!", "chunkIds": ["ch-ask-me-anything", "ch-no-worries"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-04-2", "level": "A2", "unitId": "u-a2-04",
+    "scenarioAz": "Orbit Labs şirkətində günün sonu. Olivia Kamranı öz otağına çağırır. Kamran özünü və vəzifəsini izah edir.",
+    "scenarioEn": "The end of the day at Orbit Labs. Olivia asks Kamran to her office. Kamran explains who he is and what he does.",
+    "setting": "Olivia's office",
+    "lines": [
+      { "id": "dl-a2-04-2-l1", "speaker": "olivia", "en": "Kamran, come in, please. How is your first day?", "az": "Kamran, buyurun, içəri keçin. İlk gününüz necədir?" },
+      { "id": "dl-a2-04-2-l2", "speaker": "kamran", "en": "It's very interesting, thank you. Everyone is very friendly.", "az": "Çox maraqlıdır, sağ olun. Hamı çox mehribandır." },
+      { "id": "dl-a2-04-2-l3", "speaker": "olivia", "en": "Good. What do you do here, Kamran? Tell me about your role.", "az": "Yaxşı. Burada nə iş görürsünüz, Kamran? Vəzifəniz haqqında danışın.", "chunkIds": ["ch-what-do-you-do"] },
+      { "id": "dl-a2-04-2-l4", "speaker": "kamran", "en": "I'm a front-end developer. I build the screens of the Tempo app.", "az": "Mən «front-end» proqramçıyam. Tempo tətbiqinin ekranlarını hazırlayıram." },
+      { "id": "dl-a2-04-2-l5", "speaker": "olivia", "en": "Who do you work with?", "az": "Kimlə işləyirsiniz?", "chunkIds": ["ch-who-do-you-work-with"] },
+      { "id": "dl-a2-04-2-l6", "speaker": "kamran", "en": "I work with Emma and Marcus. Emma manages the product, and Marcus is my mentor.", "az": "Emma və Marcusla işləyirəm. Emma məhsulu idarə edir, Marcus isə mənim mentorumdur." },
+      { "id": "dl-a2-04-2-l7", "speaker": "olivia", "en": "And what are you working on at the moment?", "az": "Bəs hazırda nə üzərində işləyirsiniz?", "chunkIds": ["ch-what-are-you-working-on"] },
+      { "id": "dl-a2-04-2-l8", "speaker": "kamran", "en": "This week I'm learning the code. I'm also fixing a small bug.", "az": "Bu həftə kodu öyrənirəm. Bir də kiçik bir xətanı düzəldirəm.", "chunkIds": ["ch-this-week-im-learning-the-code"] },
+      { "id": "dl-a2-04-2-l9", "speaker": "olivia", "en": "Very good. I would like to hear from you on Friday.", "az": "Çox yaxşı. Cümə günü sizdən məlumat almaq istərdim." },
+      { "id": "dl-a2-04-2-l10", "speaker": "kamran", "en": "Yes, thank you. It's a pleasure to work here.", "az": "Hə, çox sağ olun. Burada işləmək mənim üçün xoşdur." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

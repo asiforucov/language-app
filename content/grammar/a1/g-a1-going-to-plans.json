@@ -1,0 +1,199 @@
+{
+  "id": "g-a1-going-to-plans",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Planlar: am / is / are going to",
+  "titleEn": "Plans with going to",
+  "summaryAz": "Azərbaycanca plan «-acaq / -əcək» şəkilçisi ilə deyilir: «gedəcəyəm, yığacağam». İngiliscədə şəkilçi yoxdur: am / is / are + going to + feil işlədirik: I'm going to pack. Sualda am / is / are önə keçir: Are you going to pack? İnkarda not əlavə olunur: I'm not going to pack.",
+  "discovery": {
+    "examples": [
+      { "en": "I'm going to practice English tomorrow.", "az": "Sabah ingiliscə məşq edəcəyəm.", "highlight": ["going to practice"] },
+      { "en": "She is going to visit her grandmother.", "az": "O, nənəsinə baş çəkəcək.", "highlight": ["is going to visit"] },
+      { "en": "We aren't going to stay at home.", "az": "Biz evdə qalmayacağıq.", "highlight": ["aren't going to stay"] },
+      { "en": "Are you going to call tonight?", "az": "Bu axşam zəng edəcəksən?", "highlight": ["Are you going to call"] }
+    ],
+    "questionAz": "Hər cümlədə going to sözündən əvvəl hansı söz dayanır? going to sözündən sonra feil necə yazılıb? İnkarda və sualda nə dəyişir?",
+    "answerAz": "going to sözündən əvvəl am / is / are dayanır: I'm going to practice, she is going to visit. Ondan sonra feil əsas formada gəlir: practice, visit, stay. İnkarda am / is / are sözündən sonra not əlavə olunur: aren't going to stay. Sualda am / is / are önə keçir: Are you going to call?"
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Planı və niyyəti ingiliscədə **am / is / are + going to + feil** ilə deyirik: **I'm going to practice** English tomorrow. **She's going to pack** tonight. **We're going to stay** at home."
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca plan feilin sonundakı **-acaq / -əcək** şəkilçisi ilə deyilir: «yığacağam», «gedəcəyəm». İngiliscədə belə şəkilçi yoxdur. Onu üç parça əvəz edir: **am / is / are**, **going to** və əsas feil."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**I am** going to + feil. Qısa forma: **I'm** going to pack.",
+        "**he / she / it is** going to + feil. Ad da işlənir: **Kamran is** going to pack. Qısa forma: **she's** going to pack.",
+        "**you / we / they are** going to + feil. Qısa forma: **we're** going to pack."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "going to sözündən sonra feil **əsas formada** qalır: **She is going to pack.** Orada -s, -ing və ya -ed yazılmır. Şəxs dəyişəndə yalnız am / is / are dəyişir."
+    },
+    {
+      "kind": "p",
+      "textAz": "Sualda am / is / are cümlənin əvvəlinə keçir: **Are you going to** practice? **Is she going to** call? Qısa cavabda going to təkrarlanmır: **Yes, I am.** / **No, I'm not.** **Yes, she is.** / **No, she isn't.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual sözü olanda onu əvvələ qoyuruq: **What are you going to do** tomorrow? **Where is she going to stay?** Cavabda «do» demirik, əsl feili deyirik: **I'm going to practice.**"
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkarda not əlavə edirik: **I'm not** going to work. **She isn't** going to pack. **We aren't** going to stay. **don't** və **doesn't** yazmırıq: inkarı am / is / are özü daşıyır."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**tomorrow** (sabah): I'm going to practice tomorrow.",
+        "**tonight** (bu axşam): She's going to pack tonight.",
+        "**next week, next month** (gələn həftə, gələn ay): We're going to stay at home next week.",
+        "**this weekend, this summer** (bu həftə sonu, bu yay): Are you going to relax this weekend?",
+        "**soon** (tezliklə): Hannah is going to call soon."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "**tomorrow**, **tonight**, **next week**, **this summer** sözlərindən əvvəl in, on, at yazılmır: «on tomorrow» və «in next week» deyilmir. Gün və ay adlarında isə on / in qalır: **on Friday**, **in May**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Diqqət: **going to** + yer başqa şeydir. **I'm going to the airport.** hərəkətdir: «Hava limanına gedirəm». **I'm going to buy a ticket.** isə plandır: «Bilet alacağam». to sözündən sonra yer gəlirsə, yerə gedirsən. Feil gəlirsə, plan edirsən."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I going to practice** və **She going to pack** deyilmir. Azərbaycanca köməkçi söz yoxdur, ingiliscədə isə **am / is / are** lazımdır. Tək **going to** kifayət etmir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I don't going to work** və **Do you going to practice?** deyilmir. Burada do lazım deyil: sual və inkar am / is / are ilə qurulur. **I'm not going to work.** **Are you going to practice?**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**She is going to packs** və **She is going to packing** deyilmir. going to sözündən sonra feil əsas formada qalır: **She is going to pack.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Danışıqda **going to** çox vaxt **gonna** kimi eşidilir: «I'm gonna pack.» Filmlərdə və mahnılarda bunu tez-tez eşidəcəksən. Başa düşmək kifayətdir. Yazıda **going to** yaz."
+    },
+    {
+      "kind": "example",
+      "en": "What are you going to do tomorrow? I'm going to practice English.",
+      "az": "Sabah nə edəcəksən? İngiliscə məşq edəcəyəm.",
+      "highlight": "going to"
+    },
+    {
+      "kind": "example",
+      "en": "Is she going to pack? Yes, she is. She's going to pack tonight.",
+      "az": "O, çamadanı yığacaq? Hə, yığacaq. Bu axşam yığacaq.",
+      "highlight": "going to"
+    }
+  ],
+  "forms": {
+    "caption": "am / is / are going to: təsdiq, inkar, sual",
+    "columns": ["", "Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I", "I'm going to pack.", "I'm not going to pack.", "Am I going to pack?"],
+      ["you / we / they", "We're going to pack.", "We aren't going to pack.", "Are you going to pack?"],
+      ["he / she / it", "She's going to pack.", "She isn't going to pack.", "Is she going to pack?"],
+      ["bir ad", "Kamran is going to pack.", "Kamran isn't going to pack.", "Is Kamran going to pack?"]
+    ]
+  },
+  "diagram": {
+    "kind": "tense-timeline",
+    "params": { "marks": [{ "at": 0, "label": "I'm here now" }, { "at": 1, "label": "I'm going to pack" }, { "at": 2, "label": "I'm going to pack" }] }
+  },
+  "azContrast": [
+    {
+      "az": "Sabah ingiliscə məşq edəcəyəm.",
+      "en": "I'm going to practice English tomorrow.",
+      "noteAz": "«edəcəyəm» tək sözdür: kök + -əcək + şəxs sonluğu. İngiliscədə üç ayrı hissə var: I'm (am) + going to + practice."
+    },
+    {
+      "az": "O, bu axşam zəng edəcək.",
+      "en": "She is going to call tonight.",
+      "noteAz": "«O» ingiliscədə he, she və ya it ola bilər. Burada qadın haqqındadır: she is going to. Azərbaycanca şəxsi feilin sonu göstərir, ingiliscədə isə am / is / are dəyişir."
+    },
+    {
+      "az": "Biz evdə qalmayacağıq.",
+      "en": "We aren't going to stay at home.",
+      "noteAz": "Azərbaycanca inkar -mayacaq şəkilçisidir. İngiliscədə are + not (aren't) əlavə olunur, feil isə əsas formada qalır: stay."
+    },
+    {
+      "az": "Bu axşam zəng edəcəksən?",
+      "en": "Are you going to call tonight?",
+      "noteAz": "Azərbaycanca sual -mı şəkilçisi ilə və ya intonasiya ilə qurulur. İngiliscədə Are önə keçir: Are you going to call?"
+    },
+    {
+      "az": "Hava limanına gedirəm.",
+      "en": "I'm going to the airport.",
+      "noteAz": "Bu plan deyil, hərəkətdir: «gedirəm». Plan üçün to sözündən sonra feil lazımdır: I'm going to buy a ticket."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I going to practice English.",
+      "right": "I'm going to practice English.",
+      "whyAz": "«am» buraxılıb. Azərbaycanca köməkçi söz yoxdur, ingiliscədə am / is / are lazımdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "She going to pack tonight.",
+      "right": "She is going to pack tonight.",
+      "whyAz": "«is» buraxılıb. going to tək işləmir, əvvəlində am / is / are dayanmalıdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "Kamran are going to practice.",
+      "right": "Kamran is going to practice.",
+      "whyAz": "«Kamran» = «he», ona görə is lazımdır. are you, we, they üçündür.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "I don't going to work tomorrow.",
+      "right": "I'm not going to work tomorrow.",
+      "whyAz": "Burada don't lazım deyil. İnkarı am / is / are + not qurur.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Do you going to practice?",
+      "right": "Are you going to practice?",
+      "whyAz": "Sualı Are açır, Do yox. Do yalnız sadə formanın sualıdır: Do you practice?",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "I'm going to practicing.",
+      "right": "I'm going to practice.",
+      "whyAz": "going to sözündən sonra feil əsas formada qalır, -ing almır.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "I'm going to call on tomorrow.",
+      "right": "I'm going to call tomorrow.",
+      "whyAz": "tomorrow sözündən əvvəl on, in, at yazılmır.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "What you are going to do?",
+      "right": "What are you going to do?",
+      "whyAz": "Sual sözündən sonra are gəlir, sonra you, sonra going to.",
+      "tag": "question-form"
+    }
+  ],
+  "related": ["g-a1-be-present", "g-a1-present-continuous", "g-a1-present-simple", "g-a1-past-simple-regular"],
+  "testYourselfIds": [
+    "ex-a1-19-008",
+    "ex-a1-19-010",
+    "ex-a1-19-011",
+    "ex-a1-19-012",
+    "ex-a1-19-013",
+    "ex-a1-19-015"
+  ],
+  "taughtIn": ["u-a1-19"]
+}

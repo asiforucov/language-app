@@ -1,0 +1,45 @@
+{
+  "id": "st-a1-11", "level": "A1", "unitId": "u-a1-11", "episode": 11,
+  "titleEn": "A CV for Kamran", "titleAz": "Kamran üçün CV",
+  "characters": ["narrator", "kamran", "leyla", "nene", "hannah"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening; Kamran sits at his desk with his laptop open; an email from Hannah is on the screen", "characters": ["kamran"], "mood": "surprised", "altAz": "Axşamdır. Kamran masasının arxasında oturub, noutbuku açıqdır. Ekranda Hannahdan gələn e-poçt görünür." },
+      "paragraphs": [
+        { "id": "st-a1-11-p1", "speaker": "narrator", "en": "Kamran has a new email from Hannah.", "az": "Hannah Kamrana yeni e-poçt yazıb." },
+        { "id": "st-a1-11-p2", "speaker": "hannah", "en": "Hi Kamran! Please send me your CV.", "az": "Salam, Kamran! Zəhmət olmasa, mənə CV göndər." },
+        { "id": "st-a1-11-p3", "speaker": "kamran", "en": "A CV? I don't have a CV!", "az": "CV? Məndə CV yoxdur!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Leyla sits on the edge of the desk with a notebook in her hand; Kamran looks at her and smiles", "characters": ["kamran", "leyla"], "mood": "warm", "altAz": "Leyla masanın kənarında oturub, əlində dəftər var. Kamran ona baxıb gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a1-11-p4", "speaker": "leyla", "en": "Don't worry. I can help. What can you do?", "az": "Narahat olma, sənə kömək edə bilərəm. Sən nə bacarırsan?" },
+        { "id": "st-a1-11-p5", "speaker": "kamran", "en": "I can code. I can also build a website.", "az": "Kod yaza bilirəm. Həm də sayt hazırlaya bilirəm." },
+        { "id": "st-a1-11-p6", "speaker": "leyla", "en": "Good! Can you speak English?", "az": "Yaxşı! İngiliscə danışa bilirsən?" },
+        { "id": "st-a1-11-p7", "speaker": "kamran", "en": "Yes, I can. But not very well!", "az": "Hə, bilirəm. Amma çox yaxşı yox!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room, a little later; the page on the laptop screen has three lines; Leyla counts on her fingers; Kamran shakes his head and laughs", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Bir az sonra. Noutbukun ekranındakı səhifədə üç sətir yazılıb. Leyla barmaqları ilə sayır, Kamran isə başını yellədib gülür." },
+      "paragraphs": [
+        { "id": "st-a1-11-p8", "speaker": "leyla", "en": "It's OK. You can learn fast. Write it!", "az": "Eybi yoxdur. Sən tez öyrənə bilirsən. Bunu yaz!" },
+        { "id": "st-a1-11-p9", "speaker": "leyla", "en": "Can you cook? Can you dance?", "az": "Yemək bişirə bilirsən? Rəqs edə bilirsən?" },
+        { "id": "st-a1-11-p10", "speaker": "kamran", "en": "No, I can't! I hate dancing!", "az": "Yox, bilmirəm! Rəqs etməyi heç sevmirəm!" },
+        { "id": "st-a1-11-p11", "speaker": "leyla", "en": "OK! It's a CV, not a concert.", "az": "Yaxşı, yaxşı! Bu CV-dir, konsert yox." }
+      ]
+    },
+    {
+      "scene": { "setting": "Living room; Kamran presses Send on the laptop on the table; Nene sits in the armchair and holds a car key; Leyla points at her and laughs", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Qonaq otağıdır. Kamran noutbukda «Göndər» düyməsini basır. Nənə kreslodadır, əlində maşın açarı var. Leyla ona işarə edib gülür." },
+      "paragraphs": [
+        { "id": "st-a1-11-p12", "speaker": "narrator", "en": "Kamran sends the CV. Nene is in the room.", "az": "Kamran CV-ni göndərir. Nənə otaqdadır." },
+        { "id": "st-a1-11-p13", "speaker": "leyla", "en": "Can Nene cook? Can she play chess?", "az": "Nənə yemək bişirə bilir? Şahmat oynaya bilir?" },
+        { "id": "st-a1-11-p14", "speaker": "kamran", "en": "Yes, she can! And she can drive very fast!", "az": "Hə, bilir! Həm də çox sürətlə maşın sürə bilir!" },
+        { "id": "st-a1-11-p15", "speaker": "narrator", "en": "Kamran can code. Leyla can sing. Nene can drive. A good team!", "az": "Kamran kod yaza bilir. Leyla mahnı oxuya bilir. Nənə maşın sürə bilir. Yaxşı komanda!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-11-001", "ex-a1-11-023", "ex-a1-11-024"],
+  "newWordIds": ["w-cv", "w-build", "w-website", "w-also", "w-well", "w-fast", "w-drive"],
+  "targetForms": ["I can", "I can't", "Can you", "Yes, I can", "No, I can't", "She can drive"]
+}

@@ -1,0 +1,566 @@
+[
+  {
+    "id": "w-slow", "kind": "word", "lemma": "slow", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/sloʊ/", "uk": "/sləʊ/" },
+    "respellAz": { "us": "slou" },
+    "forms": { "comp": "slower", "sup": "slowest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yavaş"],
+        "examples": [
+          { "id": "eg-slow-1", "en": "My old laptop is very slow.", "az": "Köhnə noutbukum çox yavaşdır.", "highlight": "slow", "cefr": "A2" },
+          { "id": "eg-slow-2", "en": "The bus is slower than the metro.", "az": "Avtobus metrodan daha yavaşdır.", "highlight": "slower", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a slow laptop", "slow traffic", "slower than"],
+    "antonyms": ["fast"],
+    "cognate": "false",
+    "noteAz": "«slow» sifətdir: «a slow laptop». «Slowly» isə zərfdir: «speak slowly». Müqayisə: «slower», «the slowest».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-thin", "kind": "word", "lemma": "thin", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/θɪn/", "uk": "/θɪn/" },
+    "respellAz": { "us": "θin" },
+    "forms": { "comp": "thinner", "sup": "thinnest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["incə"],
+        "examples": [
+          { "id": "eg-thin-1", "en": "Laptop C is very thin.", "az": "C noutbuku çox incədir.", "highlight": "thin", "cefr": "A2" },
+          { "id": "eg-thin-2", "en": "The new phone is thinner than my old phone.", "az": "Yeni telefon köhnə telefonumdan daha incədir.", "highlight": "thinner", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a thin laptop", "a thin phone", "thinner than"],
+    "cognate": "false",
+    "noteAz": "«th» səsində dilin ucu dişlərin arasında olur: «θin». «thinner» sözündə «n» ikiqat yazılır.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bright", "kind": "word", "lemma": "bright", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/braɪt/", "uk": "/braɪt/" },
+    "respellAz": { "us": "brayt" },
+    "forms": { "comp": "brighter", "sup": "brightest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["parlaq"],
+        "examples": [
+          { "id": "eg-bright-1", "en": "The screen is very bright.", "az": "Ekran çox parlaqdır.", "highlight": "bright", "cefr": "A2" },
+          { "id": "eg-bright-2", "en": "This phone has got a brighter screen.", "az": "Bu telefonun ekranı daha parlaqdır.", "highlight": "brighter", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a bright screen", "bright light", "brighter than"],
+    "antonyms": ["dark"],
+    "cognate": "false",
+    "noteAz": "«gh» yazılır, amma oxunmur: «brayt». Eyni yazılış: «light», «night». Müqayisə: «brighter», «the brightest».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-strong", "kind": "word", "lemma": "strong", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/strɔːŋ/", "uk": "/strɒŋ/" },
+    "respellAz": { "us": "strooŋ" },
+    "forms": { "comp": "stronger", "sup": "strongest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["möhkəm", "güclü"],
+        "examples": [
+          { "id": "eg-strong-1", "en": "Use a strong password.", "az": "Güclü parol işlət.", "highlight": "strong", "cefr": "A2" },
+          { "id": "eg-strong-2", "en": "The Wi-Fi is strong in the lobby.", "az": "Lobbidə Wi-Fi güclüdür.", "highlight": "strong", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a strong password", "strong Wi-Fi", "a strong bag"],
+    "cognate": "false",
+    "noteAz": "«strong» parol, siqnal və əşya üçündür. Kompüter və telefon üçün adətən «powerful» deyirik.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-high", "kind": "word", "lemma": "high", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/haɪ/", "uk": "/haɪ/" },
+    "respellAz": { "us": "hay" },
+    "forms": { "comp": "higher", "sup": "highest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yüksək"],
+        "examples": [
+          { "id": "eg-high-1", "en": "The price is too high.", "az": "Qiymət həddindən artıq yüksəkdir.", "highlight": "high", "cefr": "A2" },
+          { "id": "eg-high-2", "en": "That mountain is higher than this one.", "az": "O dağ bu dağdan daha yüksəkdir.", "highlight": "higher", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a high price", "high speed", "the highest mountain"],
+    "antonyms": ["low"],
+    "cognate": "false",
+    "noteAz": "«high» «hay» kimi oxunur, «gh» səsi eşidilmir. Əksi «low» sözüdür. Qiymət üçün də işlənir: «a high price».",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-low", "kind": "word", "lemma": "low", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/loʊ/", "uk": "/ləʊ/" },
+    "respellAz": { "us": "lou" },
+    "forms": { "comp": "lower", "sup": "lowest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["aşağı", "az"],
+        "examples": [
+          { "id": "eg-low-1", "en": "The battery is low.", "az": "Batareyanın şarjı azdır.", "highlight": "low", "cefr": "A2" },
+          { "id": "eg-low-2", "en": "Laptop A has got the lowest price.", "az": "A noutbukunun qiyməti ən aşağıdır.", "highlight": "lowest", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a low price", "low battery", "the lowest price"],
+    "antonyms": ["high"],
+    "cognate": "false",
+    "noteAz": "«low battery» batareyanın şarjının az olması deməkdir. «A low price» isə aşağı qiymətdir.",
+    "themes": ["money", "it"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-powerful", "kind": "word", "lemma": "powerful", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈpaʊərfəl/", "uk": "/ˈpaʊəfəl/" },
+    "respellAz": { "us": "ˈpauırfıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["güclü", "yüksək performanslı"],
+        "examples": [
+          { "id": "eg-powerful-1", "en": "Laptop C is very powerful.", "az": "C noutbuku çox güclüdür.", "highlight": "powerful", "cefr": "A2" },
+          { "id": "eg-powerful-2", "en": "A powerful laptop is more expensive.", "az": "Güclü noutbuk daha bahalıdır.", "highlight": "powerful", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a powerful laptop", "a powerful phone", "more powerful than"],
+    "cognate": "false",
+    "noteAz": "«powerful» uzun sifətdir: «more powerful», «the most powerful». Vurğu birinci hecadadır: «POW-er-ful».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-modern", "kind": "word", "lemma": "modern", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈmɑːdərn/", "uk": "/ˈmɒdn/" },
+    "respellAz": { "us": "ˈmaadırn" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müasir", "modern"],
+        "examples": [
+          { "id": "eg-modern-1", "en": "Leyla's phone is more modern than my phone.", "az": "Leylanın telefonu mənim telefonumdan daha müasirdir.", "highlight": "more modern", "cefr": "A2" },
+          { "id": "eg-modern-2", "en": "Laptop C is the newest and most modern model.", "az": "C noutbuku ən yeni və ən müasir modeldir.", "highlight": "most modern", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a modern phone", "a modern city", "more modern than"],
+    "antonyms": ["old"],
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: «MO-dern». Müqayisə: «more modern», «the most modern».",
+    "themes": ["it", "travel"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-simple", "kind": "word", "lemma": "simple", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈsɪmpəl/", "uk": "/ˈsɪmpəl/" },
+    "respellAz": { "us": "ˈsimpıl" },
+    "forms": { "comp": "simpler", "sup": "simplest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sadə"],
+        "examples": [
+          { "id": "eg-simple-1", "en": "The game is simple, and it is fun.", "az": "Oyun sadədir və əyləncəlidir.", "highlight": "simple", "cefr": "A2" },
+          { "id": "eg-simple-2", "en": "Simple code is better than difficult code.", "az": "Sadə kod çətin koddan yaxşıdır.", "highlight": "Simple", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a simple game", "simple code", "simple and fast"],
+    "antonyms": ["difficult"],
+    "cognate": "false",
+    "noteAz": "«simple» «-e» ilə bitir, ona görə yalnız «r» və «st» əlavə olunur: «simpler», «the simplest».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-battery", "kind": "word", "lemma": "battery", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈbætəri/", "uk": "/ˈbætəri/" },
+    "respellAz": { "us": "ˈbətıri" },
+    "forms": { "plural": "batteries" },
+    "senses": [
+      { "n": 1, "meaningAz": ["batareya"],
+        "examples": [
+          { "id": "eg-battery-1", "en": "My phone has got a good battery.", "az": "Telefonumun yaxşı batareyası var.", "highlight": "battery", "cefr": "A2" },
+          { "id": "eg-battery-2", "en": "Laptop B has got a good battery.", "az": "B noutbukunun yaxşı batareyası var.", "highlight": "battery", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a good battery", "a low battery", "the battery of the phone"],
+    "image": { "kind": "emoji", "value": "1f50b", "altAz": "batareya" },
+    "cognate": "partial",
+    "noteAz": "«battery» sözündə «t» ikiqat yazılır: «bat-te-ry». Vurğu birinci hecadadır: «BAT-te-ry».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-weight", "kind": "word", "lemma": "weight", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/weɪt/", "uk": "/weɪt/" },
+    "respellAz": { "us": "weyt" },
+    "forms": { "plural": "weights" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çəki"],
+        "examples": [
+          { "id": "eg-weight-1", "en": "What's the weight of Laptop B?", "az": "B noutbukunun çəkisi nə qədərdir?", "highlight": "weight", "cefr": "A2" },
+          { "id": "eg-weight-2", "en": "The weight is two kilos.", "az": "Çəki iki kilodur.", "highlight": "weight", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the weight of a laptop", "a low weight", "weight in kilos"],
+    "family": ["weigh"],
+    "cognate": "false",
+    "noteAz": "«gh» yazılır, amma oxunmur: «weyt». Feili «weigh» olur: «it weighs two kilos».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-speed", "kind": "word", "lemma": "speed", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/spiːd/", "uk": "/spiːd/" },
+    "respellAz": { "us": "spiid" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sürət"],
+        "examples": [
+          { "id": "eg-speed-1", "en": "Speed is important for a developer.", "az": "Proqramçı üçün sürət vacibdir.", "highlight": "Speed", "cefr": "A2" },
+          { "id": "eg-speed-2", "en": "The speed of this laptop is great.", "az": "Bu noutbukun sürəti əladır.", "highlight": "speed", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["high speed", "low speed", "the speed of the Wi-Fi"],
+    "family": ["fast"],
+    "cognate": "false",
+    "noteAz": "«speed» isimdir, «fast» sifətdir: «the speed of a laptop», «a fast laptop». «ee» səsi uzundur: «spiid».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-model", "kind": "word", "lemma": "model", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈmɑːdl/", "uk": "/ˈmɒdl/" },
+    "respellAz": { "us": "ˈmaadl" },
+    "forms": { "plural": "models" },
+    "senses": [
+      { "n": 1, "meaningAz": ["model"],
+        "examples": [
+          { "id": "eg-model-1", "en": "Which model is better?", "az": "Hansı model daha yaxşıdır?", "highlight": "model", "cefr": "A2" },
+          { "id": "eg-model-2", "en": "This is the newest model.", "az": "Bu, ən yeni modeldir.", "highlight": "model", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the newest model", "an old model", "a popular model"],
+    "cognate": "true",
+    "noteAz": "Azərbaycanca da «model» deyirik. Vurğu birinci hecadadır: «MO-del».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-safe", "kind": "word", "lemma": "safe", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/seɪf/", "uk": "/seɪf/" },
+    "respellAz": { "us": "seyf" },
+    "forms": { "comp": "safer", "sup": "safest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təhlükəsiz"],
+        "examples": [
+          { "id": "eg-safe-1", "en": "Is this website safe?", "az": "Bu sayt təhlükəsizdir?", "highlight": "safe", "cefr": "A2" },
+          { "id": "eg-safe-2", "en": "A long password is safer than a short password.", "az": "Uzun parol qısa paroldan daha təhlükəsizdir.", "highlight": "safer", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a safe website", "a safe city", "safe and simple"],
+    "cognate": "partial",
+    "noteAz": "Azərbaycanca «seyf» pul saxlanan metal qutudur. Burada «safe» sifətdir və «təhlükəsiz» deməkdir.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-popular", "kind": "word", "lemma": "popular", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈpɑːpjələr/", "uk": "/ˈpɒpjʊlə/" },
+    "respellAz": { "us": "ˈpaapyılır" },
+    "senses": [
+      { "n": 1, "meaningAz": ["populyar", "çox sevilən"],
+        "examples": [
+          { "id": "eg-popular-1", "en": "This model is very popular.", "az": "Bu model çox populyardır.", "highlight": "popular", "cefr": "A2" },
+          { "id": "eg-popular-2", "en": "London is popular with tourists.", "az": "London turistlər arasında populyardır.", "highlight": "popular", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a popular model", "popular with tourists", "the most popular"],
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: «POP-u-lar». Müqayisə: «more popular», «the most popular».",
+    "themes": ["it", "travel"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-useful", "kind": "word", "lemma": "useful", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈjuːsfəl/", "uk": "/ˈjuːsfəl/" },
+    "respellAz": { "us": "ˈyuusfıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["faydalı"],
+        "examples": [
+          { "id": "eg-useful-1", "en": "This website is very useful.", "az": "Bu sayt çox faydalıdır.", "highlight": "useful", "cefr": "A2" },
+          { "id": "eg-useful-2", "en": "A map is useful in a new city.", "az": "Yeni şəhərdə xəritə faydalıdır.", "highlight": "useful", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a useful website", "very useful", "more useful than"],
+    "family": ["use"],
+    "cognate": "false",
+    "noteAz": "«useful» uzun sifətdir: «more useful», «the most useful». «Use» feilinə «-ful» əlavə olunub.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-exciting", "kind": "word", "lemma": "exciting", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ɪkˈsaɪtɪŋ/", "uk": "/ɪkˈsaɪtɪŋ/" },
+    "respellAz": { "us": "ikˈsaytiŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həyəcanlı", "maraqlı"],
+        "examples": [
+          { "id": "eg-exciting-1", "en": "London is an exciting city.", "az": "London maraqlı şəhərdir.", "highlight": "exciting", "cefr": "A2" },
+          { "id": "eg-exciting-2", "en": "This film is more exciting than that film.", "az": "Bu film o filmdən daha həyəcanlıdır.", "highlight": "more exciting", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["an exciting city", "an exciting film", "more exciting than"],
+    "antonyms": ["boring"],
+    "confusableWith": ["w-excited"],
+    "cognate": "false",
+    "noteAz": "«exciting» şey haqqındadır: «an exciting film». «Excited» isə insan haqqındadır: «I'm excited».",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-free", "kind": "word", "lemma": "free", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/friː/", "uk": "/friː/" },
+    "respellAz": { "us": "frii" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pulsuz"],
+        "examples": [
+          { "id": "eg-free-1", "en": "Is the game free?", "az": "Oyun pulsuzdur?", "highlight": "free", "cefr": "A2" },
+          { "id": "eg-free-2", "en": "The Wi-Fi in the lobby is free.", "az": "Lobbidə Wi-Fi pulsuzdur.", "highlight": "free", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a free game", "free Wi-Fi", "free time"],
+    "cognate": "false",
+    "noteAz": "«free» burada «pulsuz» deməkdir. «Free time» ifadəsində isə «boş» mənasındadır.",
+    "themes": ["money", "it"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-worse", "kind": "word", "lemma": "worse", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/wɜːrs/", "uk": "/wɜːs/" },
+    "respellAz": { "us": "wörs" },
+    "forms": { "sup": "worst" },
+    "senses": [
+      { "n": 1, "meaningAz": ["daha pis"],
+        "examples": [
+          { "id": "eg-worse-1", "en": "This phone is worse than that phone.", "az": "Bu telefon o telefondan daha pisdir.", "highlight": "worse", "cefr": "A2" },
+          { "id": "eg-worse-2", "en": "It is the worst battery in the shop.", "az": "Bu, mağazadakı ən pis batareyadır.", "highlight": "worst", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["worse than", "the worst", "bad, worse, worst"],
+    "antonyms": ["better"],
+    "family": ["bad", "worst"],
+    "cognate": "false",
+    "noteAz": "«worse» «bad» sözünün «daha» formasıdır. «More bad» deyilmir. «Ən pis» = «the worst».",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-compare", "kind": "word", "lemma": "compare", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/kəmˈpɛr/", "uk": "/kəmˈpeə/" },
+    "respellAz": { "us": "kımˈper" },
+    "forms": { "third": "compares", "ing": "comparing", "past": "compared", "pp": "compared" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müqayisə etmək"],
+        "examples": [
+          { "id": "eg-compare-1", "en": "Let's compare the two phones.", "az": "Gəl iki telefonu müqayisə edək.", "highlight": "compare", "cefr": "A2" },
+          { "id": "eg-compare-2", "en": "Kamran compares three laptops.", "az": "Kamran üç noutbuku müqayisə edir.", "highlight": "compares", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["compare two phones", "compare prices", "compare A with B"],
+    "cognate": "false",
+    "noteAz": "«Compare A with B» və ya «compare A to B» deyilir. Vurğu ikinci hecadadır: «com-PARE».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-choose", "kind": "word", "lemma": "choose", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/tʃuːz/", "uk": "/tʃuːz/" },
+    "respellAz": { "us": "çuuz" },
+    "forms": { "third": "chooses", "ing": "choosing", "past": "chose", "pp": "chosen" },
+    "senses": [
+      { "n": 1, "meaningAz": ["seçmək"],
+        "examples": [
+          { "id": "eg-choose-1", "en": "Kamran can choose one of three laptops.", "az": "Kamran üç noutbukdan birini seçə bilər.", "highlight": "choose", "cefr": "A2" },
+          { "id": "eg-choose-2", "en": "Leyla chose Phone A.", "az": "Leyla A telefonunu seçdi.", "highlight": "chose", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["choose a laptop", "choose one", "choose between A and B"],
+    "family": ["choice"],
+    "cognate": "false",
+    "noteAz": "«choose» «çuuz» kimi oxunur. Keçmiş forması «chose» olur: «çouz». İsmi «choice» sözüdür.",
+    "themes": ["daily", "money"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-decide", "kind": "word", "lemma": "decide", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/dɪˈsaɪd/", "uk": "/dɪˈsaɪd/" },
+    "respellAz": { "us": "diˈsayd" },
+    "forms": { "third": "decides", "ing": "deciding", "past": "decided", "pp": "decided" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qərar vermək"],
+        "examples": [
+          { "id": "eg-decide-1", "en": "I can't decide. Both are good.", "az": "Qərar verə bilmirəm. İkisi də yaxşıdır.", "highlight": "decide", "cefr": "A2" },
+          { "id": "eg-decide-2", "en": "It is difficult to decide.", "az": "Qərar vermək çətindir.", "highlight": "decide", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["I can't decide", "difficult to decide", "decide together"],
+    "cognate": "false",
+    "noteAz": "Vurğu ikinci hecadadır: «de-CIDE». «Decide» feildir, ismi «decision» olur.",
+    "themes": ["daily", "money"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-agree", "kind": "word", "lemma": "agree", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/əˈɡriː/", "uk": "/əˈɡriː/" },
+    "respellAz": { "us": "ıˈqrii" },
+    "forms": { "third": "agrees", "ing": "agreeing", "past": "agreed", "pp": "agreed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["razılaşmaq", "razı olmaq"],
+        "examples": [
+          { "id": "eg-agree-1", "en": "I agree with you.", "az": "Səninlə razıyam.", "highlight": "agree", "cefr": "A2" },
+          { "id": "eg-agree-2", "en": "Do you agree? Laptop B is the best.", "az": "Razısan? B noutbuku ən yaxşısıdır.", "highlight": "agree", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["I agree", "agree with you", "I don't agree"],
+    "cognate": "false",
+    "noteAz": "«Mən razıyam» = «I agree». «I am agree» deyilmir, çünki «agree» özü feildir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-choice", "kind": "word", "lemma": "choice", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/tʃɔɪs/", "uk": "/tʃɔɪs/" },
+    "respellAz": { "us": "çoys" },
+    "forms": { "plural": "choices" },
+    "senses": [
+      { "n": 1, "meaningAz": ["seçim"],
+        "examples": [
+          { "id": "eg-choice-1", "en": "Laptop B is a good choice.", "az": "B noutbuku yaxşı seçimdir.", "highlight": "choice", "cefr": "A2" },
+          { "id": "eg-choice-2", "en": "You have got three choices.", "az": "Üç seçimin var.", "highlight": "choices", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a good choice", "a difficult choice", "your choice"],
+    "family": ["choose"],
+    "cognate": "false",
+    "noteAz": "«choice» isimdir, «choose» feildir. Oxunuşu fərqlidir: «choice» «çoys», «choose» «çuuz».",
+    "themes": ["daily", "money"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-difference", "kind": "word", "lemma": "difference", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdɪfrəns/", "uk": "/ˈdɪfrəns/" },
+    "respellAz": { "us": "ˈdifrıns" },
+    "forms": { "plural": "differences" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fərq"],
+        "examples": [
+          { "id": "eg-difference-1", "en": "What's the difference between these phones?", "az": "Bu telefonlar arasında nə fərq var?", "highlight": "difference", "cefr": "A2" },
+          { "id": "eg-difference-2", "en": "The price difference is only 100 pounds.", "az": "Qiymət fərqi cəmi 100 funtdur.", "highlight": "difference", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the difference between", "a big difference", "the price difference"],
+    "family": ["different"],
+    "cognate": "false",
+    "noteAz": "«Difference» «between» ilə işlənir: «the difference between A and B». «Different» sifətdir.",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-capital", "kind": "word", "lemma": "capital", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkæpɪtl/", "uk": "/ˈkæpɪtl/" },
+    "respellAz": { "us": "ˈkəpitl" },
+    "forms": { "plural": "capitals" },
+    "senses": [
+      { "n": 1, "meaningAz": ["paytaxt"],
+        "examples": [
+          { "id": "eg-capital-1", "en": "Baku is the capital of Azerbaijan.", "az": "Bakı Azərbaycanın paytaxtıdır.", "highlight": "capital", "cefr": "A2" },
+          { "id": "eg-capital-2", "en": "London is the capital of England.", "az": "London İngiltərənin paytaxtıdır.", "highlight": "capital", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the capital of", "a capital city", "the capital of England"],
+    "falseFriend": { "trapAz": "«kapital» Azərbaycanda pul sərmayəsi deməkdir.", "noteAz": "Şəhər mənasında «paytaxt» deyirik: «capital» = paytaxt. Bu dərsdə yalnız paytaxt mənası var." },
+    "cognate": "partial",
+    "noteAz": "«the capital of» + ölkə adı: «the capital of England». Vurğu birinci hecadadır: «CAP-i-tal».",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-center", "kind": "word", "lemma": "center", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈsɛntər/", "uk": "/ˈsɛntə/" },
+    "respellAz": { "us": "ˈsentır" },
+    "forms": { "plural": "centers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mərkəz"],
+        "usukNote": "Britaniyada «centre» yazılır, oxunuşu eynidir.",
+        "examples": [
+          { "id": "eg-center-1", "en": "The hotel is in the city center.", "az": "Otel şəhərin mərkəzindədir.", "highlight": "center", "cefr": "A2" },
+          { "id": "eg-center-2", "en": "The shops in the center are more expensive.", "az": "Mərkəzdəki mağazalar daha bahalıdır.", "highlight": "center", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the city center", "in the center", "near the center"],
+    "image": { "kind": "emoji", "value": "1f3d9", "altAz": "şəhər mərkəzi" },
+    "cognate": "true",
+    "noteAz": "«center» Amerika yazılışıdır. Britaniyada «centre» yazılır. Oxunuşu eynidir: «sentır».",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-traffic", "kind": "word", "lemma": "traffic", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtræfɪk/", "uk": "/ˈtræfɪk/" },
+    "respellAz": { "us": "ˈtrəfik" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tıxac", "nəqliyyat"],
+        "examples": [
+          { "id": "eg-traffic-1", "en": "Traffic is slow in the morning.", "az": "Səhərlər yollarda tıxac olur.", "highlight": "Traffic", "cefr": "A2" },
+          { "id": "eg-traffic-2", "en": "The traffic is worse in the evening.", "az": "Axşam tıxac daha pis olur.", "highlight": "traffic", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["slow traffic", "bad traffic", "traffic in the city"],
+    "cognate": "partial",
+    "noteAz": "«traffic» sayılmayan isimdir: «a traffic» və «traffics» deyilmir. Deyilir: «the traffic is bad».",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pound", "kind": "word", "lemma": "pound", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/paʊnd/", "uk": "/paʊnd/" },
+    "respellAz": { "us": "paund" },
+    "forms": { "plural": "pounds" },
+    "senses": [
+      { "n": 1, "meaningAz": ["funt"],
+        "examples": [
+          { "id": "eg-pound-1", "en": "The laptop costs 900 pounds.", "az": "Noutbuk 900 funta başa gəlir.", "highlight": "pounds", "cefr": "A2" },
+          { "id": "eg-pound-2", "en": "The ticket costs two pounds.", "az": "Bilet iki funta başa gəlir.", "highlight": "pounds", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["900 pounds", "two pounds", "in pounds"],
+    "image": { "kind": "emoji", "value": "1f4b7", "altAz": "funt banknotu" },
+    "cognate": "false",
+    "noteAz": "Yazıda «£900» yazırlar, danışanda «900 pounds» deyirlər. Rəqəmdən sonra «pounds» cəmdə olur.",
+    "themes": ["money", "travel"],
+    "introducedIn": "u-a2-05",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

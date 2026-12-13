@@ -1,0 +1,434 @@
+[
+  {
+    "id": "w-room", "kind": "word", "lemma": "room", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ruːm/", "uk": "/ruːm/" },
+    "respellAz": { "us": "ruum" },
+    "forms": { "plural": "rooms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["otaq"],
+        "examples": [
+          { "id": "eg-room-1", "en": "This is my room.", "az": "Bu, mənim otağımdır.", "highlight": "room", "cefr": "A1" },
+          { "id": "eg-room-2", "en": "The server room is very old.", "az": "Server otağı çox köhnədir.", "highlight": "room", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my room", "server room", "hotel room"],
+    "family": ["bedroom", "bathroom"],
+    "noteAz": "Uzun səs: ruum. Qısa «rum» kimi demə.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-kitchen", "kind": "word", "lemma": "kitchen", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈkɪtʃən/", "uk": "/ˈkɪtʃɪn/" },
+    "respellAz": { "us": "ˈkiçın", "uk": "ˈkiçin" },
+    "forms": { "plural": "kitchens" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mətbəx"],
+        "examples": [
+          { "id": "eg-kitchen-1", "en": "Nene is in the kitchen.", "az": "Nənə mətbəxdədir.", "highlight": "kitchen", "cefr": "A1" },
+          { "id": "eg-kitchen-2", "en": "The coffee is in the kitchen.", "az": "Qəhvə mətbəxdədir.", "highlight": "kitchen", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the kitchen", "kitchen table"],
+    "image": { "kind": "emoji", "value": "1f373", "altAz": "tavada yumurta" },
+    "noteAz": "tch «ç» kimi oxunur: ˈkiçın. Vurğu birinci hecadadır.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bedroom", "kind": "word", "lemma": "bedroom", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈbedruːm/", "uk": "/ˈbedruːm/" },
+    "respellAz": { "us": "ˈbedruum" },
+    "forms": { "plural": "bedrooms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yataq otağı"],
+        "examples": [
+          { "id": "eg-bedroom-1", "en": "This is my bedroom.", "az": "Bu, mənim yataq otağımdır.", "highlight": "bedroom", "cefr": "A1" },
+          { "id": "eg-bedroom-2", "en": "The bed is in the bedroom.", "az": "Çarpayı yataq otağındadır.", "highlight": "bedroom", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my bedroom", "bedroom door"],
+    "family": ["bed", "room"],
+    "image": { "kind": "emoji", "value": "1f6cc", "altAz": "çarpayıda yatan adam" },
+    "noteAz": "bed + room bir sözdür. Vurğu bed üzərindədir: BED-room.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bathroom", "kind": "word", "lemma": "bathroom", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈbæθruːm/", "uk": "/ˈbɑːθruːm/" },
+    "respellAz": { "us": "ˈbəθruum", "uk": "ˈbaaθruum" },
+    "forms": { "plural": "bathrooms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hamam", "vanna otağı"],
+        "usukNote": "Amerikada bathroom həm də tualet deməkdir. Britaniyada tualetə toilet deyirlər.",
+        "examples": [
+          { "id": "eg-bathroom-1", "en": "Excuse me, is this the bathroom?", "az": "Bağışlayın, bura hamamdır?", "highlight": "bathroom", "cefr": "A1" },
+          { "id": "eg-bathroom-2", "en": "The bathroom door is open.", "az": "Hamamın qapısı açıqdır.", "highlight": "bathroom", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["bathroom door", "in the bathroom"],
+    "family": ["bath", "room"],
+    "image": { "kind": "emoji", "value": "1f6c1", "altAz": "vanna" },
+    "noteAz": "th səsini dilinin ucunu dişlərin arasına qoyub de: ˈbəθruum.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-living-room", "kind": "word", "lemma": "living room", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈlɪvɪŋ ruːm/", "uk": "/ˈlɪvɪŋ ruːm/" },
+    "respellAz": { "us": "ˈliviŋ ruum" },
+    "forms": { "plural": "living rooms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qonaq otağı"],
+        "examples": [
+          { "id": "eg-living-room-1", "en": "The sofa is in the living room.", "az": "Divan qonaq otağındadır.", "highlight": "living room", "cefr": "A1" },
+          { "id": "eg-living-room-2", "en": "Leyla is in the living room.", "az": "Leyla qonaq otağındadır.", "highlight": "living room", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the living room", "living room sofa"],
+    "family": ["room"],
+    "image": { "kind": "emoji", "value": "1f6cb", "altAz": "divan və yanında lampa" },
+    "noteAz": "İki sözdür: living room. Vurğu birinci sözdədir: LI-ving room.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-home", "kind": "word", "lemma": "home", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/hoʊm/", "uk": "/həʊm/" },
+    "respellAz": { "us": "houm" },
+    "forms": { "plural": "homes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ev", "yurd"],
+        "examples": [
+          { "id": "eg-home-1", "en": "I'm at home.", "az": "Evdəyəm.", "highlight": "at home", "cefr": "A1" },
+          { "id": "eg-home-2", "en": "My home is in Baku.", "az": "Mənim evim Bakıdadır.", "highlight": "home", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["at home", "my home", "home page"],
+    "image": { "kind": "emoji", "value": "1f3e1", "altAz": "bağçalı ev" },
+    "noteAz": "«Evdəyəm» = I'm at home. in home deyilmir, home-dan əvvəl də the yazılmır.",
+    "confusableWith": ["w-house"],
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-house", "kind": "word", "lemma": "house", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/haʊs/", "uk": "/haʊs/" },
+    "respellAz": { "us": "haus" },
+    "forms": { "plural": "houses" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ev", "bina"],
+        "examples": [
+          { "id": "eg-house-1", "en": "This is my house.", "az": "Bu, mənim evimdir.", "highlight": "house", "cefr": "A1" },
+          { "id": "eg-house-2", "en": "The house is very old.", "az": "Ev çox köhnədir.", "highlight": "house", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my house", "old house"],
+    "image": { "kind": "emoji", "value": "1f3e0", "altAz": "ev" },
+    "noteAz": "house binadır, home isə yaşadığın yerdir. «Evdəyəm» = I'm at home.",
+    "confusableWith": ["w-home"],
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-flat", "kind": "word", "lemma": "flat", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/flæt/", "uk": "/flæt/" },
+    "respellAz": { "us": "flət" },
+    "forms": { "plural": "flats" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mənzil"],
+        "usukNote": "Amerikada bu mənada apartment deyirlər.",
+        "examples": [
+          { "id": "eg-flat-1", "en": "My flat is in Baku.", "az": "Mənim mənzilim Bakıdadır.", "highlight": "flat", "cefr": "A1" },
+          { "id": "eg-flat-2", "en": "Is your flat in the city?", "az": "Mənzilin şəhərdədir?", "highlight": "flat", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my flat", "flat in the city"],
+    "image": { "kind": "emoji", "value": "1f3e2", "altAz": "çoxmərtəbəli bina" },
+    "noteAz": "a burada «ə» kimi oxunur: flət. Sonda t səsi aydın eşidilir.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-floor", "kind": "word", "lemma": "floor", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/flɔːr/", "uk": "/flɔː/" },
+    "respellAz": { "us": "floor", "uk": "floo" },
+    "forms": { "plural": "floors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["döşəmə"],
+        "examples": [
+          { "id": "eg-floor-1", "en": "My bag is on the floor.", "az": "Çantam döşəmədədir.", "highlight": "floor", "cefr": "A1" },
+          { "id": "eg-floor-2", "en": "The cat is on the floor.", "az": "Pişik döşəmədədir.", "highlight": "floor", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on the floor", "floor lamp"],
+    "noteAz": "Sonra öyrənəcəksən: floor həm də mərtəbə deməkdir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wall", "kind": "word", "lemma": "wall", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/wɔːl/", "uk": "/wɔːl/" },
+    "respellAz": { "us": "wool" },
+    "forms": { "plural": "walls" },
+    "senses": [
+      { "n": 1, "meaningAz": ["divar"],
+        "examples": [
+          { "id": "eg-wall-1", "en": "The clock is on the wall.", "az": "Saat divardadır.", "highlight": "wall", "cefr": "A1" },
+          { "id": "eg-wall-2", "en": "The wall is white.", "az": "Divar ağdır.", "highlight": "wall", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on the wall", "white wall"],
+    "image": { "kind": "emoji", "value": "1f9f1", "altAz": "kərpic divar" },
+    "noteAz": "w səsini dodaqlarını yumrulayıb de, «v» kimi yox: wool.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-shelf", "kind": "word", "lemma": "shelf", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ʃelf/", "uk": "/ʃelf/" },
+    "respellAz": { "us": "şelf" },
+    "forms": { "plural": "shelves" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rəf"],
+        "examples": [
+          { "id": "eg-shelf-1", "en": "My notebook is on the shelf.", "az": "Dəftərim rəfdədir.", "highlight": "shelf", "cefr": "A1" },
+          { "id": "eg-shelf-2", "en": "The server is on the shelf.", "az": "Server rəfdədir.", "highlight": "shelf", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on the shelf", "book shelf"],
+    "noteAz": "Cəm forması qaydasızdır: one shelf, two shelves (f → ves).",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lamp", "kind": "word", "lemma": "lamp", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/læmp/", "uk": "/læmp/" },
+    "respellAz": { "us": "ləmp" },
+    "forms": { "plural": "lamps" },
+    "senses": [
+      { "n": 1, "meaningAz": ["lampa"],
+        "examples": [
+          { "id": "eg-lamp-1", "en": "There is a lamp on the desk.", "az": "İş masasının üstündə lampa var.", "highlight": "lamp", "cefr": "A1" },
+          { "id": "eg-lamp-2", "en": "The lamp is next to the bed.", "az": "Lampa çarpayının yanındadır.", "highlight": "lamp", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["desk lamp", "next to the lamp"],
+    "image": { "kind": "emoji", "value": "1f4a1", "altAz": "yanan lampa" },
+    "cognate": "true",
+    "noteAz": "a burada «ə» kimi oxunur: ləmp. Sondakı p səsi aydın deyilir.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cup", "kind": "word", "lemma": "cup", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/kʌp/", "uk": "/kʌp/" },
+    "respellAz": { "us": "kap" },
+    "forms": { "plural": "cups" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fincan"],
+        "examples": [
+          { "id": "eg-cup-1", "en": "There is a cup on the shelf.", "az": "Rəfdə fincan var.", "highlight": "cup", "cefr": "A1" },
+          { "id": "eg-cup-2", "en": "A cup of coffee, please.", "az": "Bir fincan qəhvə, zəhmət olmasa.", "highlight": "cup", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a cup of coffee", "a cup of tea"],
+    "image": { "kind": "emoji", "value": "1f375", "altAz": "çay fincanı" },
+    "noteAz": "u hərfi burada «a» kimi oxunur: kap. «Kup» demə.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fridge", "kind": "word", "lemma": "fridge", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/frɪdʒ/", "uk": "/frɪdʒ/" },
+    "respellAz": { "us": "fric" },
+    "forms": { "plural": "fridges" },
+    "senses": [
+      { "n": 1, "meaningAz": ["soyuducu"],
+        "examples": [
+          { "id": "eg-fridge-1", "en": "The coffee is in the fridge.", "az": "Qəhvə soyuducudadır.", "highlight": "fridge", "cefr": "A1" },
+          { "id": "eg-fridge-2", "en": "Is there a pizza in the fridge?", "az": "Soyuducuda pitsa varmı?", "highlight": "fridge", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the fridge", "fridge door"],
+    "noteAz": "dge səsi «c» kimi oxunur: fric. Danışıqda refrigerator əvəzinə fridge deyirlər.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-drawer", "kind": "word", "lemma": "drawer", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/drɔːr/", "uk": "/drɔː/" },
+    "respellAz": { "us": "droor", "uk": "droo" },
+    "forms": { "plural": "drawers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["siyirmə"],
+        "examples": [
+          { "id": "eg-drawer-1", "en": "The key is in the drawer.", "az": "Açar siyirmədədir.", "highlight": "drawer", "cefr": "A1" },
+          { "id": "eg-drawer-2", "en": "There are two pens in the drawer.", "az": "Siyirmədə iki qələm var.", "highlight": "drawer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["desk drawer", "in the drawer"],
+    "image": { "kind": "emoji", "value": "1f5c4", "altAz": "siyirmələri olan şkaf" },
+    "noteAz": "Yazılış oxunuşdan fərqlidir: drawer «dror» kimi oxunur.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wallet", "kind": "word", "lemma": "wallet", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈwɑːlɪt/", "uk": "/ˈwɒlɪt/" },
+    "respellAz": { "us": "ˈwaalit", "uk": "ˈwolit" },
+    "forms": { "plural": "wallets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pulqabı", "cüzdan"],
+        "examples": [
+          { "id": "eg-wallet-1", "en": "My wallet is in my bag.", "az": "Pulqabım çantamdadır.", "highlight": "wallet", "cefr": "A1" },
+          { "id": "eg-wallet-2", "en": "Where is my wallet?", "az": "Pulqabım haradadır?", "highlight": "wallet", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my wallet", "wallet and keys"],
+    "image": { "kind": "emoji", "value": "1f45b", "altAz": "kiçik pul çantası" },
+    "noteAz": "w səsini dodaqlarını yumrulayıb de, «v» kimi yox: ˈwaalit.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-charger", "kind": "word", "lemma": "charger", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈtʃɑːrdʒər/", "uk": "/ˈtʃɑːdʒə/" },
+    "respellAz": { "us": "ˈçaarcır", "uk": "ˈçaacı" },
+    "forms": { "plural": "chargers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şarj cihazı"],
+        "examples": [
+          { "id": "eg-charger-1", "en": "Where is my charger?", "az": "Şarj cihazım haradadır?", "highlight": "charger", "cefr": "A1" },
+          { "id": "eg-charger-2", "en": "There is a charger in the bag.", "az": "Çantada şarj cihazı var.", "highlight": "charger", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["phone charger", "my charger"],
+    "family": ["charge"],
+    "image": { "kind": "emoji", "value": "1f50c", "altAz": "elektrik ştepseli" },
+    "cognate": "partial",
+    "noteAz": "Sözün kökü charge («şarj») sözüdür. ch «ç» kimi, g isə «c» kimi oxunur.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-headphones", "kind": "word", "lemma": "headphones", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈhedfoʊnz/", "uk": "/ˈhedfəʊnz/" },
+    "respellAz": { "us": "ˈhedfounz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qulaqlıq"],
+        "examples": [
+          { "id": "eg-headphones-1", "en": "My headphones are on the desk.", "az": "Qulaqlığım iş masasının üstündədir.", "highlight": "headphones", "cefr": "A1" },
+          { "id": "eg-headphones-2", "en": "Where are my headphones?", "az": "Qulaqlığım haradadır?", "highlight": "headphones", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my headphones", "wireless headphones"],
+    "family": ["head", "phone"],
+    "image": { "kind": "emoji", "value": "1f3a7", "altAz": "qulaqlıq" },
+    "noteAz": "İki qulaqcıqdan ibarət olduğu üçün cəmdə işlənir: my headphones are.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-glasses", "kind": "word", "lemma": "glasses", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɡlæsɪz/", "uk": "/ˈɡlɑːsɪz/" },
+    "respellAz": { "us": "ˈqləsiz", "uk": "ˈqlaasiz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["eynək"],
+        "examples": [
+          { "id": "eg-glasses-1", "en": "My glasses are on the table.", "az": "Eynəyim masanın üstündədir.", "highlight": "glasses", "cefr": "A1" },
+          { "id": "eg-glasses-2", "en": "Where are my glasses?", "az": "Eynəyim haradadır?", "highlight": "glasses", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my glasses", "a pair of glasses"],
+    "family": ["glass"],
+    "image": { "kind": "emoji", "value": "1f453", "altAz": "eynək" },
+    "cognate": "false",
+    "falseFriend": {
+      "trapAz": "glass «stəkan» deməkdir, ona görə glasses sözünü «stəkanlar» sanmaq olar.",
+      "noteAz": "Bu dərsdə glasses eynəkdir. Stəkan mənası sonra gələcək: two glasses of water."
+    },
+    "noteAz": "İki şüşədən ibarət olduğu üçün cəmdədir: my glasses are.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-jacket", "kind": "word", "lemma": "jacket", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈdʒækɪt/", "uk": "/ˈdʒækɪt/" },
+    "respellAz": { "us": "ˈcəkit" },
+    "forms": { "plural": "jackets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gödəkçə"],
+        "examples": [
+          { "id": "eg-jacket-1", "en": "My jacket is on the chair.", "az": "Gödəkçəm stulun üstündədir.", "highlight": "jacket", "cefr": "A1" },
+          { "id": "eg-jacket-2", "en": "Is this your jacket?", "az": "Bu, sənin gödəkçəndir?", "highlight": "jacket", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my jacket", "black jacket"],
+    "image": { "kind": "emoji", "value": "1f9e5", "altAz": "gödəkçə" },
+    "noteAz": "j səsi «c» kimi oxunur: ˈcəkit. Vurğu birinci hecadadır.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-shoe", "kind": "word", "lemma": "shoe", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ʃuː/", "uk": "/ʃuː/" },
+    "respellAz": { "us": "şuu" },
+    "forms": { "plural": "shoes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ayaqqabı"],
+        "examples": [
+          { "id": "eg-shoe-1", "en": "Where are my shoes?", "az": "Ayaqqabılarım haradadır?", "highlight": "shoes", "cefr": "A1" },
+          { "id": "eg-shoe-2", "en": "There are two shoes under the bed.", "az": "Çarpayının altında iki ayaqqabı var.", "highlight": "shoes", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a pair of shoes", "my shoes", "black shoes"],
+    "image": { "kind": "emoji", "value": "1f45e", "altAz": "ayaqqabı" },
+    "noteAz": "Çox vaxt cəmdə işlənir: shoes. oe uzun «uu» kimi oxunur: şuu.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-think", "kind": "word", "lemma": "think", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/θɪŋk/", "uk": "/θɪŋk/" },
+    "respellAz": { "us": "θiŋk" },
+    "forms": { "past": "thought", "pp": "thought", "third": "thinks", "ing": "thinking" },
+    "senses": [
+      { "n": 1, "meaningAz": ["düşünmək", "fikirləşmək"],
+        "examples": [
+          { "id": "eg-think-1", "en": "I think so.", "az": "Məncə, elədir.", "highlight": "think", "cefr": "A1" },
+          { "id": "eg-think-2", "en": "What do you think?", "az": "Sən nə düşünürsən?", "highlight": "think", "cefr": "A1" },
+          { "id": "eg-think-3", "en": "I think it is in the bag.", "az": "Məncə, çantadadır.", "highlight": "think", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["I think so", "think about", "think of"],
+    "image": { "kind": "emoji", "value": "1f914", "altAz": "düşünən üz" },
+    "noteAz": "think ≠ sink (batmaq)! θ səsini düzgün de: dil dişlərin arasında.",
+    "confusableWith": [],
+    "themes": ["daily"],
+    "introducedIn": "u-a1-04",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  }
+]

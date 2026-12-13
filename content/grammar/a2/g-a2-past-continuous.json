@@ -1,0 +1,152 @@
+{
+  "id": "g-a2-past-continuous",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Keçmişdə davam edən hərəkət: was / were + -ing",
+  "titleEn": "Past continuous (was walking, were waiting)",
+  "summaryAz": "Hekayə danışanda iki şey lazımdır: arxa plan və hadisə. Arxa plan o vaxt davam edən hərəkətdir: **I was walking home.** Hadisə isə qısa və qəfil olandır: **my phone rang.** İngiliscədə arxa planı **was / were + -ing**, hadisəni isə keçmiş zaman deyir. İkisini **while** və **when** birləşdirir.",
+  "discovery": {
+    "examples": [
+      { "en": "I was walking to the station when my phone rang.", "az": "Stansiyaya yeriyirdim ki, telefonum zəng çaldı.", "highlight": ["was walking", "rang"] },
+      { "en": "While Kamran was crossing the road, his phone rang.", "az": "Kamran yolu keçərkən telefonu zəng çaldı.", "highlight": ["was crossing", "rang"] },
+      { "en": "It was raining, and people were hurrying home.", "az": "Yağış yağırdı, adamlar da evlərinə tələsirdi.", "highlight": ["was raining", "were hurrying"] },
+      { "en": "What were you doing when you lost it?", "az": "Onu itirəndə nə edirdin?", "highlight": ["were you doing", "lost"] }
+    ],
+    "questionAz": "Azərbaycanca «yeriyirdim», «yağırdı», «edirdin» tək sözdür. İngiliscədə isə iki hissə görürsən: «was» və «walking». Bu forma nə vaxt işlənir? «rang» və «lost» ilə fərqi nədir?",
+    "answerAz": "Keçmişdə davam edən hərəkəti **was / were + -ing** deyir: **I was walking**, **they were hurrying**. Qısa hadisə isə keçmiş zamanda yazılır: **rang**, **lost**, **fell**. **While** davam edən hərəkətin, **when** isə qısa hadisənin əvvəlinə gəlir."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Bir hərəkətin keçmişdəki müəyyən anda davam etdiyini deyəndə **was / were** + feil + **-ing** işlədirik: **At six o'clock I was walking home.** Bu hərəkət o anda gedirdi. Nə vaxt başladığı və nə vaxt bitdiyi vacib deyil."
+    },
+    {
+      "kind": "p",
+      "textAz": "**was** I, he, she, it ilə, **were** isə you, we, they ilə işlənir. İnkarda **wasn't / weren't** yazırıq, sualda isə **Was / Were** cümlənin əvvəlinə keçir: **Were you walking?** Qısa cavab: **Yes, I was. / No, I wasn't.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Arxa plan:** hekayənin səhnəsini qurur. **It was raining. People were hurrying home. Kamran was listening to music.**",
+        "**Yarımçıq qalan hərəkət:** davam edən hərəkəti qısa hadisə kəsir. **I was walking home when my phone rang.** Davam edən hərəkət **was walking**, qısa hadisə isə **rang** (keçmiş zaman).",
+        "**Eyni vaxtda iki hərəkət:** hər ikisi davam edən formada olur. **I was walking and talking at the same time.** **While Leyla was playing her song, Kamran was smiling.**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**while** adətən davam edən hərəkətdən, **when** isə qısa hadisədən əvvəl gəlir: **While I was walking, my phone rang.** **I was walking when my phone rang.** Cümlə **While** və ya **When** ilə başlayanda vergül qoyuruq."
+    },
+    {
+      "kind": "p",
+      "textAz": "-ing yazılışı A1-dəki kimidir: **walk → walking**, **write → writing** (e düşür), **run → running** (samit ikiqat), **carry → carrying** (y qalır)."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual sözü ilə: **What were you doing?** **Where were you going?** Cavab da **was / were** ilə başlayır: **I was walking home.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**know**, **want**, **like**, **understand** kimi vəziyyət feilləri bu formada işlənmir: **I wasn't knowing** yox, **I didn't know.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "Keçmişdə təkrar olan adət üçün **was playing** yox, keçmiş zaman işlədirik: **When I was a child, I played football every day.** Azərbaycanca «oynayırdım» həm davam edən hərəkəti, həm də adəti deyir, ingiliscədə isə iki ayrı forma var."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Bitmiş qısa hadisə üçün də keçmiş zaman lazımdır: **I lost my card at six.** **I was losing my card at six** deyilmir."
+    },
+    {
+      "kind": "example",
+      "en": "While Emma was carrying two coffees, she slipped on the wet pavement.",
+      "az": "Emma iki qəhvə daşıyarkən yaş səkidə sürüşdü.",
+      "highlight": "was carrying"
+    }
+  ],
+  "forms": {
+    "caption": "Keçmişdə davam edən hərəkət: təsdiq, inkar və sual",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I was walking to the station.", "I wasn't walking to the station.", "Were you walking to the station?"],
+      ["Kamran was listening to music.", "Kamran wasn't listening to music.", "Was Kamran listening to music?"],
+      ["It was raining hard.", "It wasn't raining.", "Was it raining?"],
+      ["People were waiting behind him.", "People weren't waiting behind him.", "Were people waiting behind him?"],
+      ["I was walking home.", "I wasn't walking home.", "Where were you going?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Yeriyirdim, telefonum zəng çaldı.",
+      "en": "I was walking when my phone rang.",
+      "noteAz": "«Yeriyirdim» tək sözdür: kök, davam edən keçmiş şəkilçisi və şəxs sonluğu. İngiliscədə iki söz lazımdır: **was** və **walking**. «Zəng çaldı» qısa hadisədir, ona görə **rang** yazılır."
+    },
+    {
+      "az": "Gəzərkən telefonum zəng çaldı.",
+      "en": "While I was walking, my phone rang.",
+      "noteAz": "Azərbaycanca «-ərkən» feilə yapışır və dəyişmir. İngiliscədə bu işi ayrıca söz görür: **while** + **I was walking**. **was** sözünü yazmağı unutma."
+    },
+    {
+      "az": "Uşaq vaxtı hər gün futbol oynayırdım.",
+      "en": "When I was a child, I played football every day.",
+      "noteAz": "Azərbaycanca «oynayırdım» həm davam edən hərəkəti, həm də adəti deyir. İngiliscədə adət keçmiş zamanla deyilir: **played**. **I was playing football every day** deyilmir."
+    },
+    {
+      "az": "Saat altıda nə edirdin?",
+      "en": "What were you doing at six o'clock?",
+      "noteAz": "«Edirdin» tək sözdür. İngiliscədə sual üç hissədən qurulur: **were** önə keçir, **you** ondan sonra gəlir, **doing** isə -ing alır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I walking to the station when my phone rang.",
+      "right": "I was walking to the station when my phone rang.",
+      "whyAz": "**walking** təkbaşına keçmişi göstərmir. Əvvəlində **was** və ya **were** olmalıdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "I was walk to the station.",
+      "right": "I was walking to the station.",
+      "whyAz": "**was / were** sözündən sonra feil -ing alır.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "Kamran were listening to music.",
+      "right": "Kamran was listening to music.",
+      "whyAz": "**Kamran** tək adamdır, ona görə **was** işlənir. **were** yalnız you, we, they və cəmlə gəlir.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "When I was a child, I was playing football every day.",
+      "right": "When I was a child, I played football every day.",
+      "whyAz": "Təkrar olan adət üçün keçmiş zaman işlənir, **was playing** yox.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "I was losing my card at six o'clock.",
+      "right": "I lost my card at six o'clock.",
+      "whyAz": "Bitmiş qısa hadisə üçün keçmiş zaman lazımdır.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "Were you listened to music?",
+      "right": "Were you listening to music?",
+      "whyAz": "Sualda da feil -ing alır: **were you listening**.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "I wasn't knowing the answer.",
+      "right": "I didn't know the answer.",
+      "whyAz": "**know** vəziyyət feilidir, davam edən formada işlənmir.",
+      "tag": "tense-simple-continuous"
+    }
+  ],
+  "related": ["g-a1-past-be", "g-a1-present-continuous", "g-a1-past-simple-regular", "g-a1-past-simple-irregular-30", "g-a2-simple-vs-continuous"],
+  "testYourselfIds": [
+    "ex-a2-09-008",
+    "ex-a2-09-010",
+    "ex-a2-09-011",
+    "ex-a2-09-013",
+    "ex-a2-09-016"
+  ],
+  "taughtIn": ["u-a2-09"]
+}

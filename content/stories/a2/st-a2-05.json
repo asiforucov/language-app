@@ -1,0 +1,57 @@
+{
+  "id": "st-a2-05", "level": "A2", "unitId": "u-a2-05", "episode": 5,
+  "titleEn": "The Best Laptop", "titleAz": "Ən yaxşı noutbuk",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in London at night; an old grey laptop with a very loud fan stands on the desk and its screen shows a spinning circle; Kamran sits with a cup of tea and looks tired", "characters": ["kamran"], "mood": "funny", "altAz": "Londonda Kamranın otağıdır, gecədir. Masanın üstündə köhnə boz noutbuk var, ventilyatoru çox səs-küy salır, ekranda fırlanan dairə görünür. Kamran əlində çay fincanı ilə yorğun görünür." },
+      "paragraphs": [
+        { "id": "st-a2-05-p1", "speaker": "narrator", "en": "Kamran's laptop is five years old. It is heavy, it is noisy, and it is very slow.", "az": "Kamranın noutbuku beş illikdir. Ağırdır, səs-küy salır və çox yavaşdır." },
+        { "id": "st-a2-05-p2", "speaker": "narrator", "en": "Today it takes ten minutes to open one file.", "az": "Bu gün bircə faylı açmağa on dəqiqə çəkir." },
+        { "id": "st-a2-05-p3", "speaker": "kamran", "en": "I can't code with this laptop! I need a new one.", "az": "Bu noutbukla kod yaza bilmirəm! Mənə yenisi lazımdır." },
+        { "id": "st-a2-05-p4", "speaker": "narrator", "en": "Kamran has got 1,000 pounds. He can choose one of three laptops.", "az": "Kamranın 1 000 funtu var. O, üç noutbukdan birini seçə bilər." }
+      ]
+    },
+    {
+      "scene": { "setting": "The same desk; Kamran's phone leans on a mug and Leyla smiles on its screen; on the old laptop a shop page shows three laptops marked A, B and C with a price under each", "characters": ["kamran", "leyla"], "mood": "curious", "altAz": "Eyni masadır. Kamranın telefonu fincana söykənib, ekranda Leyla gülümsəyir. Köhnə noutbukun ekranında mağaza səhifəsi var: A, B və C hərfləri ilə üç noutbuk görünür, hər birinin altında qiymət yazılıb." },
+      "paragraphs": [
+        { "id": "st-a2-05-p5", "speaker": "narrator", "en": "Kamran calls Leyla. On the screen there are three laptops: A, B and C.", "az": "Kamran Leylaya zəng edir. Ekranda üç noutbuk var: A, B və C." },
+        { "id": "st-a2-05-p6", "speaker": "narrator", "en": "Laptop A costs 600 pounds. Laptop B costs 900 pounds. Laptop C costs 1,300 pounds.", "az": "A noutbukunun qiyməti 600 funt, B noutbukunun 900 funt, C noutbukunun isə 1 300 funtdur." },
+        { "id": "st-a2-05-p7", "speaker": "leyla", "en": "Let's compare them! Laptop A is the cheapest, but it is the slowest.", "az": "Gəl müqayisə edək! A noutbuku ən ucuzdur, amma ən yavaşdır." },
+        { "id": "st-a2-05-p8", "speaker": "kamran", "en": "Laptop B is faster than A, and it is cheaper than C.", "az": "B noutbuku A noutbukundan daha sürətlidir, C noutbukundan isə daha ucuzdur." },
+        { "id": "st-a2-05-p9", "speaker": "leyla", "en": "Laptop C is the fastest and the thinnest. But it is too expensive for you.", "az": "C noutbuku ən sürətli və ən incədir. Amma sənin üçün həddindən artıq bahalıdır." }
+      ]
+    },
+    {
+      "scene": { "setting": "Leyla's kitchen in Baku; Leyla holds her phone and behind her Nene points a big wooden spoon at the screen", "characters": ["leyla", "nene"], "mood": "warm", "altAz": "Bakıda Leylanın mətbəxidir. Leyla telefonu əlində tutub, onun arxasında Nənə böyük taxta qaşığı ekrana tərəf uzadıb." },
+      "paragraphs": [
+        { "id": "st-a2-05-p10", "speaker": "leyla", "en": "Nene says: Take the cheapest laptop! Money is more important than speed.", "az": "Nənə deyir: ən ucuz noutbuku al! Pul sürətdən daha vacibdir." },
+        { "id": "st-a2-05-p11", "speaker": "kamran", "en": "But Nene, the cheapest laptop is also the slowest!", "az": "Amma Nənə, ən ucuz noutbuk həm də ən yavaşdır!" },
+        { "id": "st-a2-05-p12", "speaker": "leyla", "en": "Nene says: Then take the biggest one. Bigger is better!", "az": "Nənə deyir: onda ən böyüyünü götür. Nə qədər böyük olsa, o qədər yaxşı!" },
+        { "id": "st-a2-05-p13", "speaker": "kamran", "en": "The biggest laptop is too heavy, Nene!", "az": "Nənə, ən böyük noutbuk həddindən artıq ağırdır!" },
+        { "id": "st-a2-05-p14", "speaker": "narrator", "en": "Nene doesn't understand computers, but she understands prices.", "az": "Nənə kompüterlərdən başa düşmür, amma qiymətlərdən başa düşür." }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran at his desk with a paper table: three columns A, B and C with small ticks; Leyla listens on the phone screen and the cup of tea is empty", "characters": ["kamran", "leyla"], "mood": "thoughtful", "altAz": "Kamran masa arxasında oturub. Kağızda A, B və C sütunları və kiçik işarələr var. Telefonun ekranında Leyla qulaq asır, çay fincanı boşdur." },
+      "paragraphs": [
+        { "id": "st-a2-05-p15", "speaker": "leyla", "en": "What's the most important thing for you?", "az": "Sənin üçün ən vacib şey nədir?" },
+        { "id": "st-a2-05-p16", "speaker": "kamran", "en": "Speed, and a good battery. I code every day.", "az": "Sürət və yaxşı batareya. Mən hər gün kod yazıram." },
+        { "id": "st-a2-05-p17", "speaker": "leyla", "en": "Then Laptop A is not a good choice. Laptop B has got a good battery.", "az": "Onda A noutbuku yaxşı seçim deyil. B noutbukunun yaxşı batareyası var." },
+        { "id": "st-a2-05-p18", "speaker": "kamran", "en": "Laptop B is not the cheapest, and it is not the fastest. But it is the best for me.", "az": "B noutbuku ən ucuz deyil və ən sürətli də deyil. Amma mənim üçün ən yaxşısıdır." },
+        { "id": "st-a2-05-p19", "speaker": "leyla", "en": "Good choice!", "az": "Yaxşı seçimdir!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran clicks a big Buy button with a smile; behind him the old laptop screen goes black and the fan stops; Leyla laughs on the phone", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Kamran gülümsəyərək böyük «Buy» düyməsinə basır. Onun arxasında köhnə noutbukun ekranı qaralır, ventilyator dayanır. Telefonda Leyla gülür." },
+      "paragraphs": [
+        { "id": "st-a2-05-p20", "speaker": "narrator", "en": "Kamran clicks Buy. Then the old laptop turns off.", "az": "Kamran «Buy» düyməsinə basır. Sonra köhnə noutbuk özü sönür." },
+        { "id": "st-a2-05-p21", "speaker": "kamran", "en": "Goodbye, old friend. You were a good laptop.", "az": "Əlvida, köhnə dostum. Sən yaxşı noutbuk idin." },
+        { "id": "st-a2-05-p22", "speaker": "leyla", "en": "Nene says: Now it is the quietest laptop in London!", "az": "Nənə deyir: indi bu, Londonun ən sakit noutbukudur!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-05-001", "ex-a2-05-031", "ex-a2-05-032"],
+  "newWordIds": ["w-slow", "w-thin", "w-pound", "w-compare", "w-choose", "w-speed", "w-battery", "w-choice"],
+  "targetForms": ["Laptop B is faster than A", "Laptop A is the cheapest", "Laptop C is the fastest and the thinnest", "Money is more important than speed", "Bigger is better", "What's the most important thing for you?", "it is the best for me", "the quietest laptop in London"]
+}

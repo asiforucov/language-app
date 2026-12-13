@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-10-1", "level": "A1", "unitId": "u-a1-10",
+    "scenarioAz": "Mağazada, ayaqqabı və cins şalvar rəfinin yanında. Leyla etiketlərə baxır, Kamran qiymətləri soruşur.",
+    "scenarioEn": "In a clothes shop, next to the shoes and jeans. Leyla reads the price tags and Kamran asks about prices.",
+    "setting": "clothes shop, shoe shelf",
+    "lines": [
+      { "id": "dl-a1-10-1-l1", "speaker": "leyla", "en": "Look at these shoes! I like this one.", "az": "Bu ayaqqabılara bax! Bunu bəyənirəm.", "chunkIds": ["ch-i-like-this-one"] },
+      { "id": "dl-a1-10-1-l2", "speaker": "kamran", "en": "How much are these shoes?", "az": "Bu ayaqqabılar neçəyədir?", "chunkIds": ["ch-how-much-are-these-shoes"] },
+      { "id": "dl-a1-10-1-l3", "speaker": "leyla", "en": "They're sixty manat.", "az": "Altmış manatdır." },
+      { "id": "dl-a1-10-1-l4", "speaker": "kamran", "en": "That's too expensive! What about those shoes?", "az": "Bu çox bahadır! Bəs o ayaqqabılar necədir?", "chunkIds": ["ch-what-about-those-shoes"] },
+      { "id": "dl-a1-10-1-l5", "speaker": "leyla", "en": "Those are twenty manat. They're cheap!", "az": "Onlar iyirmi manatdır. Ucuzdur!" },
+      { "id": "dl-a1-10-1-l6", "speaker": "kamran", "en": "Good! And these jeans? How much are they?", "az": "Yaxşı! Bəs bu cins şalvar? Neçəyədir?" },
+      { "id": "dl-a1-10-1-l7", "speaker": "leyla", "en": "Fifty manat. Try these on!", "az": "Əlli manat. Bunları geyinib bax!" },
+      { "id": "dl-a1-10-1-l8", "speaker": "kamran", "en": "They're too small! I wear a large.", "az": "Mənə çox kiçikdir! Mən böyük ölçü geyinirəm.", "chunkIds": ["ch-its-too-small"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-10-2", "level": "A1", "unitId": "u-a1-10",
+    "scenarioAz": "Evdə. Kamran mağazada danışmağı məşq edir: Leyla satıcı olur, Kamran isə müştəri.",
+    "scenarioEn": "At home. Kamran practices a shop talk: Leyla is the salesperson and Kamran is the customer.",
+    "setting": "home, shop role-play",
+    "lines": [
+      { "id": "dl-a1-10-2-l1", "speaker": "kamran", "en": "Excuse me. I need a new shirt.", "az": "Bağışla, mənə yeni köynək lazımdır.", "chunkIds": ["ch-i-need-a-new-shirt"] },
+      { "id": "dl-a1-10-2-l2", "speaker": "leyla", "en": "What size do you wear?", "az": "Hansı ölçü geyinirsən?", "chunkIds": ["ch-what-size-do-you-wear"] },
+      { "id": "dl-a1-10-2-l3", "speaker": "kamran", "en": "I wear a medium. Do you have this in blue?", "az": "Orta ölçü geyinirəm. Bunun mavisi var?", "chunkIds": ["ch-do-you-have-this-in-blue"] },
+      { "id": "dl-a1-10-2-l4", "speaker": "leyla", "en": "Yes, we do. Here you are.", "az": "Hə, var. Buyur.", "chunkIds": ["ch-here-you-are"] },
+      { "id": "dl-a1-10-2-l5", "speaker": "kamran", "en": "Can I try it on?", "az": "Geyinib baxa bilərəm?", "chunkIds": ["ch-can-i-try-it-on"] },
+      { "id": "dl-a1-10-2-l6", "speaker": "leyla", "en": "Yes! It looks good on you.", "az": "Hə! Sənə yaraşır.", "chunkIds": ["ch-it-looks-good-on-you"] },
+      { "id": "dl-a1-10-2-l7", "speaker": "kamran", "en": "Thank you! Can I pay by card?", "az": "Sağ ol! Kartla ödəyə bilərəm?", "chunkIds": ["ch-can-i-pay-by-card"] },
+      { "id": "dl-a1-10-2-l8", "speaker": "leyla", "en": "Yes, you can. It's forty manat.", "az": "Hə, olar. Qırx manatdır." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

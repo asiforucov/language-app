@@ -1,0 +1,41 @@
+{
+  "id": "st-a1-06", "level": "A1", "unitId": "u-a1-06", "episode": 6,
+  "titleEn": "Two Calls, One Flat", "titleAz": "Bir mənzildə iki zəng",
+  "characters": ["narrator", "kamran", "leyla", "nene", "hannah"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's living room in Baku, Wednesday morning; Kamran sits at his desk with the laptop open and Hannah smiles on the screen; through the open door behind him Leyla works at a table with headphones on", "characters": ["kamran", "hannah", "leyla"], "mood": "curious", "altAz": "Çərşənbə səhəridir. Kamran iş masasında noutbukun qarşısında oturub, ekranda Hannah gülümsəyir. Arxadakı açıq qapıdan Leyla görünür: o, qulaqlıqla stolun arxasında işləyir." },
+      "paragraphs": [
+        { "id": "st-a1-06-p1", "speaker": "narrator", "en": "It is Wednesday. Kamran has a video call with Hannah.", "az": "Çərşənbə günüdür. Kamranın Hannah ilə video zəngi var." },
+        { "id": "st-a1-06-p2", "speaker": "hannah", "en": "Is that Leyla behind you?", "az": "Arxandakı Leyladır?" },
+        { "id": "st-a1-06-p3", "speaker": "kamran", "en": "Yes, it is! She is a student.", "az": "Hə, odur! O, tələbədir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran points over his shoulder at Leyla; Leyla waves with one hand and types with the other; Hannah leans closer to her screen", "characters": ["kamran", "hannah", "leyla"], "mood": "funny", "altAz": "Eyni otaqdır. Kamran çiyninin üstündən Leylanı göstərir. Leyla bir əli ilə əl yelləyir, o biri əli ilə yazır. Hannah ekrana yaxınlaşır." },
+      "paragraphs": [
+        { "id": "st-a1-06-p4", "speaker": "kamran", "en": "She studies music production. She has classes on Monday and Tuesday.", "az": "O, musiqi prodüserliyi üzrə təhsil alır. Bazar ertəsi və çərşənbə axşamı dərsləri olur." },
+        { "id": "st-a1-06-p5", "speaker": "hannah", "en": "And on Wednesday?", "az": "Bəs çərşənbə günü?" },
+        { "id": "st-a1-06-p6", "speaker": "kamran", "en": "On Wednesday she works from home. She doesn't have classes.", "az": "Çərşənbə günü o evdən işləyir. Dərsi olmur." }
+      ]
+    },
+    {
+      "scene": { "setting": "Leyla's room; she sits at a table with a laptop, a notebook and headphones; Nene sits in an armchair in the corner and reads a book", "characters": ["leyla", "nene"], "mood": "calm", "altAz": "Leylanın otağıdır. O, stolun arxasında noutbuk, dəftər və qulaqlıqla oturub. Küncdəki kresloda Nənə kitab oxuyur." },
+      "paragraphs": [
+        { "id": "st-a1-06-p7", "speaker": "narrator", "en": "Leyla uses a laptop and headphones. She works for a small studio.", "az": "Leyla noutbuk və qulaqlıqdan istifadə edir. O, kiçik bir studiya üçün işləyir." },
+        { "id": "st-a1-06-p8", "speaker": "narrator", "en": "Nene doesn't have a laptop. She has a book.", "az": "Nənənin noutbuku yoxdur. Onun kitabı var." }
+      ]
+    },
+    {
+      "scene": { "setting": "Living room again; Kamran sits frozen at the desk with his hands up; Leyla stands in the open doorway with her headphones around her neck; Hannah laughs on the screen", "characters": ["kamran", "hannah", "leyla"], "mood": "happy", "altAz": "Yenə qonaq otağıdır. Kamran əllərini qaldırıb donub qalıb. Leyla açıq qapıda dayanıb, qulaqlığı boynundadır. Ekranda Hannah gülür." },
+      "paragraphs": [
+        { "id": "st-a1-06-p9", "speaker": "leyla", "en": "Kamran, close the door, please! I have a call too.", "az": "Kamran, qapını bağla, zəhmət olmasa! Mənim də zəngim var." },
+        { "id": "st-a1-06-p10", "speaker": "kamran", "en": "Sorry, Leyla! Sorry, Hannah!", "az": "Bağışla, Leyla! Bağışla, Hannah!" },
+        { "id": "st-a1-06-p11", "speaker": "hannah", "en": "No problem! Two calls in one flat!", "az": "Problem deyil! Bir mənzildə iki zəng!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-06-001", "ex-a1-06-028"],
+  "newWordIds": ["w-video", "w-call", "w-study", "w-production", "w-class", "w-work", "w-laptop", "w-use"],
+  "targetForms": ["works", "studies", "has", "uses", "doesn't work", "doesn't have"]
+}

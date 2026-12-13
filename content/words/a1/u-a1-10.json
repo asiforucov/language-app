@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-shirt", "kind": "word", "lemma": "shirt", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ʃɜːrt/", "uk": "/ʃɜːt/" },
+    "respellAz": { "us": "şört", "uk": "şöt" },
+    "forms": { "plural": "shirts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["köynək"],
+        "examples": [
+          { "id": "eg-shirt-1", "en": "This shirt is blue.", "az": "Bu köynək mavidir.", "highlight": "shirt", "cefr": "A1" },
+          { "id": "eg-shirt-2", "en": "I have a white shirt.", "az": "Mənim ağ köynəyim var.", "highlight": "shirt", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a white shirt", "a new shirt", "buy a shirt"],
+    "image": { "kind": "emoji", "value": "1f455", "altAz": "köynək" },
+    "cognate": "false",
+    "confusableWith": ["w-short"],
+    "noteAz": "ir səsi uzun «ö» kimi oxunur: şört. short sözü başqadır: o «qısa» deməkdir və «şoort» kimi deyilir.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pants", "kind": "word", "lemma": "pants", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/pænts/", "uk": "/pænts/" },
+    "respellAz": { "us": "pənts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şalvar"],
+        "usukNote": "Britaniyada şalvara trousers deyirlər. Orada pants alt paltarı deməkdir.",
+        "examples": [
+          { "id": "eg-pants-1", "en": "These pants are black.", "az": "Bu şalvar qaradır.", "highlight": "pants", "cefr": "A1" },
+          { "id": "eg-pants-2", "en": "Are your pants new?", "az": "Şalvarın yenidir?", "highlight": "pants", "cefr": "A1" }
+        ] }
+    ],
+    "synonyms": ["trousers"],
+    "collocations": ["black pants", "a pair of pants"],
+    "family": ["jeans"],
+    "cognate": "false",
+    "noteAz": "pants həmişə cəmdə işlənir: these pants, my pants are. Azərbaycanca «şalvar» tək sayda deyilir, ingiliscədə isə cəmdir.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-jeans", "kind": "word", "lemma": "jeans", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/dʒiːnz/", "uk": "/dʒiːnz/" },
+    "respellAz": { "us": "ciinz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cins şalvar", "cins"],
+        "examples": [
+          { "id": "eg-jeans-1", "en": "I like your jeans.", "az": "Cins şalvarını bəyənirəm.", "highlight": "jeans", "cefr": "A1" },
+          { "id": "eg-jeans-2", "en": "These jeans are too small.", "az": "Bu cins şalvar mənə çox kiçikdir.", "highlight": "jeans", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["blue jeans", "a pair of jeans"],
+    "family": ["pants"],
+    "image": { "kind": "emoji", "value": "1f456", "altAz": "cins şalvar" },
+    "cognate": "partial",
+    "noteAz": "jeans də cəmdədir: these jeans are. Bir dənəsi: a pair of jeans. j səsi «c» kimi oxunur: ciinz.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dress", "kind": "word", "lemma": "dress", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/dres/", "uk": "/dres/" },
+    "respellAz": { "us": "dres" },
+    "forms": { "plural": "dresses" },
+    "senses": [
+      { "n": 1, "meaningAz": ["don", "paltar"],
+        "examples": [
+          { "id": "eg-dress-1", "en": "That dress is nice.", "az": "O don gözəldir.", "highlight": "dress", "cefr": "A1" },
+          { "id": "eg-dress-2", "en": "Leyla has a red dress.", "az": "Leylanın qırmızı donu var.", "highlight": "dress", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a red dress", "a long dress", "try on a dress"],
+    "image": { "kind": "emoji", "value": "1f457", "altAz": "don" },
+    "cognate": "false",
+    "noteAz": "dress yalnız qadın donudur. Ümumi mənada geyimə clothes deyilir. Sonda iki s yazılır: dress.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tie", "kind": "word", "lemma": "tie", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/taɪ/", "uk": "/taɪ/" },
+    "respellAz": { "us": "tay" },
+    "forms": { "plural": "ties" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qalstuk"],
+        "examples": [
+          { "id": "eg-tie-1", "en": "Kamran has a blue tie.", "az": "Kamranın mavi qalstuku var.", "highlight": "tie", "cefr": "A1" },
+          { "id": "eg-tie-2", "en": "Do you wear a tie?", "az": "Qalstuk taxırsan?", "highlight": "tie", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a pink tie", "wear a tie"],
+    "image": { "kind": "emoji", "value": "1f454", "altAz": "qalstuk" },
+    "cognate": "false",
+    "noteAz": "tie «tay» kimi oxunur. Qalstuk taxanda wear işlənir: wear a tie.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-suit", "kind": "word", "lemma": "suit", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/suːt/", "uk": "/suːt/" },
+    "respellAz": { "us": "suut" },
+    "forms": { "plural": "suits" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kostyum"],
+        "examples": [
+          { "id": "eg-suit-1", "en": "Kamran has a suit for the interview.", "az": "Kamranın müsahibə üçün kostyumu var.", "highlight": "suit", "cefr": "A1" },
+          { "id": "eg-suit-2", "en": "I wear a suit on Friday.", "az": "Cümə günü kostyum geyinirəm.", "highlight": "suit", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a blue suit", "wear a suit"],
+    "family": ["tie"],
+    "cognate": "partial",
+    "falseFriend": { "trapAz": "costume", "noteAz": "Azərbaycanca «kostyum» ingiliscə suit deməkdir. costume isə tamaşa və ya bayram geyimidir." },
+    "noteAz": "suit uzun «uu» ilə oxunur: suut. İş və ya rəsmi görüş üçün geyilən kostyumdur.",
+    "themes": ["daily", "business"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-clothes", "kind": "word", "lemma": "clothes", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/kloʊðz/", "uk": "/kləʊðz/" },
+    "respellAz": { "us": "klouðz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["geyim", "paltar"],
+        "examples": [
+          { "id": "eg-clothes-1", "en": "I need new clothes.", "az": "Mənə yeni geyim lazımdır.", "highlight": "clothes", "cefr": "A1" },
+          { "id": "eg-clothes-2", "en": "Her clothes are very nice.", "az": "Onun geyimləri çox gözəldir.", "highlight": "clothes", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["new clothes", "buy clothes", "my clothes"],
+    "family": ["shirt", "dress"],
+    "cognate": "false",
+    "noteAz": "clothes həmişə cəmdədir: my clothes are. Danışıqda çox vaxt «klouz» deyilir (th düşür), close (bağlamaq) kimi.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pair", "kind": "word", "lemma": "pair", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/per/", "uk": "/peə/" },
+    "respellAz": { "us": "per", "uk": "peə" },
+    "forms": { "plural": "pairs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cüt"],
+        "examples": [
+          { "id": "eg-pair-1", "en": "I need a pair of shoes.", "az": "Mənə bir cüt ayaqqabı lazımdır.", "highlight": "pair", "cefr": "A1" },
+          { "id": "eg-pair-2", "en": "She has two pairs of jeans.", "az": "Onun iki cins şalvarı var.", "highlight": "pairs", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a pair of shoes", "a pair of jeans"],
+    "family": ["jeans", "pants"],
+    "cognate": "false",
+    "noteAz": "pair «cüt» deməkdir: a pair of shoes. jeans və pants üçün də a pair of deyilir: a pair of jeans.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-shop", "kind": "word", "lemma": "shop", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ʃɑːp/", "uk": "/ʃɒp/" },
+    "respellAz": { "us": "şaap", "uk": "şop" },
+    "forms": { "plural": "shops" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mağaza", "dükan"],
+        "examples": [
+          { "id": "eg-shop-1", "en": "There is a shop next to the metro.", "az": "Metronun yanında mağaza var.", "highlight": "shop", "cefr": "A1" },
+          { "id": "eg-shop-2", "en": "This shop is not expensive.", "az": "Bu mağaza bahalı deyil.", "highlight": "shop", "cefr": "A1" }
+        ] }
+    ],
+    "synonyms": ["store"],
+    "collocations": ["a clothes shop", "a good shop"],
+    "family": ["shopping"],
+    "image": { "kind": "emoji", "value": "1f3ea", "altAz": "mağaza" },
+    "cognate": "false",
+    "confusableWith": ["w-magazine"],
+    "falseFriend": { "trapAz": "magazine", "noteAz": "Azərbaycanca «mağaza» ingiliscə shop deməkdir. magazine isə jurnaldır, mağaza yox." },
+    "noteAz": "shop mağaza deməkdir. Amerikada çox vaxt store deyirlər, amma shop da hər yerdə başa düşülür.",
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-shopping", "kind": "word", "lemma": "shopping", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈʃɑːpɪŋ/", "uk": "/ˈʃɒpɪŋ/" },
+    "respellAz": { "us": "ˈşaapiŋ", "uk": "ˈşopiŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["alış-veriş"],
+        "examples": [
+          { "id": "eg-shopping-1", "en": "I love shopping.", "az": "Alış-verişi çox sevirəm.", "highlight": "shopping", "cefr": "A1" },
+          { "id": "eg-shopping-2", "en": "We go shopping on Saturday.", "az": "Şənbə günü alış-verişə gedirik.", "highlight": "go shopping", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["go shopping", "love shopping", "shopping bag"],
+    "family": ["shop"],
+    "image": { "kind": "emoji", "value": "1f6cd", "altAz": "alış-veriş torbaları" },
+    "cognate": "false",
+    "noteAz": "go shopping = alış-verişə getmək. «go to shopping» demirik.",
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-buy", "kind": "word", "lemma": "buy", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/baɪ/", "uk": "/baɪ/" },
+    "respellAz": { "us": "bay" },
+    "forms": { "third": "buys", "ing": "buying", "past": "bought", "pp": "bought" },
+    "senses": [
+      { "n": 1, "meaningAz": ["almaq", "satın almaq"],
+        "examples": [
+          { "id": "eg-buy-1", "en": "I buy my shirts here.", "az": "Köynəklərimi burada alıram.", "highlight": "buy", "cefr": "A1" },
+          { "id": "eg-buy-2", "en": "Do you buy clothes online?", "az": "Geyimi onlayn alırsan?", "highlight": "buy", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["buy a shirt", "buy clothes", "buy online"],
+    "cognate": "false",
+    "noteAz": "buy, by və bye eyni səslənir: bay. Mənaya görə seç.",
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pay", "kind": "word", "lemma": "pay", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/peɪ/", "uk": "/peɪ/" },
+    "respellAz": { "us": "pey" },
+    "forms": { "third": "pays", "ing": "paying", "past": "paid", "pp": "paid" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ödəmək"],
+        "examples": [
+          { "id": "eg-pay-1", "en": "I pay by card.", "az": "Kartla ödəyirəm.", "highlight": "pay", "cefr": "A1" },
+          { "id": "eg-pay-2", "en": "Can I pay in cash?", "az": "Nağd ödəyə bilərəm?", "highlight": "pay", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["pay by card", "pay in cash"],
+    "cognate": "false",
+    "noteAz": "pay by card (kartla), amma pay in cash (nağd): ön sözlər fərqlidir.",
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cash", "kind": "word", "lemma": "cash", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/kæʃ/", "uk": "/kæʃ/" },
+    "respellAz": { "us": "kəş" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nağd pul", "nağd"],
+        "examples": [
+          { "id": "eg-cash-1", "en": "Cash or card?", "az": "Nağd, yoxsa kartla?", "highlight": "Cash", "cefr": "A1" },
+          { "id": "eg-cash-2", "en": "I don't have cash.", "az": "Yanımda nağd pul yoxdur.", "highlight": "cash", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["pay in cash", "cash or card"],
+    "family": ["money", "card"],
+    "cognate": "false",
+    "noteAz": "a səsi «ə»-yə yaxındır: kəş. Nağd ödəmək: pay in cash.",
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cost", "kind": "word", "lemma": "cost", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/kɔːst/", "uk": "/kɒst/" },
+    "respellAz": { "us": "koost", "uk": "kost" },
+    "forms": { "third": "costs", "ing": "costing", "past": "cost", "pp": "cost" },
+    "senses": [
+      { "n": 1, "meaningAz": ["başa gəlmək", "qiyməti olmaq"],
+        "examples": [
+          { "id": "eg-cost-1", "en": "How much does this shirt cost?", "az": "Bu köynək neçəyə başa gəlir?", "highlight": "cost", "cefr": "A1" },
+          { "id": "eg-cost-2", "en": "It costs forty manat.", "az": "Qırx manata başa gəlir.", "highlight": "costs", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["cost forty manat", "How much does it cost?"],
+    "family": ["price"],
+    "cognate": "false",
+    "noteAz": "cost üçüncü şəxsdə -s alır: it costs. Sualda isə does gəlir: How much does it cost?",
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-need", "kind": "word", "lemma": "need", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/niːd/", "uk": "/niːd/" },
+    "respellAz": { "us": "niid" },
+    "forms": { "third": "needs", "ing": "needing", "past": "needed", "pp": "needed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["lazım olmaq", "ehtiyacı olmaq"],
+        "examples": [
+          { "id": "eg-need-1", "en": "I need a bag.", "az": "Mənə çanta lazımdır.", "highlight": "need", "cefr": "A1" },
+          { "id": "eg-need-2", "en": "Leyla needs a new dress.", "az": "Leylaya yeni don lazımdır.", "highlight": "needs", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["need a shirt", "need a pair of shoes"],
+    "cognate": "false",
+    "noteAz": "«Mənə lazımdır» → I need. Azərbaycanca «mənə» deyirik, ingiliscədə isə I: I need a shirt.",
+    "themes": ["daily", "money"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wear", "kind": "word", "lemma": "wear", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/wer/", "uk": "/weə/" },
+    "respellAz": { "us": "wer", "uk": "weə" },
+    "forms": { "third": "wears", "ing": "wearing", "past": "wore", "pp": "worn" },
+    "senses": [
+      { "n": 1, "meaningAz": ["geyinmək", "taxmaq"],
+        "examples": [
+          { "id": "eg-wear-1", "en": "Kamran wears a blue shirt.", "az": "Kamran mavi köynək geyinir.", "highlight": "wears", "cefr": "A1" },
+          { "id": "eg-wear-2", "en": "I wear a medium.", "az": "Mən orta ölçü geyinirəm.", "highlight": "wear", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["wear a shirt", "wear a tie", "wear a medium"],
+    "family": ["clothes"],
+    "cognate": "false",
+    "noteAz": "wear «wer» kimi oxunur: w «v» deyil, dodaqlar yumrulanır. where sözü ilə eyni səslənir.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-size", "kind": "word", "lemma": "size", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/saɪz/", "uk": "/saɪz/" },
+    "respellAz": { "us": "sayz" },
+    "forms": { "plural": "sizes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ölçü"],
+        "examples": [
+          { "id": "eg-size-1", "en": "My size is medium.", "az": "Mənim ölçüm ortadır.", "highlight": "size", "cefr": "A1" },
+          { "id": "eg-size-2", "en": "This size is too small.", "az": "Bu ölçü çox kiçikdir.", "highlight": "size", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my size", "shoe size", "What size?"],
+    "cognate": "false",
+    "noteAz": "size «sayz» kimi oxunur, sondakı z səslidir. Paltar və ayaqqabı ölçüsünə deyilir.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-medium", "kind": "word", "lemma": "medium", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈmiːdiəm/", "uk": "/ˈmiːdiəm/" },
+    "respellAz": { "us": "ˈmiidiım" },
+    "senses": [
+      { "n": 1, "meaningAz": ["orta"],
+        "examples": [
+          { "id": "eg-medium-1", "en": "Small, medium or large?", "az": "Kiçik, orta, yoxsa böyük?", "highlight": "medium", "cefr": "A1" },
+          { "id": "eg-medium-2", "en": "This shirt is medium.", "az": "Bu köynək orta ölçüdədir.", "highlight": "medium", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a medium", "medium size"],
+    "family": ["size"],
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: MII-di-um. Paltar ölçüsündə M hərfi medium deməkdir.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-large", "kind": "word", "lemma": "large", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/lɑːrdʒ/", "uk": "/lɑːdʒ/" },
+    "respellAz": { "us": "laarc", "uk": "laac" },
+    "forms": { "comp": "larger", "sup": "largest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["böyük", "iri"],
+        "examples": [
+          { "id": "eg-large-1", "en": "I wear a large.", "az": "Mən böyük ölçü geyinirəm.", "highlight": "large", "cefr": "A1" },
+          { "id": "eg-large-2", "en": "This jacket is too large.", "az": "Bu gödəkçə çox böyükdür.", "highlight": "large", "cefr": "A1" }
+        ] }
+    ],
+    "synonyms": ["big"],
+    "antonyms": ["small"],
+    "collocations": ["a large shirt", "small, medium, large"],
+    "family": ["size"],
+    "cognate": "false",
+    "noteAz": "Ölçü deyəndə big yox, large işlənir: small, medium, large. Sonda «c» səsi var: laarc.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-try-on", "kind": "word", "lemma": "try on", "pos": "phrasal-verb", "cefr": "A1",
+    "ipa": { "us": "/ˌtraɪ ˈɑːn/", "uk": "/ˌtraɪ ˈɒn/" },
+    "respellAz": { "us": "tray ˈaan", "uk": "tray ˈon" },
+    "forms": { "third": "tries on", "ing": "trying on", "past": "tried on", "pp": "tried on" },
+    "senses": [
+      { "n": 1, "meaningAz": ["geyinib baxmaq"],
+        "examples": [
+          { "id": "eg-try-on-1", "en": "Can I try this on?", "az": "Bunu geyinib baxa bilərəm?", "highlight": "try this on", "cefr": "A1" },
+          { "id": "eg-try-on-2", "en": "She tries on a red dress.", "az": "O, qırmızı don geyinib baxır.", "highlight": "tries on", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["try on a shirt", "try it on"],
+    "family": ["wear"],
+    "cognate": "false",
+    "noteAz": "try on bölünə bilər: try it on (try on it yox). İsimlə hər ikisi olar: try on a shirt.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-long", "kind": "word", "lemma": "long", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/lɔːŋ/", "uk": "/lɒŋ/" },
+    "respellAz": { "us": "looŋ", "uk": "loŋ" },
+    "forms": { "comp": "longer", "sup": "longest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["uzun"],
+        "examples": [
+          { "id": "eg-long-1", "en": "These pants are too long.", "az": "Bu şalvar çox uzundur.", "highlight": "long", "cefr": "A1" },
+          { "id": "eg-long-2", "en": "I like long dresses.", "az": "Uzun donları bəyənirəm.", "highlight": "long", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["short"],
+    "collocations": ["a long dress", "too long"],
+    "cognate": "false",
+    "noteAz": "ng bir səsdir, ayrıca «q» eşidilmir. Əksi short sözüdür.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-short", "kind": "word", "lemma": "short", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ʃɔːrt/", "uk": "/ʃɔːt/" },
+    "respellAz": { "us": "şoort", "uk": "şoot" },
+    "forms": { "comp": "shorter", "sup": "shortest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qısa"],
+        "examples": [
+          { "id": "eg-short-1", "en": "This tie is too short.", "az": "Bu qalstuk çox qısadır.", "highlight": "short", "cefr": "A1" },
+          { "id": "eg-short-2", "en": "My jacket is short.", "az": "Gödəkçəm qısadır.", "highlight": "short", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["long"],
+    "collocations": ["a short tie", "too short"],
+    "cognate": "false",
+    "confusableWith": ["w-shirt"],
+    "falseFriend": { "trapAz": "şort", "noteAz": "Azərbaycanca «şort» geyimdir, ingiliscəsi isə shorts olur. short sifətdir: qısa." },
+    "noteAz": "short «şoort» kimi oxunur. shirt (şört) ilə qarışdırma. Əksi long sözüdür.",
+    "themes": ["daily"], "introducedIn": "u-a1-10", "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "id": "g-a1-conjunctions-basic",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Bağlayıcı sözlər: and, but, or, because, so",
+  "titleEn": "Joining sentences: and, but, or, because, so",
+  "summaryAz": "Cümlələri beş kiçik sözlə birləşdiririk: «and» (və), «but» (amma), «or» (ya da), «because» (çünki), «so» (ona görə də). because səbəbi deyir, so isə nəticəni: I'm tired, so I'm going to sleep. = I'm going to sleep because I'm tired.",
+  "discovery": {
+    "examples": [
+      { "en": "I love music, so I play the guitar.", "az": "Musiqini sevirəm, ona görə də gitara çalıram.", "highlight": ["so"] },
+      { "en": "I play the guitar because I love music.", "az": "Gitara çalıram, çünki musiqini sevirəm.", "highlight": ["because"] },
+      { "en": "My English isn't very good, but I learn fast.", "az": "İngiliscəm çox yaxşı deyil, amma tez öyrənirəm.", "highlight": ["but"] },
+      { "en": "Do you want tea or coffee?", "az": "Çay istəyirsən, yoxsa qəhvə?", "highlight": ["or"] }
+    ],
+    "questionAz": "Vurğulanmış sözlər cümlələri necə birləşdirir? Hansı söz səbəbi, hansı nəticəni deyir?",
+    "answerAz": "because səbəbi deyir: I play the guitar because I love music. so nəticəni deyir: I love music, so I play the guitar. Cümlənin mənası eynidir, yalnız ardıcıllıq dəyişir. «but» fərqi göstərir, «or» seçim verir, «and» isə əlavə edir."
+  },
+  "rule": [
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**and** (və): əlavə edir. I like tea **and** coffee. I'm a developer, **and** I play the guitar.",
+        "**but** (amma): fərqi göstərir. I like London, **but** I live in Baku.",
+        "**or** (ya da, sualda yoxsa): seçim verir. Tea **or** coffee?",
+        "**because** (çünki): səbəbi deyir. I'm happy **because** I have an offer.",
+        "**so** (ona görə də): nəticəni deyir. I'm tired, **so** I'm going to sleep."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Üç və ya daha çox şeyi sadalayanda vergül qoyuruq, yalnız axırıncıdan əvvəl «and» yazırıq: **tea, coffee and juice**."
+    },
+    {
+      "kind": "p",
+      "textAz": "**but** və **so** iki tam cümləni birləşdirəndə onlardan əvvəl vergül qoyuruq: I love music, **so** I play the guitar. **because** ilə adətən vergül lazım olmur."
+    },
+    {
+      "kind": "p",
+      "textAz": "**because** sözündən sonra tam cümlə gəlir: kim + nə edir. I like London because **it's** big. «Because big» və ya «because is big» deyilmir."
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca səbəb çox vaxt şəkilçi ilə deyilir: «yorğun olduğum üçün». İngiliscədə ayrıca söz var: **because**, ondan sonra isə tam cümlə: **because I'm tired**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**Why?** sualına **because** ilə cavab veririk: **Why are you happy? Because I have an offer.** Qısa cavabda yalnız **Because …** demək kifayətdir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Because** və **so** bir cümlədə yanaşı işlənmir. **Because I'm tired, so I'm going to sleep** deyilmir. İkisindən birini seç: **I'm tired, so I'm going to sleep.** və ya **I'm going to sleep because I'm tired.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "**so** həm də «çox» mənasında işlənir: **so good**. Bu dərsdə yalnız «ona görə də» mənasını öyrənirik."
+    },
+    {
+      "kind": "example",
+      "en": "I'm tired, so I'm going to sleep.",
+      "az": "Yorğunam, ona görə də yatacağam.",
+      "highlight": "so"
+    },
+    {
+      "kind": "example",
+      "en": "I'm going to sleep because I'm tired.",
+      "az": "Yatacağam, çünki yorğunam.",
+      "highlight": "because"
+    }
+  ],
+  "forms": {
+    "caption": "Beş bağlayıcı söz",
+    "columns": ["Söz", "Mənası", "Nümunə"],
+    "rows": [
+      ["and", "və", "I like tea and coffee."],
+      ["but", "amma", "I like London, but I live in Baku."],
+      ["or", "ya da, yoxsa", "Do you want tea or coffee?"],
+      ["because", "çünki", "I'm happy because I have an offer."],
+      ["so", "ona görə də", "I'm tired, so I'm going to sleep."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Yorğun olduğum üçün yatacağam.",
+      "en": "I'm going to sleep because I'm tired.",
+      "noteAz": "Azərbaycanca səbəb -dığı üçün şəkilçisi ilə deyilir. İngiliscədə ayrıca söz var: because, ondan sonra isə tam cümlə."
+    },
+    {
+      "az": "Musiqini sevirəm, ona görə də gitara çalıram.",
+      "en": "I love music, so I play the guitar.",
+      "noteAz": "Azərbaycanca «ona görə də» nəticəni göstərir. İngiliscədə bunun yerinə yalnız so yazılır."
+    },
+    {
+      "az": "Çay, yoxsa qəhvə?",
+      "en": "Tea or coffee?",
+      "noteAz": "Azərbaycanca sualda «yoxsa» deyirik. İngiliscədə həm sualda, həm cümlədə or işlənir."
+    },
+    {
+      "az": "Londonu sevirəm, amma Bakıda yaşayıram.",
+      "en": "I like London, but I live in Baku.",
+      "noteAz": "amma = but. İki hissədə də kim edir sözü yazılır: I like, I live."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Because I'm tired, so I'm going to sleep.",
+      "right": "I'm tired, so I'm going to sleep.",
+      "whyAz": "because və so bir cümlədə birlikdə işlənmir. Birini seç.",
+      "tag": "other"
+    },
+    {
+      "wrong": "I like London because is big.",
+      "right": "I like London because it's big.",
+      "whyAz": "because sözündən sonra tam cümlə gəlir, ona görə it lazımdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "I'm tired because I'm going to sleep.",
+      "right": "I'm tired, so I'm going to sleep.",
+      "whyAz": "because səbəbi, so nəticəni deyir. Burada yatmaq nəticədir, ona görə so lazımdır.",
+      "tag": "other"
+    },
+    {
+      "wrong": "Why are you happy? So I have an offer.",
+      "right": "Why are you happy? Because I have an offer.",
+      "whyAz": "Why sualına because ilə cavab veririk, so ilə yox.",
+      "tag": "other"
+    }
+  ],
+  "related": ["g-a1-word-order-svo", "g-a1-question-words", "g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a1-20-014",
+    "ex-a1-20-015",
+    "ex-a1-20-016",
+    "ex-a1-20-017"
+  ],
+  "taughtIn": ["u-a1-20"]
+}

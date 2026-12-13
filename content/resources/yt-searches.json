@@ -1,0 +1,262 @@
+[
+  {
+    "id": "r-yt-listening-practice-absolute-beginners", "type": "youtube-search", "title": "English listening practice for absolute beginners",
+    "searchUrl": "https://www.youtube.com/results?search_query=English+listening+practice+for+absolute+beginners",
+    "levels": ["A0", "A1"], "themes": ["study", "daily"], "accent": "mixed",
+    "descriptionAz": "Sıfırdan başlayanlar üçün dinləmə videoları: yavaş nitq, sadə söz və cümlələr. Qulağını ingilis nitqinə alışdırmaq üçündür.",
+    "howToUseAz": {
+      "A0": "5 dəqiqəyə qədər bir video seç. Əvvəl yalnız dinlə, sonra ingilis subtitri ilə izlə, tanış gələn 3 sözü ucadan de.",
+      "A1": "Gündə 5-10 dəqiqəlik bir video izlə: əvvəl subtitrsiz, sonra ingilis subtitri ilə. Sonda 3 cümləni kölgə kimi təkrarla."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-comprehensible-input-beginner-story", "type": "youtube-search", "title": "Comprehensible input English beginner story",
+    "searchUrl": "https://www.youtube.com/results?search_query=comprehensible+input+English+beginner+story",
+    "levels": ["A1", "A2"], "themes": ["study", "people"], "accent": "mixed",
+    "descriptionAz": "Sadə cümlələrlə, yavaş danışılan qısa hekayələr. Sözlərin çoxunu anlayırsan, yenilərinin mənasını isə kontekstdən tapırsan.",
+    "howToUseAz": {
+      "A1": "5-10 dəqiqəlik hekayəni əvvəl subtitrsiz, sonra ingilis subtitri ilə izlə. Hekayəni Azərbaycan dilində 2 cümlə ilə danış.",
+      "A2": "Sevdiyin hekayəni 3 dəfə izlə: ilk dəfə ingilis subtitri ilə, sonuncu dəfə subtitrsiz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-ordering-food-restaurant-conversation", "type": "youtube-search", "title": "Ordering food in English restaurant conversation",
+    "searchUrl": "https://www.youtube.com/results?search_query=ordering+food+in+English+restaurant+conversation",
+    "levels": ["A1", "A2"], "themes": ["food", "daily"], "accent": "mixed",
+    "descriptionAz": "Restoranda sifariş vermək üçün real söhbətlər. Kafe və restoran ifadələrini hazır öyrənirsən.",
+    "howToUseAz": {
+      "A1": "Qısa bir söhbəti ingilis subtitri ilə izlə. Sifariş verən 3 cümləni seç və kölgə kimi təkrarla.",
+      "A2": "Söhbəti subtitrsiz dinlə. Sonra eyni sifarişi ucadan özün de: əvvəl müştəri, sonra ofisiant kimi."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-airport-check-in-conversation", "type": "youtube-search", "title": "Airport English conversation check in",
+    "searchUrl": "https://www.youtube.com/results?search_query=airport+English+conversation+check+in",
+    "levels": ["A2"], "themes": ["travel"], "accent": "mixed",
+    "descriptionAz": "Hava limanında qeydiyyat söhbətləri: bilet, baqaj və pasport haqqında sual-cavab. Səyahətdə bu ifadələr ilk növbədə lazım olur.",
+    "howToUseAz": {
+      "A2": "Söhbəti ingilis subtitri ilə izlə. Qeydiyyat işçisinin 3 sualını seç və hər birinə özün ucadan cavab ver."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-hotel-check-in-conversation", "type": "youtube-search", "title": "Hotel check in English conversation",
+    "searchUrl": "https://www.youtube.com/results?search_query=hotel+check+in+English+conversation",
+    "levels": ["A2"], "themes": ["travel"], "accent": "mixed",
+    "descriptionAz": "Otelə yerləşərkən işlənən söhbətlər: rezervasiya, otaq və qalma müddəti haqqında sual-cavab. Səyahətdə çox lazım olur.",
+    "howToUseAz": {
+      "A2": "Söhbəti əvvəl subtitrsiz, sonra ingilis subtitri ilə izlə. Rezervasiya üçün özün haqqında məlumatı (ad, neçə gecə qalacağın) ucadan ingiliscə de."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-london-underground-how-to-use", "type": "youtube-search", "title": "London Underground how to use",
+    "searchUrl": "https://www.youtube.com/results?search_query=London+Underground+how+to+use",
+    "levels": ["A2"], "themes": ["travel"], "accent": "uk",
+    "descriptionAz": "London metrosundan necə istifadə etmək olar: bilet, xətlər və yol tapmaq. Britaniya ingiliscəsi və real səyahət ifadələri.",
+    "howToUseAz": {
+      "A2": "Videonu ingilis subtitri ilə izlə. Səyahət üçün lazım olan 3 ifadəni seç və kartlarına əlavə et."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-first-day-at-work-conversation", "type": "youtube-search", "title": "First day at work English conversation",
+    "searchUrl": "https://www.youtube.com/results?search_query=first+day+at+work+English+conversation",
+    "levels": ["A2"], "themes": ["business", "daily"], "accent": "mixed",
+    "descriptionAz": "İş yerində ilk gün: özünü təqdim etmək, həmkarlarla tanış olmaq, sadə suallar vermək. Gündəlik iş söhbətlərindən nümunələr.",
+    "howToUseAz": {
+      "A2": "Söhbəti ingilis subtitri ilə izlə. Özünü təqdim edən 3 cümləni seç və öz məlumatınla (ad, iş, şəhər) ucadan de."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-telephone-phrases-business-call", "type": "youtube-search", "title": "Telephone English phrases business call",
+    "searchUrl": "https://www.youtube.com/results?search_query=telephone+English+phrases+business+call",
+    "levels": ["A2", "B1"], "themes": ["business"], "accent": "mixed",
+    "descriptionAz": "İş zənglərində işlənən ifadələr: zəngə cavab vermək, kimlə danışmaq istədiyini demək, mesaj buraxmaq.",
+    "howToUseAz": {
+      "A2": "Qısa bir zəng nümunəsini ingilis subtitri ilə izlə. Zəngin əvvəlindən və sonundan 3 ifadəni kölgə kimi təkrarla.",
+      "B1": "Zəngi ingilis subtitri açıq izlə. Sonra özün zəng edən kimi 1 dəqiqə ucadan danış."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-stand-up-meeting-software-team", "type": "youtube-search", "title": "Stand-up meeting example software team",
+    "searchUrl": "https://www.youtube.com/results?search_query=stand-up+meeting+example+software+team",
+    "levels": ["B1"], "themes": ["it", "business"], "accent": "mixed",
+    "descriptionAz": "Proqramçı komandasının gündəlik qısa iclası (stand-up) nümunələri: dünən nə etdin, bu gün nə edəcəksən, nə işinə mane olur.",
+    "howToUseAz": {
+      "B1": "Nümunəni ingilis subtitri açıq izlə. Sonra özün üçün 3 cümləlik stand-up hazırla və ucadan de."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-agreeing-disagreeing-meetings", "type": "youtube-search", "title": "Agreeing and disagreeing in meetings English",
+    "searchUrl": "https://www.youtube.com/results?search_query=agreeing+and+disagreeing+in+meetings+English",
+    "levels": ["B1"], "themes": ["business"], "accent": "mixed",
+    "descriptionAz": "İclasda razılaşmaq və nəzakətlə razı olmamaq üçün hazır ifadələr. İş söhbətində fikrini kobud səslənmədən demək üçün lazımdır.",
+    "howToUseAz": {
+      "B1": "Videonu ingilis subtitri açıq izlə. 5 ifadəni kartlarına əlavə et, sonra hər biri ilə iş mövzusunda bir cümlə yaz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-how-a-song-is-produced", "type": "youtube-search", "title": "How a song is produced in the studio",
+    "searchUrl": "https://www.youtube.com/results?search_query=how+a+song+is+produced+in+the+studio",
+    "levels": ["B1", "B2"], "themes": ["music"], "accent": "mixed",
+    "descriptionAz": "Mahnının studiyada necə hazırlandığını göstərən videolar. Musiqi istehsalı sözlərini real danışıqda eşidirsən.",
+    "howToUseAz": {
+      "B1": "Videonu ingilis subtitri ilə izlə. Musiqi istehsalı ilə bağlı 5 sözü kartlarına əlavə et.",
+      "B2": "Subtitrsiz izlə. Sevdiyin bir mahnını seç və onun hazırlanma mərhələlərini 1 dəqiqə ingiliscə danış."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-music-licensing-sync-explained", "type": "youtube-search", "title": "Music licensing explained sync",
+    "searchUrl": "https://www.youtube.com/results?search_query=music+licensing+explained+sync",
+    "levels": ["B2"], "themes": ["music", "business"], "accent": "mixed",
+    "descriptionAz": "Musiqi lisenziyaları və «sync» izahı: musiqini filmdə, reklamda və ya oyunda işlətmək üçün icazə. Musiqi biznesi sözlərini öyrənirsən.",
+    "howToUseAz": {
+      "B2": "Videonu subtitrsiz izlə. Lisenziya ilə bağlı 5 sözü kartlarına əlavə et, sonra «What is a sync license?» sualına ingiliscə 3 cümlə ilə cavab yaz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-code-review-best-practices", "type": "youtube-search", "title": "Code review best practices",
+    "searchUrl": "https://www.youtube.com/results?search_query=code+review+best+practices",
+    "levels": ["B1", "B2"], "themes": ["it"], "accent": "mixed",
+    "descriptionAz": "Kod baxışı («code review») zamanı komanda yoldaşı yazdığın kodu yoxlayır. Burada şərh yazmaq və nəzakətlə rəy vermək üçün lazım olan ifadələri öyrənirsən.",
+    "howToUseAz": {
+      "B1": "Videonu ingilis subtitri açıq izlə. Şərh yazmaq üçün 5 ifadəni kartlarına əlavə et.",
+      "B2": "Subtitrsiz izlə. Öz kodundan bir parça seç və onun haqqında ingiliscə 3 şərh yaz: bir xoş söz, bir sual və bir təklif."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-business-email-writing", "type": "youtube-search", "title": "Business email writing English",
+    "searchUrl": "https://www.youtube.com/results?search_query=business+email+writing+English",
+    "levels": ["B1"], "themes": ["business"], "accent": "mixed",
+    "descriptionAz": "İş e-poçtunu ingiliscə necə yazmaq olar: salamlama, əsas hissə və nəzakətli sonluq. Hazır ifadə qəlibləri yazını asanlaşdırır.",
+    "howToUseAz": {
+      "B1": "Videonu ingilis subtitri açıq izlə. Sonra öyrəndiyin quruluşla yazı studiyasında 4 cümləlik qısa e-poçt yaz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-presentation-phrases-signposting", "type": "youtube-search", "title": "Presentation phrases signposting English",
+    "searchUrl": "https://www.youtube.com/results?search_query=presentation+phrases+signposting+English",
+    "levels": ["B1"], "themes": ["business", "study"], "accent": "mixed",
+    "descriptionAz": "Təqdimatı istiqamətləndirən ifadələr (signposting): mövzunu elan etmək, bir hissədən o birinə keçmək, yekunlaşdırmaq.",
+    "howToUseAz": {
+      "B1": "Videonu ingilis subtitri açıq izlə. 5 ifadəni kartlarına əlavə et. Sonra bu ifadələrlə 1 dəqiqəlik qısa təqdimatı ucadan de."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-job-interview-questions-answers", "type": "youtube-search", "title": "Job interview questions and answers English",
+    "searchUrl": "https://www.youtube.com/results?search_query=job+interview+questions+and+answers+English",
+    "levels": ["B1", "B2"], "themes": ["business", "people"], "accent": "mixed",
+    "descriptionAz": "İş müsahibəsində tez-tez verilən suallar və yaxşı cavab nümunələri. Özün haqqında danışmaq üçün hazır ifadələr öyrənirsən.",
+    "howToUseAz": {
+      "B1": "Bir neçə sualı ingilis subtitri ilə izlə. Özün haqqında olan 3 suala qısa cavab yaz və ucadan oxu.",
+      "B2": "Subtitrsiz izlə. Videodakı suallara özün cavab ver: hər suala 1 dəqiqə ayır, səsini yazıb dinlə."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-star-method-interview-examples", "type": "youtube-search", "title": "STAR method interview examples",
+    "searchUrl": "https://www.youtube.com/results?search_query=STAR+method+interview+examples",
+    "levels": ["B2"], "themes": ["business", "people"], "accent": "mixed",
+    "descriptionAz": "«STAR» üsulu müsahibədə təcrübəni 4 hissədə danışmağın yoludur: vəziyyət, tapşırıq, hərəkət, nəticə. Nümunələrdə bunun necə işlədiyini görürsən.",
+    "howToUseAz": {
+      "B2": "Nümunəni subtitrsiz izlə. İşindən bir hadisəni «STAR» ilə ingiliscə 4 cümlədə yaz: hər hissə bir cümlə."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-negotiation-phrases-business-english", "type": "youtube-search", "title": "Negotiation phrases business English",
+    "searchUrl": "https://www.youtube.com/results?search_query=negotiation+phrases+business+English",
+    "levels": ["B1", "B2"], "themes": ["business", "money"], "accent": "mixed",
+    "descriptionAz": "Razılaşma danışıqlarında təklif vermək, şərt qoymaq və güzəştə getmək üçün ifadələr. Qiymət və müqavilə söhbətlərində lazım olur.",
+    "howToUseAz": {
+      "B1": "Videonu ingilis subtitri açıq izlə. Təklif və razılıq bildirən 5 ifadəni kartlarına əlavə et.",
+      "B2": "Subtitrsiz izlə. Qiymət haqqında 6 cümləlik qısa dialoq yaz: sən təklif verirsən, qarşı tərəf etiraz edir."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-describing-graphs-trends", "type": "youtube-search", "title": "Describing graphs and trends in English",
+    "searchUrl": "https://www.youtube.com/results?search_query=describing+graphs+and+trends+in+English",
+    "levels": ["B2"], "themes": ["business", "study"], "accent": "mixed",
+    "descriptionAz": "Qrafikləri və tendensiyaları ingiliscə təsvir etmək: artım, azalma, sabitlik və rəqəmləri müqayisə etmək üçün sözlər.",
+    "howToUseAz": {
+      "B2": "Videonu ingilis subtitri ilə izlə. Artım və azalma bildirən 5 sözü kartlarına əlavə et, sonra tətbiqdəki statistika qrafikini 4 cümlə ilə ingiliscə təsvir et."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-post-mortem-incident-review", "type": "youtube-search", "title": "Post mortem incident review software",
+    "searchUrl": "https://www.youtube.com/results?search_query=post+mortem+incident+review+software",
+    "levels": ["B2"], "themes": ["it"], "accent": "mixed",
+    "descriptionAz": "Proqramda nasazlıqdan sonra «post-mortem» təhlili: nə baş verdi, niyə baş verdi, təkrarlanmaması üçün nə etməli. Texniki məsələni sakit və dəqiq izah etmək üçün yaxşı nümunədir.",
+    "howToUseAz": {
+      "B2": "Videonu subtitrsiz izlə. Sonra bildiyin bir nasazlıq haqqında ingiliscə 4 cümlə yaz: nə baş verdi, səbəb, həll, dərs."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-british-vs-american-english", "type": "youtube-search", "title": "British vs American English differences",
+    "searchUrl": "https://www.youtube.com/results?search_query=British+vs+American+English+differences",
+    "levels": ["B1", "B2"], "themes": ["culture", "study"], "accent": "mixed",
+    "descriptionAz": "Britaniya və Amerika ingiliscəsi arasındakı fərqlər: sözlər, yazılış və tələffüz. Hər iki aksenti tanımaq anlamağı asanlaşdırır.",
+    "howToUseAz": {
+      "B1": "Videonu ingilis subtitri ilə izlə. Eyni şeyin iki adından ibarət 5 cüt seçib kartlarına əlavə et, məsələn «flat» və «apartment».",
+      "B2": "Subtitrsiz izlə. Sonra bir cümləni əvvəl Britaniya, sonra Amerika variantında ucadan de."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-startup-pitch-deck-example", "type": "youtube-search", "title": "Startup pitch deck example",
+    "searchUrl": "https://www.youtube.com/results?search_query=startup+pitch+deck+example",
+    "levels": ["B2", "C1"], "themes": ["business", "money"], "accent": "mixed",
+    "descriptionAz": "Startap təqdimatı (pitch deck) nümunələri: problemi, həlli, bazarı və komandanı necə təqdim edirlər.",
+    "howToUseAz": {
+      "B2": "Nümunəni ingilis subtitri ilə izlə. Slayd başlıqlarını (problem, solution, market) və 5 faydalı ifadəni kartlarına əlavə et.",
+      "C1": "Subtitrsiz izlə. Öz ideyan üçün 1 dəqiqəlik pitch hazırla, ucadan de və səsini yazıb dinlə."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-how-to-give-a-great-talk-ted", "type": "youtube-search", "title": "How to give a great talk TED",
+    "searchUrl": "https://www.youtube.com/results?search_query=how+to+give+a+great+talk+TED",
+    "levels": ["C1"], "themes": ["culture", "business"], "accent": "mixed",
+    "descriptionAz": "TED natiqlərinin yaxşı çıxış etmək haqqında məsləhətləri. Çıxışın necə qurulduğunu və yaxşı natiqin necə danışdığını görürsən.",
+    "howToUseAz": {
+      "C1": "Videonu subtitrsiz izlə. Ən faydalı 3 məsləhəti ingiliscə yaz, sonra 2 dəqiqəlik öz çıxışını hazırla və səsini yazıb dinlə."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-british-humour-understatement", "type": "youtube-search", "title": "British humour understatement explained",
+    "searchUrl": "https://www.youtube.com/results?search_query=British+humour+understatement+explained",
+    "levels": ["C1"], "themes": ["culture"], "accent": "uk",
+    "descriptionAz": "Britaniya yumoru və «understatement» izahı: hadisəni qəsdən kiçik göstərmək. Britaniyalıların nəzakətli, üstüörtülü danışıq tərzini anlamağa kömək edir.",
+    "howToUseAz": {
+      "C1": "Videonu subtitrsiz izlə. Nümunələrdən 3 ifadə seç və hər biri üçün deyilən sözü və arxasındakı mənanı ayrı-ayrı yaz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-english-accents-around-the-world", "type": "youtube-search", "title": "English accents around the world",
+    "searchUrl": "https://www.youtube.com/results?search_query=English+accents+around+the+world",
+    "levels": ["C1"], "themes": ["culture", "study"], "accent": "mixed",
+    "descriptionAz": "Dünyada ingilis dilinin müxtəlif aksentləri: Britaniya, Amerika, İrlandiya, Avstraliya, Hindistan və başqaları. Fərqli aksentləri tanımaq real həyatda anlamağı asanlaşdırır.",
+    "howToUseAz": {
+      "C1": "Hər həftə bir aksent seç, hər gün 5 dəqiqə subtitrsiz dinlə. Fərqli deyilən 3 sözü qeyd et."
+    },
+    "minutes": 10
+  }
+]

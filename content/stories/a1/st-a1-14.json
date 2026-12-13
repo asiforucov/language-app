@@ -1,0 +1,45 @@
+{
+  "id": "st-a1-14", "level": "A1", "unitId": "u-a1-14", "episode": 14,
+  "titleEn": "A Coat for London", "titleAz": "London üçün palto",
+  "characters": ["narrator", "kamran", "hannah", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, morning; sunlight comes through the window; on the laptop screen Hannah sits in London, rain on the window behind her", "characters": ["kamran", "hannah"], "mood": "bright", "altAz": "Bakıda səhərdir, pəncərədən günəş işığı düşür. Noutbukun ekranında Hannah görünür: Londonda onun arxasındakı pəncərədə yağış damlaları var." },
+      "paragraphs": [
+        { "id": "st-a1-14-p1", "speaker": "narrator", "en": "It's a sunny morning in Baku.", "az": "Bakıda günəşli səhərdir." },
+        { "id": "st-a1-14-p2", "speaker": "hannah", "en": "Good morning, Kamran! How's the weather there?", "az": "Sabahın xeyir, Kamran! Orada hava necədir?" },
+        { "id": "st-a1-14-p3", "speaker": "kamran", "en": "It's sunny and warm. It's 22 degrees!", "az": "Günəşli və ilıqdır. Hava 22 dərəcədir!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Close-up of the laptop screen: Hannah in a London flat, rain on the window, a big umbrella leaning on the wall behind her", "characters": ["hannah", "kamran"], "mood": "funny", "altAz": "Ekranın yaxın planı: Hannah Londonda evindədir. Pəncərədə yağış damlaları var, arxada divara böyük çətir söykənib." },
+      "paragraphs": [
+        { "id": "st-a1-14-p4", "speaker": "hannah", "en": "Nice! It's cold and rainy here.", "az": "Əla! Burada hava soyuq və yağışlıdır." },
+        { "id": "st-a1-14-p5", "speaker": "hannah", "en": "It's 8 degrees. I need a coat and boots!", "az": "Hava 8 dərəcədir. Mənə palto və çəkmə lazımdır!" },
+        { "id": "st-a1-14-p6", "speaker": "kamran", "en": "8 degrees? That's cold!", "az": "8 dərəcə? Soyuqdur!" },
+        { "id": "st-a1-14-p7", "speaker": "hannah", "en": "Yes, it is! And it's often rainy.", "az": "Hə, soyuqdur! Üstəlik, burada tez-tez yağış yağır." }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran's room; Nene stands at the door with a big coat, a hat and boots in her arms; Kamran sits in a short-sleeved shirt and stares at her; Hannah is still on the screen", "characters": ["kamran", "nene", "hannah"], "mood": "playful", "altAz": "Nənə qapının ağzında durub, qucağında böyük palto, papaq və çəkmə var. Kamran qısaqollu köynəkdədir və ona baxır. Ekranda Hannah hələ də görünür." },
+      "paragraphs": [
+        { "id": "st-a1-14-p8", "speaker": "narrator", "en": "Nene is at the door. She has a coat, a hat and boots.", "az": "Nənə qapının ağzındadır. Onun əlində palto, papaq və çəkmə var." },
+        { "id": "st-a1-14-p9", "speaker": "narrator", "en": "Nene thinks it's cold.", "az": "Nənə elə bilir ki, hava soyuqdur." },
+        { "id": "st-a1-14-p10", "speaker": "kamran", "en": "Nene, it isn't cold! It's 22 degrees!", "az": "Nənə, hava soyuq deyil! 22 dərəcədir!" },
+        { "id": "st-a1-14-p11", "speaker": "narrator", "en": "Nene looks outside. It's windy!", "az": "Nənə çölə baxır. Hava küləklidir!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran holds the big coat at arm's length and fans himself; Nene smiles; Hannah laughs on the screen", "characters": ["kamran", "nene", "hannah"], "mood": "happy", "altAz": "Kamran böyük paltonu uzadıb özünə yel vurur. Nənə gülümsəyir, ekranda Hannah gülür." },
+      "paragraphs": [
+        { "id": "st-a1-14-p12", "speaker": "kamran", "en": "OK, it's windy. But I'm hot!", "az": "Yaxşı, hava küləklidir. Amma mənə istidir!" },
+        { "id": "st-a1-14-p13", "speaker": "hannah", "en": "And I'm cold! Send the coat to London!", "az": "Mənə isə soyuqdur! Paltonu Londona göndər!" },
+        { "id": "st-a1-14-p14", "speaker": "kamran", "en": "Nene, the coat is for Hannah!", "az": "Nənə, palto Hannah üçündür!" },
+        { "id": "st-a1-14-p15", "speaker": "narrator", "en": "Nene smiles. Hannah laughs.", "az": "Nənə gülümsəyir. Hannah gülür." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-14-001", "ex-a1-14-025", "ex-a1-14-026"],
+  "newWordIds": ["w-sunny", "w-warm", "w-weather", "w-degree", "w-cold", "w-rainy", "w-coat", "w-boots", "w-hat", "w-outside", "w-windy", "w-hot"],
+  "targetForms": ["It's a sunny morning", "How's the weather there", "It's sunny and warm", "It's cold and rainy", "It isn't cold", "It's windy", "I'm hot", "I'm cold"]
+}

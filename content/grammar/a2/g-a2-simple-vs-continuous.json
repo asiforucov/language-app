@@ -1,0 +1,148 @@
+{
+  "id": "g-a2-simple-vs-continuous",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "İş və bu həftə: sadə, yoxsa davam edən forma?",
+  "titleEn": "Simple or continuous: your job and this week",
+  "summaryAz": "İlk iş günündə iki sual eşidəcəksən: «What do you do?» və «What are you working on?» Birincisi peşəni soruşur, ikincisi isə bu günlərdə nə üzərində işlədiyini. Daimi və adət olan şeylər üçün sadə forma işlənir: «I work in the product team». Bu həftə və ya indi baş verən şeylər üçün davam edən forma lazımdır: «This week I'm learning the code». Üçüncü qayda: «know», «want», «like» kimi feillər həmişə sadə qalır.",
+  "discovery": {
+    "examples": [
+      { "en": "I work in the product team.", "az": "Mən məhsul komandasında işləyirəm.", "highlight": ["work"] },
+      { "en": "This week I'm working with Marcus.", "az": "Bu həftə Marcusla işləyirəm.", "highlight": ["I'm working"] },
+      { "en": "Kamran lives in Baku, but this month he's staying in London.", "az": "Kamran Bakıda yaşayır, amma bu ay Londonda qalır.", "highlight": ["lives", "he's staying"] },
+      { "en": "I know the plan, and I understand my role.", "az": "Planı bilirəm və vəzifəmi başa düşürəm.", "highlight": ["know", "understand"] }
+    ],
+    "questionAz": "Azərbaycanca hamısı eyni şəkilçi ilə bitir: «işləyirəm», «qalır», «bilirəm». İngiliscədə isə iki forma görürsən: «work» və «I'm working». Hansı halda hansı işlənir? «Know» niyə -ing almır?",
+    "answerAz": "Daimi işi, adəti və həmişə doğru olanı sadə forma deyir: «I work», «he lives». Bu həftə, bu ay və ya indi davam edən işi «am / is / are» + -ing deyir: «I'm working», «he's staying». «Know», «understand», «want» kimi feillər hərəkət yox, vəziyyət bildirir, ona görə həmişə sadə qalır."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "A1 səviyyəsində «hər gün» ilə «indi» fərqini öyrəndin. İş yerində daha bir fərq lazımdır: daimi olan ilə müvəqqəti olan. İş, yaşadığın yer və adətlər daimidir. Bu həftəki layihə və bu ay qaldığın otaq isə müvəqqətidir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Sadə forma** (daimi, adət): **I work in the product team. Emma manages the product. Marcus plays the drums at weekends.** Siqnallar: always, usually, often, every day, on Mondays.",
+        "**Davam edən forma** (indi, bu həftə, müvəqqəti): **I'm learning the code this week. Marcus is fixing a bug right now.** Siqnallar: now, right now, at the moment, today, this week, these days, currently.",
+        "**Daimi və müvəqqəti yan-yana:** **I live in Baku. This month I'm staying in London.** Birinci cümlə həmişə doğrudur, ikincisi isə bir müddət davam edir."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "İki sual iki fərqli cavab istəyir. **What do you do?** peşəni soruşur: **I'm a developer. I work for Orbit Labs.** **What are you working on?** isə bu günlərdəki layihəni soruşur: **I'm fixing a bug.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**What do you do?** sualına **I'm working.** demə. Bu sual peşəni soruşur, cavab **I'm a designer.** kimi olmalıdır."
+    },
+    {
+      "kind": "p",
+      "textAz": "Bəzi feillər hərəkət yox, vəziyyət bildirir: **know, understand, want, need, like, love, hate, prefer, remember.** Bu feillər davam edən formada işlənmir, indi də sadə qalır: **I know the plan. I understand my role. I prefer tea.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I'm knowing**, **I'm wanting**, **I'm understanding** deyilmir. Azərbaycanca «bilirəm», «istəyirəm», «başa düşürəm» -ir şəkilçisi daşıyır, amma ingiliscədə sadə forma lazımdır."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**have** iki mənada işlənir. «Var» mənasında sadə qalır: **I have a laptop.** Hərəkət mənasında davam edən forma ola bilər: **I'm having lunch.**"
+    },
+    {
+      "kind": "example",
+      "en": "Marcus usually works at his desk. Today he's working in the kitchen.",
+      "az": "Marcus adətən öz masasında işləyir. Bu gün isə mətbəxdə işləyir.",
+      "highlight": "he's working"
+    }
+  ],
+  "forms": {
+    "caption": "Sadə və davam edən forma: təsdiq, inkar və sual",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I work in the product team.", "I don't work in the design team.", "Do you work in the product team?"],
+      ["Emma manages the product.", "Emma doesn't write code.", "Does Emma manage the product?"],
+      ["I'm learning the code this week.", "I'm not learning the code this week.", "Are you learning the code this week?"],
+      ["Marcus is fixing a bug now.", "Marcus isn't fixing a bug now.", "Is Marcus fixing a bug now?"],
+      ["I know his name.", "I don't know his name.", "Do you know his name?"]
+    ]
+  },
+  "diagram": {
+    "kind": "tense-timeline",
+    "params": {
+      "marks": [
+        { "at": -2, "label": "I live" },
+        { "at": 0, "label": "I'm staying" },
+        { "at": 2, "label": "I live" }
+      ]
+    }
+  },
+  "azContrast": [
+    {
+      "az": "Mən məhsul komandasında işləyirəm.",
+      "en": "I work in the product team.",
+      "noteAz": "Bu daimi vəziyyətdir, ona görə sadə forma işlənir: «work». Azərbaycanca feil «işləyirəm» formasında qalır."
+    },
+    {
+      "az": "Bu həftə Marcusla işləyirəm.",
+      "en": "This week I'm working with Marcus.",
+      "noteAz": "Cümlə eyni «işləyirəm» feili ilə yazılır, amma «bu həftə» müvəqqəti işi göstərir. İngiliscədə bu, «am» + «working» olur."
+    },
+    {
+      "az": "Nə iş görürsən?",
+      "en": "What do you do?",
+      "noteAz": "Bu sual peşəni soruşur. «İndi nə edirsən?» sualı isə «What are you doing?» olur."
+    },
+    {
+      "az": "Mən planı başa düşürəm.",
+      "en": "I understand the plan.",
+      "noteAz": "Azərbaycanca «başa düşürəm» də -ir şəkilçisi daşıyır. İngiliscədə «understand» vəziyyət bildirir və sadə qalır: «I'm understanding» yox."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I'm knowing Emma's name.",
+      "right": "I know Emma's name.",
+      "whyAz": "«Know» vəziyyət bildirir. Belə feillər davam edən formada işlənmir.",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "I work on a new feature at the moment.",
+      "right": "I'm working on a new feature at the moment.",
+      "whyAz": "«At the moment» indini göstərir. Burada «am / is / are» + -ing lazımdır.",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "Marcus is playing the drums every weekend.",
+      "right": "Marcus plays the drums every weekend.",
+      "whyAz": "«Every weekend» adəti göstərir. Adət üçün sadə forma işlənir.",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "I'm having a laptop.",
+      "right": "I have a laptop.",
+      "whyAz": "«Var» mənasındakı «have» davam edən formada işlənmir.",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "Are you work in the product team?",
+      "right": "Do you work in the product team?",
+      "whyAz": "Sadə formada sual «Do» ilə qurulur, «Are» ilə yox.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "What are you do at the moment?",
+      "right": "What are you doing at the moment?",
+      "whyAz": "Davam edən formada əsas feil -ing alır: «are» + «doing».",
+      "tag": "tense-simple-continuous"
+    }
+  ],
+  "related": ["g-a1-simple-vs-continuous-intro", "g-a1-present-simple", "g-a1-present-continuous", "g-a1-adverbs-frequency"],
+  "testYourselfIds": [
+    "ex-a2-04-010",
+    "ex-a2-04-011",
+    "ex-a2-04-013",
+    "ex-a2-04-014",
+    "ex-a2-04-017"
+  ],
+  "taughtIn": ["u-a2-04"]
+}

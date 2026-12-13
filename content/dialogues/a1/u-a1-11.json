@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-11-1", "level": "A1", "unitId": "u-a1-11",
+    "scenarioAz": "Evdə, axşam. Leyla Kamrandan nə bacardığını soruşur.",
+    "scenarioEn": "At home, in the evening. Leyla asks Kamran what he can do.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-11-1-l1", "speaker": "leyla", "en": "Kamran, what can you do?", "az": "Kamran, sən nə bacarırsan?", "chunkIds": ["ch-what-can-you-do"] },
+      { "id": "dl-a1-11-1-l2", "speaker": "kamran", "en": "I can code in Python. I can also build a website.", "az": "Python dilində kod yaza bilirəm. Həm də sayt hazırlaya bilirəm.", "chunkIds": ["ch-i-can-code"] },
+      { "id": "dl-a1-11-1-l3", "speaker": "leyla", "en": "Good! Can you cook?", "az": "Yaxşı! Yemək bişirə bilirsən?", "chunkIds": ["ch-can-you-swim"] },
+      { "id": "dl-a1-11-1-l4", "speaker": "kamran", "en": "No, I can't. Can you cook?", "az": "Yox, bilmirəm. Bəs sən yemək bişirə bilirsən?", "chunkIds": ["ch-no-i-cant", "ch-can-you-swim"] },
+      { "id": "dl-a1-11-1-l5", "speaker": "leyla", "en": "Yes, I can. I can cook and sing!", "az": "Hə, bilirəm. Həm yemək bişirə, həm də mahnı oxuya bilirəm!", "chunkIds": ["ch-yes-i-can"] },
+      { "id": "dl-a1-11-1-l6", "speaker": "kamran", "en": "Can you also dance?", "az": "Rəqs də edə bilirsən?", "chunkIds": ["ch-can-you-swim"] },
+      { "id": "dl-a1-11-1-l7", "speaker": "leyla", "en": "Yes, I can! Can you?", "az": "Hə, bilirəm! Bəs sən?", "chunkIds": ["ch-yes-i-can"] },
+      { "id": "dl-a1-11-1-l8", "speaker": "kamran", "en": "No, I can't! I hate dancing!", "az": "Yox, bilmirəm! Rəqs etməyi heç sevmirəm!", "chunkIds": ["ch-no-i-cant"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-11-2", "level": "A1", "unitId": "u-a1-11",
+    "scenarioAz": "Telefon söhbəti. Hannah Kamrandan bacarıqlarını soruşur.",
+    "scenarioEn": "A phone call. Hannah asks Kamran about his skills.",
+    "setting": "phone call",
+    "lines": [
+      { "id": "dl-a1-11-2-l1", "speaker": "hannah", "en": "Hi Kamran! I have your CV.", "az": "Salam, Kamran! Göndərdiyin CV məndədir." },
+      { "id": "dl-a1-11-2-l2", "speaker": "kamran", "en": "Hi Hannah! Is it OK?", "az": "Salam, Hannah! CV yaxşıdır?" },
+      { "id": "dl-a1-11-2-l3", "speaker": "hannah", "en": "It's very good! Can you speak Russian?", "az": "Çox yaxşıdır! Rus dilində danışa bilirsən?", "chunkIds": ["ch-can-you-swim"] },
+      { "id": "dl-a1-11-2-l4", "speaker": "kamran", "en": "Yes, I can. I can also speak Turkish.", "az": "Hə, bilirəm. Türk dilində də danışa bilirəm.", "chunkIds": ["ch-yes-i-can", "ch-i-can-speak-russian"] },
+      { "id": "dl-a1-11-2-l5", "speaker": "hannah", "en": "Very good! Can you work in a team?", "az": "Çox yaxşı! Komandada işləyə bilirsən?", "chunkIds": ["ch-can-you-swim"] },
+      { "id": "dl-a1-11-2-l6", "speaker": "kamran", "en": "Yes, I can. I work with my team every day.", "az": "Hə, bilirəm. Hər gün komandamla işləyirəm.", "chunkIds": ["ch-yes-i-can", "ch-i-can-work-in-a-team"] },
+      { "id": "dl-a1-11-2-l7", "speaker": "hannah", "en": "Good! We have a video call on Friday.", "az": "Yaxşı! Cümə günü video zəngimiz var." },
+      { "id": "dl-a1-11-2-l8", "speaker": "kamran", "en": "OK! See you on Friday.", "az": "Oldu! Cümə günü görüşərik." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

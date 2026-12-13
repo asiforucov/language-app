@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ch-is-he-your-boss", "kind": "chunk", "text": "Is he your boss?", "meaningAz": "O, sənin müdirindir?",
+    "function": "ask-role", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "role", "examples": ["your boss", "your colleague", "your assistant"] }],
+    "examples": [
+      { "id": "eg-is-he-your-boss-1", "en": "Is he your boss? No, he isn't.", "az": "O, sənin müdirindir? Xeyr, deyil.", "highlight": "Is he your boss?" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-shes-the-new-intern", "kind": "chunk", "text": "She's the new intern.", "meaningAz": "O, yeni təcrübəçidir.",
+    "function": "say-role", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "role", "examples": ["the new intern", "the new recruiter", "the new boss"] }],
+    "examples": [
+      { "id": "eg-shes-the-new-intern-1", "en": "Look! She's the new intern.", "az": "Bax! O, yeni təcrübəçidir.", "highlight": "the new intern" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-we-have-a-new-client", "kind": "chunk", "text": "We have a new client.", "meaningAz": "Yeni müştərimiz var.",
+    "function": "share-news", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["a new client", "a new intern", "a new office"] }],
+    "examples": [
+      { "id": "eg-we-have-a-new-client-1", "en": "We have a new client. The client is from Berlin.", "az": "Yeni müştərimiz var. Müştəri Berlindəndir.", "highlight": "a new client" }
+    ],
+    "themes": ["business"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-shes-an-engineer", "kind": "chunk", "text": "She's an engineer.", "meaningAz": "O, mühəndisdir.",
+    "function": "say-job", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "job", "examples": ["an engineer", "a designer", "an accountant"] }],
+    "examples": [
+      { "id": "eg-shes-an-engineer-1", "en": "Aysel is from Baku. She's an engineer.", "az": "Aysel Bakıdandır. O, mühəndisdir.", "highlight": "an engineer" }
+    ],
+    "themes": ["people", "business"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-were-developers", "kind": "chunk", "text": "We're developers.", "meaningAz": "Biz proqramçıyıq.",
+    "function": "say-job-plural", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "jobs", "examples": ["developers", "testers", "engineers"] }],
+    "examples": [
+      { "id": "eg-were-developers-1", "en": "We're developers. We aren't testers.", "az": "Biz proqramçıyıq. Biz tester deyilik.", "highlight": "developers" }
+    ],
+    "themes": ["it", "people"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-is-she-a-designer", "kind": "chunk", "text": "Is she a designer?", "meaningAz": "O (qadın) dizaynerdir?",
+    "function": "ask-job-yes-no", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "job", "examples": ["a designer", "an engineer", "a tester"] }],
+    "examples": [
+      { "id": "eg-is-she-a-designer-1", "en": "Is she a designer? Yes, she is.", "az": "O, dizaynerdir? Bəli.", "highlight": "Is she a designer?" }
+    ],
+    "themes": ["people", "business"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-yes-she-is", "kind": "chunk", "text": "Yes, she is.", "meaningAz": "Bəli, elədir.",
+    "function": "short-answer-yes", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-yes-she-is-1", "en": "Is Hannah a recruiter? Yes, she is.", "az": "Hannah rekruterdir? Bəli, elədir.", "highlight": "Yes, she is." }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-no-she-isnt", "kind": "chunk", "text": "No, she isn't.", "meaningAz": "Xeyr, deyil.",
+    "function": "short-answer-no", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-no-she-isnt-1", "en": "Is she a doctor? No, she isn't.", "az": "O, həkimdir? Xeyr, deyil.", "highlight": "No, she isn't." }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-whats-your-job", "kind": "chunk", "text": "What's your job?", "meaningAz": "Peşən nədir?",
+    "function": "ask-job", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-whats-your-job-1", "en": "What's your job? I'm a developer.", "az": "Peşən nədir? Mən proqramçıyam.", "highlight": "What's your job?" }
+    ],
+    "themes": ["people", "business"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-he-isnt-a-doctor", "kind": "chunk", "text": "He isn't a doctor.", "meaningAz": "O, həkim deyil.",
+    "function": "say-not-job", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "job", "examples": ["a doctor", "a waiter", "an accountant"] }],
+    "examples": [
+      { "id": "eg-he-isnt-a-doctor-1", "en": "Rauf isn't a doctor. He's an intern.", "az": "Rauf həkim deyil. O, təcrübəçidir.", "highlight": "isn't a doctor" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-who-is-she", "kind": "chunk", "text": "Who is she?", "meaningAz": "O kimdir?",
+    "function": "ask-person", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-who-is-she-1", "en": "Who is she? She is the new recruiter.", "az": "O kimdir? O, yeni rekruterdir.", "highlight": "Who is she?" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-02"
+  },
+  {
+    "id": "ch-developer-or-tester", "kind": "chunk", "text": "Is he a developer or a tester?", "meaningAz": "O, proqramçıdır, yoxsa tester?",
+    "function": "ask-choice", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "jobs", "examples": ["a developer or a tester", "a nurse or a doctor", "a waiter or a cook"] }],
+    "examples": [
+      { "id": "eg-developer-or-tester-1", "en": "Is he a developer or a tester? He's a tester.", "az": "O, proqramçıdır, yoxsa tester? Testerdir.", "highlight": "a developer or a tester" }
+    ],
+    "themes": ["it", "people"], "introducedIn": "u-a1-02"
+  }
+]

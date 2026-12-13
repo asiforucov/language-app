@@ -1,0 +1,43 @@
+{
+  "id": "st-a1-08", "level": "A1", "unitId": "u-a1-08", "episode": 8,
+  "titleEn": "Always on the Sofa", "titleAz": "Həmişə divanda",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Living room in Baku, Saturday morning; Kamran sits on the sofa with a game controller in his hand; Leyla stands in the doorway in her sports shoes", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Şənbə səhəridir. Kamran əlində oyun pultu ilə divanda oturub. Leyla idman ayaqqabısında qapıda dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-08-p1", "speaker": "narrator", "en": "It's Saturday morning.", "az": "Şənbə səhəridir." },
+        { "id": "st-a1-08-p2", "speaker": "leyla", "en": "Kamran, are you at home again?", "az": "Kamran, yenə evdəsən?" },
+        { "id": "st-a1-08-p3", "speaker": "kamran", "en": "Yes! I'm always at home on Saturday.", "az": "Hə! Şənbə günləri həmişə evdəyəm." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Leyla points at the park outside the window; Kamran does not move from the sofa and keeps his controller", "characters": ["kamran", "leyla"], "mood": "playful", "altAz": "Leyla pəncərədən parkı göstərir. Kamran isə yerindən tərpənmir, pultu əlindən qoymur." },
+      "paragraphs": [
+        { "id": "st-a1-08-p4", "speaker": "leyla", "en": "I'm never at home on Saturday. I usually run in the park.", "az": "Mən şənbə günləri heç vaxt evdə olmuram. Adətən parkda qaçıram." },
+        { "id": "st-a1-08-p5", "speaker": "kamran", "en": "Run? I never run. I play games!", "az": "Qaçmaq? Mən heç vaxt qaçmıram. Oyun oynayıram!" },
+        { "id": "st-a1-08-p6", "speaker": "leyla", "en": "You always play games!", "az": "Sən həmişə oyun oynayırsan!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Living room, Saturday afternoon; a chess board on the table; Nene sits very straight at the board; Kamran sits opposite and scratches his head; Leyla watches from the sofa", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Qonaq otağıdır. Masanın üstündə şahmat taxtası var. Nənə düz oturub, Kamran isə qarşısında başını qaşıyır. Leyla divandan baxır." },
+      "paragraphs": [
+        { "id": "st-a1-08-p7", "speaker": "narrator", "en": "Nene and Kamran play chess. Nene is always the boss.", "az": "Nənə ilə Kamran şahmat oynayır. Müdir həmişə Nənədir." },
+        { "id": "st-a1-08-p8", "speaker": "kamran", "en": "I'm never the boss.", "az": "Mən heç vaxt müdir olmuram." },
+        { "id": "st-a1-08-p9", "speaker": "leyla", "en": "But you always play!", "az": "Amma sən həmişə oynayırsan!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Living room, Sunday evening; Kamran, Leyla and Nene sit close together on the sofa; a big bowl of popcorn on the table; the TV light on their faces; Leyla's sports shoes by the door", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Bazar axşamıdır. Kamran, Leyla və Nənə divanda yan-yana oturub. Masanın üstündə böyük popkorn qabı var, televizorun işığı üzlərinə düşür." },
+      "paragraphs": [
+        { "id": "st-a1-08-p10", "speaker": "narrator", "en": "On Sunday, they always watch a movie. There is popcorn on the table. Nene is next to Kamran.", "az": "Bazar günləri onlar həmişə filmə baxırlar. Masanın üstündə popkorn var. Nənə Kamranın yanındadır." },
+        { "id": "st-a1-08-p11", "speaker": "kamran", "en": "This is a good weekend! On Saturday, I sometimes run in the park.", "az": "Nə yaxşı həftə sonudur! Şənbə günləri bəzən parkda qaçıram." },
+        { "id": "st-a1-08-p12", "speaker": "leyla", "en": "Sometimes?", "az": "Bəzən?" },
+        { "id": "st-a1-08-p13", "speaker": "kamran", "en": "OK, OK. Never!", "az": "Yaxşı, yaxşı. Heç vaxt!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-08-001", "ex-a1-08-027"],
+  "newWordIds": ["w-always", "w-usually", "w-often", "w-sometimes", "w-never", "w-game", "w-run", "w-chess", "w-movie", "w-popcorn", "w-weekend"],
+  "targetForms": ["always", "usually", "often", "sometimes", "never", "I am always", "I never run"]
+}

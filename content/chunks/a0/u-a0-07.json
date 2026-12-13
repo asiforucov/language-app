@@ -1,0 +1,99 @@
+[
+  {
+    "id": "ch-today-is-monday", "kind": "chunk", "text": "Today is Monday.", "meaningAz": "Bu gün bazar ertəsidir.",
+    "function": "say-day", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "gün", "examples": ["Monday", "Friday", "Sunday"] }],
+    "examples": [
+      { "id": "eg-today-is-monday-1", "en": "Today is Friday.", "az": "Bu gün cümədir.", "highlight": "Today is" },
+      { "id": "eg-today-is-monday-2", "en": "Hello, Kamran! Today is Tuesday.", "az": "Salam, Kamran! Bu gün çərşənbə axşamıdır.", "highlight": "Today is" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-07", "ipaHint": "təˈdeɪ ɪz ˈmʌndeɪ"
+  },
+  {
+    "id": "ch-what-day-is-it", "kind": "chunk", "text": "What day is it?", "meaningAz": "Bu gün həftənin hansı günüdür?",
+    "function": "ask-day", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-what-day-is-it-1", "en": "What day is it? It's Monday.", "az": "Bu gün həftənin hansı günüdür? Bazar ertəsidir.", "highlight": "What day is it" },
+      { "id": "eg-what-day-is-it-2", "en": "Hi, Kamran! What day is it?", "az": "Salam, Kamran! Bu gün həftənin hansı günüdür?", "highlight": "What day is it" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-07", "ipaHint": "wʌt deɪ ɪz ɪt"
+  },
+  {
+    "id": "ch-what-color-is-it", "kind": "chunk", "text": "What color is it?", "meaningAz": "Bu nə rəngdir?",
+    "function": "ask-color", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-what-color-is-it-1", "en": "What color is it? It's red.", "az": "Bu nə rəngdir? Qırmızıdır.", "highlight": "What color is it" },
+      { "id": "eg-what-color-is-it-2", "en": "Look at that! What color is it?", "az": "Ona bax! Bu nə rəngdir?", "highlight": "What color is it" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-07", "ipaHint": "wʌt ˈkʌlər ɪz ɪt"
+  },
+  {
+    "id": "ch-what-time-is-it", "kind": "chunk", "text": "What time is it?", "meaningAz": "Saat neçədir?",
+    "function": "ask-time", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-what-time-is-it-1", "en": "What time is it? It's ten o'clock.", "az": "Saat neçədir? Saat ondur.", "highlight": "What time is it" },
+      { "id": "eg-what-time-is-it-2", "en": "Hi, Leyla! What time is it?", "az": "Salam, Leyla! Saat neçədir?", "highlight": "What time is it" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-07", "ipaHint": "wʌt taɪm ɪz ɪt"
+  },
+  {
+    "id": "ch-its-three-oclock", "kind": "chunk", "text": "It's three o'clock.", "meaningAz": "Saat üçdür.",
+    "function": "say-time", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "saat", "examples": ["three", "seven", "ten"] }],
+    "examples": [
+      { "id": "eg-its-three-oclock-1", "en": "It's seven o'clock.", "az": "Saat yeddidir.", "highlight": "o'clock" },
+      { "id": "eg-its-three-oclock-2", "en": "It's ten o'clock. Good night!", "az": "Saat ondur. Gecən xeyrə!", "highlight": "o'clock" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-07", "ipaHint": "ɪts θriː əˈklɑːk"
+  },
+  {
+    "id": "ch-half-past-three", "kind": "chunk", "text": "It's half past three.", "meaningAz": "Saat üç yarımdır.",
+    "function": "say-time-half", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "saat", "examples": ["two", "three", "seven"] }],
+    "examples": [
+      { "id": "eg-half-past-three-1", "en": "It's half past seven.", "az": "Saat yeddi yarımdır.", "highlight": "half past" },
+      { "id": "eg-half-past-three-2", "en": "It's half past ten.", "az": "Saat on yarımdır.", "highlight": "half past" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-07", "ipaHint": "ɪts hæf pæst θriː"
+  },
+  {
+    "id": "ch-the-concert-is-on-saturday", "kind": "chunk", "text": "The concert is on Saturday.", "meaningAz": "Konsert şənbə günüdür.",
+    "function": "say-event-day", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "gün", "examples": ["Saturday", "Friday", "Sunday"] }],
+    "examples": [
+      { "id": "eg-the-concert-is-on-saturday-1", "en": "The film is on Sunday.", "az": "Film bazar günüdür.", "highlight": "is on" },
+      { "id": "eg-the-concert-is-on-saturday-2", "en": "The concert is on Friday.", "az": "Konsert cümə günüdür.", "highlight": "is on" }
+    ],
+    "themes": ["daily", "music"], "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "ch-see-you-on-friday", "kind": "chunk", "text": "See you on Friday!", "meaningAz": "Cümə günü görüşərik!",
+    "function": "plan-to-meet-day", "register": "informal", "cefr": "A0",
+    "slots": [{ "name": "gün", "examples": ["Friday", "Monday", "Saturday"] }],
+    "examples": [
+      { "id": "eg-see-you-on-friday-1", "en": "Bye, Leyla! See you on Monday!", "az": "Hələlik, Leyla! Bazar ertəsi görüşərik!", "highlight": "See you on" },
+      { "id": "eg-see-you-on-friday-2", "en": "See you on Sunday!", "az": "Bazar günü görüşərik!", "highlight": "See you on" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "ch-the-concert-is-at-eight", "kind": "chunk", "text": "The concert is at eight o'clock.", "meaningAz": "Konsert saat səkkizdədir.",
+    "function": "say-event-time", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "saat", "examples": ["eight", "nine", "ten"] }],
+    "examples": [
+      { "id": "eg-the-concert-is-at-eight-1", "en": "The film is at nine o'clock.", "az": "Film saat doqquzdadır.", "highlight": "is at" },
+      { "id": "eg-the-concert-is-at-eight-2", "en": "The concert is at seven o'clock.", "az": "Konsert saat yeddidədir.", "highlight": "is at" }
+    ],
+    "themes": ["daily", "music"], "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "ch-my-birthday-is-in-may", "kind": "chunk", "text": "My birthday is in May.", "meaningAz": "Ad günüm may ayındadır.",
+    "function": "say-birthday-month", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "ay", "examples": ["May", "June", "December"] }],
+    "examples": [
+      { "id": "eg-my-birthday-is-in-may-1", "en": "My birthday is in June.", "az": "Ad günüm iyun ayındadır.", "highlight": "is in" },
+      { "id": "eg-my-birthday-is-in-may-2", "en": "My birthday is in December.", "az": "Ad günüm dekabr ayındadır.", "highlight": "is in" }
+    ],
+    "themes": ["daily", "culture"], "introducedIn": "u-a0-07"
+  }
+]

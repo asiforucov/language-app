@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-10-1", "level": "A2", "unitId": "u-a2-10",
+    "scenarioAz": "Çərşənbə günü günortadan sonra, Orbit Labs ofisinin mətbəxi. Hannahın batareyası bitir, o, Kamrandan şarj cihazı istəyir.",
+    "scenarioEn": "Wednesday afternoon in the Orbit Labs kitchen. Hannah's battery is low, and she asks Kamran for his charger.",
+    "setting": "office kitchen",
+    "lines": [
+      { "id": "dl-a2-10-1-l1", "speaker": "hannah", "en": "Kamran, can you do me a favor?", "az": "Kamran, mənə bir köməklik edə bilərsən?", "chunkIds": ["ch-can-you-do-me-a-favor"] },
+      { "id": "dl-a2-10-1-l2", "speaker": "kamran", "en": "Of course. What is it?", "az": "Əlbəttə. Nədir?" },
+      { "id": "dl-a2-10-1-l3", "speaker": "hannah", "en": "My battery is low, and the English Club starts at seven.", "az": "Batareyam bitir, saat yeddidə isə English Club başlayır." },
+      { "id": "dl-a2-10-1-l4", "speaker": "hannah", "en": "Can I borrow your charger?", "az": "Şarj cihazını götürə bilərəm?", "chunkIds": ["ch-can-i-borrow-your-charger"] },
+      { "id": "dl-a2-10-1-l5", "speaker": "kamran", "en": "Sure. I'll get it.", "az": "Əlbəttə. Mən gətirərəm.", "chunkIds": ["ch-ill-get-it"] },
+      { "id": "dl-a2-10-1-l6", "speaker": "hannah", "en": "That's very kind of you. I'll bring it back tonight.", "az": "Çox mehribansan. Bu axşam qaytararam.", "chunkIds": ["ch-thats-very-kind-of-you"] },
+      { "id": "dl-a2-10-1-l7", "speaker": "kamran", "en": "That's fine. What are you going to teach tonight?", "az": "Eybi yoxdur. Bu axşam nə öyrədəcəksən?" },
+      { "id": "dl-a2-10-1-l8", "speaker": "hannah", "en": "I'm going to teach words for the Tube. I think it will be fun!", "az": "Metro ilə bağlı sözləri öyrədəcəyəm. Məncə, əyləncəli olacaq!" },
+      { "id": "dl-a2-10-1-l9", "speaker": "kamran", "en": "Sorry, I can't join. I'm going to call Leyla at seven.", "az": "Bağışla, qoşula bilmirəm. Saat yeddidə Leylaya zəng edəcəyəm." },
+      { "id": "dl-a2-10-1-l10", "speaker": "hannah", "en": "No problem. I'll tell you everything tomorrow.", "az": "Problem deyil. Sabah hər şeyi sənə danışaram." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-10-2", "level": "A2", "unitId": "u-a2-10",
+    "scenarioAz": "Cümə axşamı axşam, Kamranın otağı. Kamran Leylaya video zəng edir və dünən zəng etmədiyi üçün üzr istəyir.",
+    "scenarioEn": "Thursday evening in Kamran's room. Kamran makes a video call to Leyla and says sorry for not calling yesterday.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a2-10-2-l1", "speaker": "leyla", "en": "You didn't call last night! What was the problem?", "az": "Dünən axşam zəng etmədin! Nə problem var idi?" },
+      { "id": "dl-a2-10-2-l2", "speaker": "kamran", "en": "I'm sorry, Leyla. Emma needed help with the new feature, so we worked late.", "az": "Bağışla, Leyla. Emmaya yeni funksiya üçün kömək lazım idi, ona görə gec işlədik." },
+      { "id": "dl-a2-10-2-l3", "speaker": "leyla", "en": "And did it work?", "az": "Bəs işlədi?" },
+      { "id": "dl-a2-10-2-l4", "speaker": "kamran", "en": "Yes! Olivia says it will be our best work. And we had pizza!", "az": "Hə! Olivia deyir ki, bu bizim ən yaxşı işimiz olacaq. Pitsa da yedik!" },
+      { "id": "dl-a2-10-2-l5", "speaker": "leyla", "en": "That's great! I think Nene will be proud.", "az": "Əla! Məncə, Nənə səninlə fəxr edəcək." },
+      { "id": "dl-a2-10-2-l6", "speaker": "leyla", "en": "Nene is going to send you more honey.", "az": "Nənə sənə daha çox bal göndərəcək." },
+      { "id": "dl-a2-10-2-l7", "speaker": "kamran", "en": "More honey? Please, Leyla, tell her no!", "az": "Daha çox bal? Leyla, xahiş edirəm, ona yox de!" },
+      { "id": "dl-a2-10-2-l8", "speaker": "leyla", "en": "It won't work. You know Nene.", "az": "Alınmaz. Nənəni tanıyırsan." },
+      { "id": "dl-a2-10-2-l9", "speaker": "kamran", "en": "I know. I'll call her at nine. I promise I won't be late.", "az": "Bilirəm. Saat doqquzda ona zəng edəcəyəm. Söz verirəm, gecikməyəcəyəm.", "chunkIds": ["ch-i-promise-i-wont-be-late"] },
+      { "id": "dl-a2-10-2-l10", "speaker": "leyla", "en": "Good. And I promise I won't tell her about the pizza!", "az": "Yaxşı. Pitsa barədə ona heç nə deməyəcəyəm, söz verirəm!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

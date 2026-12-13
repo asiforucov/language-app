@@ -1,0 +1,190 @@
+{
+  "id": "g-a2-wh-questions-polite",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Nəzakətli suallar",
+  "titleEn": "Polite questions",
+  "summaryAz": "Tanımadığın adamdan nəsə soruşanda ingiliscədə «Could you tell me …?» və «Do you know …?» deyirik. Sual sözündən sonra cümlə adi sırada qalır: «Could you tell me where gate 12 is?» Orada «does» yoxdur, «is» isə axırda dayanır.",
+  "discovery": {
+    "examples": [
+      { "en": "Where is gate 12?", "az": "12 nömrəli qapı haradadır?", "highlight": ["Where is gate 12"] },
+      { "en": "Could you tell me where gate 12 is?", "az": "12 nömrəli qapının harada olduğunu deyə bilərsiniz?", "highlight": ["Could you tell me", "where gate 12 is"] },
+      { "en": "What time does boarding start?", "az": "Təyyarəyə minmə saat neçədə başlayır?", "highlight": ["What time does boarding start"] },
+      { "en": "Do you know what time boarding starts?", "az": "Təyyarəyə minmənin saat neçədə başladığını bilirsiniz?", "highlight": ["Do you know", "what time boarding starts"] }
+    ],
+    "questionAz": "Birbaşa suallarla nəzakətli sualları müqayisə et. «is» və «does» hara getdi? «start» feili necə dəyişdi?",
+    "answerAz": "Nəzakətli sualda ikinci hissə adi cümlə kimidir: «where gate 12 is», «what time boarding starts». Orada «does» yoxdur, «is» isə qapıdan sonra dayanır. Üçüncü şəxsdə feil yenə -s alır: «starts». Nəzakət isə «Could you tell me» və «Do you know» ilə gəlir."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Tanımadığın adamdan və ya hava limanı işçisindən nəsə soruşanda ingiliscədə yumşaq ifadələr işlədirik: **Could you …?**, **Could I …?**, **Can I …?**, **Could you tell me …?**, **Do you know …?** Qısa sual da səhv deyil, amma bu ifadələr daha nəzakətli səslənir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Could you** + feil: kiməsə xahiş. **Could you help me, please?**",
+        "**Could I** və ya **Can I** + feil: özün üçün xahiş və ya icazə. **Could I have a window seat, please?** **Can I take this bag on the plane?**",
+        "**Could you tell me** + sual sözü + adi cümlə: məlumat soruşmaq. **Could you tell me where gate 12 is?**",
+        "**Do you know** + sual sözü + adi cümlə: məlumat soruşmaq. **Do you know what time boarding starts?**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "«Could» və «can» ikisi də düzgündür. Tanımadığın adamla «could» daha yumşaq səslənir, dostla «can» da kifayətdir. İkisindən sonra feil əsas formada gəlir, «to» yazılmır: **Could you help me?**"
+    },
+    {
+      "kind": "p",
+      "textAz": "Əsas qayda: **Could you tell me** və **Do you know** hissəsi sualı artıq qurur. Ondan sonra adi cümlə sırası gəlir: **sual sözü + şəxs + feil**. Sual sözü əvvəldə qalır, amma ondan sonra köməkçi söz yoxdur."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Where is gate 12?** → **Could you tell me where gate 12 is?**",
+        "**What time does boarding start?** → **Do you know what time boarding starts?**",
+        "**How many kilos can I take?** → **Could you tell me how many kilos I can take?**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Bu sualın ikinci hissəsində «do», «does», «did» yazmırıq. «Does» olmadığı üçün üçüncü şəxsdə feil yenə -s alır: **what time boarding starts**. «is» isə şəxsdən sonra, cümlənin axırında dayanır: **where gate 12 is**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Azərbaycanca da belədir: «qapının **harada olduğunu**» deyəndə feil axırda dayanır. İngiliscədə də **where gate 12 is** ifadəsində «is» axırda gəlir. Burada iki dil bir-birinə yaxındır."
+    },
+    {
+      "kind": "p",
+      "textAz": "Bəli-xeyr sualında sual sözü yoxdur, ona görə **if** işlədirik: **Is this the right queue?** → **Could you tell me if this is the right queue?** «If» sözündən sonra yenə adi sıra gəlir: **this is**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Bütün cümlə bir sualdır, ona görə sual işarəsi yalnız sonda olur: **Do you know where it is?** Amma **I don't know where it is.** adi cümlədir və sual işarəsi yoxdur."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**Could you tell me where gate 12 is?** sualına «Yes, I could» demirik. Məlumat veririk: **It's on the left.** Bilmirsənsə: **Sorry, I don't know.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Could you tell me where is gate 12?** deyilmir. Birbaşa sualın sırasını bura gətirmə: sual sözündən sonra «is» birinci gəlmir. Düzgünü: **where gate 12 is**."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Do you know what time does boarding start?** deyilmir. Nəzakətli sualın içində «does» lazım deyil: **what time boarding starts**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "«Tell» və «say» fərqlidir. Məlumat soruşanda **tell me** yazırıq: **Could you tell me …?** «Say me where the gate is» deyilmir."
+    },
+    {
+      "kind": "example",
+      "en": "Excuse me, could you tell me where the check-in desk is? Do you know what time it opens?",
+      "az": "Bağışlayın, qeydiyyat masasının harada olduğunu deyə bilərsiniz? Saat neçədə açıldığını bilirsiniz?",
+      "highlight": "could you tell me where the check-in desk is"
+    },
+    {
+      "kind": "example",
+      "en": "Could I have a window seat, please? Could you tell me how many kilos I can take?",
+      "az": "Zəhmət olmasa, pəncərənin yanında yer ala bilərəm? Neçə kiloqram apara biləcəyimi deyə bilərsiniz?",
+      "highlight": "Could I have"
+    }
+  ],
+  "forms": {
+    "caption": "Birbaşa sual və nəzakətli sual",
+    "columns": ["Birbaşa sual", "Nəzakətli sual", "Nə dəyişir?"],
+    "rows": [
+      ["Where is gate 12?", "Could you tell me where gate 12 is?", "«is» axırda dayanır"],
+      ["What time does boarding start?", "Do you know what time boarding starts?", "«does» yoxdur, feil -s alır"],
+      ["How many kilos can I take?", "Could you tell me how many kilos I can take?", "«I can», «can I» yox"],
+      ["Is this the right queue?", "Could you tell me if this is the right queue?", "«if» + this is"],
+      ["Give me a window seat.", "Could I have a window seat, please?", "Could I + feil + please"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "12 nömrəli qapı haradadır?",
+      "en": "Where is gate 12?",
+      "noteAz": "Azərbaycanca sual sözü öz yerində qalır. İngiliscədə «where» əvvələ keçir və «is» onun ardınca gəlir."
+    },
+    {
+      "az": "12 nömrəli qapının harada olduğunu deyə bilərsiniz?",
+      "en": "Could you tell me where gate 12 is?",
+      "noteAz": "Azərbaycanca «harada olduğunu» deyəndə feil axırda gəlir. İngiliscədə də eynidir: «where gate 12 is»."
+    },
+    {
+      "az": "Təyyarəyə minmənin saat neçədə başladığını bilirsiniz?",
+      "en": "Do you know what time boarding starts?",
+      "noteAz": "Azərbaycanca «başladığını» feilinin sonluğu zamanı və şəxsi göstərir. İngiliscədə köməkçi söz yoxdur, feil özü -s alır: «starts»."
+    },
+    {
+      "az": "Mənə pəncərənin yanında yer verin.",
+      "en": "Could I have a window seat, please?",
+      "noteAz": "Azərbaycanca nəzakət «-in» sonluğunda və «siz» formasındadır. İngiliscədə «Give me …» əmr kimi səslənir, «Could I have …?» isə nəzakətli sualdır."
+    },
+    {
+      "az": "Bunun düzgün növbə olub-olmadığını deyə bilərsiniz?",
+      "en": "Could you tell me if this is the right queue?",
+      "noteAz": "Azərbaycanca «olub-olmadığını» bəli-xeyr sualını bildirir. İngiliscədə bunun yerinə «if» yazılır, sonra isə adi sıra gəlir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Could you tell me where is the gate?",
+      "right": "Could you tell me where the gate is?",
+      "whyAz": "Nəzakətli sualın içində sual sözündən sonra adi sıra gəlir: «gate» əvvəl, «is» sonra.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "Do you know what time does boarding start?",
+      "right": "Do you know what time boarding starts?",
+      "whyAz": "İkinci hissədə köməkçi söz lazım deyil. Feil isə -s alır: «starts».",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Could you tell me what time boarding start?",
+      "right": "Could you tell me what time boarding starts?",
+      "whyAz": "«Does» yoxdur, ona görə üçüncü şəxsin -s şəkilçisi feilə qayıdır.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "Could you tell me where can I find the check-in desk?",
+      "right": "Could you tell me where I can find the check-in desk?",
+      "whyAz": "«Can» şəxsdən sonra gəlir: «I can find». Birbaşa sualdakı «can I» sırası burada yaramır.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "Could you to tell me where gate twelve is?",
+      "right": "Could you tell me where gate twelve is?",
+      "whyAz": "«Could» sözündən sonra «to» yazılmır. Feil əsas formada gəlir.",
+      "tag": "modal"
+    },
+    {
+      "wrong": "Give me a window seat.",
+      "right": "Could I have a window seat, please?",
+      "whyAz": "Əmr cümləsi tanımadığın adama kobud səslənir. İngiliscədə nəzakət sualda və «could», «please» sözlərindədir.",
+      "tag": "politeness"
+    },
+    {
+      "wrong": "Could you say me where gate twelve is?",
+      "right": "Could you tell me where gate twelve is?",
+      "whyAz": "Məlumat istəyəndə «tell me» deyirik. «Say» sözündən sonra isə deyilən sözlər gəlir: «say it again».",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "Could you tell me is this the right queue?",
+      "right": "Could you tell me if this is the right queue?",
+      "whyAz": "Bəli-xeyr sualında «if» lazımdır, ondan sonra isə adi sıra gəlir: «this is».",
+      "tag": "question-form"
+    }
+  ],
+  "related": ["g-a1-question-words", "g-a1-can-ability", "g-a1-would-like", "g-a1-imperatives", "g-a1-word-order-svo", "g-a1-third-person-s"],
+  "testYourselfIds": [
+    "ex-a2-01-010",
+    "ex-a2-01-012",
+    "ex-a2-01-014",
+    "ex-a2-01-015",
+    "ex-a2-01-017"
+  ],
+  "taughtIn": ["u-a2-01"]
+}

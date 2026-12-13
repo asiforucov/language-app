@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-16-1", "level": "A1", "unitId": "u-a1-16",
+    "scenarioAz": "Onlayn English Club, bazar ertəsi səhər. Hannah Kamrandan həftə sonunu soruşur.",
+    "scenarioEn": "Online English Club, Monday morning. Hannah asks Kamran about his weekend.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-16-1-l1", "speaker": "hannah", "en": "Good morning, Kamran! Did you have a good weekend?", "az": "Sabahın xeyir, Kamran! Həftə sonun yaxşı keçdi?", "chunkIds": ["ch-did-you-have-a-good-weekend"] },
+      { "id": "dl-a1-16-1-l2", "speaker": "kamran", "en": "Yes, I did, thanks. I visited my uncle on Sunday.", "az": "Hə, yaxşı keçdi, sağ ol. Bazar günü dayıma baş çəkdim.", "chunkIds": ["ch-yes-i-did", "ch-i-visited-my-aunt"] },
+      { "id": "dl-a1-16-1-l3", "speaker": "hannah", "en": "Nice! What did you do there?", "az": "Əla! Orada nə etdin?", "chunkIds": ["ch-what-did-you-do"] },
+      { "id": "dl-a1-16-1-l4", "speaker": "kamran", "en": "We played chess and cooked lunch. And you?", "az": "Şahmat oynadıq və nahar hazırladıq. Bəs sən?" },
+      { "id": "dl-a1-16-1-l5", "speaker": "hannah", "en": "I stayed at home and watched a film.", "az": "Mən evdə qaldım və film izlədim.", "chunkIds": ["ch-i-stayed-at-home"] },
+      { "id": "dl-a1-16-1-l6", "speaker": "kamran", "en": "Did you enjoy the film?", "az": "Film xoşuna gəldi?", "chunkIds": ["ch-did-you-watch-the-movie"] },
+      { "id": "dl-a1-16-1-l7", "speaker": "hannah", "en": "No, I didn't. It was boring!", "az": "Yox, xoşuma gəlmədi. Darıxdırıcı idi!", "chunkIds": ["ch-no-i-didnt"] },
+      { "id": "dl-a1-16-1-l8", "speaker": "kamran", "en": "That's too bad. Watch a funny movie next weekend!", "az": "Heyf! Gələn həftə sonu məzəli film izlə!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-16-2", "level": "A1", "unitId": "u-a1-16",
+    "scenarioAz": "Bazar ertəsi axşam, evdə. Kamran Leylanın həftə sonu haqqında soruşur.",
+    "scenarioEn": "Monday evening, at home. Kamran asks Leyla about her weekend.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-16-2-l1", "speaker": "kamran", "en": "Leyla, it's my turn! What did you do at the studio?", "az": "Leyla, indi növbə məndədir! Studiyada nə etdin?", "chunkIds": ["ch-what-did-you-do"] },
+      { "id": "dl-a1-16-2-l2", "speaker": "leyla", "en": "We worked all day. We listened to new songs.", "az": "Bütün gün işlədik. Yeni mahnılara qulaq asdıq." },
+      { "id": "dl-a1-16-2-l3", "speaker": "kamran", "en": "Did you play the piano?", "az": "Piano çaldın?", "chunkIds": ["ch-did-you-watch-the-movie"] },
+      { "id": "dl-a1-16-2-l4", "speaker": "leyla", "en": "Yes, I did! And I tried a new sound.", "az": "Hə, çaldım! Bir də yeni səs sınadım.", "chunkIds": ["ch-yes-i-did"] },
+      { "id": "dl-a1-16-2-l5", "speaker": "kamran", "en": "Did you stay there at night?", "az": "Gecə orada qaldın?" },
+      { "id": "dl-a1-16-2-l6", "speaker": "leyla", "en": "No, I didn't. I walked home at eleven.", "az": "Yox, qalmadım. Saat on birdə evə piyada gəldim.", "chunkIds": ["ch-no-i-didnt"] },
+      { "id": "dl-a1-16-2-l7", "speaker": "kamran", "en": "Alone? Was it dark?", "az": "Tək? Qaranlıq idi?" },
+      { "id": "dl-a1-16-2-l8", "speaker": "leyla", "en": "Yes, it was. But I wasn't afraid!", "az": "Hə, idi. Amma qorxmadım!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

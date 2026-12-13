@@ -1,0 +1,124 @@
+[
+  {
+    "id": "ch-im-looking-for", "kind": "chunk", "text": "I'm looking for the museum.", "meaningAz": "Muzeyi axtarıram.",
+    "function": "say-looking-for", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the station", "the bank", "Icherisheher"] }],
+    "examples": [
+      { "id": "eg-im-looking-for-1", "en": "I'm looking for the station.", "az": "Stansiyanı axtarıram.", "highlight": "looking for" },
+      { "id": "eg-im-looking-for-2", "en": "Excuse me, I'm looking for a pharmacy.", "az": "Bağışlayın, aptek axtarıram.", "highlight": "looking for" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13", "ipaHint": "aɪm ˈlʊkɪŋ fɔːr ðə mjuˈziːəm"
+  },
+  {
+    "id": "ch-excuse-me-where-is", "kind": "chunk", "text": "Excuse me, where is the bank?", "meaningAz": "Bağışlayın, bank haradadır?",
+    "function": "ask-where", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the bank", "the hotel", "the pharmacy"] }],
+    "examples": [
+      { "id": "eg-excuse-me-where-is-1", "en": "Excuse me, where is the hotel?", "az": "Bağışlayın, otel haradadır?", "highlight": "where is" },
+      { "id": "eg-excuse-me-where-is-2", "en": "Excuse me, where is the pharmacy?", "az": "Bağışlayın, aptek haradadır?", "highlight": "where is" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13", "ipaHint": "ɪkˈskjuːz miː wer ɪz ðə bæŋk"
+  },
+  {
+    "id": "ch-how-do-i-get-to", "kind": "chunk", "text": "How do I get to the museum?", "meaningAz": "Muzeyə necə gedim?",
+    "function": "ask-route", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the museum", "the airport", "the station"] }],
+    "examples": [
+      { "id": "eg-how-do-i-get-to-1", "en": "How do I get to the airport?", "az": "Hava limanına necə gedim?", "highlight": "How do I get to" },
+      { "id": "eg-how-do-i-get-to-2", "en": "Excuse me, how do I get to the park?", "az": "Bağışlayın, parka necə gedim?", "highlight": "how do I get to" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13", "ipaHint": "haʊ duː aɪ ɡet tuː ðə mjuˈziːəm"
+  },
+  {
+    "id": "ch-is-it-far", "kind": "chunk", "text": "Is it far from here?", "meaningAz": "Buradan uzaqdır?",
+    "function": "ask-distance", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-is-it-far-1", "en": "Is the hospital far from here?", "az": "Xəstəxana buradan uzaqdır?", "highlight": "far from here" },
+      { "id": "eg-is-it-far-2", "en": "Is it far? No, it's near.", "az": "Uzaqdır? Yox, yaxındır.", "highlight": "Is it far" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13", "ipaHint": "ɪz ɪt fɑːr frʌm hɪr"
+  },
+  {
+    "id": "ch-go-straight-then-turn", "kind": "chunk", "text": "Go straight, then turn left.", "meaningAz": "Düz get, sonra sola dön.",
+    "function": "give-route", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "direction", "examples": ["left", "right"] }],
+    "examples": [
+      { "id": "eg-go-straight-then-turn-1", "en": "Go straight, then turn right.", "az": "Düz get, sonra sağa dön.", "highlight": "Go straight" },
+      { "id": "eg-go-straight-then-turn-2", "en": "Go straight for two minutes, then turn left.", "az": "İki dəqiqə düz get, sonra sola dön.", "highlight": "then turn left" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13"
+  },
+  {
+    "id": "ch-turn-right-at-the", "kind": "chunk", "text": "Turn right at the traffic light.", "meaningAz": "İşıqforda sağa dön.",
+    "function": "give-turn", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the traffic light", "the corner", "the bank"] }],
+    "examples": [
+      { "id": "eg-turn-right-at-the-1", "en": "Turn left at the bank.", "az": "Bankın yanında sola dön.", "highlight": "Turn left at" },
+      { "id": "eg-turn-right-at-the-2", "en": "Turn right at the corner.", "az": "Döngədə sağa dön.", "highlight": "Turn right at" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13"
+  },
+  {
+    "id": "ch-go-past-the-school", "kind": "chunk", "text": "Go past the school.", "meaningAz": "Məktəbin yanından keç.",
+    "function": "give-landmark", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the school", "the bank", "the hospital"] }],
+    "examples": [
+      { "id": "eg-go-past-the-school-1", "en": "Go past the bank.", "az": "Bankın yanından keç.", "highlight": "Go past" },
+      { "id": "eg-go-past-the-school-2", "en": "Go past the hospital, then turn right.", "az": "Xəstəxananın yanından keç, sonra sağa dön.", "highlight": "Go past" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13"
+  },
+  {
+    "id": "ch-take-the-second-street", "kind": "chunk", "text": "Take the second street on the left.", "meaningAz": "Soldan ikinci küçəyə dön.",
+    "function": "give-street", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "number", "examples": ["first", "second", "third"] },
+      { "name": "side", "examples": ["left", "right"] }
+    ],
+    "examples": [
+      { "id": "eg-take-the-second-street-1", "en": "Take the first street on the right.", "az": "Sağdan birinci küçəyə dön.", "highlight": "Take the first street" },
+      { "id": "eg-take-the-second-street-2", "en": "Take the third street on the left.", "az": "Soldan üçüncü küçəyə dön.", "highlight": "Take the third street" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13"
+  },
+  {
+    "id": "ch-its-on-the-left", "kind": "chunk", "text": "It's on the left.", "meaningAz": "Sol tərəfdədir.",
+    "function": "say-side", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "side", "examples": ["left", "right"] }],
+    "examples": [
+      { "id": "eg-its-on-the-left-1", "en": "It's on the right, next to the bank.", "az": "Sağ tərəfdədir, bankın yanında.", "highlight": "on the right" },
+      { "id": "eg-its-on-the-left-2", "en": "The station is on the left.", "az": "Stansiya sol tərəfdədir.", "highlight": "on the left" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13"
+  },
+  {
+    "id": "ch-its-opposite-the-park", "kind": "chunk", "text": "It's opposite the park.", "meaningAz": "Parkın qarşısındadır.",
+    "function": "say-opposite", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the park", "the bank", "the station"] }],
+    "examples": [
+      { "id": "eg-its-opposite-the-park-1", "en": "It's opposite the hotel.", "az": "Otelin qarşısındadır.", "highlight": "opposite" },
+      { "id": "eg-its-opposite-the-park-2", "en": "The cafe is opposite the school.", "az": "Kafe məktəbin qarşısındadır.", "highlight": "opposite" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13"
+  },
+  {
+    "id": "ch-five-minutes-from-here", "kind": "chunk", "text": "It's five minutes from here.", "meaningAz": "Buradan beş dəqiqəlik yoldur.",
+    "function": "say-time-distance", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["two minutes", "five minutes", "ten minutes"] }],
+    "examples": [
+      { "id": "eg-five-minutes-from-here-1", "en": "It's ten minutes from here.", "az": "Buradan on dəqiqəlik yoldur.", "highlight": "minutes from here" },
+      { "id": "eg-five-minutes-from-here-2", "en": "The museum is two minutes from here.", "az": "Muzey buradan iki dəqiqəlik yoldur.", "highlight": "minutes from here" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13", "ipaHint": "ɪts faɪv ˈmɪnɪts frʌm hɪr"
+  },
+  {
+    "id": "ch-dont-turn-right", "kind": "chunk", "text": "Don't turn right!", "meaningAz": "Sağa dönmə!",
+    "function": "say-dont", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "action", "examples": ["turn right", "cross here", "stop here"] }],
+    "examples": [
+      { "id": "eg-dont-turn-right-1", "en": "Don't cross the bridge.", "az": "Körpüdən keçmə.", "highlight": "Don't cross" },
+      { "id": "eg-dont-turn-right-2", "en": "Don't stop here, please.", "az": "Burada dayanma, zəhmət olmasa.", "highlight": "Don't stop" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-13", "ipaHint": "doʊnt tɜːrn raɪt"
+  }
+]

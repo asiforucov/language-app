@@ -1,0 +1,477 @@
+[
+  {
+    "id": "w-eleven", "kind": "word", "lemma": "eleven", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ɪˈlevən/", "uk": "/ɪˈlevən/" },
+    "respellAz": { "us": "iˈlevın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on bir"],
+        "examples": [
+          { "id": "eg-eleven-1", "en": "It's eleven manat.", "az": "On bir manatdır.", "highlight": "eleven", "cefr": "A0" },
+          { "id": "eg-eleven-2", "en": "Ten, eleven, twelve!", "az": "On, on bir, on iki!", "highlight": "eleven", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["eleven manat", "ten, eleven, twelve"],
+    "noteAz": "Vurğu ikinci hecadadır: i-LE-vın. Sondakı -ven zəif oxunur.",
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-twelve", "kind": "word", "lemma": "twelve", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/twelv/", "uk": "/twelv/" },
+    "respellAz": { "us": "twelv" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on iki"],
+        "examples": [
+          { "id": "eg-twelve-1", "en": "Two for twelve manat.", "az": "On iki manata iki dənə.", "highlight": "twelve", "cefr": "A0" },
+          { "id": "eg-twelve-2", "en": "I'm twelve.", "az": "Mən on iki yaşındayam.", "highlight": "twelve", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["twelve manat", "twelve euros"],
+    "noteAz": "«tw» birlikdə oxunur: dodaqlarını yığıb w de, v yox. Sonda l və v: twelv.",
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-thirteen", "kind": "word", "lemma": "thirteen", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˌθɝːˈtiːn/", "uk": "/ˌθɜːˈtiːn/" },
+    "respellAz": { "us": "θörˈtiin", "uk": "θöˈtiin" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on üç"],
+        "examples": [
+          { "id": "eg-thirteen-1", "en": "I'm thirteen.", "az": "Mən on üç yaşındayam.", "highlight": "thirteen", "cefr": "A0" },
+          { "id": "eg-thirteen-2", "en": "Thirteen, not thirty.", "az": "On üç, otuz yox.", "highlight": "Thirteen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["thirteen manat", "thirteen or thirty"],
+    "noteAz": "Vurğu sondadır: thör-TİİN. thirty-də isə vurğu əvvəldədir.",
+    "confusableWith": ["w-thirty"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-fourteen", "kind": "word", "lemma": "fourteen", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˌfɔːrˈtiːn/", "uk": "/ˌfɔːˈtiːn/" },
+    "respellAz": { "us": "foorˈtiin", "uk": "fooˈtiin" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on dörd"],
+        "examples": [
+          { "id": "eg-fourteen-1", "en": "It's fourteen manat.", "az": "On dörd manatdır.", "highlight": "fourteen", "cefr": "A0" },
+          { "id": "eg-fourteen-2", "en": "Are you fourteen?", "az": "Sən on dörd yaşındasan?", "highlight": "fourteen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["fourteen manat", "fourteen or forty"],
+    "noteAz": "Vurğu sondadır: for-TİİN. Yazıda u var: fourteen. forty-də u yoxdur.",
+    "confusableWith": ["w-forty"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-fifteen", "kind": "word", "lemma": "fifteen", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˌfɪfˈtiːn/", "uk": "/ˌfɪfˈtiːn/" },
+    "respellAz": { "us": "fifˈtiin" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on beş"],
+        "examples": [
+          { "id": "eg-fifteen-1", "en": "A pizza is fifteen manat.", "az": "Pitsa on beş manatdır.", "highlight": "fifteen", "cefr": "A0" },
+          { "id": "eg-fifteen-2", "en": "I'm fifteen.", "az": "Mən on beş yaşındayam.", "highlight": "fifteen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["fifteen manat", "fifteen or fifty"],
+    "noteAz": "Vurğu sondadır: fif-TİİN. fifty-dən fərqi: sonda uzun «iin» və n var.",
+    "confusableWith": ["w-fifty"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-sixteen", "kind": "word", "lemma": "sixteen", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˌsɪksˈtiːn/", "uk": "/ˌsɪksˈtiːn/" },
+    "respellAz": { "us": "siksˈtiin" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on altı"],
+        "examples": [
+          { "id": "eg-sixteen-1", "en": "The album is sixteen manat.", "az": "Albom on altı manatdır.", "highlight": "sixteen", "cefr": "A0" },
+          { "id": "eg-sixteen-2", "en": "Are you sixteen?", "az": "Sən on altı yaşındasan?", "highlight": "sixteen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["sixteen manat", "sixteen or sixty"],
+    "noteAz": "Vurğu sondadır: siks-TİİN. sixty ilə qarışdırma.",
+    "confusableWith": ["w-sixty"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-seventeen", "kind": "word", "lemma": "seventeen", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˌsevənˈtiːn/", "uk": "/ˌsevənˈtiːn/" },
+    "respellAz": { "us": "sevınˈtiin" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on yeddi"],
+        "examples": [
+          { "id": "eg-seventeen-1", "en": "A taxi is seventeen manat.", "az": "Taksi on yeddi manatdır.", "highlight": "seventeen", "cefr": "A0" },
+          { "id": "eg-seventeen-2", "en": "I'm seventeen.", "az": "Mən on yeddi yaşındayam.", "highlight": "seventeen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["seventeen manat", "seventeen or seventy"],
+    "noteAz": "Vurğu sondadır: se-vın-TİİN. seventy ilə qarışdırma.",
+    "confusableWith": ["w-seventy"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-eighteen", "kind": "word", "lemma": "eighteen", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˌeɪˈtiːn/", "uk": "/ˌeɪˈtiːn/" },
+    "respellAz": { "us": "eyˈtiin" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on səkkiz"],
+        "examples": [
+          { "id": "eg-eighteen-1", "en": "It's eighteen euros.", "az": "On səkkiz avrodur.", "highlight": "eighteen", "cefr": "A0" },
+          { "id": "eg-eighteen-2", "en": "Are you eighteen?", "az": "Sən on səkkiz yaşındasan?", "highlight": "eighteen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["eighteen manat", "eighteen or eighty"],
+    "noteAz": "«eigh» «ey» kimi oxunur: ey-TİİN. Vurğu sondadır.",
+    "confusableWith": ["w-eighty"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-nineteen", "kind": "word", "lemma": "nineteen", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˌnaɪnˈtiːn/", "uk": "/ˌnaɪnˈtiːn/" },
+    "respellAz": { "us": "naynˈtiin" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on doqquz"],
+        "examples": [
+          { "id": "eg-nineteen-1", "en": "It's nineteen dollars.", "az": "On doqquz dollardır.", "highlight": "nineteen", "cefr": "A0" },
+          { "id": "eg-nineteen-2", "en": "I'm nineteen.", "az": "Mən on doqquz yaşındayam.", "highlight": "nineteen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["nineteen manat", "nineteen or ninety"],
+    "noteAz": "Vurğu sondadır: nayn-TİİN. ninety ilə qarışdırma.",
+    "confusableWith": ["w-ninety"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-twenty", "kind": "word", "lemma": "twenty", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈtwenti/", "uk": "/ˈtwenti/" },
+    "respellAz": { "us": "ˈtwenti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iyirmi"],
+        "examples": [
+          { "id": "eg-twenty-1", "en": "The concert is twenty manat.", "az": "Konsert iyirmi manatdır.", "highlight": "twenty", "cefr": "A0" },
+          { "id": "eg-twenty-2", "en": "Twenty euros? That's too expensive!", "az": "İyirmi avro? Bu çox bahadır!", "highlight": "Twenty", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["twenty manat", "twenty-one"],
+    "noteAz": "Vurğu əvvəldədir: TWEN-ti. tw birlikdə oxunur, v demə.",
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-old", "kind": "word", "lemma": "old", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/oʊld/", "uk": "/əʊld/" },
+    "respellAz": { "us": "ould" },
+    "forms": { "comp": "older", "sup": "oldest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["köhnə", "yaşlı"],
+        "examples": [
+          { "id": "eg-old-1", "en": "That's an old camera.", "az": "Bu köhnə kameradır.", "highlight": "old", "cefr": "A0" },
+          { "id": "eg-old-2", "en": "How old are you?", "az": "Neçə yaşındasan?", "highlight": "old", "cefr": "A0" }
+        ] }
+    ],
+    "antonyms": ["new"],
+    "collocations": ["old camera", "How old are you?"],
+    "noteAz": "How old are you? = neçə yaşındasan? Yaşı deyəndə «have» yox, I'm deyirik: I'm twenty.",
+    "themes": ["daily", "people"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-thirty", "kind": "word", "lemma": "thirty", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈθɝːti/", "uk": "/ˈθɜːti/" },
+    "respellAz": { "us": "ˈθörti", "uk": "ˈθöti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["otuz"],
+        "examples": [
+          { "id": "eg-thirty-1", "en": "It's thirty manat.", "az": "Otuz manatdır.", "highlight": "thirty", "cefr": "A0" },
+          { "id": "eg-thirty-2", "en": "Thirty, not thirteen.", "az": "Otuz, on üç yox.", "highlight": "Thirty", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["thirty manat", "thirty-five"],
+    "noteAz": "Vurğu əvvəldədir: THÖR-ti. thirteen-dən fərqi: sonda uzun «iin» yoxdur.",
+    "confusableWith": ["w-thirteen"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-forty", "kind": "word", "lemma": "forty", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈfɔːrti/", "uk": "/ˈfɔːti/" },
+    "respellAz": { "us": "ˈfoorti", "uk": "ˈfooti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qırx"],
+        "examples": [
+          { "id": "eg-forty-1", "en": "The hotel is forty euros.", "az": "Otel qırx avrodur.", "highlight": "forty", "cefr": "A0" },
+          { "id": "eg-forty-2", "en": "Forty, not fourteen.", "az": "Qırx, on dörd yox.", "highlight": "Forty", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["forty manat", "forty-two"],
+    "noteAz": "Vurğu əvvəldədir: FOR-ti. Yazıda u yoxdur, four və fourteen-dən fərqli.",
+    "confusableWith": ["w-fourteen"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-fifty", "kind": "word", "lemma": "fifty", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈfɪfti/", "uk": "/ˈfɪfti/" },
+    "respellAz": { "us": "ˈfifti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əlli"],
+        "examples": [
+          { "id": "eg-fifty-1", "en": "The camera is fifty manat.", "az": "Kamera əlli manatdır.", "highlight": "fifty", "cefr": "A0" },
+          { "id": "eg-fifty-2", "en": "Fifty, not fifteen.", "az": "Əlli, on beş yox.", "highlight": "Fifty", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["fifty manat", "fifty-five"],
+    "noteAz": "Vurğu əvvəldədir: FİF-ti. fifteen-dən fərqi: sonda uzun «iin» yoxdur.",
+    "confusableWith": ["w-fifteen"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-sixty", "kind": "word", "lemma": "sixty", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈsɪksti/", "uk": "/ˈsɪksti/" },
+    "respellAz": { "us": "ˈsiksti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["altmış"],
+        "examples": [
+          { "id": "eg-sixty-1", "en": "The guitar is sixty manat.", "az": "Gitara altmış manatdır.", "highlight": "sixty", "cefr": "A0" },
+          { "id": "eg-sixty-2", "en": "Sixty, not sixteen.", "az": "Altmış, on altı yox.", "highlight": "Sixty", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["sixty manat", "sixty-seven"],
+    "noteAz": "Vurğu əvvəldədir: SİK-sti. sixteen-dən fərqi: sonda uzun «iin» yoxdur.",
+    "confusableWith": ["w-sixteen"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-seventy", "kind": "word", "lemma": "seventy", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈsevənti/", "uk": "/ˈsevənti/" },
+    "respellAz": { "us": "ˈsevınti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yetmiş"],
+        "examples": [
+          { "id": "eg-seventy-1", "en": "The radio is seventy manat.", "az": "Radio yetmiş manatdır.", "highlight": "seventy", "cefr": "A0" },
+          { "id": "eg-seventy-2", "en": "Seventy, not seventeen.", "az": "Yetmiş, on yeddi yox.", "highlight": "Seventy", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["seventy manat", "seventy-eight"],
+    "noteAz": "Vurğu əvvəldədir: SE-vın-ti. seventeen-dən fərqi: sonda uzun «iin» yoxdur.",
+    "confusableWith": ["w-seventeen"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-eighty", "kind": "word", "lemma": "eighty", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈeɪti/", "uk": "/ˈeɪti/" },
+    "respellAz": { "us": "ˈeyti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səksən"],
+        "examples": [
+          { "id": "eg-eighty-1", "en": "The studio is eighty euros.", "az": "Studiya səksən avrodur.", "highlight": "eighty", "cefr": "A0" },
+          { "id": "eg-eighty-2", "en": "Eighty, not eighteen.", "az": "Səksən, on səkkiz yox.", "highlight": "Eighty", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["eighty manat", "eighty-four"],
+    "noteAz": "Vurğu əvvəldədir: EY-ti. eight (8) ilə eighty (80) fərqlidir: sonda ti var.",
+    "confusableWith": ["w-eighteen"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-ninety", "kind": "word", "lemma": "ninety", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈnaɪnti/", "uk": "/ˈnaɪnti/" },
+    "respellAz": { "us": "ˈnaynti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["doxsan"],
+        "examples": [
+          { "id": "eg-ninety-1", "en": "The server is ninety dollars.", "az": "Server doxsan dollardır.", "highlight": "ninety", "cefr": "A0" },
+          { "id": "eg-ninety-2", "en": "Ninety, not nineteen.", "az": "Doxsan, on doqquz yox.", "highlight": "Ninety", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["ninety manat", "ninety-nine"],
+    "noteAz": "Vurğu əvvəldədir: NAYN-ti. Yazılışı: nine + ty = ninety.",
+    "confusableWith": ["w-nineteen"],
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-money", "kind": "word", "lemma": "money", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈmʌni/", "uk": "/ˈmʌni/" },
+    "respellAz": { "us": "ˈmani" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pul"],
+        "examples": [
+          { "id": "eg-money-1", "en": "My money is in the bank.", "az": "Pulum bankdadır.", "highlight": "money", "cefr": "A0" },
+          { "id": "eg-money-2", "en": "Money: manat, dollar, euro.", "az": "Pul: manat, dollar, avro.", "highlight": "Money", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["my money", "money in the bank"],
+    "image": { "kind": "emoji", "value": "1f4b0", "altAz": "pul kisəsi" },
+    "noteAz": "«o» hərfi «a» kimi oxunur: MA-ni, mo-ni yox.",
+    "themes": ["money", "daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-manat", "kind": "word", "lemma": "manat", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/məˈnɑːt/", "uk": "/məˈnɑːt/" },
+    "respellAz": { "us": "mıˈnaat" },
+    "senses": [
+      { "n": 1, "meaningAz": ["manat"],
+        "examples": [
+          { "id": "eg-manat-1", "en": "A coffee is two manat.", "az": "Qəhvə iki manatdır.", "highlight": "manat", "cefr": "A0" },
+          { "id": "eg-manat-2", "en": "Fifty manat? That's too expensive.", "az": "Əlli manat? Bu çox bahadır.", "highlight": "manat", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["five manat", "ten manat"],
+    "image": { "kind": "emoji", "value": "1fa99", "altAz": "sikkə" },
+    "cognate": "true",
+    "noteAz": "Bizim manat: mı-NAAT, vurğu sondadır. Rəqəmdən sonra da dəyişmir: five manat.",
+    "themes": ["money", "daily", "travel"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-dollar", "kind": "word", "lemma": "dollar", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈdɑːlər/", "uk": "/ˈdɒlə/" },
+    "respellAz": { "us": "ˈdaalır", "uk": "ˈdolı" },
+    "forms": { "plural": "dollars" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dollar"],
+        "examples": [
+          { "id": "eg-dollar-1", "en": "It's ten dollars.", "az": "On dollardır.", "highlight": "dollars", "cefr": "A0" },
+          { "id": "eg-dollar-2", "en": "One dollar, two dollars.", "az": "Bir dollar, iki dollar.", "highlight": "dollars", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["ten dollars", "one dollar"],
+    "image": { "kind": "emoji", "value": "1f4b5", "altAz": "dollar əskinası" },
+    "cognate": "true",
+    "noteAz": "Vurğu əvvəldədir: DAA-lır. Rəqəmdən sonra -s alır: ten dollars. Manat isə dəyişmir.",
+    "themes": ["money", "daily", "travel"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-euro", "kind": "word", "lemma": "euro", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈjʊroʊ/", "uk": "/ˈjʊərəʊ/" },
+    "respellAz": { "us": "ˈyurou", "uk": "ˈyuırou" },
+    "forms": { "plural": "euros" },
+    "senses": [
+      { "n": 1, "meaningAz": ["avro"],
+        "examples": [
+          { "id": "eg-euro-1", "en": "A coffee is three euros.", "az": "Qəhvə üç avrodur.", "highlight": "euros", "cefr": "A0" },
+          { "id": "eg-euro-2", "en": "It's twenty euros.", "az": "İyirmi avrodur.", "highlight": "euros", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["twenty euros", "one euro"],
+    "image": { "kind": "emoji", "value": "1f4b6", "altAz": "avro əskinası" },
+    "cognate": "partial",
+    "noteAz": "Vurğu əvvəldədir: YU-rou. Rəqəmdən sonra -s alır: twenty euros.",
+    "themes": ["money", "daily", "travel"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-price", "kind": "word", "lemma": "price", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/praɪs/", "uk": "/praɪs/" },
+    "respellAz": { "us": "prays" },
+    "forms": { "plural": "prices" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qiymət"],
+        "examples": [
+          { "id": "eg-price-1", "en": "The price is five manat.", "az": "Qiymət beş manatdır.", "highlight": "price", "cefr": "A0" },
+          { "id": "eg-price-2", "en": "What's the price?", "az": "Qiyməti nə qədərdir?", "highlight": "price", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["good price", "the price"],
+    "image": { "kind": "emoji", "value": "1f3f7", "altAz": "qiymət etiketi" },
+    "cognate": "partial",
+    "noteAz": "Sonda kar s səsi var: prays, prayz yox.",
+    "themes": ["money", "daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-cheap", "kind": "word", "lemma": "cheap", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/tʃiːp/", "uk": "/tʃiːp/" },
+    "respellAz": { "us": "çiip" },
+    "forms": { "comp": "cheaper", "sup": "cheapest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ucuz"],
+        "examples": [
+          { "id": "eg-cheap-1", "en": "Two manat? That's cheap!", "az": "İki manat? Bu ucuzdur!", "highlight": "cheap", "cefr": "A0" },
+          { "id": "eg-cheap-2", "en": "The coffee is cheap.", "az": "Qəhvə ucuzdur.", "highlight": "cheap", "cefr": "A0" }
+        ] }
+    ],
+    "antonyms": ["expensive"],
+    "collocations": ["cheap hotel", "cheap taxi"],
+    "noteAz": "«ch» «ç» kimi oxunur. Uzun «ii» səsi var: çiip.",
+    "themes": ["money", "daily", "travel"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-expensive", "kind": "word", "lemma": "expensive", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/ɪkˈspensɪv/", "uk": "/ɪkˈspensɪv/" },
+    "respellAz": { "us": "ikˈspensiv" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baha", "bahalı"],
+        "examples": [
+          { "id": "eg-expensive-1", "en": "The hotel is expensive.", "az": "Otel bahadır.", "highlight": "expensive", "cefr": "A0" },
+          { "id": "eg-expensive-2", "en": "Fifty euros? That's expensive!", "az": "Əlli avro? Bu bahadır!", "highlight": "expensive", "cefr": "A0" }
+        ] }
+    ],
+    "antonyms": ["cheap"],
+    "collocations": ["expensive hotel", "too expensive"],
+    "noteAz": "Vurğu ikinci hecadadır: ik-SPEN-siv. ex- «eks» yox, «ik» kimi oxunur.",
+    "themes": ["money", "daily", "travel"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "w-hundred", "kind": "word", "lemma": "hundred", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈhʌndrəd/", "uk": "/ˈhʌndrəd/" },
+    "respellAz": { "us": "ˈhandrıd" },
+    "forms": { "plural": "hundreds" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yüz"],
+        "examples": [
+          { "id": "eg-hundred-1", "en": "One hundred manat.", "az": "Yüz manat.", "highlight": "hundred", "cefr": "A0" },
+          { "id": "eg-hundred-2", "en": "Ninety-nine, one hundred!", "az": "Doxsan doqquz, yüz!", "highlight": "one hundred", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["one hundred manat", "ninety-nine"],
+    "image": { "kind": "emoji", "value": "1f4af", "altAz": "100 yazılmış qırmızı işarə" },
+    "noteAz": "Vurğu əvvəldədir: HAN-drıd. u hərfi «a» kimi oxunur.",
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-05"
+  }
+]

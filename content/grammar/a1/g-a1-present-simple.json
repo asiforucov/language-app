@@ -1,0 +1,132 @@
+{
+  "id": "g-a1-present-simple",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Present Simple: hər gün nə edirsən",
+  "titleEn": "Present Simple (I, you, we, they)",
+  "summaryAz": "Hər gün təkrarlanan işləri Present Simple ilə deyirik. I, you, we, they ilə feil dəyişmir, inkarda isə feilin qarşısına don't qoyulur.",
+  "discovery": {
+    "examples": [
+      { "en": "I get up at seven.", "az": "Saat yeddidə dururam.", "highlight": ["get up"] },
+      { "en": "We have breakfast at eight.", "az": "Saat səkkizdə səhər yeməyi yeyirik.", "highlight": ["have"] },
+      { "en": "I don't get up at six.", "az": "Saat altıda durmuram.", "highlight": ["don't get up"] },
+      { "en": "You don't have breakfast.", "az": "Sən səhər yeməyi yemirsən.", "highlight": ["don't have"] }
+    ],
+    "questionAz": "Azərbaycanca feil sonluq alır: dur-uram, dur-muram. İngiliscə cümlələrdə feil dəyişirmi? İnkarda nə əlavə olunur?",
+    "answerAz": "Feil dəyişmir: I get up, we have. İnkarda feilin qarşısına don't qoyulur: I don't get up. Azərbaycanca inkar sonluğu (-mır, -mir) olan yerdə ingiliscədə ayrıca söz var."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Hər gün və ya mütəmadi təkrarlanan işləri **Present Simple** ilə deyirik. **I, you, we, they** ilə feil olduğu kimi qalır, heç bir sonluq əlavə olunmur: **I get up at seven.** **We have breakfast at eight.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Təsdiq: **I / you / we / they** + feil. **I get up** at seven. **You have** lunch at one.",
+        "İnkar: **I / you / we / they** + **don't** + feil (don't əlavə olunur). **I don't get up** at six. **We don't have** lunch at home.",
+        "Vaxt cümlənin sonunda dayanır: I get up **at seven**. Azərbaycanca vaxt adətən əvvəldə olur: «Hər gün saat yeddidə dururam»."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "**don't** = **do not**. Danışıqda həmişə **don't** deyirik. Sən artıq **I don't understand** deyirsən: bu da eyni qaydadır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca inkar feilin içindədir: «durmuram». İngiliscədə ayrıca söz lazımdır: **I don't get up.** **I not get up** deyilmir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Vaxt üçün üç ayrı söz var: saat üçün **at** (at seven), günün hissələri üçün **in** (in the morning, in the evening), gecə üçün **at night**. Azərbaycanca hamısı «-da/-də» ilə deyilir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «evə gedirəm», «evdən çıxıram» -ə və -dən sonluqları ilə deyilir. İngiliscədə home-dan əvvəl to və from yoxdur: **I go home. I leave home.** Amma: **I go to bed.**"
+    },
+    {
+      "kind": "example",
+      "en": "I don't have breakfast. I have coffee.",
+      "az": "Səhər yeməyi yemirəm. Qəhvə içirəm.",
+      "highlight": "don't have"
+    }
+  ],
+  "forms": {
+    "caption": "Present Simple: I, you, we, they",
+    "columns": ["", "Təsdiq", "İnkar"],
+    "rows": [
+      ["I", "I get up at seven.", "I don't get up at seven."],
+      ["you", "You have lunch at one.", "You don't have lunch at one."],
+      ["we", "We start at nine.", "We don't start at nine."],
+      ["they", "They leave home at eight.", "They don't leave home at eight."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Mən saat yeddidə dururam.",
+      "en": "I get up at seven.",
+      "noteAz": "Azərbaycanca feil sonluq alır (dur-uram). İngiliscədə I ilə feil olduğu kimi qalır: get up."
+    },
+    {
+      "az": "Mən saat altıda durmuram.",
+      "en": "I don't get up at six.",
+      "noteAz": "«durmuram» bir sözdür, ingiliscədə iki söz lazımdır: don't + get up."
+    },
+    {
+      "az": "Biz evdə nahar etmirik.",
+      "en": "We don't have lunch at home.",
+      "noteAz": "«nahar etmək» ingiliscədə have lunch olur. İnkarda have dəyişmir: don't have."
+    },
+    {
+      "az": "Mən hər gün səhər yeməyi yeyirəm.",
+      "en": "I have breakfast every day.",
+      "noteAz": "Azərbaycanca «hər gün» əvvəldə dayanır. İngiliscədə isə adətən sonda gəlir: every day."
+    },
+    {
+      "az": "Mən saat altıda evə gedirəm.",
+      "en": "I go home at six.",
+      "noteAz": "«evə» -ə sonluğu ilə deyilir. İngiliscədə home-dan əvvəl to yoxdur."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I not get up at six.",
+      "right": "I don't get up at six.",
+      "whyAz": "İnkar üçün feilin qarşısında don't lazımdır, tək not kifayət deyil.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "I every day have breakfast.",
+      "right": "I have breakfast every day.",
+      "whyAz": "Feil cümlədə I-dan dərhal sonra gəlir. Vaxt sözü sonda dayanır.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "I go to home at six.",
+      "right": "I go home at six.",
+      "whyAz": "home-dan əvvəl to yazılmır.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "I arrive to the office at nine.",
+      "right": "I arrive at the office at nine.",
+      "whyAz": "Gəlib çatdığın yer üçün arrive-dan sonra at işlənir.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "I sleep in the night.",
+      "right": "I sleep at night.",
+      "whyAz": "Gecə üçün at night deyilir. in the morning kimi ifadələr isə in ilə gedir.",
+      "tag": "preposition"
+    }
+  ],
+  "related": ["g-a1-be-present", "g-a1-prepositions-place"],
+  "testYourselfIds": [
+    "ex-a1-05-008",
+    "ex-a1-05-009",
+    "ex-a1-05-010",
+    "ex-a1-05-011",
+    "ex-a1-05-013"
+  ],
+  "taughtIn": ["u-a1-05"]
+}

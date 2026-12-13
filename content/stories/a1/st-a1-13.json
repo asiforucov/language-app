@@ -1,0 +1,45 @@
+{
+  "id": "st-a1-13", "level": "A1", "unitId": "u-a1-13", "episode": 13,
+  "titleEn": "Left and Right", "titleAz": "Sol və sağ",
+  "characters": ["narrator", "kamran", "leyla"],
+  "pages": [
+    {
+      "scene": { "setting": "A busy street in Baku on a sunny Saturday; Kamran and Leyla walk past a bank; a tourist with a big paper map looks around", "characters": ["kamran", "leyla"], "mood": "curious", "altAz": "Bakıda günəşli şənbə günüdür. Kamranla Leyla bankın yanından keçir. Əlində böyük kağız xəritə olan turist ətrafa baxır." },
+      "paragraphs": [
+        { "id": "st-a1-13-p1", "speaker": "narrator", "en": "It's Saturday. Kamran and Leyla are in the city.", "az": "Şənbə günüdür. Kamranla Leyla şəhərdədirlər." },
+        { "id": "st-a1-13-p2", "speaker": "narrator", "en": "A tourist has a big map. He is lost.", "az": "Bir turistin böyük xəritəsi var. O, yolunu itirib." },
+        { "id": "st-a1-13-p3", "speaker": "narrator", "en": "He says: \"Excuse me! I'm looking for Icherisheher.\"", "az": "O deyir: «Bağışlayın! İçərişəhəri axtarıram.»" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same street; Kamran stands tall and points ahead with a proud smile; Leyla watches him; the tourist holds his map", "characters": ["kamran", "leyla"], "mood": "proud", "altAz": "Kamran qürurla düz irəlini göstərir. Leyla ona baxır. Turist xəritəsini tutub gözləyir." },
+      "paragraphs": [
+        { "id": "st-a1-13-p4", "speaker": "kamran", "en": "Icherisheher is near. I can help you!", "az": "İçərişəhər yaxındır. Sizə kömək edə bilərəm!" },
+        { "id": "st-a1-13-p5", "speaker": "narrator", "en": "Kamran is nervous, but he knows the city.", "az": "Kamran həyəcanlıdır, amma şəhəri yaxşı tanıyır." },
+        { "id": "st-a1-13-p6", "speaker": "kamran", "en": "Go straight. Then turn right at the bank.", "az": "Düz gedin. Sonra bankın yanında sağa dönün." },
+        { "id": "st-a1-13-p7", "speaker": "narrator", "en": "The tourist looks at his map. Then he looks at Kamran.", "az": "Turist xəritəsinə baxır. Sonra Kamrana baxır." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same street; Leyla raises one hand and points to the left; Kamran covers his mouth; the tourist laughs", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Leyla əlini qaldırıb sola göstərir. Kamran əli ilə ağzını tutur. Turist gülür." },
+      "paragraphs": [
+        { "id": "st-a1-13-p8", "speaker": "leyla", "en": "Wait! Don't turn right! Turn left!", "az": "Gözləyin! Sağa dönməyin! Sola dönün!" },
+        { "id": "st-a1-13-p9", "speaker": "kamran", "en": "Sorry! Left, left! Turn left at the bank.", "az": "Bağışlayın! Sola, sola! Bankın yanında sola dönün." },
+        { "id": "st-a1-13-p10", "speaker": "narrator", "en": "The tourist laughs. Kamran smiles.", "az": "Turist gülür. Kamran gülümsəyir." },
+        { "id": "st-a1-13-p11", "speaker": "kamran", "en": "Then cross the street. It's on the right. It's five minutes from here.", "az": "Sonra küçəni keçin. O, sağ tərəfdədir. Buradan beş dəqiqəlik yoldur." }
+      ]
+    },
+    {
+      "scene": { "setting": "Icherisheher: old stone walls and a gate; the tourist, Kamran and Leyla stand in front of the walls; the tourist shakes Kamran's hand", "characters": ["kamran", "leyla"], "mood": "happy", "altAz": "İçərişəhərin qədim daş divarları və darvazası görünür. Turist, Kamran və Leyla divarların qarşısında dayanıblar. Turist Kamranın əlini sıxır." },
+      "paragraphs": [
+        { "id": "st-a1-13-p12", "speaker": "narrator", "en": "Kamran and Leyla walk with the tourist. They arrive at Icherisheher.", "az": "Kamranla Leyla turistlə gedirlər. Onlar İçərişəhərə çatırlar." },
+        { "id": "st-a1-13-p13", "speaker": "narrator", "en": "The tourist says: \"Thank you! You're a good guide.\"", "az": "Turist deyir: «Təşəkkür edirəm! Yaxşı bələdçisiniz.»" },
+        { "id": "st-a1-13-p14", "speaker": "kamran", "en": "You're welcome! Welcome to Baku!", "az": "Dəyməz! Bakıya xoş gəlmisiniz!" },
+        { "id": "st-a1-13-p15", "speaker": "leyla", "en": "Kamran, you're a good guide! But left is left, and right is right.", "az": "Kamran, yaxşı bələdçisən! Amma sol soldur, sağ da sağdır." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-13-001", "ex-a1-13-026", "ex-a1-13-027"],
+  "newWordIds": ["w-map", "w-lost", "w-near", "w-straight", "w-turn", "w-right", "w-left", "w-cross", "w-street"],
+  "targetForms": ["I'm looking for", "Go straight", "turn right at the bank", "Don't turn right", "Turn left", "Then cross the street", "It's on the right", "It's five minutes from here"]
+}

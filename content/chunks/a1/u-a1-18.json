@@ -1,0 +1,120 @@
+[
+  {
+    "id": "ch-i-can-help-you", "kind": "chunk", "text": "I can help you.", "meaningAz": "Sənə kömək edə bilərəm.",
+    "function": "offer-help", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["you", "him", "her", "them"] }],
+    "examples": [
+      { "id": "eg-i-can-help-you-1", "en": "I can help you with the email.", "az": "E-poçtla sənə kömək edə bilərəm.", "highlight": "help you" },
+      { "id": "eg-i-can-help-you-2", "en": "Leyla can help him.", "az": "Leyla ona kömək edə bilər.", "highlight": "help him" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-can-i-ask-you", "kind": "chunk", "text": "Can I ask you a question?", "meaningAz": "Sənə bir sual verə bilərəm?",
+    "function": "ask-permission", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["you", "her", "him"] }],
+    "examples": [
+      { "id": "eg-can-i-ask-you-1", "en": "Can I ask you a question, Hannah?", "az": "Hannah, sənə bir sual verə bilərəm?", "highlight": "ask you" },
+      { "id": "eg-can-i-ask-you-2", "en": "Can I ask her a question?", "az": "Ona bir sual verə bilərəm?", "highlight": "ask her" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-18", "ipaHint": "kæn aɪ æsk ju ə ˈkwestʃən"
+  },
+  {
+    "id": "ch-whats-your-email-address", "kind": "chunk", "text": "What's your email address?", "meaningAz": "E-poçt ünvanın nədir?",
+    "function": "ask-email-address", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "owner", "examples": ["your", "her", "his"] }],
+    "examples": [
+      { "id": "eg-whats-your-email-address-1", "en": "What's your email address, Leyla?", "az": "Leyla, e-poçt ünvanın nədir?", "highlight": "email address" },
+      { "id": "eg-whats-your-email-address-2", "en": "It's leyla dot music at gmail dot com.", "az": "Ünvan: leyla.music@gmail.com.", "highlight": "dot" }
+    ],
+    "themes": ["daily", "it"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-send-it-to-me", "kind": "chunk", "text": "Please send it to me.", "meaningAz": "Zəhmət olmasa, onu mənə göndər.",
+    "function": "request-send", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["me", "him", "her", "us", "them"] }],
+    "examples": [
+      { "id": "eg-send-it-to-me-1", "en": "Please send it to him.", "az": "Zəhmət olmasa, bunu ona göndər.", "highlight": "send it to him" },
+      { "id": "eg-send-it-to-me-2", "en": "Send it to us, please.", "az": "Onu bizə göndər, zəhmət olmasa.", "highlight": "send it to us" }
+    ],
+    "themes": ["business", "it"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-please-let-me-know", "kind": "chunk", "text": "Please let me know.", "meaningAz": "Zəhmət olmasa, mənə bildir.",
+    "function": "request-reply", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-please-let-me-know-1", "en": "Please let me know on Friday.", "az": "Zəhmət olmasa, cümə günü mənə bildir.", "highlight": "let me know" },
+      { "id": "eg-please-let-me-know-2", "en": "Let me know. I can help you.", "az": "Mənə bildir. Sənə kömək edə bilərəm.", "highlight": "Let me know" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-i-hope-you-like-it", "kind": "chunk", "text": "I hope you like it.", "meaningAz": "Ümid edirəm, xoşuna gələr.",
+    "function": "express-hope", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["it", "the photos", "the website"] }],
+    "examples": [
+      { "id": "eg-i-hope-you-like-it-1", "en": "I hope you like the photos.", "az": "Ümid edirəm, şəkillər xoşuna gələr.", "highlight": "hope you like" },
+      { "id": "eg-i-hope-you-like-it-2", "en": "We hope you like it.", "az": "Ümid edirik, xoşuna gələr.", "highlight": "hope you like it" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-i-cant-open-it", "kind": "chunk", "text": "I can't open it.", "meaningAz": "Onu aça bilmirəm.",
+    "function": "report-problem", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["it", "the file", "the attachment"] }],
+    "examples": [
+      { "id": "eg-i-cant-open-it-1", "en": "I can't open it. It is too big.", "az": "Onu aça bilmirəm. Çox böyükdür.", "highlight": "can't open it" },
+      { "id": "eg-i-cant-open-it-2", "en": "I can't open the attachment.", "az": "Əlavə faylı aça bilmirəm.", "highlight": "can't open" }
+    ],
+    "themes": ["it", "daily"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-dear-hannah", "kind": "chunk", "text": "Dear Hannah,", "meaningAz": "Hörmətli Hannah,",
+    "function": "open-email", "register": "formal", "cefr": "A1",
+    "slots": [{ "name": "name", "examples": ["Dear Hannah,", "Dear Emma,"] }],
+    "examples": [
+      { "id": "eg-dear-hannah-1", "en": "Dear Hannah, I hope you are well.", "az": "Hörmətli Hannah, ümid edirəm, yaxşısınız.", "highlight": "Dear Hannah" },
+      { "id": "eg-dear-hannah-2", "en": "Dear Emma, I have a question.", "az": "Hörmətli Emma, bir sualım var.", "highlight": "Dear Emma" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-thank-you-for-your-email", "kind": "chunk", "text": "Thank you for your email.", "meaningAz": "E-poçtuna görə təşəkkür edirəm.",
+    "function": "thank-opening", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["your email", "your help", "your time"] }],
+    "examples": [
+      { "id": "eg-thank-you-for-your-email-1", "en": "Thank you for your help.", "az": "Köməyinə görə təşəkkür edirəm.", "highlight": "Thank you for" },
+      { "id": "eg-thank-you-for-your-email-2", "en": "Thank you for your time.", "az": "Vaxt ayırdığın üçün təşəkkür edirəm.", "highlight": "Thank you for" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-i-attached-the-file", "kind": "chunk", "text": "I attached the file.", "meaningAz": "Faylı əlavə etdim.",
+    "function": "mention-attachment", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["the file", "the photos", "the test task"] }],
+    "examples": [
+      { "id": "eg-i-attached-the-file-1", "en": "I attached the photos.", "az": "Şəkilləri əlavə etdim.", "highlight": "attached" },
+      { "id": "eg-i-attached-the-file-2", "en": "I attached the test task.", "az": "Test tapşırığını əlavə etdim.", "highlight": "attached" }
+    ],
+    "themes": ["it", "business"], "introducedIn": "u-a1-18", "ipaHint": "aɪ əˈtætʃt ðə faɪl"
+  },
+  {
+    "id": "ch-best-regards", "kind": "chunk", "text": "Best regards,", "meaningAz": "Hörmətlə,",
+    "function": "close-email-formal", "register": "formal", "cefr": "A1",
+    "slots": [{ "name": "name", "examples": ["Kamran", "Leyla", "Hannah"] }],
+    "examples": [
+      { "id": "eg-best-regards-1", "en": "Best regards, Kamran", "az": "Hörmətlə, Kamran", "highlight": "Best regards" },
+      { "id": "eg-best-regards-2", "en": "Thank you. Best regards, Hannah", "az": "Təşəkkür edirəm. Hörmətlə, Hannah", "highlight": "Best regards" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-18"
+  },
+  {
+    "id": "ch-talk-to-you-later", "kind": "chunk", "text": "Talk to you later!", "meaningAz": "Sonra danışarıq!",
+    "function": "close-email-friendly", "register": "informal", "cefr": "A1",
+    "examples": [
+      { "id": "eg-talk-to-you-later-1", "en": "Thanks, Leyla! Talk to you later!", "az": "Sağ ol, Leyla! Sonra danışarıq!", "highlight": "Talk to you later" },
+      { "id": "eg-talk-to-you-later-2", "en": "I can't talk now. Talk to you later!", "az": "İndi danışa bilmirəm. Sonra danışarıq!", "highlight": "Talk to you later" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-18"
+  }
+]

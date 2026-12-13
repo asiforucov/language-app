@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-18-1", "level": "A1", "unitId": "u-a1-18",
+    "scenarioAz": "Bir neçə gün əvvəl, video zəng. Hannah Kamrana test tapşırığı göndərir. Kamranın bir sualı var.",
+    "scenarioEn": "A few days earlier, on a video call. Hannah is sending Kamran a test task. Kamran has a question.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-18-1-l1", "speaker": "hannah", "en": "Kamran, we're sending you a test task today.", "az": "Kamran, bu gün sənə test tapşırığı göndəririk." },
+      { "id": "dl-a1-18-1-l2", "speaker": "kamran", "en": "Thank you! Can I ask you a question?", "az": "Sağ ol! Sənə bir sual verə bilərəm?", "chunkIds": ["ch-can-i-ask-you"] },
+      { "id": "dl-a1-18-1-l3", "speaker": "hannah", "en": "Sure! Ask me.", "az": "Əlbəttə! Soruş." },
+      { "id": "dl-a1-18-1-l4", "speaker": "kamran", "en": "Is the task difficult?", "az": "Tapşırıq çətindir?" },
+      { "id": "dl-a1-18-1-l5", "speaker": "hannah", "en": "No, it isn't. It's a small website.", "az": "Yox, çətin deyil. Bu, kiçik bir saytdır." },
+      { "id": "dl-a1-18-1-l6", "speaker": "kamran", "en": "OK. Where do I send it?", "az": "Oldu. Onu hara göndərim?" },
+      { "id": "dl-a1-18-1-l7", "speaker": "hannah", "en": "Please send it to me on Friday. My email address is in the message.", "az": "Zəhmət olmasa, cümə günü onu mənə göndər. E-poçt ünvanım mesajdadır.", "chunkIds": ["ch-send-it-to-me"] },
+      { "id": "dl-a1-18-1-l8", "speaker": "kamran", "en": "Great! Talk to you later.", "az": "Əla! Sonra danışarıq.", "chunkIds": ["ch-talk-to-you-later"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-18-2", "level": "A1", "unitId": "u-a1-18",
+    "scenarioAz": "Bazar günü axşam, evdə. Leyla Kamrana piknikdən video göndərir.",
+    "scenarioEn": "Sunday evening, at home. Leyla sends Kamran a video from the picnic.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-18-2-l1", "speaker": "leyla", "en": "Kamran, I'm sending you a video from the picnic.", "az": "Kamran, indi sənə piknikdən bir video göndərirəm." },
+      { "id": "dl-a1-18-2-l2", "speaker": "kamran", "en": "Thanks! I can't open it.", "az": "Sağ ol! Onu aça bilmirəm.", "chunkIds": ["ch-i-cant-open-it"] },
+      { "id": "dl-a1-18-2-l3", "speaker": "leyla", "en": "Is it in your inbox?", "az": "Gələnlər qutundadır?" },
+      { "id": "dl-a1-18-2-l4", "speaker": "kamran", "en": "Yes, it is. The attachment is very big.", "az": "Hə, oradadır. Əlavə fayl çox böyükdür." },
+      { "id": "dl-a1-18-2-l5", "speaker": "leyla", "en": "Download it and try again.", "az": "Onu yüklə və yenidən cəhd et." },
+      { "id": "dl-a1-18-2-l6", "speaker": "kamran", "en": "OK! Now I can see it. Look at Nene!", "az": "Yaxşı! İndi görürəm. Nənəyə bax!" },
+      { "id": "dl-a1-18-2-l7", "speaker": "leyla", "en": "She is laughing at us!", "az": "O, bizə gülür!" },
+      { "id": "dl-a1-18-2-l8", "speaker": "kamran", "en": "I love this video. Send it to her!", "az": "Bu video çox xoşuma gəlir. Bunu ona göndər!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

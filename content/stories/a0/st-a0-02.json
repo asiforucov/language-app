@@ -1,0 +1,56 @@
+{
+  "id": "st-a0-02", "level": "A0", "unitId": "u-a0-02", "episode": 2,
+  "titleEn": "Nene's Number Game", "titleAz": "Nənənin nömrə oyunu",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Baku, evening. Nene sits at the kitchen table with an old phone with big buttons. Kamran and Leyla sit next to her.", "characters": ["kamran", "leyla", "nene"], "mood": "playful", "altAz": "Axşam, Bakıda. Nənə mətbəxdə masanın arxasında iri düymələri olan köhnə telefonla oturub. Kamran və Leyla onun yanındadırlar." },
+      "paragraphs": [
+        { "id": "st-a0-02-p1", "speaker": "narrator", "en": "Nene's phone.", "az": "Nənənin telefonu." },
+        { "id": "st-a0-02-p2", "speaker": "leyla", "en": "Say the numbers, Kamran!", "az": "Rəqəmləri de, Kamran!" },
+        { "id": "st-a0-02-p3", "speaker": "kamran", "en": "Numbers? With Nene?", "az": "Rəqəmlər? Nənə ilə?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Nene holds up three fingers and smiles. Kamran says a word. Nene looks out of the window at a tree.", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Nənə üç barmağını qaldırıb gülümsəyir. Kamran bir söz deyir, Nənə isə pəncərədən çöldəki ağaca baxır." },
+      "paragraphs": [
+        { "id": "st-a0-02-p4", "speaker": "leyla", "en": "Say it, Kamran!", "az": "De, Kamran!" },
+        { "id": "st-a0-02-p5", "speaker": "kamran", "en": "Tree!", "az": "Ağac!" },
+        { "id": "st-a0-02-p6", "speaker": "leyla", "en": "Three, Kamran. Three!", "az": "Üç, Kamran. «Three»!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran puts his tongue between his teeth. Nene claps. Leyla gives a thumbs up.", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Kamran dilinin ucunu dişlərinin arasına qoyur. Nənə əl çalır, Leyla isə baş barmağını qaldırır." },
+      "paragraphs": [
+        { "id": "st-a0-02-p7", "speaker": "kamran", "en": "Three!", "az": "Üç!" },
+        { "id": "st-a0-02-p8", "speaker": "leyla", "en": "Very good!", "az": "Çox yaxşı!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Nene writes a number on a piece of paper. Kamran reads it. Leyla types on her phone.", "characters": ["kamran", "leyla", "nene"], "mood": "curious", "altAz": "Nənə kağıza nömrə yazır. Kamran onu oxuyur, Leyla isə telefonunda yazır." },
+      "paragraphs": [
+        { "id": "st-a0-02-p9", "speaker": "narrator", "en": "A phone number.", "az": "Telefon nömrəsi." },
+        { "id": "st-a0-02-p10", "speaker": "kamran", "en": "Five, seven, one, zero.", "az": "Beş, yeddi, bir, sıfır." },
+        { "id": "st-a0-02-p11", "speaker": "leyla", "en": "Can you say it again?", "az": "Bir daha deyə bilərsən?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran says the number again, slowly. Nene presses the big buttons. A phone rings in Leyla's pocket.", "characters": ["kamran", "leyla", "nene"], "mood": "surprised", "altAz": "Kamran nömrəni bir daha, yavaş-yavaş deyir. Nənə iri düymələri basır. Leylanın cibində telefon zəng çalır." },
+      "paragraphs": [
+        { "id": "st-a0-02-p12", "speaker": "kamran", "en": "Five, seven, one, zero.", "az": "Beş, yeddi, bir, sıfır." },
+        { "id": "st-a0-02-p13", "speaker": "leyla", "en": "It's my phone!", "az": "Bu, mənim telefonumdur!" }
+      ]
+    },
+    {
+      "scene": { "setting": "All three laugh. Nene shows ten fingers. Kamran counts on his fingers with her.", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Üçü də gülür. Nənə on barmağını göstərir, Kamran isə onunla birlikdə barmaqları ilə sayır." },
+      "paragraphs": [
+        { "id": "st-a0-02-p14", "speaker": "narrator", "en": "Zero, one, two, three, four, five.", "az": "Sıfır, bir, iki, üç, dörd, beş." },
+        { "id": "st-a0-02-p15", "speaker": "narrator", "en": "Six, seven, eight, nine, ten!", "az": "Altı, yeddi, səkkiz, doqquz, on!" },
+        { "id": "st-a0-02-p16", "speaker": "kamran", "en": "Call me, Nene!", "az": "Mənə zəng et, Nənə!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a0-02-039", "ex-a0-02-040"],
+  "newWordIds": ["w-zero", "w-one", "w-two", "w-three", "w-four", "w-five", "w-six", "w-seven", "w-eight", "w-nine", "w-ten", "w-number", "w-phone", "w-with", "w-very"],
+  "targetForms": ["three", "number", "Can you say it again?"]
+}

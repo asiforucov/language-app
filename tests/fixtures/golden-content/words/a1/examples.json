@@ -1,0 +1,73 @@
+[
+  {
+    "id": "w-think",
+    "kind": "word",
+    "lemma": "think",
+    "pos": "verb",
+    "cefr": "A1",
+    "ipa": {
+      "us": "/θɪŋk/",
+      "uk": "/θɪŋk/"
+    },
+    "respellAz": {
+      "us": "θiŋk"
+    },
+    "forms": {
+      "past": "thought",
+      "pp": "thought",
+      "third": "thinks",
+      "ing": "thinking"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "düşünmək",
+          "fikirləşmək"
+        ],
+        "examples": [
+          {
+            "id": "eg-think-1",
+            "en": "I think so.",
+            "az": "Məncə, elədir.",
+            "highlight": "think",
+            "cefr": "A1"
+          },
+          {
+            "id": "eg-think-2",
+            "en": "What do you think?",
+            "az": "Sən nə düşünürsən?",
+            "highlight": "think",
+            "cefr": "A1"
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      "I think so",
+      "think about",
+      "think of"
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f914",
+      "altAz": "düşünən üz"
+    },
+    "noteAz": "think ≠ sink (batmaq)! θ səsini düzgün de: dil dişlərin arasında.",
+    "confusableWith": [],
+    "themes": [
+      "daily"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  }
+]

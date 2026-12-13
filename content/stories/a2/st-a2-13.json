@@ -1,0 +1,66 @@
+{
+  "id": "st-a2-13", "level": "A2", "unitId": "u-a2-13", "episode": 13,
+  "titleEn": "The New Account", "titleAz": "Yeni hesab",
+  "characters": ["narrator", "kamran", "emma", "marcus", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "The Orbit Labs office on a busy morning; Emma stands by the wall with her three paper lists (To do, Doing, Done) and a marker; Kamran holds a coffee mug and looks worried; Marcus sits on the edge of a desk and waves one hand", "characters": ["emma", "kamran", "marcus"], "mood": "lively", "altAz": "Orbit Labs ofisində məşğul səhərdir. Emma divarın yanında dayanıb, divarda üç kağız siyahı var: To do, Doing, Done. Kamran qəhvə fincanını tutub narahat görünür, Marcus isə masanın kənarında oturub əl yelləyir." },
+      "paragraphs": [
+        { "id": "st-a2-13-p1", "speaker": "narrator", "en": "It is a busy morning at Orbit Labs.", "az": "Orbit Labs ofisində məşğul səhərdir." },
+        { "id": "st-a2-13-p2", "speaker": "emma", "en": "Kamran, payday is at the end of the month.", "az": "Kamran, maaş günü ayın sonundadır." },
+        { "id": "st-a2-13-p3", "speaker": "kamran", "en": "Great! But I don't have a UK bank account.", "az": "Əla! Amma Britaniyada bank hesabım yoxdur." },
+        { "id": "st-a2-13-p4", "speaker": "marcus", "en": "Easy! Open a checking account.", "az": "Asandır! «Checking account» aç." },
+        { "id": "st-a2-13-p5", "speaker": "emma", "en": "In Britain, it's a current account.", "az": "Britaniyada buna «current account» deyirlər." },
+        { "id": "st-a2-13-p6", "speaker": "kamran", "en": "I'd like to open an account, but I don't know how.", "az": "Hesab açmaq istəyirəm, amma bunu necə edəcəyimi bilmirəm." }
+      ]
+    },
+    {
+      "scene": { "setting": "Emma's desk with a big sheet of paper and a list of three points; Emma points at the list with a marker, Kamran holds a pen, and Marcus leans back in his chair with his arms crossed", "characters": ["emma", "kamran", "marcus"], "mood": "funny", "altAz": "Emmanın masasıdır. Böyük kağızda üç maddəlik siyahı var, Emma ona markerlə işarə edir. Kamran əlində qələm tutub, Marcus isə kresloya söykənib qollarını çarpazlayıb." },
+      "paragraphs": [
+        { "id": "st-a2-13-p7", "speaker": "emma", "en": "Don't worry. I have a list.", "az": "Narahat olma. Siyahım var." },
+        { "id": "st-a2-13-p8", "speaker": "emma", "en": "One: your passport. Two: a letter from Orbit Labs. Three: your phone number.", "az": "Bir: pasportun. İki: Orbit Labs şirkətindən məktub. Üç: telefon nömrən." },
+        { "id": "st-a2-13-p9", "speaker": "marcus", "en": "That's a lot of work!", "az": "Bu, çox işdir!" },
+        { "id": "st-a2-13-p10", "speaker": "emma", "en": "Lists never complain, Marcus.", "az": "Siyahılar heç vaxt şikayət etmir, Marcus." },
+        { "id": "st-a2-13-p11", "speaker": "kamran", "en": "How much does the account cost?", "az": "Hesab neçəyə başa gəlir?" },
+        { "id": "st-a2-13-p12", "speaker": "emma", "en": "Nothing. A lot of banks have free accounts.", "az": "Heç nəyə başa gəlmir. Çox bankda pulsuz hesab var." },
+        { "id": "st-a2-13-p13", "speaker": "narrator", "en": "After lunch, Emma plays the bank assistant.", "az": "Nahardan sonra Emma bank əməkdaşının rolunu oynayır." }
+      ]
+    },
+    {
+      "scene": { "setting": "A bank branch in London: a long counter, a kind assistant seen from behind at a computer, and Kamran holding his passport, a letter and Emma's paper list; a form and a pen lie on the counter", "characters": ["kamran"], "mood": "calm", "altAz": "Londonda bank filialıdır. Piştaxtanın arxasında kompüterlə işləyən əməkdaş var. Kamran pasportunu, məktubu və Emmanın siyahısını tutub, piştaxtanın üstündə anket və qələm var." },
+      "paragraphs": [
+        { "id": "st-a2-13-p14", "speaker": "narrator", "en": "The next day, Kamran goes to a bank branch.", "az": "Ertəsi gün Kamran bankın filialına gedir." },
+        { "id": "st-a2-13-p15", "speaker": "narrator", "en": "He has his passport, a letter and Emma's list.", "az": "Yanında pasportu, məktubu və Emmanın siyahısı var." },
+        { "id": "st-a2-13-p16", "speaker": "narrator", "en": "The assistant asks a lot of questions.", "az": "Əməkdaş çox sual verir." },
+        { "id": "st-a2-13-p17", "speaker": "narrator", "en": "Kamran knows every answer. Emma's list works!", "az": "Kamran bütün cavabları bilir. Emmanın siyahısı işə yarayır!" },
+        { "id": "st-a2-13-p18", "speaker": "narrator", "en": "He writes his name on the form. There is no monthly fee.", "az": "O, adını anketə yazır. Aylıq xidmət haqqı yoxdur." },
+        { "id": "st-a2-13-p19", "speaker": "narrator", "en": "Now Kamran has a UK bank account!", "az": "İndi Kamranın Britaniyada bank hesabı var!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The Orbit Labs kitchen: Kamran holds a small white envelope and his new debit card, Marcus leans over his shoulder, and Emma stands by the wall of paper lists with a marker near the Done list", "characters": ["kamran", "marcus", "emma"], "mood": "funny", "altAz": "Orbit Labs ofisinin mətbəxidir. Kamran ağ zərf və yeni debet kart tutub, Marcus onun çiyninin üstündən baxır. Emma divarın yanındadır, əlində marker var, «Done» siyahısına yaxındır." },
+      "paragraphs": [
+        { "id": "st-a2-13-p20", "speaker": "narrator", "en": "Five days later, the debit card comes in an envelope.", "az": "Beş gün sonra debet kart zərfdə gəlir." },
+        { "id": "st-a2-13-p21", "speaker": "marcus", "en": "What's your PIN? I won't tell anyone.", "az": "PİN kodun nədir? Heç kimə demərəm." },
+        { "id": "st-a2-13-p22", "speaker": "kamran", "en": "It's a secret. It has four digits.", "az": "Bu, sirrdir. Dörd rəqəmi var." },
+        { "id": "st-a2-13-p23", "speaker": "marcus", "en": "Four digits? That's not many. I can guess it!", "az": "Dörd rəqəm? Çox deyil. Təxmin edə bilərəm!" },
+        { "id": "st-a2-13-p24", "speaker": "emma", "en": "There are ten thousand answers, Marcus.", "az": "On min mümkün cavab var, Marcus." },
+        { "id": "st-a2-13-p25", "speaker": "narrator", "en": "Emma moves the bank task to Done. She smiles.", "az": "Emma bank tapşırığını «Done» siyahısına keçirir. O, gülümsəyir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran's room in the evening: he sits at a desk with a laptop that shows a video call; on the screen Leyla smiles, and behind her Nene holds a small wooden box; Kamran holds his new card", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Axşam Kamranın otağıdır. O, masa arxasında oturub, noutbukun ekranında video zəng açıqdır. Leyla gülümsəyir, onun arxasında Nənə kiçik taxta qutu tutub. Kamran yeni kartını əlində saxlayır." },
+      "paragraphs": [
+        { "id": "st-a2-13-p26", "speaker": "narrator", "en": "That evening, Kamran calls Leyla.", "az": "Həmin axşam Kamran Leylaya zəng edir." },
+        { "id": "st-a2-13-p27", "speaker": "leyla", "en": "How much money is in the new account?", "az": "Yeni hesabda nə qədər pul var?" },
+        { "id": "st-a2-13-p28", "speaker": "kamran", "en": "Not much yet. Payday is soon!", "az": "Hələ çox deyil. Maaş günü yaxındır!" },
+        { "id": "st-a2-13-p29", "speaker": "leyla", "en": "Nene says: In her day, the bank was a box under the bed.", "az": "Nənə deyir: onun vaxtında bank çarpayının altındakı qutu idi." },
+        { "id": "st-a2-13-p30", "speaker": "leyla", "en": "It never closed on Sundays. It never asked for a passport!", "az": "Bazar günləri heç vaxt bağlanmazdı. Pasport da istəməzdi!" },
+        { "id": "st-a2-13-p31", "speaker": "narrator", "en": "Kamran smiles. His new card is safe in his wallet.", "az": "Kamran gülümsəyir. Yeni kartı pulqabısında təhlükəsizdir." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-13-001", "ex-a2-13-032"],
+  "newWordIds": ["w-payday", "w-account", "w-current-account", "w-branch", "w-form", "w-monthly", "w-fee", "w-debit-card", "w-pin", "w-digit", "w-thousand"],
+  "targetForms": ["How much does the account cost?", "A lot of banks have free accounts", "That's a lot of work", "The assistant asks a lot of questions", "Four digits? That's not many", "There are ten thousand answers", "How much money is in the new account?", "Not much yet"]
+}

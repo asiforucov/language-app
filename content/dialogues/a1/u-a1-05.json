@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-05-1", "level": "A1", "unitId": "u-a1-05",
+    "scenarioAz": "Evdə, səhər saat səkkiz. Leyla yatmağa gedir, Kamran isə təzəcə durub.",
+    "scenarioEn": "At home, eight o'clock in the morning. Leyla and Kamran talk in the kitchen.",
+    "setting": "kitchen",
+    "lines": [
+      { "id": "dl-a1-05-1-l1", "speaker": "leyla", "en": "Good morning, Kamran! And good night!", "az": "Sabahın xeyir, Kamran! Və gecən xeyrə!" },
+      { "id": "dl-a1-05-1-l2", "speaker": "kamran", "en": "Good night? It's eight o'clock in the morning!", "az": "Gecən xeyrə? Axı səhər saat səkkizdir!" },
+      { "id": "dl-a1-05-1-l3", "speaker": "leyla", "en": "I go to bed at eight. I sleep in the morning.", "az": "Mən saat səkkizdə yatıram. Səhərlər yatıram.", "chunkIds": ["ch-i-go-to-bed-at-ten"] },
+      { "id": "dl-a1-05-1-l4", "speaker": "kamran", "en": "I don't sleep in the morning. I get up at eight.", "az": "Mən səhərlər yatmıram. Saat səkkizdə dururam.", "chunkIds": ["ch-i-get-up-at-seven"] },
+      { "id": "dl-a1-05-1-l5", "speaker": "leyla", "en": "You get up at eight. I go to bed at eight.", "az": "Sən saat səkkizdə durursan, mən saat səkkizdə yatıram." },
+      { "id": "dl-a1-05-1-l6", "speaker": "kamran", "en": "I go to bed at night. You go to bed in the morning!", "az": "Mən gecə yatıram. Sən isə səhər yatırsan!" },
+      { "id": "dl-a1-05-1-l7", "speaker": "leyla", "en": "Yes! We are a good team.", "az": "Hə! Yaxşı komandayıq." },
+      { "id": "dl-a1-05-1-l8", "speaker": "kamran", "en": "Good night, Leyla!", "az": "Gecən xeyrə, Leyla!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-05-2", "level": "A1", "unitId": "u-a1-05",
+    "scenarioAz": "Onlayn English Club. Hannah və Kamran səhərlərindən danışırlar.",
+    "scenarioEn": "Online English Club. Hannah and Kamran talk about their mornings.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-05-2-l1", "speaker": "hannah", "en": "Good morning, Kamran! It's early in London.", "az": "Sabahın xeyir, Kamran! Londonda hələ tezdir." },
+      { "id": "dl-a1-05-2-l2", "speaker": "kamran", "en": "Good morning, Hannah! It's nine o'clock in Baku.", "az": "Sabahın xeyir, Hannah! Bakıda saat doqquzdur." },
+      { "id": "dl-a1-05-2-l3", "speaker": "hannah", "en": "I get up at six. I have a shower, then I have breakfast.", "az": "Mən saat altıda dururam. Duş qəbul edirəm, sonra səhər yeməyi yeyirəm." },
+      { "id": "dl-a1-05-2-l4", "speaker": "kamran", "en": "Six? I don't get up at six! I get up at eight.", "az": "Saat altıda? Mən altıda durmuram! Mən səkkizdə dururam." },
+      { "id": "dl-a1-05-2-l5", "speaker": "hannah", "en": "I drink coffee every morning.", "az": "Hər səhər qəhvə içirəm.", "chunkIds": ["ch-every-morning"] },
+      { "id": "dl-a1-05-2-l6", "speaker": "kamran", "en": "Me too! Coffee is my morning routine.", "az": "Mən də! Qəhvə mənim səhər rejimimdir.", "chunkIds": ["ch-me-too"] },
+      { "id": "dl-a1-05-2-l7", "speaker": "hannah", "en": "Very good! That's a nice routine.", "az": "Çox yaxşı! Gözəl rejimdir." },
+      { "id": "dl-a1-05-2-l8", "speaker": "kamran", "en": "Thank you, Hannah!", "az": "Sağ ol, Hannah!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

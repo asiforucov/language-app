@@ -1,0 +1,399 @@
+[
+  {
+    "id": "w-work", "kind": "word", "lemma": "work", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/wɜːrk/", "uk": "/wɜːk/" },
+    "respellAz": { "us": "wörk", "uk": "wök" },
+    "forms": { "third": "works", "ing": "working", "past": "worked", "pp": "worked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["işləmək", "çalışmaq"],
+        "examples": [
+          { "id": "eg-work-1", "en": "I work at a bank.", "az": "Mən bankda işləyirəm.", "highlight": "work", "cefr": "A1" },
+          { "id": "eg-work-2", "en": "Leyla works from home on Wednesday.", "az": "Leyla çərşənbə günü evdən işləyir.", "highlight": "works", "cefr": "A1" },
+          { "id": "eg-work-3", "en": "The printer doesn't work.", "az": "Printer işləmir.", "highlight": "work", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["work from home", "work in an office", "work for a company"],
+    "noteAz": "«İşləmək» həm adam, həm cihaz üçündür: She works. The printer works. he, she, it ilə feilin sonuna -s qoyulur.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-study", "kind": "word", "lemma": "study", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈstʌdi/", "uk": "/ˈstʌdi/" },
+    "respellAz": { "us": "ˈstadi" },
+    "forms": { "third": "studies", "ing": "studying", "past": "studied", "pp": "studied" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təhsil almaq", "oxumaq"],
+        "examples": [
+          { "id": "eg-study-1", "en": "Leyla studies music.", "az": "Leyla musiqi üzrə təhsil alır.", "highlight": "studies", "cefr": "A1" },
+          { "id": "eg-study-2", "en": "I study English on Monday and Friday.", "az": "Mən bazar ertəsi və cümə günləri ingilis dili oxuyuram.", "highlight": "study", "cefr": "A1" },
+          { "id": "eg-study-3", "en": "He studies English in Baku.", "az": "O, Bakıda ingilis dili oxuyur.", "highlight": "studies", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["study English", "study music", "study at a university"],
+    "family": ["student"],
+    "noteAz": "he, she, it ilə: study → studies (samitdən sonra y düşür). Saitdən sonra y qalır: say → says.",
+    "themes": ["study", "daily"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-call", "kind": "word", "lemma": "call", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/kɔːl/", "uk": "/kɔːl/" },
+    "respellAz": { "us": "kool" },
+    "forms": { "third": "calls", "ing": "calling", "past": "called", "pp": "called" },
+    "senses": [
+      { "n": 1, "meaningAz": ["zəng etmək"],
+        "examples": [
+          { "id": "eg-call-1", "en": "Leyla calls her grandmother on Sunday.", "az": "Leyla bazar günü nənəsinə zəng edir.", "highlight": "calls", "cefr": "A1" },
+          { "id": "eg-call-2", "en": "I call my team at nine.", "az": "Mən saat doqquzda komandama zəng edirəm.", "highlight": "call", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["call a friend", "call the client", "video call"],
+    "noteAz": "call həm feil, həm isimdir: a video call. «Leylaya zəng etmək» = call Leyla, to yazılmır.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-use", "kind": "word", "lemma": "use", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/juːz/", "uk": "/juːz/" },
+    "respellAz": { "us": "yuuz" },
+    "forms": { "third": "uses", "ing": "using", "past": "used", "pp": "used" },
+    "senses": [
+      { "n": 1, "meaningAz": ["istifadə etmək"],
+        "examples": [
+          { "id": "eg-use-1", "en": "She uses a laptop and headphones.", "az": "O, noutbuk və qulaqlıqdan istifadə edir.", "highlight": "uses", "cefr": "A1" },
+          { "id": "eg-use-2", "en": "I use a computer at home.", "az": "Mən evdə kompüterdən istifadə edirəm.", "highlight": "use", "cefr": "A1" },
+          { "id": "eg-use-3", "en": "Nene doesn't use a laptop.", "az": "Nənə noutbukdan istifadə etmir.", "highlight": "use", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["use a laptop", "use the internet", "use a program"],
+    "noteAz": "Feil kimi use sonunda «z» səsi var: yuuz. uses isə «ız» ilə bitir: yuuzız.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-send", "kind": "word", "lemma": "send", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/send/", "uk": "/send/" },
+    "respellAz": { "us": "send" },
+    "forms": { "third": "sends", "ing": "sending", "past": "sent", "pp": "sent" },
+    "senses": [
+      { "n": 1, "meaningAz": ["göndərmək"],
+        "examples": [
+          { "id": "eg-send-1", "en": "I send an email to my boss.", "az": "Mən müdirimə e-poçt göndərirəm.", "highlight": "send", "cefr": "A1" },
+          { "id": "eg-send-2", "en": "She sends a file to the client.", "az": "O, müştəriyə fayl göndərir.", "highlight": "sends", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["send an email", "send a file"],
+    "noteAz": "send + nə + to + kim: send a file to Aysel. Adamdan əvvəl to yazılır.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-check", "kind": "word", "lemma": "check", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/tʃek/", "uk": "/tʃek/" },
+    "respellAz": { "us": "çek" },
+    "forms": { "third": "checks", "ing": "checking", "past": "checked", "pp": "checked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yoxlamaq", "baxmaq (məsələn, e-poçta)"],
+        "examples": [
+          { "id": "eg-check-1", "en": "I check my email at nine.", "az": "Mən saat doqquzda e-poçtuma baxıram.", "highlight": "check", "cefr": "A1" },
+          { "id": "eg-check-2", "en": "He checks the file again.", "az": "O, faylı bir daha yoxlayır.", "highlight": "checks", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["check email", "check a file"],
+    "noteAz": "«E-poçta baxmaq» = check email. look at isə yalnız gözlə baxmaqdır: look at the photo.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-teach", "kind": "word", "lemma": "teach", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/tiːtʃ/", "uk": "/tiːtʃ/" },
+    "respellAz": { "us": "tiiç" },
+    "forms": { "third": "teaches", "ing": "teaching", "past": "taught", "pp": "taught" },
+    "senses": [
+      { "n": 1, "meaningAz": ["öyrətmək", "dərs demək"],
+        "examples": [
+          { "id": "eg-teach-1", "en": "Her teacher teaches music.", "az": "Onun müəllimi musiqi öyrədir.", "highlight": "teaches", "cefr": "A1" },
+          { "id": "eg-teach-2", "en": "A teacher teaches English.", "az": "Müəllim ingilis dili öyrədir.", "highlight": "teaches", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["teach English", "teach music"],
+    "family": ["teacher"],
+    "noteAz": "teach -ch ilə bitir, ona görə teaches yazılır. Sonu «ız» kimi oxunur: tiiçız.",
+    "themes": ["study", "business"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fix", "kind": "word", "lemma": "fix", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/fɪks/", "uk": "/fɪks/" },
+    "respellAz": { "us": "fiks" },
+    "forms": { "third": "fixes", "ing": "fixing", "past": "fixed", "pp": "fixed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["düzəltmək", "təmir etmək"],
+        "examples": [
+          { "id": "eg-fix-1", "en": "Rauf fixes the printer.", "az": "Rauf printeri düzəldir.", "highlight": "fixes", "cefr": "A1" },
+          { "id": "eg-fix-2", "en": "I fix the code with my team.", "az": "Mən kodu komandamla düzəldirəm.", "highlight": "fix", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["fix the printer", "fix the code"],
+    "noteAz": "fix -x ilə bitir, ona görə fixes yazılır. Sonu «ız» kimi oxunur: fiksız.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-laptop", "kind": "word", "lemma": "laptop", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈlæptɑːp/", "uk": "/ˈlæptɒp/" },
+    "respellAz": { "us": "ˈləptaap", "uk": "ˈləptop" },
+    "forms": { "plural": "laptops" },
+    "senses": [
+      { "n": 1, "meaningAz": ["noutbuk"],
+        "examples": [
+          { "id": "eg-laptop-1", "en": "My laptop is on the desk.", "az": "Noutbukum iş masasının üstündədir.", "highlight": "laptop", "cefr": "A1" },
+          { "id": "eg-laptop-2", "en": "Leyla has a new laptop.", "az": "Leylanın yeni noutbuku var.", "highlight": "laptop", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new laptop", "laptop and headphones"],
+    "image": { "kind": "emoji", "value": "1f4bb", "altAz": "açıq noutbuk" },
+    "falseFriend": { "trapAz": "noutbuk → notebook", "noteAz": "Azərbaycanca «noutbuk» deyirik, amma ingiliscədə notebook dəftərdir. Noutbuk: laptop." },
+    "noteAz": "Vurğu birinci hecadadır: LAP-top. Dəftər ingiliscə notebook, noutbuk isə laptop deməkdir.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-email", "kind": "word", "lemma": "email", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈiːmeɪl/", "uk": "/ˈiːmeɪl/" },
+    "respellAz": { "us": "ˈiimeyl" },
+    "forms": { "plural": "emails" },
+    "senses": [
+      { "n": 1, "meaningAz": ["e-poçt", "e-poçt məktubu"],
+        "examples": [
+          { "id": "eg-email-1", "en": "I have a new email.", "az": "Yeni e-poçtum var.", "highlight": "email", "cefr": "A1" },
+          { "id": "eg-email-2", "en": "The email is for the client.", "az": "E-poçt müştəri üçündür.", "highlight": "email", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["send an email", "check email"],
+    "image": { "kind": "emoji", "value": "1f4e7", "altAz": "e-poçt işarəsi" },
+    "cognate": "partial",
+    "noteAz": "«An email» bir məktubdur. Ümumi mənada «check email» deyirik və a yazılmır.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-video", "kind": "word", "lemma": "video", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈvɪdioʊ/", "uk": "/ˈvɪdiəʊ/" },
+    "respellAz": { "us": "ˈvidiou" },
+    "forms": { "plural": "videos" },
+    "senses": [
+      { "n": 1, "meaningAz": ["video", "video görüntü"],
+        "examples": [
+          { "id": "eg-video-1", "en": "I have a video call at ten.", "az": "Saat onda video zəngim var.", "highlight": "video", "cefr": "A1" },
+          { "id": "eg-video-2", "en": "The video is very good.", "az": "Video çox yaxşıdır.", "highlight": "video", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["video call", "a good video"],
+    "image": { "kind": "emoji", "value": "1f4f9", "altAz": "video kamera" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: VID-i-o. Sondakı o «ou» kimi oxunur: vidiou.",
+    "themes": ["it", "film"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-meeting", "kind": "word", "lemma": "meeting", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmiːtɪŋ/", "uk": "/ˈmiːtɪŋ/" },
+    "respellAz": { "us": "ˈmiitiŋ" },
+    "forms": { "plural": "meetings" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iclas", "görüş"],
+        "examples": [
+          { "id": "eg-meeting-1", "en": "We have a meeting at ten.", "az": "Saat onda iclasımız var.", "highlight": "meeting", "cefr": "A1" },
+          { "id": "eg-meeting-2", "en": "She has a meeting with the client.", "az": "Onun müştəri ilə iclası var.", "highlight": "meeting", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a team meeting", "have a meeting", "meeting at ten"],
+    "family": ["meet"],
+    "noteAz": "meeting isimdir: a meeting. Vurğu birinci hecadadır: MEE-ting. Əlaqəli feil: meet.",
+    "themes": ["business"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-class", "kind": "word", "lemma": "class", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/klæs/", "uk": "/klɑːs/" },
+    "respellAz": { "us": "kləs", "uk": "klaas" },
+    "forms": { "plural": "classes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dərs", "sinif"],
+        "examples": [
+          { "id": "eg-class-1", "en": "Leyla has a music class on Monday.", "az": "Leylanın bazar ertəsi musiqi dərsi var.", "highlight": "class", "cefr": "A1" },
+          { "id": "eg-class-2", "en": "The class is at nine.", "az": "Dərs saat doqquzdadır.", "highlight": "class", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a music class", "an English class", "have a class"],
+    "noteAz": "Cəmi classes olur (class + es). Sonu «ız» kimi oxunur: kləsız.",
+    "themes": ["study"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-homework", "kind": "word", "lemma": "homework", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈhoʊmwɜːrk/", "uk": "/ˈhəʊmwɜːk/" },
+    "respellAz": { "us": "ˈhoumwörk", "uk": "ˈhoumwök" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ev tapşırığı"],
+        "examples": [
+          { "id": "eg-homework-1", "en": "Leyla has homework on Tuesday.", "az": "Leylanın çərşənbə axşamı ev tapşırığı var.", "highlight": "homework", "cefr": "A1" },
+          { "id": "eg-homework-2", "en": "My homework is on the desk.", "az": "Ev tapşırığım iş masasının üstündədir.", "highlight": "homework", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["do homework", "my homework"],
+    "family": ["home", "work"],
+    "image": { "kind": "emoji", "value": "1f4dd", "altAz": "kağız və qələm" },
+    "noteAz": "homework sayılmayan isimdir: «a homework» deyilmir. Ev tapşırığını do homework deyirik, make yox.",
+    "themes": ["study", "daily"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-university", "kind": "word", "lemma": "university", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˌjuːnɪˈvɜːrsəti/", "uk": "/ˌjuːnɪˈvɜːsəti/" },
+    "respellAz": { "us": "yuuniˈvörsıti", "uk": "yuuniˈvösıti" },
+    "forms": { "plural": "universities" },
+    "senses": [
+      { "n": 1, "meaningAz": ["universitet"],
+        "usukNote": "Amerikada tələbələr çox vaxt «college» deyir: She is in college.",
+        "examples": [
+          { "id": "eg-university-1", "en": "Leyla studies at a university in Baku.", "az": "Leyla Bakıda universitetdə oxuyur.", "highlight": "university", "cefr": "A1" },
+          { "id": "eg-university-2", "en": "The university is next to the park.", "az": "Universitet parkın yanındadır.", "highlight": "university", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a university in Baku", "at the university"],
+    "image": { "kind": "emoji", "value": "1f393", "altAz": "məzun papağı" },
+    "cognate": "true",
+    "noteAz": "Vurğu üçüncü hecadadır: u-ni-VER-si-ty. Axırıncı y «i» kimi oxunur: yuuniˈvörsıti.",
+    "themes": ["study"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-production", "kind": "word", "lemma": "production", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/prəˈdʌkʃən/", "uk": "/prəˈdʌkʃən/" },
+    "respellAz": { "us": "prıˈdakşın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["prodüserlik", "istehsal"],
+        "examples": [
+          { "id": "eg-production-1", "en": "Leyla studies music production.", "az": "Leyla musiqi prodüserliyi üzrə təhsil alır.", "highlight": "production", "cefr": "A1" },
+          { "id": "eg-production-2", "en": "She works in music production.", "az": "O, musiqi prodüserliyi sahəsində işləyir.", "highlight": "production", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["music production", "film production"],
+    "family": ["producer"],
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: pro-DUC-tion. -tion ilə bitən sözlərdə vurğu sonluqdan əvvəlki hecaya düşür.",
+    "themes": ["music", "study", "business"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-project", "kind": "word", "lemma": "project", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈprɑːdʒekt/", "uk": "/ˈprɒdʒekt/" },
+    "respellAz": { "us": "ˈpraacekt", "uk": "ˈprocekt" },
+    "forms": { "plural": "projects" },
+    "senses": [
+      { "n": 1, "meaningAz": ["layihə"],
+        "examples": [
+          { "id": "eg-project-1", "en": "Kamran has a new project.", "az": "Kamranın yeni layihəsi var.", "highlight": "project", "cefr": "A1" },
+          { "id": "eg-project-2", "en": "The project is for a big client.", "az": "Layihə böyük müştəri üçündür.", "highlight": "project", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new project", "project meeting"],
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: PRO-ject. j səsi «c» kimi oxunur: ˈpraacekt.",
+    "themes": ["business", "it", "study"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-break", "kind": "word", "lemma": "break", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/breɪk/", "uk": "/breɪk/" },
+    "respellAz": { "us": "breyk" },
+    "forms": { "plural": "breaks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fasilə", "ara"],
+        "examples": [
+          { "id": "eg-break-1", "en": "We have a coffee break at eleven.", "az": "Saat on birdə qəhvə fasiləmiz var.", "highlight": "break", "cefr": "A1" },
+          { "id": "eg-break-2", "en": "Leyla has a break at ten.", "az": "Leylanın saat onda fasiləsi var.", "highlight": "break", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["coffee break", "have a break"],
+    "noteAz": "break sözündə ea «ey» kimi oxunur: breyk. Adətən ea «ii» səsi verir: eat.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-busy", "kind": "word", "lemma": "busy", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈbɪzi/", "uk": "/ˈbɪzi/" },
+    "respellAz": { "us": "ˈbizi" },
+    "forms": { "comp": "busier", "sup": "busiest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məşğul"],
+        "examples": [
+          { "id": "eg-busy-1", "en": "Leyla is very busy on Monday.", "az": "Leyla bazar ertəsi çox məşğuldur.", "highlight": "busy", "cefr": "A1" },
+          { "id": "eg-busy-2", "en": "I'm busy. Call me at ten.", "az": "Mən məşğulam. Mənə saat onda zəng et.", "highlight": "busy", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["very busy", "a busy day"],
+    "noteAz": "busy yazılışı ilə oxunuşu fərqlidir: u hərfi «i» kimi oxunur (bizi).",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-online", "kind": "word", "lemma": "online", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈɑːnlaɪn/", "uk": "/ˈɒnlaɪn/" },
+    "respellAz": { "us": "ˈaanlayn", "uk": "ˈonlayn" },
+    "senses": [
+      { "n": 1, "meaningAz": ["onlayn", "internetdə olan"],
+        "examples": [
+          { "id": "eg-online-1", "en": "The meeting is online.", "az": "İclas onlayndır.", "highlight": "online", "cefr": "A1" },
+          { "id": "eg-online-2", "en": "She has an online class on Monday.", "az": "Onun bazar ertəsi onlayn dərsi var.", "highlight": "online", "cefr": "A1" },
+          { "id": "eg-online-3", "en": "Kamran learns English online.", "az": "Kamran ingilis dilini onlayn öyrənir.", "highlight": "online", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["online class", "online meeting"],
+    "cognate": "true",
+    "noteAz": "online bir sözdür, defis yoxdur. Vurğu birinci hecadadır: ON-line.",
+    "themes": ["it", "business", "study"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-learn", "kind": "word", "lemma": "learn", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/lɜːrn/", "uk": "/lɜːn/" },
+    "respellAz": { "us": "lörn", "uk": "lön" },
+    "forms": { "third": "learns", "ing": "learning", "past": "learned", "pp": "learned" },
+    "senses": [
+      { "n": 1, "meaningAz": ["öyrənmək"],
+        "examples": [
+          { "id": "eg-learn-1", "en": "I learn five new words.", "az": "Mən beş yeni söz öyrənirəm.", "highlight": "learn", "cefr": "A1" },
+          { "id": "eg-learn-2", "en": "Kamran learns English.", "az": "Kamran ingilis dilini öyrənir.", "highlight": "learns", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["learn English", "learn new words"],
+    "noteAz": "learn: yeni bir şeyi öyrənmək. Dərs oxumaq üçün study işlənir: She studies music.",
+    "themes": ["study", "daily"],
+    "introducedIn": "u-a1-06",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "id": "st-a1-20", "level": "A1", "unitId": "u-a1-20", "episode": 20,
+  "titleEn": "The Offer", "titleAz": "Təklif",
+  "characters": ["narrator", "kamran", "leyla", "nene", "hannah"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, ten in the morning; Kamran sits at his desk in a white shirt and a tie with the laptop open; Hannah smiles on the screen", "characters": ["kamran", "hannah"], "mood": "nervous", "altAz": "Bakıda, Kamranın otağında saat ondur. Kamran ağ köynək və qalstukla iş masasının arxasında oturub, noutbuk açıqdır. Ekranda Hannah gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a1-20-p1", "speaker": "narrator", "en": "It's ten o'clock. Kamran is nervous.", "az": "Saat ondur. Kamran həyəcanlıdır." },
+        { "id": "st-a1-20-p2", "speaker": "hannah", "en": "Hi, Kamran! I have good news.", "az": "Salam, Kamran! Yaxşı xəbərim var." },
+        { "id": "st-a1-20-p3", "speaker": "hannah", "en": "The team likes your test task. We have an offer for you!", "az": "Komanda test tapşırığını bəyənir. Sənə təklifimiz var!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran's mouth is open and his hands are on his cheeks; Hannah holds up three fingers on the screen; Leyla stands in the doorway and covers her mouth", "characters": ["kamran", "hannah", "leyla"], "mood": "surprised", "altAz": "Eyni otaqdır. Kamran ağzını açıb, əlləri yanaqlarındadır. Ekranda Hannah üç barmağını qaldırır. Qapıda Leyla əli ilə ağzını tutub." },
+      "paragraphs": [
+        { "id": "st-a1-20-p4", "speaker": "hannah", "en": "Three months in London, at Orbit Labs!", "az": "Üç ay Londonda, Orbit Labs şirkətində!" },
+        { "id": "st-a1-20-p5", "speaker": "kamran", "en": "London? Is it true?", "az": "London? Doğrudur?" },
+        { "id": "st-a1-20-p6", "speaker": "hannah", "en": "Yes, it's true. Congratulations!", "az": "Hə, doğrudur. Təbrik edirəm!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran sits straight and talks to the camera; a small clock on the wall shows one minute; Leyla holds a sheet of paper with four words: and, but, because, so", "characters": ["kamran", "hannah", "leyla"], "mood": "focused", "altAz": "Eyni otaqdır. Kamran düz oturub kameraya danışır. Divardakı kiçik saat bir dəqiqəni göstərir. Leyla əlində dörd sözlü kağız tutub: and, but, because, so." },
+      "paragraphs": [
+        { "id": "st-a1-20-p7", "speaker": "hannah", "en": "First, tell me about yourself. One minute, please.", "az": "Əvvəlcə mənə özün haqqında bir dəqiqə danış, zəhmət olmasa." },
+        { "id": "st-a1-20-p8", "speaker": "kamran", "en": "I'm Kamran, and I live in Baku. I love music, so I play the guitar. My English isn't very good, but I learn fast. I want this job because I love code.", "az": "Mən Kamranam və Bakıda yaşayıram. Musiqini sevirəm, ona görə də gitara çalıram. İngiliscəm çox yaxşı deyil, amma tez öyrənirəm. Bu işi istəyirəm, çünki kod yazmağı sevirəm." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room, a little later; Hannah waves on the screen; Nene stands at the door with the big suitcase and a plate of bread; Leyla hugs Kamran from the side", "characters": ["kamran", "hannah", "leyla", "nene"], "mood": "funny", "altAz": "Eyni otaqdır, bir az sonra. Ekranda Hannah əl yelləyir. Nənə böyük çamadanla və bir boşqab çörəklə qapıda dayanıb. Leyla Kamranı qucaqlayır." },
+      "paragraphs": [
+        { "id": "st-a1-20-p9", "speaker": "hannah", "en": "Very good, Kamran! Are you going to say yes?", "az": "Çox yaxşı, Kamran! «Hə» deyəcəksən?" },
+        { "id": "st-a1-20-p10", "speaker": "kamran", "en": "Yes! London is my dream!", "az": "Hə! London mənim arzumdur!" },
+        { "id": "st-a1-20-p11", "speaker": "leyla", "en": "Look, Nene is here! She asks: Who is going to cook for you?", "az": "Bax, Nənə buradadır! O, soruşur: sənin üçün kim yemək bişirəcək?" },
+        { "id": "st-a1-20-p12", "speaker": "kamran", "en": "I can't cook, but I can learn!", "az": "Yemək bişirə bilmirəm, amma öyrənə bilərəm!" },
+        { "id": "st-a1-20-p13", "speaker": "narrator", "en": "Kamran has an offer, a dream and a suitcase!", "az": "Kamranın həm təklifi, həm arzusu, həm də çamadanı var!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-20-001", "ex-a1-20-028", "ex-a1-20-029"],
+  "newWordIds": ["w-news", "w-offer", "w-true", "w-dream", "w-live", "w-want"],
+  "targetForms": ["I have good news", "We have an offer for you", "Is it true", "Tell me about yourself", "I'm Kamran, and I live in Baku", "I love music, so I play the guitar", "My English isn't very good, but I learn fast", "I want this job because I love code", "Who is going to cook for you", "I can't cook, but I can learn"]
+}

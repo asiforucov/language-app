@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a0-05-1", "level": "A0", "unitId": "u-a0-05",
+    "scenarioAz": "Yeməkxananın qiymət lövhəsi qarşısında. Kamran soruşur, Leyla qiymətləri oxuyur.",
+    "scenarioEn": "At a lunch stall with a price board. Kamran asks, Leyla reads the board.",
+    "setting": "lunch stall, price board",
+    "lines": [
+      { "id": "dl-a0-05-1-l1", "speaker": "kamran", "en": "How much is the pizza?", "az": "Pitsa neçəyədir?", "chunkIds": ["ch-how-much-is-it"] },
+      { "id": "dl-a0-05-1-l2", "speaker": "leyla", "en": "It's twelve manat.", "az": "On iki manatdır.", "chunkIds": ["ch-its-five-manat"] },
+      { "id": "dl-a0-05-1-l3", "speaker": "kamran", "en": "And the sandwich?", "az": "Bəs sendviç?" },
+      { "id": "dl-a0-05-1-l4", "speaker": "leyla", "en": "Fourteen manat.", "az": "On dörd manat." },
+      { "id": "dl-a0-05-1-l5", "speaker": "kamran", "en": "Fourteen or forty?", "az": "On dörd, yoxsa qırx?", "chunkIds": ["ch-is-it-thirteen-or-thirty"] },
+      { "id": "dl-a0-05-1-l6", "speaker": "leyla", "en": "Fourteen! Not forty.", "az": "On dörd! Qırx yox." },
+      { "id": "dl-a0-05-1-l7", "speaker": "kamran", "en": "And the coffee?", "az": "Bəs qəhvə?" },
+      { "id": "dl-a0-05-1-l8", "speaker": "leyla", "en": "Two manat. That's cheap!", "az": "İki manat. Bu ucuzdur!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a0-05-2", "level": "A0", "unitId": "u-a0-05",
+    "scenarioAz": "Axşam, evdə. Kamran və Leyla ingiliscə məşq edirlər: bir-birindən yaşı və telefon nömrəsini soruşurlar.",
+    "scenarioEn": "Evening at home. Kamran and Leyla practice English: they ask about age and phone number.",
+    "setting": "living room, evening",
+    "lines": [
+      { "id": "dl-a0-05-2-l1", "speaker": "leyla", "en": "How old are you, Kamran?", "az": "Neçə yaşındasan, Kamran?", "chunkIds": ["ch-how-old-are-you"] },
+      { "id": "dl-a0-05-2-l2", "speaker": "kamran", "en": "I'm twenty-five. And you?", "az": "Mən iyirmi beş yaşındayam. Bəs sən?", "chunkIds": ["ch-im-twenty-five"] },
+      { "id": "dl-a0-05-2-l3", "speaker": "leyla", "en": "I'm twenty-two.", "az": "Mən iyirmi iki yaşındayam.", "chunkIds": ["ch-im-twenty-five"] },
+      { "id": "dl-a0-05-2-l4", "speaker": "kamran", "en": "What's your phone number?", "az": "Telefon nömrən nədir?", "chunkIds": ["ch-whats-your-phone-number"] },
+      { "id": "dl-a0-05-2-l5", "speaker": "leyla", "en": "My number is five five five. One two three four.", "az": "Nömrəm 5 5 5. 1 2 3 4.", "chunkIds": ["ch-my-number-is"] },
+      { "id": "dl-a0-05-2-l6", "speaker": "kamran", "en": "Five five five. One two three four?", "az": "5 5 5. 1 2 3 4?" },
+      { "id": "dl-a0-05-2-l7", "speaker": "leyla", "en": "Yes, it is! Call me!", "az": "Bəli, düzdür! Mənə zəng et!", "chunkIds": ["ch-yes-it-is", "ch-call-me"] },
+      { "id": "dl-a0-05-2-l8", "speaker": "kamran", "en": "Very good! See you!", "az": "Çox yaxşı! Görüşərik!", "chunkIds": ["ch-very-good", "ch-see-you"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

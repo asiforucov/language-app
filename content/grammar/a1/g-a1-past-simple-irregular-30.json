@@ -1,0 +1,243 @@
+{
+  "id": "g-a1-past-simple-irregular-30",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Keçmiş zaman: qaydasız feillər",
+  "titleEn": "Past simple (30 irregular verbs)",
+  "summaryAz": "Çox işlənən bəzi feillər keçmişdə -ed almır, forması tam dəyişir: go → went, see → saw, buy → bought. Bunlar qaydasız feillərdir və onları əzbərləmək lazımdır. Qalan hər şey eynidir: forma bütün şəxslər üçün birdir, inkarda didn't + əsas forma, sualda isə Did + şəxs + əsas forma işlənir: I didn't go. Did you go?",
+  "discovery": {
+    "examples": [
+      { "en": "Yesterday I went to a concert.", "az": "Dünən konsertə getdim.", "highlight": ["went"] },
+      { "en": "We saw a great band.", "az": "Biz əla qrup gördük.", "highlight": ["saw"] },
+      { "en": "She didn't buy a ticket.", "az": "O, bilet almadı.", "highlight": ["didn't buy"] },
+      { "en": "Did you hear the song?", "az": "Mahnını eşitdin?", "highlight": ["Did you hear"] }
+    ],
+    "questionAz": "went və saw sözlərinin sonunda -ed varmı? Onlar hansı feillərdən düzəlib? didn't və Did sözlərindən sonra feil necə yazılıb?",
+    "answerAz": "Xeyr, -ed yoxdur. went «go» feilinin, saw isə «see» feilinin keçmişidir: söz tam dəyişib. Bunlar qaydasız feillərdir. didn't və Did sözlərindən sonra isə yenə əsas forma yazılır: didn't buy, Did you hear."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Keçən bölmədə qaydalı feilləri öyrəndin: sonuna **-ed** əlavə edirsən, **play → played**. Amma ən çox işlənən bəzi feillər bu qayda ilə dəyişmir: onların keçmişi tam başqa sözdür. **go → went**, **see → saw**, **buy → bought**. Bunlar **qaydasız feillərdir**. İki belə feili artıq bilirsən: **was / were** (be) və **did** (do)."
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca keçmiş hər feildə eyni cür düzəlir: «getdim, gördüm, aldım». İngiliscədə isə qaydasız feillərin keçmişini əzbərləmək lazımdır. Yaxşı xəbər: bu feillər çox deyil, özü də hər gün işlənir."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Bir yaxşı xəbər də var: keçmiş forma hamı üçün eynidir. **I went**, **you went**, **she went**, **we went**. he, she, it üçün də -s yoxdur."
+    },
+    {
+      "kind": "p",
+      "textAz": "Bu bölmədə ən çox lazım olan 30 qaydasız feili öyrənirsən. Onları konsert axşamının mərhələlərinə görə 5 qrupa böldük."
+    },
+    {
+      "kind": "p",
+      "textAz": "**1. Yola düşürük** (hərəkət feilləri)"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**go → went** (getmək): We went to the club.",
+        "**come → came** (gəlmək): Nene came with me.",
+        "**leave → left** (çıxmaq, tərk etmək): I left home at six.",
+        "**take → took** (götürmək): She took her guitar.",
+        "**get → got** (almaq, çatmaq): We got home late.",
+        "**meet → met** (görüşmək): I met a friend there."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**2. Klubun içində** (görmək, eşitmək, oturmaq)"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**see → saw** (görmək): I saw the band.",
+        "**hear → heard** (eşitmək): We heard a new song.",
+        "**feel → felt** (hiss etmək): She felt nervous.",
+        "**sit → sat** (oturmaq): We sat in the front.",
+        "**stand → stood** (ayaq üstə durmaq): Nene stood up.",
+        "**wear → wore** (geyinmək): Leyla wore a black dress."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**3. Səhnədə** (musiqi və söz)"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**sing → sang** (mahnı oxumaq): She sang my song.",
+        "**begin → began** (başlamaq): The concert began at eight.",
+        "**write → wrote** (yazmaq): Nene wrote a rap song.",
+        "**read → read** (oxumaq): I read the poster.",
+        "**say → said** (demək): He said hello.",
+        "**tell → told** (kiməsə demək, danışmaq): Leyla told a funny story."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**4. Konsertdən sonra** (düşüncə və axtarış)"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**know → knew** (bilmək): Nene knew the song.",
+        "**think → thought** (düşünmək): I thought it was great.",
+        "**forget → forgot** (unutmaq): Leyla forgot the words.",
+        "**find → found** (tapmaq): We found two chairs.",
+        "**lose → lost** (itirmək): Kamran lost his ticket.",
+        "**give → gave** (vermək): Nene gave Leyla a gift."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**5. Əşyalar və yemək**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**have → had** (sahib olmaq, keçirmək): We had a great time.",
+        "**make → made** (hazırlamaq): Nene made tea.",
+        "**buy → bought** (satın almaq): I bought two tickets.",
+        "**pay → paid** (ödəmək): Kamran paid for the tickets.",
+        "**eat → ate** (yemək): We ate pizza after the gig.",
+        "**drink → drank** (içmək): Leyla drank water."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Yadda saxlamağı asanlaşdıran oxşarlıqlar: **i → a**: sing → sang, drink → drank, begin → began, sit → sat. **e → o**: get → got, forget → forgot. **-ought**: buy → bought, think → thought. **sonu -t ilə bitənlər**: leave → left, feel → felt, lose → lost, meet → met."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Oxunuşa diqqət et: **read** keçmişdə də read yazılır, amma **red** (qırmızı) sözü kimi oxunur. **ate** və **eight** eyni səslənir. **knew** və **new** də eynidir. Hansının işləndiyini cümlədəki zaman sözündən (yesterday, every day) başa düşürsən."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**left** iki mənalıdır: **I left at six.** (altıda çıxdım) və **Turn left.** (sola dön). Fərqi cümlədən başa düşürsən."
+    },
+    {
+      "kind": "p",
+      "textAz": "Qaydasız feildə inkar və sual qaydalı feildəki kimi qurulur. Keçmişi **didn't** və **Did** göstərir, feil isə əsas formaya qayıdır: **I went** → **I didn't go**. **You saw** → **Did you see?** Keçmiş forma (went, saw) yalnız təsdiq cümlədə yazılır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**goed**, **buyed**, **comed**, **haved** kimi formalar yoxdur. Azərbaycanca hər feilə eyni şəkilçini əlavə edirsən, ona görə qaydasız feilə də -ed əlavə etmək istəyə bilərsən. Bunu etmə. Düzgün formalar: **went**, **bought**, **came**, **had**."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I didn't went** və **Did you saw?** deyilmir. didn't və Did sözlərindən sonra feil əsas formada qalır: **I didn't go.** **Did you see?**"
+    },
+    {
+      "kind": "example",
+      "en": "What did you do last night? I went to a concert.",
+      "az": "Dünən gecə nə etdin? Konsertə getdim.",
+      "highlight": "went"
+    },
+    {
+      "kind": "example",
+      "en": "Did you see the band? No, I didn't. I heard the music.",
+      "az": "Qrupu gördün? Yox, görmədim. Musiqini eşitdim.",
+      "highlight": "didn't"
+    }
+  ],
+  "forms": {
+    "caption": "Qaydasız feillər: təsdiq, inkar, sual",
+    "columns": ["Feil", "Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["go → went", "I went to the club.", "I didn't go to the club.", "Did you go to the club?"],
+      ["see → saw", "We saw the band.", "We didn't see the band.", "Did you see the band?"],
+      ["buy → bought", "She bought a ticket.", "She didn't buy a ticket.", "Did she buy a ticket?"],
+      ["have → had", "They had a great time.", "They didn't have a great time.", "Did they have a great time?"],
+      ["come → came", "He came late.", "He didn't come late.", "Did he come late?"]
+    ]
+  },
+  "diagram": {
+    "kind": "tense-timeline",
+    "params": { "marks": [{ "at": -1, "label": "I went to a concert" }, { "at": 0, "label": "I go to concerts" }] }
+  },
+  "azContrast": [
+    {
+      "az": "Dünən konsertə getdim.",
+      "en": "I went to a concert yesterday.",
+      "noteAz": "«getdim» tək sözdür: «get» kökü, keçmiş şəkilçisi və şəxs sonluğu. İngiliscədə «go» feili tam başqa söz olur: went. Şəxs sonluğu yoxdur."
+    },
+    {
+      "az": "Biz əla qrup gördük.",
+      "en": "We saw a great band.",
+      "noteAz": "«gördük» sözündəki «-k» «biz» deməkdir. İngiliscədə şəxsi we göstərir, feil isə hamı üçün eynidir: saw."
+    },
+    {
+      "az": "Mən iki bilet aldım.",
+      "en": "I bought two tickets.",
+      "noteAz": "Azərbaycanca «aldım» sözü «almaq» feilindən düzəlir. İngiliscədə buy feilinin keçmişi tam başqa sözdür: bought. Bunu əzbərləmək lazımdır."
+    },
+    {
+      "az": "Konsertə getmədik.",
+      "en": "We didn't go to the concert.",
+      "noteAz": "«getmədik» tək sözdür: inkar «-mə» və keçmiş «-di» eyni feildədir. İngiliscədə inkarı və keçmişi didn't göstərir, go isə əsas formada qalır: went yazmırıq."
+    },
+    {
+      "az": "Nə gördün?",
+      "en": "What did you see?",
+      "noteAz": "«gördün» tək sözdür. İngiliscədə keçmişi did göstərir, see isə əsas formada qalır: saw yazılmır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Yesterday I goed to the club.",
+      "right": "Yesterday I went to the club.",
+      "whyAz": "go qaydasız feildir, -ed almır. Keçmişi: went.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "We buyed two tickets.",
+      "right": "We bought two tickets.",
+      "whyAz": "buy qaydasız feildir. Keçmişi bought, «buyed» deyilmir.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "She comed home late.",
+      "right": "She came home late.",
+      "whyAz": "come qaydasız feildir: keçmişi came.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "Yesterday I have a great time.",
+      "right": "Yesterday I had a great time.",
+      "whyAz": "yesterday keçmişi göstərir. have indiki zamandır, keçmişi had.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "I didn't went to the concert.",
+      "right": "I didn't go to the concert.",
+      "whyAz": "didn't artıq keçmişi göstərir. Ondan sonra feil əsas formada qalır: go.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Did you saw the band?",
+      "right": "Did you see the band?",
+      "whyAz": "Did olanda feil əsas formada qalır: see. saw yalnız təsdiq cümlədə yazılır.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "What you saw there?",
+      "right": "What did you see there?",
+      "whyAz": "Sual sözündən sonra did gəlir, sonra you, sonra əsas feil: see.",
+      "tag": "question-form"
+    }
+  ],
+  "related": ["g-a1-past-simple-regular", "g-a1-past-be", "g-a1-present-simple"],
+  "testYourselfIds": [
+    "ex-a1-17-008",
+    "ex-a1-17-009",
+    "ex-a1-17-012",
+    "ex-a1-17-013",
+    "ex-a1-17-015",
+    "ex-a1-17-016"
+  ],
+  "taughtIn": ["u-a1-17"]
+}

@@ -1,0 +1,13 @@
+import '@fontsource/unbounded/latin-600.css';
+import '@fontsource/unbounded/latin-ext-600.css';
+import '@fontsource/unbounded/latin-800.css';
+import '@fontsource/unbounded/latin-ext-800.css';
+import '@fontsource/noto-sans/latin-400.css';
+import '@fontsource/noto-sans/latin-ext-400.css';
+import '@fontsource/noto-sans/greek-400.css';
+import '@fontsource/noto-sans/latin-500.css';
+import '@fontsource/noto-sans/latin-ext-500.css';
+import '@fontsource/noto-sans/greek-500.css';
+import '@fontsource/noto-sans/latin-700.css';
+import '@fontsource/noto-sans/latin-ext-700.css';
+import '@fontsource/noto-sans/greek-700.css';

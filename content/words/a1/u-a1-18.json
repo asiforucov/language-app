@@ -1,0 +1,437 @@
+[
+  {
+    "id": "w-subject", "kind": "word", "lemma": "subject", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈsʌbdʒɪkt/", "uk": "/ˈsʌbdʒɪkt/" },
+    "respellAz": { "us": "ˈsabcikt" },
+    "forms": { "plural": "subjects" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mövzu", "mövzu sətri"],
+        "examples": [
+          { "id": "eg-subject-1", "en": "Please write a short subject.", "az": "Zəhmət olmasa, qısa bir mövzu yaz.", "highlight": "subject", "cefr": "A1" },
+          { "id": "eg-subject-2", "en": "The subject is short: Test task.", "az": "Mövzu qısadır: «Test task».", "highlight": "subject", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["fənn"],
+        "examples": [
+          { "id": "eg-subject-3", "en": "My favorite subject at school is music.", "az": "Məktəbdə ən sevimli fənnim musiqidir.", "highlight": "subject", "cefr": "A1" },
+          { "id": "eg-subject-4", "en": "English is not a difficult subject for me.", "az": "İngilis dili mənim üçün çətin fənn deyil.", "highlight": "subject", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["email subject", "short subject", "school subject"],
+    "cognate": "false",
+    "noteAz": "e-poçtda subject mövzu sətridir. Məktəbdə isə subject «fənn» deməkdir.",
+    "themes": ["it", "business", "study"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-attachment", "kind": "word", "lemma": "attachment", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/əˈtætʃmənt/", "uk": "/əˈtætʃmənt/" },
+    "respellAz": { "us": "ıˈtəçmınt" },
+    "forms": { "plural": "attachments" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əlavə fayl", "qoşma"],
+        "examples": [
+          { "id": "eg-attachment-1", "en": "I can't open the attachment.", "az": "Əlavə faylı aça bilmirəm.", "highlight": "attachment", "cefr": "A1" },
+          { "id": "eg-attachment-2", "en": "The attachment is a photo of my desk.", "az": "Əlavə fayl iş masamın şəklidir.", "highlight": "attachment", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["open the attachment", "send an attachment", "a big attachment"],
+    "family": ["attach"],
+    "image": { "kind": "emoji", "value": "1f4ce", "altAz": "skrepka" },
+    "cognate": "false",
+    "noteAz": "attachment e-poçta qoşulan fayldır. Feili attach: «əlavə etmək». Vurğu ikinci hecadadır: at-TACH-ment.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-address", "kind": "word", "lemma": "address", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/əˈdres/", "uk": "/əˈdres/" },
+    "respellAz": { "us": "ıˈdres" },
+    "forms": { "plural": "addresses" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ünvan"],
+        "examples": [
+          { "id": "eg-address-1", "en": "What's your email address?", "az": "E-poçt ünvanın nədir?", "highlight": "address", "cefr": "A1" },
+          { "id": "eg-address-2", "en": "My home address is in Baku.", "az": "Ev ünvanım Bakıdadır.", "highlight": "address", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["email address", "home address", "my address"],
+    "cognate": "partial",
+    "noteAz": "Azərbaycanca «adres» deyirlər, ingiliscədə isə iki d və iki s yazılır: a-d-d-r-e-s-s.",
+    "themes": ["daily", "it", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dot", "kind": "word", "lemma": "dot", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/dɑːt/", "uk": "/dɒt/" },
+    "respellAz": { "us": "daat", "uk": "dot" },
+    "forms": { "plural": "dots" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nöqtə"],
+        "examples": [
+          { "id": "eg-dot-1", "en": "It's leyla dot music at gmail dot com.", "az": "Ünvan: leyla.music@gmail.com.", "highlight": "dot", "cefr": "A1" },
+          { "id": "eg-dot-2", "en": "Write a dot between the two words.", "az": "İki sözün arasına nöqtə yaz.", "highlight": "dot", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["gmail dot com", "a dot between words"],
+    "cognate": "false",
+    "noteAz": "E-poçt ünvanını səslə deyəndə «@» işarəsi «at», nöqtə isə «dot» oxunur. «point» deyilmir.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-inbox", "kind": "word", "lemma": "inbox", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɪnbɑːks/", "uk": "/ˈɪnbɒks/" },
+    "respellAz": { "us": "ˈinbaaks", "uk": "ˈinboks" },
+    "forms": { "plural": "inboxes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gələnlər qutusu"],
+        "examples": [
+          { "id": "eg-inbox-1", "en": "I have 20 emails in my inbox.", "az": "Gələnlər qutumda 20 e-poçt var.", "highlight": "inbox", "cefr": "A1" },
+          { "id": "eg-inbox-2", "en": "Check your inbox, please.", "az": "Zəhmət olmasa, gələnlər qutunu yoxla.", "highlight": "inbox", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["check your inbox", "in my inbox", "a full inbox"],
+    "image": { "kind": "emoji", "value": "1f4e5", "altAz": "içinə ox düşən qutu" },
+    "cognate": "false",
+    "noteAz": "inbox gələn e-poçtların yeridir. Vurğu birinci hecadadır: IN-box.",
+    "themes": ["it", "business", "daily"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-link", "kind": "word", "lemma": "link", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/lɪŋk/", "uk": "/lɪŋk/" },
+    "respellAz": { "us": "liŋk" },
+    "forms": { "plural": "links" },
+    "senses": [
+      { "n": 1, "meaningAz": ["link", "keçid"],
+        "examples": [
+          { "id": "eg-link-1", "en": "The link is in the email.", "az": "Link e-poçtdadır.", "highlight": "link", "cefr": "A1" },
+          { "id": "eg-link-2", "en": "Send me the link, please.", "az": "Linki mənə göndər, zəhmət olmasa.", "highlight": "link", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["click the link", "send a link", "the link in the email"],
+    "image": { "kind": "emoji", "value": "1f517", "altAz": "zəncir halqaları" },
+    "cognate": "true",
+    "noteAz": "link bizdə də işlənir. Burada n hərfi «ŋ» kimi oxunur: «liŋk».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-task", "kind": "word", "lemma": "task", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/tæsk/", "uk": "/tɑːsk/" },
+    "respellAz": { "us": "təsk", "uk": "taask" },
+    "forms": { "plural": "tasks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tapşırıq"],
+        "examples": [
+          { "id": "eg-task-1", "en": "The task is not difficult.", "az": "Tapşırıq çətin deyil.", "highlight": "task", "cefr": "A1" },
+          { "id": "eg-task-2", "en": "Kamran has a new task from Hannah.", "az": "Kamranın Hannahdan yeni tapşırığı var.", "highlight": "task", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new task", "a test task", "the task is easy"],
+    "cognate": "false",
+    "noteAz": "task konkret bir iş tapşırığıdır: məsələn, kiçik bir sayt hazırlamaq.",
+    "themes": ["business", "it", "study"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-test", "kind": "word", "lemma": "test", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/test/", "uk": "/test/" },
+    "respellAz": { "us": "test" },
+    "forms": { "plural": "tests" },
+    "senses": [
+      { "n": 1, "meaningAz": ["test", "sınaq"],
+        "examples": [
+          { "id": "eg-test-1", "en": "The test is on Friday.", "az": "Test cümə günüdür.", "highlight": "test", "cefr": "A1" },
+          { "id": "eg-test-2", "en": "This is a small test task.", "az": "Bu, kiçik bir test tapşırığıdır.", "highlight": "test task", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a test task", "a small test", "the test is on Friday"],
+    "cognate": "true",
+    "noteAz": "test task: işə müraciət edəndə verilən kiçik sınaq tapşırığıdır.",
+    "themes": ["business", "study", "it"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-question", "kind": "word", "lemma": "question", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈkwestʃən/", "uk": "/ˈkwestʃən/" },
+    "respellAz": { "us": "ˈkwesçın" },
+    "forms": { "plural": "questions" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sual"],
+        "examples": [
+          { "id": "eg-question-1", "en": "I have a question.", "az": "Bir sualım var.", "highlight": "question", "cefr": "A1" },
+          { "id": "eg-question-2", "en": "Do you have a question?", "az": "Sualın var?", "highlight": "question", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["ask a question", "have a question", "a short question"],
+    "cognate": "false",
+    "noteAz": "question sözündə -tion «çın» kimi oxunur: «ˈkwesçın». Sual vermək: ask a question.",
+    "themes": ["daily", "business", "study"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-reply", "kind": "word", "lemma": "reply", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/rɪˈplaɪ/", "uk": "/rɪˈplaɪ/" },
+    "respellAz": { "us": "riˈplay" },
+    "forms": { "third": "replies", "ing": "replying", "past": "replied", "pp": "replied", "plural": "replies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cavab yazmaq", "cavab vermək"],
+        "examples": [
+          { "id": "eg-reply-1", "en": "Please reply to my email.", "az": "Zəhmət olmasa, e-poçtuma cavab yaz.", "highlight": "reply", "cefr": "A1" },
+          { "id": "eg-reply-2", "en": "Hannah replied two minutes later.", "az": "Hannah iki dəqiqə sonra cavab yazdı.", "highlight": "replied", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["cavab (məktuba, mesaja)"],
+        "examples": [
+          { "id": "eg-reply-3", "en": "Thanks for your reply.", "az": "Cavabına görə sağ ol.", "highlight": "reply", "cefr": "A1" },
+          { "id": "eg-reply-4", "en": "I need a reply today.", "az": "Mənə bu gün cavab lazımdır.", "highlight": "reply", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["reply to an email", "reply to me", "a quick reply"],
+    "confusableWith": ["w-answer"],
+    "cognate": "false",
+    "noteAz": "reply + to: reply to me. «reply me» yanlışdır. Mesaja reply, suala answer deyirik.",
+    "themes": ["business", "it", "daily"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-attach", "kind": "word", "lemma": "attach", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/əˈtætʃ/", "uk": "/əˈtætʃ/" },
+    "respellAz": { "us": "ıˈtəç" },
+    "forms": { "third": "attaches", "ing": "attaching", "past": "attached", "pp": "attached" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əlavə etmək", "qoşmaq"],
+        "examples": [
+          { "id": "eg-attach-1", "en": "Please attach the file.", "az": "Zəhmət olmasa, faylı əlavə et.", "highlight": "attach", "cefr": "A1" },
+          { "id": "eg-attach-2", "en": "I attached my photo to the email.", "az": "Şəklimi e-poçta əlavə etdim.", "highlight": "attached", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["attach a file", "attach a photo", "attach it to the email"],
+    "family": ["attachment"],
+    "cognate": "false",
+    "noteAz": "attach: faylı e-poçta qoşmaq. attached sözündə sonda «t» səsi eşidilir: «ıˈtəçt».",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-forward", "kind": "word", "lemma": "forward", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈfɔːrwərd/", "uk": "/ˈfɔːwəd/" },
+    "respellAz": { "us": "ˈfoorwırd", "uk": "ˈfoowıd" },
+    "forms": { "third": "forwards", "ing": "forwarding", "past": "forwarded", "pp": "forwarded" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yönləndirmək", "başqasına göndərmək"],
+        "examples": [
+          { "id": "eg-forward-1", "en": "Please forward the email to Leyla.", "az": "Zəhmət olmasa, e-poçtu Leylaya yönləndir.", "highlight": "forward", "cefr": "A1" },
+          { "id": "eg-forward-2", "en": "I forwarded it to my team.", "az": "Onu komandama yönləndirdim.", "highlight": "forwarded", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["forward an email", "forward it to me", "forward a message"],
+    "cognate": "false",
+    "noteAz": "forward gələn e-poçtu başqasına göndərməkdir: forward it to her.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ask", "kind": "word", "lemma": "ask", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/æsk/", "uk": "/ɑːsk/" },
+    "respellAz": { "us": "əsk", "uk": "aask" },
+    "forms": { "third": "asks", "ing": "asking", "past": "asked", "pp": "asked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["soruşmaq", "sual vermək"],
+        "examples": [
+          { "id": "eg-ask-1", "en": "Can I ask you a question?", "az": "Sənə bir sual verə bilərəm?", "highlight": "ask", "cefr": "A1" },
+          { "id": "eg-ask-2", "en": "Ask Leyla. She can help you.", "az": "Leyladan soruş. O, sənə kömək edə bilər.", "highlight": "Ask", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["ask a question", "ask me", "ask her"],
+    "cognate": "false",
+    "noteAz": "Azərbaycanca «məndən soruş» deyirik. İngiliscədə ön söz yoxdur: ask me, ask her.",
+    "themes": ["daily", "business", "study"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hope", "kind": "word", "lemma": "hope", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/hoʊp/", "uk": "/həʊp/" },
+    "respellAz": { "us": "houp" },
+    "forms": { "third": "hopes", "ing": "hoping", "past": "hoped", "pp": "hoped" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ümid etmək"],
+        "examples": [
+          { "id": "eg-hope-1", "en": "I hope you like it.", "az": "Ümid edirəm, xoşuna gələr.", "highlight": "hope", "cefr": "A1" },
+          { "id": "eg-hope-2", "en": "I hope you are well.", "az": "Ümid edirəm, yaxşısan.", "highlight": "hope", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["I hope you like it", "I hope you are well"],
+    "cognate": "false",
+    "noteAz": "«I hope you like it» ifadəsi e-poçtun sonunda çox işlənir. hope sözündə sonda e oxunmur.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-click", "kind": "word", "lemma": "click", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/klɪk/", "uk": "/klɪk/" },
+    "respellAz": { "us": "klik" },
+    "forms": { "third": "clicks", "ing": "clicking", "past": "clicked", "pp": "clicked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["klikləmək", "basmaq"],
+        "examples": [
+          { "id": "eg-click-1", "en": "Click the link.", "az": "Linkə kliklə.", "highlight": "Click", "cefr": "A1" },
+          { "id": "eg-click-2", "en": "Click Send, please.", "az": "Zəhmət olmasa, «Send» düyməsini kliklə.", "highlight": "Click", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["click the link", "click Send", "click here"],
+    "cognate": "true",
+    "noteAz": "click: siçanla basmaq. Sonu «k» ilə bitir: «klik».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-thank", "kind": "word", "lemma": "thank", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/θæŋk/", "uk": "/θæŋk/" },
+    "respellAz": { "us": "θəŋk" },
+    "forms": { "third": "thanks", "ing": "thanking", "past": "thanked", "pp": "thanked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təşəkkür etmək"],
+        "examples": [
+          { "id": "eg-thank-1", "en": "Please thank Leyla for the tea.", "az": "Zəhmət olmasa, çaya görə Leylaya təşəkkür et.", "highlight": "thank", "cefr": "A1" },
+          { "id": "eg-thank-2", "en": "Kamran thanks Leyla for the help.", "az": "Kamran köməyə görə Leylaya təşəkkür edir.", "highlight": "thanks", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["thank you for", "thank her", "thank them for the help"],
+    "cognate": "false",
+    "noteAz": "Azərbaycanca «ona təşəkkür edirəm» deyirik. İngiliscədə to yoxdur: thank her, thank them.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-download", "kind": "word", "lemma": "download", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˌdaʊnˈloʊd/", "uk": "/ˌdaʊnˈləʊd/" },
+    "respellAz": { "us": "daunˈloud" },
+    "forms": { "third": "downloads", "ing": "downloading", "past": "downloaded", "pp": "downloaded" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yükləmək"],
+        "examples": [
+          { "id": "eg-download-1", "en": "Download the file and open it.", "az": "Faylı yüklə və aç.", "highlight": "Download", "cefr": "A1" },
+          { "id": "eg-download-2", "en": "I downloaded the photos.", "az": "Şəkilləri yüklədim.", "highlight": "downloaded", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["download a file", "download a photo", "download it"],
+    "cognate": "partial",
+    "noteAz": "download: faylı internetdən telefona və ya kompüterə yükləmək. Vurğu ikinci hecadadır.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dear", "kind": "word", "lemma": "dear", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/dɪr/", "uk": "/dɪə/" },
+    "respellAz": { "us": "dir", "uk": "diə" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hörmətli (məktubun əvvəlində)", "əziz"],
+        "examples": [
+          { "id": "eg-dear-1", "en": "Dear Hannah, thank you for your email.", "az": "Hörmətli Hannah, e-poçtunuza görə təşəkkür edirəm.", "highlight": "Dear", "cefr": "A1" },
+          { "id": "eg-dear-2", "en": "Dear Emma, I attached the file.", "az": "Hörmətli Emma, faylı əlavə etdim.", "highlight": "Dear", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["Dear Hannah", "Dear Emma", "my dear friend"],
+    "cognate": "false",
+    "noteAz": "Dear addan əvvəl yazılır, adın ardınca vergül qoyulur: Dear Hannah, Dostlara isə Hi yazırıq.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-formal", "kind": "word", "lemma": "formal", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈfɔːrməl/", "uk": "/ˈfɔːməl/" },
+    "respellAz": { "us": "ˈfoormıl", "uk": "ˈfoomıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rəsmi"],
+        "examples": [
+          { "id": "eg-formal-1", "en": "This email is formal.", "az": "Bu e-poçt rəsmidir.", "highlight": "formal", "cefr": "A1" },
+          { "id": "eg-formal-2", "en": "Dear is a formal word.", "az": "Dear rəsmi sözdür.", "highlight": "formal", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a formal email", "formal English"],
+    "cognate": "partial",
+    "noteAz": "formal rəsmi deməkdir: iş yoldaşına, müəllimə, yeni tanıdığın adama yazanda.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-friendly", "kind": "word", "lemma": "friendly", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈfrendli/", "uk": "/ˈfrendli/" },
+    "respellAz": { "us": "ˈfrendli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mehriban", "səmimi"],
+        "examples": [
+          { "id": "eg-friendly-1", "en": "Hannah is friendly.", "az": "Hannah mehribandır.", "highlight": "friendly", "cefr": "A1" },
+          { "id": "eg-friendly-2", "en": "Write a friendly email to your sister.", "az": "Bacına səmimi e-poçt yaz.", "highlight": "friendly", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a friendly email", "a friendly person"],
+    "family": ["friend"],
+    "cognate": "false",
+    "noteAz": "friendly sonu -ly ilə bitir, amma sifətdir: a friendly email.",
+    "themes": ["people", "daily", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-polite", "kind": "word", "lemma": "polite", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/pəˈlaɪt/", "uk": "/pəˈlaɪt/" },
+    "respellAz": { "us": "pıˈlayt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nəzakətli"],
+        "examples": [
+          { "id": "eg-polite-1", "en": "A good email is short and polite.", "az": "Yaxşı e-poçt qısa və nəzakətli olur.", "highlight": "polite", "cefr": "A1" },
+          { "id": "eg-polite-2", "en": "Hannah is very polite.", "az": "Hannah çox nəzakətlidir.", "highlight": "polite", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a polite email", "very polite"],
+    "cognate": "false",
+    "noteAz": "polite: Please, Thank you və Sorry kimi sözlər e-poçtu nəzakətli edir.",
+    "themes": ["people", "daily", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sure", "kind": "word", "lemma": "sure", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ʃʊr/", "uk": "/ʃɔː/" },
+    "respellAz": { "us": "şur", "uk": "şoo" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əmin"],
+        "examples": [
+          { "id": "eg-sure-1", "en": "I'm sure you can do it.", "az": "Əminəm ki, bacararsan.", "highlight": "sure", "cefr": "A1" },
+          { "id": "eg-sure-2", "en": "Are you sure?", "az": "Əminsən?", "highlight": "sure", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["əlbəttə (cavabda)"],
+        "examples": [
+          { "id": "eg-sure-3", "en": "Can you help me? Sure!", "az": "Mənə kömək edə bilərsən? Əlbəttə!", "highlight": "Sure", "cefr": "A1" },
+          { "id": "eg-sure-4", "en": "Sure! I can help you.", "az": "Əlbəttə! Sənə kömək edə bilərəm.", "highlight": "Sure", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["I'm sure", "Are you sure?", "Sure!"],
+    "cognate": "false",
+    "noteAz": "sure iki mənada işlənir: «əmin» (I'm sure) və cavabda «əlbəttə» (Sure!).",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-18",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

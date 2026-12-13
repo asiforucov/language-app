@@ -1,0 +1,167 @@
+{
+  "id": "g-a2-prepositions-movement",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Hərəkət yer sözləri: to, into, along, across",
+  "titleEn": "Prepositions of movement",
+  "summaryAz": "Azərbaycanca hərəkətin istiqaməti şəkilçi ilə deyilir: «stansiyaya», «avtobusdan». İngiliscədə hər istiqamətin öz sözü var və o, isimdən əvvəl gəlir: to the station, off the bus.",
+  "discovery": {
+    "examples": [
+      { "en": "We walk to the station.", "az": "Stansiyaya piyada gedirik.", "highlight": ["to"] },
+      { "en": "She gets on the bus.", "az": "O, avtobusa minir.", "highlight": ["on"] },
+      { "en": "He gets off the train.", "az": "O, qatardan düşür.", "highlight": ["off"] },
+      { "en": "Go down the stairs and along the platform.", "az": "Pilləkənlə aşağı düş və platforma boyu get.", "highlight": ["down", "along"] },
+      { "en": "The train goes through a tunnel.", "az": "Qatar tunelin içindən keçir.", "highlight": ["through"] }
+    ],
+    "questionAz": "Azərbaycanca hərəkət «-a», «-dan» kimi şəkilçilərlə deyilir: «stansiyaya», «avtobusdan». İngiliscə cümlələrdə eyni fikir necə deyilir?",
+    "answerAz": "Hər istiqamətin ayrıca sözü var: to, on, off, down, along, through. Söz isimdən əvvəl gəlir: to the station, off the bus. Azərbaycanca isə şəkilçi isimə qoşulur."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Hərəkət yer sözləri (**prepositions of movement**) hərəkətin hara, haradan və hansı yolla getdiyini göstərir. Onlar isimdən **əvvəl** dayanır: **to the station**."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**to**: hədəfə doğru (-a/-ə). go to the station",
+        "**from**: başladığı yer (-dan/-dən). from the hotel",
+        "**into / out of**: içəri girmək və içəridən çıxmaq. go into the shop, come out of the station",
+        "**on / off**: avtobusa, qatara minmək və ondan düşmək. get on the bus, get off the train",
+        "**up / down**: yuxarı və aşağı. go up the escalator, go down the stairs",
+        "**along**: boyu. walk along the platform",
+        "**across**: bir tərəfdən o biri tərəfə. walk across the road",
+        "**through**: içindən keçərək. go through the tunnel",
+        "**past**: yanından keçərək. walk past the bank",
+        "**over**: üstündən keçərək. go over the bridge",
+        "**around**: ətrafından, dönərək. walk around the corner"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca bir şəkilçi bir neçə ingilis sözünə uyğun gələ bilər. «-a» to, into və ya onto ola bilər, «-dan» isə from, out of və ya off. Hərəkətə bax: içəri girirsənsə into, çıxırsansa out of."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Avtobus, qatar, metro və təyyarəyə **on / off** deyirik: get on the bus, get off the train. Taksi və maşına isə **in / out of**: get in the taxi, get out of the car."
+    },
+    {
+      "kind": "warning",
+      "textAz": "«Evə get» ingiliscə **go home** olur. **Go to home** deyilmir: home sözündən əvvəl to yazılmır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "«Avtobusdan düşmək» → **get off the bus**. **Off from** deyilmir: off özü «-dan» mənasını verir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Out** ilə isim arasında **of** yazılır: **out of the station**. **Out the station** yazma."
+    },
+    {
+      "kind": "example",
+      "en": "Go up the escalator and out of the station.",
+      "az": "Eskalatorla yuxarı qalx və stansiyadan çıx.",
+      "highlight": "up"
+    }
+  ],
+  "forms": {
+    "caption": "Hərəkət yer sözləri",
+    "columns": ["Yer sözü", "Azərbaycanca", "Nümunə"],
+    "rows": [
+      ["to", "-a/-ə (hara?)", "go to the station"],
+      ["from", "-dan/-dən (haradan?)", "come from the hotel"],
+      ["into", "içinə", "go into the shop"],
+      ["out of", "içindən", "come out of the station"],
+      ["on", "üstünə, nəqliyyata minmək", "get on the bus"],
+      ["off", "üstündən, nəqliyyatdan düşmək", "get off the train"],
+      ["up", "yuxarı", "go up the escalator"],
+      ["down", "aşağı", "go down the stairs"],
+      ["along", "boyu", "walk along the platform"],
+      ["across", "bir tərəfdən o biri tərəfə", "walk across the road"],
+      ["through", "içindən keçərək", "go through the tunnel"],
+      ["past", "yanından keçərək", "walk past the bank"],
+      ["over", "üstündən keçərək", "go over the bridge"],
+      ["around", "ətrafından, dönərək", "walk around the corner"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "stansiyaya",
+      "en": "to the station",
+      "noteAz": "Azərbaycanca «-a/-ə» isimə qoşulur. İngiliscədə to ayrıca söz olur və isimdən əvvəl gəlir."
+    },
+    {
+      "az": "avtobusdan düşmək",
+      "en": "get off the bus",
+      "noteAz": "«-dan/-dən» ingiliscədə off, out of və ya from ola bilər. Nəqliyyatdan düşəndə yalnız off yaz."
+    },
+    {
+      "az": "tunelin içindən",
+      "en": "through the tunnel",
+      "noteAz": "«İçindən keçmək» through olur. Yolun o biri tərəfinə keçəndə across, körpünün üstündən keçəndə over deyirik."
+    },
+    {
+      "az": "evə getmək",
+      "en": "go home",
+      "noteAz": "«Evə» ingiliscə to olmadan deyilir. Digər yerlərdə to lazımdır: go to the station."
+    },
+    {
+      "az": "Oxford Circus stansiyasına qədər",
+      "en": "to Oxford Circus",
+      "noteAz": "«-a qədər» yer üçün to ilə deyilir. until yalnız vaxt üçündür."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I go to home after work.",
+      "right": "I go home after work.",
+      "whyAz": "home özü «evə» deməkdir. Yanında to yazılmır.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "She got off from the bus.",
+      "right": "She got off the bus.",
+      "whyAz": "off özü «-dan düşmək» mənasını verir. from əlavə etmə.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "They came out the station.",
+      "right": "They came out of the station.",
+      "whyAz": "out ilə isim arasında of lazımdır: out of.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "Cross across the road.",
+      "right": "Cross the road.",
+      "whyAz": "cross özü «keçmək» deməkdir. Ondan sonra across yazma.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "Get on the taxi.",
+      "right": "Get in the taxi.",
+      "whyAz": "Taksi kiçikdir: in / out of. On / off avtobus, qatar və metro üçündür.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "Take the Victoria line until Oxford Circus.",
+      "right": "Take the Victoria line to Oxford Circus.",
+      "whyAz": "until zamana aiddir. Yer üçün to işlənir.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "He entered into the station.",
+      "right": "He entered the station.",
+      "whyAz": "enter özü «girmək» deməkdir. into əlavə etmə.",
+      "tag": "preposition"
+    }
+  ],
+  "related": ["g-a1-prepositions-place", "g-a1-imperatives"],
+  "testYourselfIds": [
+    "ex-a2-03-007",
+    "ex-a2-03-009",
+    "ex-a2-03-011",
+    "ex-a2-03-012",
+    "ex-a2-03-013"
+  ],
+  "taughtIn": ["u-a2-03"]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "g-a1-past-be",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Was / were: «evdə idim»",
+  "titleEn": "Past of be (was / were)",
+  "summaryAz": "Azərbaycanca keçmişi «idi» göstərir: «evdə idim, evdə idin». İngiliscədə bu işi iki söz görür: was (I, he, she, it) və were (you, we, they). İnkarda wasn't və weren't yazırıq, sualda isə was / were cümlənin əvvəlinə keçir: Were you at home?",
+  "discovery": {
+    "examples": [
+      { "en": "I was at home yesterday.", "az": "Dünən evdə idim.", "highlight": ["was"] },
+      { "en": "You were at the park.", "az": "Sən parkda idin.", "highlight": ["were"] },
+      { "en": "She wasn't at work.", "az": "O, işdə deyildi.", "highlight": ["wasn't"] },
+      { "en": "Were they at the cinema?", "az": "Onlar kinoda idilər?", "highlight": ["Were they"] }
+    ],
+    "questionAz": "Bu cümlələrdə am, is, are yoxdur. Onların yerinə hansı sözlər var? Was nə vaxt, were nə vaxt işlənir? İnkarda və sualda nə dəyişir?",
+    "answerAz": "Keçmişdə am və is əvəzinə was, are əvəzinə were işlənir. I, he, she, it ilə was; you, we, they ilə were. İnkarda wasn't və weren't yazırıq, sualda isə was / were cümlənin əvvəlinə keçir: Were they at the cinema?"
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İndiyə qədər «I am at home» deyirdin. Keçmişdə am və is əvəzinə **was**, are əvəzinə **were** işlədirik: **I was** at home. **They were** at home."
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca keçmişi «idi» göstərir və şəxsə görə dəyişir: «idim, idin, idi, idik, idilər». İngiliscədə bu işi iki söz görür: **was** və **were**."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**was**: I, he, she, it və tək isim: **I was** tired. **Kamran was** at home. **It was** dark.",
+        "**were**: you, we, they və cəm isim: **You were** late. **We were** at the cinema. **Leyla and Kamran were** busy.",
+        "**there was** + tək isim, **there were** + cəm isim: **There was** an outage. **There were** two lamps."
+      ]
+    },
+    {
+      "kind": "warning",
+      "textAz": "you həm «sən», həm «siz» deməkdir. Tək adama deyəndə də həmişə **were** işlənir: **You were** at home. **You was** deyilmir."
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkarda not əlavə olunur: **was not = wasn't**, **were not = weren't**. **I wasn't** at home. **They weren't** here. Azərbaycanca «deyildim, deyildik» bunun qarşılığıdır."
+    },
+    {
+      "kind": "p",
+      "textAz": "Sualda was / were cümlənin əvvəlinə keçir: **Was he** at home? **Were you** at the park? Qısa cavabda da was / were təkrarlanır: **Yes, I was.** **No, I wasn't.** **Yes, we were.** **No, they weren't.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual sözü olanda onu əvvələ qoyuruq, sonra was / were gəlir: **Where were you** last night? **How was** your day? **Who was** at home?"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Keçmişi göstərən sözlər: **yesterday** (dünən), **last night** (dünən gecə), **this morning** (bu səhər), **two hours ago** (iki saat əvvəl), **at nine o'clock** (saat doqquzda), **during the outage** (kəsinti zamanı). Bunları görəndə was və ya were yaz."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Yesterday I am at home** deyilmir. Keçmişi göstərən sözlə am, is, are işlənmir: **Yesterday I was at home.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Where you were?** deyilmir. Sual sözündən sonra were gəlir, sonra you: **Where were you?** İnkarda da **I not was** yox, **I wasn't** yazılır."
+    },
+    {
+      "kind": "example",
+      "en": "Where were you last night? I was at home.",
+      "az": "Dünən gecə haradaydın? Evdə idim.",
+      "highlight": "were you"
+    }
+  ],
+  "forms": {
+    "caption": "was / were: təsdiq, inkar, sual",
+    "columns": ["", "Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I", "I was at home.", "I wasn't at home.", "Was I at home?"],
+      ["you", "You were at home.", "You weren't at home.", "Were you at home?"],
+      ["he / she / it", "She was at home.", "She wasn't at home.", "Was she at home?"],
+      ["we / they", "They were at home.", "They weren't at home.", "Were they at home?"],
+      ["there + tək isim", "There was an outage.", "There wasn't an outage.", "Was there an outage?"],
+      ["there + cəm isim", "There were two lamps.", "There weren't two lamps.", "Were there two lamps?"]
+    ]
+  },
+  "diagram": {
+    "kind": "tense-timeline",
+    "params": { "marks": [{ "at": -1, "label": "I was at home" }, { "at": 0, "label": "I'm at home" }] }
+  },
+  "azContrast": [
+    {
+      "az": "Mən evdə idim.",
+      "en": "I was at home.",
+      "noteAz": "«idim» ingiliscədə was olur. I, he, she, it ilə həmişə was işlənir."
+    },
+    {
+      "az": "Sən evdə idin.",
+      "en": "You were at home.",
+      "noteAz": "«sən» tək adamdır, amma ingiliscədə you həmişə were alır."
+    },
+    {
+      "az": "Biz kinoda deyildik.",
+      "en": "We weren't at the cinema.",
+      "noteAz": "«deyildik» ingiliscədə weren't olur: were + not. Azərbaycanca inkarı «deyil» sözü edir."
+    },
+    {
+      "az": "Sən haradaydın?",
+      "en": "Where were you?",
+      "noteAz": "«haradaydın» tək sözdür. İngiliscədə sual sözü əvvəldə dayanır, sonra were + you gəlir."
+    },
+    {
+      "az": "Mətbəxdə iki lampa var idi.",
+      "en": "There were two lamps in the kitchen.",
+      "noteAz": "«var idi» ingiliscədə there was / there were olur. İsim cəmdirsə, there were yaz."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Yesterday I am at home.",
+      "right": "Yesterday I was at home.",
+      "whyAz": "Keçmişi göstərən sözlə am, is, are işlənmir. Keçmişdə was və ya were lazımdır.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "Yesterday I tired.",
+      "right": "Yesterday I was tired.",
+      "whyAz": "Azərbaycanca «yorğundum» tək sözdür, «idi» şəkilçi kimi qoşulur. İngiliscədə was ayrıca yazılmalıdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "You was at the park.",
+      "right": "You were at the park.",
+      "whyAz": "you həmişə were alır. «Sən» tək adam olsa da was deyilmir.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "We was at the cinema.",
+      "right": "We were at the cinema.",
+      "whyAz": "we, they və you ilə were işlənir. was yalnız I, he, she, it üçündür.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "Where you were last night?",
+      "right": "Where were you last night?",
+      "whyAz": "Sual sözündən sonra were gəlir, sonra you. Sözlərin yeri dəyişir.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "I not was at home.",
+      "right": "I wasn't at home.",
+      "whyAz": "İnkar üçün wasn't yazılır. «not» sözü «was» sözündən əvvəl gəlmir.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "There was two phones.",
+      "right": "There were two phones.",
+      "whyAz": "there ilə cəm isim gələndə were yazılır.",
+      "tag": "agreement"
+    }
+  ],
+  "related": ["g-a1-be-present", "g-a1-subject-pronouns", "g-a1-there-is-are"],
+  "testYourselfIds": [
+    "ex-a1-15-008",
+    "ex-a1-15-009",
+    "ex-a1-15-011",
+    "ex-a1-15-012",
+    "ex-a1-15-013",
+    "ex-a1-15-015"
+  ],
+  "taughtIn": ["u-a1-15"]
+}

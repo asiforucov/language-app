@@ -1,0 +1,100 @@
+[
+  {
+    "id": "ch-im-name", "kind": "chunk", "text": "I'm Kamran.", "meaningAz": "Mən Kamranam.",
+    "function": "introduce-self", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "ad", "examples": ["Kamran", "Leyla"] }],
+    "examples": [
+      { "id": "eg-im-name-1", "en": "I'm Leyla.", "az": "Mən Leylayam.", "highlight": "I'm" },
+      { "id": "eg-im-name-2", "en": "I'm Kamran. I'm a developer.", "az": "Mən Kamranam. Mən proqramçıyam.", "highlight": "I'm Kamran" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a0-04", "ipaHint": "aɪm"
+  },
+  {
+    "id": "ch-i-am-from-place", "kind": "chunk", "text": "I'm from Turkey.", "meaningAz": "Mən Türkiyədənəm.",
+    "function": "say-origin", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "yer", "examples": ["Turkey", "Ganja", "Berlin"] }],
+    "examples": [
+      { "id": "eg-i-am-from-place-1", "en": "I'm from Ganja.", "az": "Mən Gəncədənəm.", "highlight": "I'm from" },
+      { "id": "eg-i-am-from-place-2", "en": "I'm from Rome. I'm a designer.", "az": "Mən Romadanam. Mən dizaynerəm.", "highlight": "I'm from" }
+    ],
+    "themes": ["people", "travel"], "introducedIn": "u-a0-04", "ipaHint": "aɪm frəm"
+  },
+  {
+    "id": "ch-i-am-a-job", "kind": "chunk", "text": "I'm a developer.", "meaningAz": "Mən proqramçıyam.",
+    "function": "say-job", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "peşə", "examples": ["a developer", "a designer", "a tester", "a manager"] }],
+    "examples": [
+      { "id": "eg-i-am-a-job-1", "en": "I'm a designer.", "az": "Mən dizaynerəm.", "highlight": "I'm a" },
+      { "id": "eg-i-am-a-job-2", "en": "I'm a manager from Berlin.", "az": "Mən Berlindən olan menecerəm.", "highlight": "I'm a" }
+    ],
+    "themes": ["it", "business", "people"], "introducedIn": "u-a0-04", "ipaHint": "aɪm ə dɪˈveləpər"
+  },
+  {
+    "id": "ch-i-am-an-job", "kind": "chunk", "text": "I'm an engineer.", "meaningAz": "Mən mühəndisəm.",
+    "function": "say-job", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "peşə", "examples": ["an engineer", "an architect", "an analyst"] }],
+    "examples": [
+      { "id": "eg-i-am-an-job-1", "en": "I'm an architect.", "az": "Mən memaram.", "highlight": "I'm an" },
+      { "id": "eg-i-am-an-job-2", "en": "I'm an analyst from Tbilisi.", "az": "Mən Tbilisidən olan analitikəm.", "highlight": "I'm an" }
+    ],
+    "themes": ["it", "business", "people"], "introducedIn": "u-a0-04", "ipaHint": "aɪm ən ˌendʒɪˈnɪr"
+  },
+  {
+    "id": "ch-im-not-a-job", "kind": "chunk", "text": "I'm not a driver.", "meaningAz": "Mən sürücü deyiləm.",
+    "function": "say-not-job", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "peşə", "examples": ["a driver", "a doctor", "an engineer"] }],
+    "examples": [
+      { "id": "eg-im-not-a-job-1", "en": "I'm not a doctor.", "az": "Mən həkim deyiləm.", "highlight": "I'm not" },
+      { "id": "eg-im-not-a-job-2", "en": "I'm not an engineer.", "az": "Mən mühəndis deyiləm.", "highlight": "I'm not" }
+    ],
+    "themes": ["people", "business"], "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "ch-you-are-a-job", "kind": "chunk", "text": "You're a designer.", "meaningAz": "Sən dizaynersən.",
+    "function": "say-job-you", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "peşə", "examples": ["a designer", "a singer", "an engineer"] }],
+    "examples": [
+      { "id": "eg-you-are-a-job-1", "en": "You're a singer, Leyla!", "az": "Sən müğənnisən, Leyla!", "highlight": "You're a" },
+      { "id": "eg-you-are-a-job-2", "en": "You're an engineer!", "az": "Sən mühəndissən!", "highlight": "You're an" }
+    ],
+    "themes": ["people", "business"], "introducedIn": "u-a0-04", "ipaHint": "jɔːr ə"
+  },
+  {
+    "id": "ch-are-you-a-job", "kind": "chunk", "text": "Are you a doctor?", "meaningAz": "Sən həkimsən?",
+    "function": "ask-job", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "peşə", "examples": ["a doctor", "a pilot", "an actor"] }],
+    "examples": [
+      { "id": "eg-are-you-a-job-1", "en": "Are you an engineer?", "az": "Sən mühəndissən?", "highlight": "Are you" },
+      { "id": "eg-are-you-a-job-2", "en": "Are you a developer?", "az": "Sən proqramçısan?", "highlight": "Are you" }
+    ],
+    "themes": ["people", "business"], "introducedIn": "u-a0-04", "ipaHint": "ɑːr ju ə"
+  },
+  {
+    "id": "ch-are-you-from-place", "kind": "chunk", "text": "Are you from Turkey?", "meaningAz": "Sən Türkiyədənsən?",
+    "function": "ask-origin", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "yer", "examples": ["Turkey", "Georgia", "Ganja"] }],
+    "examples": [
+      { "id": "eg-are-you-from-place-1", "en": "Are you from Georgia?", "az": "Sən Gürcüstandansan?", "highlight": "Are you from" },
+      { "id": "eg-are-you-from-place-2", "en": "Are you from Ganja?", "az": "Sən Gəncədənsən?", "highlight": "Are you from" }
+    ],
+    "themes": ["people", "travel"], "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "ch-yes-i-am", "kind": "chunk", "text": "Yes, I am.", "meaningAz": "Bəli, elədir.",
+    "function": "short-answer-yes", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-yes-i-am-1", "en": "Are you a pilot? Yes, I am.", "az": "Sən pilotsan? Bəli, pilotam.", "highlight": "Yes, I am" },
+      { "id": "eg-yes-i-am-2", "en": "Yes, I am! I'm a developer.", "az": "Bəli! Mən proqramçıyam.", "highlight": "Yes, I am" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "ch-no-im-not", "kind": "chunk", "text": "No, I'm not.", "meaningAz": "Xeyr, deyiləm.",
+    "function": "short-answer-no", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-no-im-not-1", "en": "Are you a driver? No, I'm not.", "az": "Sən sürücüsən? Xeyr, deyiləm.", "highlight": "No, I'm not" },
+      { "id": "eg-no-im-not-2", "en": "No, I'm not. I'm a pilot.", "az": "Xeyr, deyiləm. Mən pilotam.", "highlight": "No, I'm not" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a0-04"
+  }
+]

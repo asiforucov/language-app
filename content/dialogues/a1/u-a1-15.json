@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-15-1", "level": "A1", "unitId": "u-a1-15",
+    "scenarioAz": "Axşam, evdə. Leyla Kamrandan günün necə keçdiyini soruşur.",
+    "scenarioEn": "In the evening, at home. Leyla asks Kamran how his day was.",
+    "setting": "kitchen",
+    "lines": [
+      { "id": "dl-a1-15-1-l1", "speaker": "leyla", "en": "Hi, Kamran! How was your day?", "az": "Salam, Kamran! Gün necə keçdi?", "chunkIds": ["ch-how-was-your-day"] },
+      { "id": "dl-a1-15-1-l2", "speaker": "kamran", "en": "It was great! I was at the park at six.", "az": "Əla keçdi! Saat altıda parkda idim.", "chunkIds": ["ch-it-was-great", "ch-i-was-at-home"] },
+      { "id": "dl-a1-15-1-l3", "speaker": "leyla", "en": "Were you alone?", "az": "Tək idin?", "chunkIds": ["ch-were-you-at-the-party"] },
+      { "id": "dl-a1-15-1-l4", "speaker": "kamran", "en": "No, I wasn't. My friends were there, too.", "az": "Yox, deyildim. Dostlarım da orada idilər.", "chunkIds": ["ch-no-i-wasnt"] },
+      { "id": "dl-a1-15-1-l5", "speaker": "leyla", "en": "Was it fun?", "az": "Əyləncəli idi?" },
+      { "id": "dl-a1-15-1-l6", "speaker": "kamran", "en": "Yes, it was! And you? Where were you?", "az": "Hə, idi! Bəs sən? Sən haradaydın?", "chunkIds": ["ch-where-were-you"] },
+      { "id": "dl-a1-15-1-l7", "speaker": "leyla", "en": "I was at the studio. We were there for six hours!", "az": "Mən studiyada idim. Orada düz altı saat idik!", "chunkIds": ["ch-we-were-at-the-cinema"] },
+      { "id": "dl-a1-15-1-l8", "speaker": "kamran", "en": "Six hours? You were very busy!", "az": "Altı saat? Çox məşğul idin!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-15-2", "level": "A1", "unitId": "u-a1-15",
+    "scenarioAz": "Onlayn English Club. Hannah Kamrandan dünən haqqında soruşur.",
+    "scenarioEn": "Online English Club. Hannah asks Kamran about yesterday.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-15-2-l1", "speaker": "hannah", "en": "Good morning, Kamran! Where were you yesterday morning?", "az": "Sabahın xeyir, Kamran! Dünən səhər haradaydın?", "chunkIds": ["ch-where-were-you"] },
+      { "id": "dl-a1-15-2-l2", "speaker": "kamran", "en": "I was at home. I was at my desk at nine.", "az": "Evdə idim. Saat doqquzda iş masasının arxasında idim.", "chunkIds": ["ch-i-was-at-home"] },
+      { "id": "dl-a1-15-2-l3", "speaker": "hannah", "en": "And at noon? Were you at home, too?", "az": "Bəs günorta? Evdə idin?" },
+      { "id": "dl-a1-15-2-l4", "speaker": "kamran", "en": "No, I wasn't. I was at the cafe with Leyla.", "az": "Yox, deyildim. Leyla ilə kafedə idim.", "chunkIds": ["ch-no-i-wasnt"] },
+      { "id": "dl-a1-15-2-l5", "speaker": "hannah", "en": "Nice! How was the cafe?", "az": "Yaxşıdır! Kafe necə idi?", "chunkIds": ["ch-how-was-your-day"] },
+      { "id": "dl-a1-15-2-l6", "speaker": "kamran", "en": "It was great! The coffee was very good.", "az": "Əla idi! Qəhvə çox yaxşı idi.", "chunkIds": ["ch-it-was-great"] },
+      { "id": "dl-a1-15-2-l7", "speaker": "hannah", "en": "And last night? There was an outage in Baku.", "az": "Bəs dünən gecə? Bakıda kəsinti oldu.", "chunkIds": ["ch-there-was-an-outage"] },
+      { "id": "dl-a1-15-2-l8", "speaker": "kamran", "en": "Yes, there was! The lights were off for one hour.", "az": "Hə, oldu! Bir saat işıq yox idi." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

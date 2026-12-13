@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ch-which-one-is-better", "kind": "chunk", "text": "Which one is better?", "meaningAz": "Hansı daha yaxşıdır?",
+    "function": "ask-which-is-better", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "adjective", "examples": ["better", "faster", "cheaper"] }],
+    "examples": [
+      { "id": "eg-which-one-is-better-1", "en": "Which one is faster, Phone A or Phone B?", "az": "Hansı daha sürətlidir: A telefonu, yoxsa B telefonu?", "highlight": "Which one is faster" },
+      { "id": "eg-which-one-is-better-2", "en": "Which one is cheaper?", "az": "Hansı daha ucuzdur?", "highlight": "Which one is cheaper" }
+    ],
+    "themes": ["it", "daily"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-its-cheaper-than-the-other-one", "kind": "chunk", "text": "It's cheaper than the other one.", "meaningAz": "O, o birindən daha ucuzdur.",
+    "function": "compare-two-things", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "adjective", "examples": ["cheaper", "faster", "thinner"] }],
+    "examples": [
+      { "id": "eg-its-cheaper-than-the-other-one-1", "en": "Phone A is cheaper than Phone B.", "az": "A telefonu B telefonundan daha ucuzdur.", "highlight": "cheaper than" },
+      { "id": "eg-its-cheaper-than-the-other-one-2", "en": "This laptop is faster than the other one.", "az": "Bu noutbuk o birindən daha sürətlidir.", "highlight": "faster than" }
+    ],
+    "themes": ["it", "daily"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-this-one-is-more-expensive-than-that-one", "kind": "chunk", "text": "This one is more expensive than that one.", "meaningAz": "Bu, ondan daha bahalıdır.",
+    "function": "compare-long-adjective", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "adjective", "examples": ["more expensive", "more powerful", "more modern"] }],
+    "examples": [
+      { "id": "eg-this-one-is-more-expensive-than-that-one-1", "en": "Laptop C is more powerful than Laptop B.", "az": "C noutbuku B noutbukundan daha güclüdür.", "highlight": "more powerful than" },
+      { "id": "eg-this-one-is-more-expensive-than-that-one-2", "en": "London is more expensive than Baku.", "az": "London Bakıdan daha bahalıdır.", "highlight": "more expensive than" }
+    ],
+    "themes": ["it", "money"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-which-is-the-cheapest", "kind": "chunk", "text": "Which is the cheapest?", "meaningAz": "Hansı ən ucuzdur?",
+    "function": "ask-superlative", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "adjective", "examples": ["cheapest", "fastest", "most popular"] }],
+    "examples": [
+      { "id": "eg-which-is-the-cheapest-1", "en": "Which is the fastest laptop?", "az": "Hansı noutbuk ən sürətlidir?", "highlight": "Which is the fastest" },
+      { "id": "eg-which-is-the-cheapest-2", "en": "Which is the most popular model?", "az": "Ən populyar model hansıdır?", "highlight": "Which is the most popular" }
+    ],
+    "themes": ["it", "money"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-its-the-best-one-in-the-shop", "kind": "chunk", "text": "It's the best one in the shop.", "meaningAz": "Mağazada ən yaxşısı budur.",
+    "function": "say-superlative-in-place", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["in the shop", "in London", "in the world"] }],
+    "examples": [
+      { "id": "eg-its-the-best-one-in-the-shop-1", "en": "Baku is the biggest city in Azerbaijan.", "az": "Bakı Azərbaycanın ən böyük şəhəridir.", "highlight": "the biggest city in Azerbaijan" },
+      { "id": "eg-its-the-best-one-in-the-shop-2", "en": "It's the fastest laptop in the shop.", "az": "Mağazada ən sürətli noutbuk budur.", "highlight": "the fastest laptop in the shop" }
+    ],
+    "themes": ["it", "travel"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-whats-the-difference-between-them", "kind": "chunk", "text": "What's the difference between them?", "meaningAz": "Aralarında nə fərq var?",
+    "function": "ask-difference", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-whats-the-difference-between-them-1", "en": "What's the difference between Phone A and Phone B?", "az": "A telefonu ilə B telefonu arasında nə fərq var?", "highlight": "What's the difference between" },
+      { "id": "eg-whats-the-difference-between-them-2", "en": "What's the difference between the two laptops?", "az": "İki noutbuk arasında nə fərq var?", "highlight": "What's the difference between" }
+    ],
+    "themes": ["it", "daily"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-lets-compare-them", "kind": "chunk", "text": "Let's compare them.", "meaningAz": "Gəl onları müqayisə edək.",
+    "function": "start-comparing", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-lets-compare-them-1", "en": "Let's compare the two phones.", "az": "Gəl iki telefonu müqayisə edək.", "highlight": "Let's compare" },
+      { "id": "eg-lets-compare-them-2", "en": "Let's compare the prices.", "az": "Gəl qiymətləri müqayisə edək.", "highlight": "Let's compare" }
+    ],
+    "themes": ["it", "daily"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-i-think-this-one-is-better", "kind": "chunk", "text": "I think this one is better.", "meaningAz": "Məncə bu daha yaxşıdır.",
+    "function": "give-opinion", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "adjective", "examples": ["better", "cheaper", "more exciting"] }],
+    "examples": [
+      { "id": "eg-i-think-this-one-is-better-1", "en": "I think Laptop B is better.", "az": "Məncə B noutbuku daha yaxşıdır.", "highlight": "I think" },
+      { "id": "eg-i-think-this-one-is-better-2", "en": "I think London is more exciting.", "az": "Məncə London daha maraqlıdır.", "highlight": "I think" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-i-cant-decide", "kind": "chunk", "text": "I can't decide.", "meaningAz": "Qərar verə bilmirəm.",
+    "function": "say-undecided", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-cant-decide-1", "en": "I can't decide. Both phones are good.", "az": "Qərar verə bilmirəm. İki telefon da yaxşıdır.", "highlight": "I can't decide" },
+      { "id": "eg-i-cant-decide-2", "en": "I can't decide between the red one and the blue one.", "az": "Qırmızı ilə mavi arasında qərar verə bilmirəm.", "highlight": "I can't decide" }
+    ],
+    "themes": ["daily", "money"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-whats-the-most-important-thing", "kind": "chunk", "text": "What's the most important thing for you?", "meaningAz": "Sənin üçün ən vacib şey nədir?",
+    "function": "ask-priority", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-whats-the-most-important-thing-1", "en": "What's the most important thing for you in a phone?", "az": "Telefonda sənin üçün ən vacib şey nədir?", "highlight": "the most important thing" },
+      { "id": "eg-whats-the-most-important-thing-2", "en": "For me, the most important thing is the battery.", "az": "Mənim üçün ən vacib şey batareyadır.", "highlight": "the most important thing" }
+    ],
+    "themes": ["daily", "it"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-both-are-good-but", "kind": "chunk", "text": "Both are good, but this one is faster.", "meaningAz": "İkisi də yaxşıdır, amma bu daha sürətlidir.",
+    "function": "compare-two-good-things", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-both-are-good-but-1", "en": "Both phones are nice, but Phone B is cheaper.", "az": "Hər iki telefon yaxşıdır, amma B telefonu daha ucuzdur.", "highlight": "Both phones are nice, but" },
+      { "id": "eg-both-are-good-but-2", "en": "Both cities are big, but London is bigger.", "az": "Hər iki şəhər böyükdür, amma London daha böyükdür.", "highlight": "Both cities are big, but" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-thats-a-good-choice", "kind": "chunk", "text": "That's a good choice!", "meaningAz": "Yaxşı seçimdir!",
+    "function": "praise-choice", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-thats-a-good-choice-1", "en": "You chose Laptop B? That's a good choice!", "az": "B noutbukunu seçdin? Yaxşı seçimdir!", "highlight": "That's a good choice" },
+      { "id": "eg-thats-a-good-choice-2", "en": "Phone A? That's a good choice for you.", "az": "A telefonu? Sənin üçün yaxşı seçimdir.", "highlight": "That's a good choice" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-is-it-bigger-than-the-old-one", "kind": "chunk", "text": "Is it bigger than the old one?", "meaningAz": "Köhnədən daha böyükdür?",
+    "function": "ask-comparison", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "adjective", "examples": ["bigger", "faster", "thinner"] }],
+    "examples": [
+      { "id": "eg-is-it-bigger-than-the-old-one-1", "en": "Is the new phone faster than the old one?", "az": "Yeni telefon köhnədən daha sürətlidir?", "highlight": "faster than" },
+      { "id": "eg-is-it-bigger-than-the-old-one-2", "en": "Is London bigger than Baku?", "az": "London Bakıdan daha böyükdür?", "highlight": "bigger than" }
+    ],
+    "themes": ["it", "travel"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-its-one-of-the-best", "kind": "chunk", "text": "It's one of the best laptops.", "meaningAz": "Ən yaxşı noutbuklardan biridir.",
+    "function": "say-one-of-the-best", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "superlative", "examples": ["the best", "the fastest", "the most popular"] }],
+    "examples": [
+      { "id": "eg-its-one-of-the-best-1", "en": "Laptop C is one of the fastest laptops.", "az": "C noutbuku ən sürətli noutbuklardan biridir.", "highlight": "one of the fastest laptops" },
+      { "id": "eg-its-one-of-the-best-2", "en": "Baku is one of the most beautiful cities.", "az": "Bakı ən gözəl şəhərlərdən biridir.", "highlight": "one of the most beautiful cities" }
+    ],
+    "themes": ["it", "daily"], "introducedIn": "u-a2-05"
+  },
+  {
+    "id": "ch-not-the-cheapest-but-the-best-for-me", "kind": "chunk", "text": "It's not the cheapest, but it's the best for me.", "meaningAz": "Ən ucuz deyil, amma mənim üçün ən yaxşısıdır.",
+    "function": "explain-choice", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "adjective", "examples": ["cheapest", "fastest", "biggest"] }],
+    "examples": [
+      { "id": "eg-not-the-cheapest-but-the-best-for-me-1", "en": "It's not the fastest, but it's the best for me.", "az": "Ən sürətli deyil, amma mənim üçün ən yaxşısıdır.", "highlight": "not the fastest, but it's the best for me" },
+      { "id": "eg-not-the-cheapest-but-the-best-for-me-2", "en": "It's not the biggest city, but it's my favorite.", "az": "Ən böyük şəhər deyil, amma mənim sevimlimdir.", "highlight": "not the biggest city, but it's my favorite" }
+    ],
+    "themes": ["daily", "money"], "introducedIn": "u-a2-05"
+  }
+]

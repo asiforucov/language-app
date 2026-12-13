@@ -1,0 +1,154 @@
+{
+  "id": "g-a2-comparatives-superlatives",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Müqayisə: «daha» və «ən»",
+  "titleEn": "Comparatives and superlatives (bigger, the biggest)",
+  "summaryAz": "Noutbuk, telefon və ya şəhər seçəndə iki sual verirsən: «Hansı daha yaxşıdır?» və «Hansı ən yaxşıdır?» İngiliscədə «daha» sifətin sonuna **-er** əlavə etməklə (**faster**) və ya qarşısına **more** qoymaqla (**more expensive**) deyilir. «Ən» üçün **the** + **-est** və ya **the most** işlənir. Azərbaycanca «-dan» şəkilçisinin işini isə **than** sözü görür.",
+  "discovery": {
+    "examples": [
+      { "en": "Laptop B is faster than Laptop A.", "az": "B noutbuku A noutbukundan daha sürətlidir.", "highlight": ["faster than"] },
+      { "en": "Laptop C is more expensive than Laptop B.", "az": "C noutbuku B noutbukundan daha bahalıdır.", "highlight": ["more expensive than"] },
+      { "en": "Laptop A is the cheapest.", "az": "A noutbuku ən ucuzdur.", "highlight": ["the cheapest"] },
+      { "en": "Laptop C is the most expensive.", "az": "C noutbuku ən bahalıdır.", "highlight": ["the most expensive"] },
+      { "en": "The battery is better on Phone A.", "az": "Batareya A telefonunda daha yaxşıdır.", "highlight": ["better"] }
+    ],
+    "questionAz": "Azərbaycanca «daha ucuz» və «ən ucuz» deyirik, müqayisə üçün isə «-dan» şəkilçisini işlədirik: «Londondan böyük». İngiliscədə bu üç şey necə deyilir?",
+    "answerAz": "«Daha» = sifətin sonunda **-er** (**faster**) və ya qarşısında **more** (**more expensive**). «Ən» = **the** + **-est** (**the fastest**) və ya **the most** (**the most expensive**). «-dan» = **than**. Qaydasız sifət: **good → better → the best**."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İki şeyi müqayisə edəndə sifətin «daha» formasını yazırıq, sonra **than** deyirik: **Laptop B is faster than Laptop A.** **than** Azərbaycan dilindəki «-dan» şəkilçisinin işini görür."
+    },
+    {
+      "kind": "p",
+      "textAz": "Üç və ya daha çox şeydən birini göstərəndə **the** işlədirik və sifətin «ən» formasını qoyuruq: **Laptop C is the fastest.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Qısa sifət (bir heca):** **-er** və **-est** əlavə et. **fast → faster → the fastest**, **cheap → cheaper → the cheapest**, **slow → slower → the slowest**.",
+        "**Sonu -e ilə bitən sifət:** yalnız **-r** və **-st** əlavə et. **safe → safer → the safest**, **nice → nicer → the nicest**, **simple → simpler → the simplest**.",
+        "**Bir saitdən sonra bir samit:** samiti ikiqat yaz. **big → bigger → the biggest**, **thin → thinner → the thinnest**.",
+        "**Sonu -y ilə bitən sifət:** **y** əvəzinə **-ier** və **-iest** yaz. **easy → easier → the easiest**, **busy → busier → the busiest**.",
+        "**Uzun sifət (adətən iki və ya daha çox heca):** **more** və **the most** qoy. **expensive → more expensive → the most expensive**, **powerful → more powerful → the most powerful**.",
+        "**Qaydasız sifət:** **good → better → the best**, **bad → worse → the worst**."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "**-er** ilə **more** bir yerdə işlənmir: **faster** deyirik, **more faster** yox. **good** üçün də **more good** yox, **better** deyilir."
+    },
+    {
+      "kind": "example",
+      "en": "Laptop C is the most expensive laptop in the shop.",
+      "az": "C noutbuku mağazada ən bahalı noutbukdur.",
+      "highlight": "the most expensive"
+    },
+    {
+      "kind": "warning",
+      "textAz": "«Ən» formasından əvvəl **the** yazmağı unutma: **the fastest**, **the cheapest**, **the most popular**."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Yer üçün **in**, qrup üçün **of** işlədirik: **the biggest city in Azerbaijan**, **the best of the three**. «Azərbaycanın ən böyük şəhəri» ingiliscədə **of Azerbaijan** olmur."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**one of the best** + cəm isim də deyə bilərsən: **It's one of the best laptops.** Mənası: «ən yaxşılardan biri»."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**than** ilə **then** eyni söz deyil: **cheaper than** müqayisədir, **then** isə «sonra» deməkdir."
+    }
+  ],
+  "forms": {
+    "caption": "Müqayisə və «ən» formaları",
+    "columns": ["Qayda", "Sifət", "Daha", "Ən"],
+    "rows": [
+      ["Qısa sifət", "fast", "faster", "the fastest"],
+      ["Sonu -e", "safe", "safer", "the safest"],
+      ["Samit ikiqat", "thin", "thinner", "the thinnest"],
+      ["Sonu -y", "easy", "easier", "the easiest"],
+      ["Uzun sifət", "expensive", "more expensive", "the most expensive"],
+      ["Qaydasız", "good", "better", "the best"],
+      ["Qaydasız", "bad", "worse", "the worst"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Bu noutbuk o birindən daha ucuzdur.",
+      "en": "This laptop is cheaper than that one.",
+      "noteAz": "Azərbaycanca «-dan» şəkilçidir. İngiliscədə bu ayrıca sözdür: **than**. «Daha» isə sifətin sonuna **-er** kimi yapışır."
+    },
+    {
+      "az": "Bu telefon ən bahalıdır.",
+      "en": "This phone is the most expensive.",
+      "noteAz": "«Ən» ingiliscədə uzun sifətdə **the most**, qısa sifətdə **the** + **-est** olur. **the** yazmağı unutma."
+    },
+    {
+      "az": "Bu daha yaxşıdır.",
+      "en": "This one is better.",
+      "noteAz": "Azərbaycanca «daha yaxşı» iki sözdür. İngiliscədə **better** bir sözdür: **more good** deyilmir."
+    },
+    {
+      "az": "Azərbaycanın ən böyük şəhəri",
+      "en": "the biggest city in Azerbaijan",
+      "noteAz": "Azərbaycan dilində «Azərbaycanın» şəkilçisi var. İngiliscədə yer üçün **in** deyirik: **in Azerbaijan**."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Laptop B is more fast than Laptop A.",
+      "right": "Laptop B is faster than Laptop A.",
+      "whyAz": "Qısa sifətə **more** yox, **-er** əlavə olunur: **fast → faster**.",
+      "tag": "comparative"
+    },
+    {
+      "wrong": "This phone is more better than that one.",
+      "right": "This phone is better than that one.",
+      "whyAz": "**better** artıq «daha yaxşı» deməkdir. **more** əlavə etmirik.",
+      "tag": "comparative"
+    },
+    {
+      "wrong": "Laptop A is cheaper that Laptop B.",
+      "right": "Laptop A is cheaper than Laptop B.",
+      "whyAz": "Müqayisədə **than** yazılır. **that** başqa sözdür.",
+      "tag": "comparative"
+    },
+    {
+      "wrong": "Laptop C is expensiver than Laptop B.",
+      "right": "Laptop C is more expensive than Laptop B.",
+      "whyAz": "**expensive** uzun sifətdir: **-er** yox, **more** qoyulur.",
+      "tag": "comparative"
+    },
+    {
+      "wrong": "Laptop C is fastest.",
+      "right": "Laptop C is the fastest.",
+      "whyAz": "«Ən» formasından əvvəl **the** lazımdır.",
+      "tag": "article"
+    },
+    {
+      "wrong": "Baku is the biggest city of Azerbaijan.",
+      "right": "Baku is the biggest city in Azerbaijan.",
+      "whyAz": "Yer üçün **in** işlənir: **in Azerbaijan**, **in London**.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "This phone is biger than that phone.",
+      "right": "This phone is bigger than that phone.",
+      "whyAz": "Bir saitdən sonra bir samit varsa, samit ikiqat yazılır: **big → bigger**.",
+      "tag": "spelling"
+    }
+  ],
+  "related": ["g-a1-be-present", "g-a2-have-got"],
+  "testYourselfIds": [
+    "ex-a2-05-007",
+    "ex-a2-05-008",
+    "ex-a2-05-010",
+    "ex-a2-05-012",
+    "ex-a2-05-013"
+  ],
+  "taughtIn": ["u-a2-05"]
+}

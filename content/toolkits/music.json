@@ -1,0 +1,253 @@
+{
+  "id": "tk-music",
+  "theme": "music",
+  "titleAz": "Musiqi ingiliscəsi",
+  "titleEn": "Music English",
+  "descriptionAz": "Musiqiçi kimi ingiliscə danışmaq üçün ifadələr: alətlər, janrlar, studiya, konsertlər, qrup işi, musiqi platformaları, lisenziya, royalti, müqavilələr və film ilə oyun üçün musiqi. Dinlə, məşq et və kartlarına əlavə et.",
+  "sections": [
+    {
+      "id": "tk-music-instruments",
+      "titleAz": "Musiqi alətləri",
+      "titleEn": "Instruments",
+      "descriptionAz": "Hansı alətdə çaldığını deyəndə, alət seçəndə və ya almaq istəyəndə lazım olur.",
+      "unitIds": ["u-a1-07"],
+      "phrases": [
+        { "id": "tk-music-instruments-01", "en": "What instrument do you play?", "az": "Hansı alətdə çalırsan?", "level": "A2" },
+        { "id": "tk-music-instruments-02", "en": "I play the guitar.", "az": "Gitarada çalıram.", "level": "A2", "noteAz": "Alət adından əvvəl «the» deyilir: «play the guitar», idman növündə isə yox: «play football»." },
+        { "id": "tk-music-instruments-03", "en": "I'm learning to play the piano.", "az": "Pianoda çalmağı öyrənirəm.", "level": "A2" },
+        { "id": "tk-music-instruments-04", "en": "Do you play any other instruments?", "az": "Başqa alətdə də çalırsan?", "level": "A2" },
+        { "id": "tk-music-instruments-05", "en": "I need new strings for my guitar.", "az": "Gitaram üçün yeni simlər lazımdır.", "level": "A2" },
+        { "id": "tk-music-instruments-06", "en": "Can I try this guitar?", "az": "Bu gitarada çalıb baxa bilərəm?", "level": "A2" },
+        { "id": "tk-music-instruments-07", "en": "The piano is out of tune.", "az": "Piano kökdən düşüb.", "level": "A2" },
+        { "id": "tk-music-instruments-08", "en": "I've played the guitar since I was twelve.", "az": "Gitarada on iki yaşımdan çalıram.", "level": "B1", "noteAz": "«Since» ilə «I play» yox, «I have played» deyilir, çünki hərəkət keçmişdən indiyə qədər davam edir." },
+        { "id": "tk-music-instruments-09", "en": "Which is better for a beginner, an acoustic or an electric guitar?", "az": "Yeni başlayan üçün hansı yaxşıdır: akustik, yoxsa elektro gitara?", "level": "B1" },
+        { "id": "tk-music-instruments-10", "en": "I'm saving up for a new drum kit.", "az": "Yeni baraban dəsti üçün pul yığıram.", "level": "B1", "noteAz": "ABŞ-da çox vaxt «drum set» deyirlər, Britaniyada isə «drum kit»." },
+        { "id": "tk-music-instruments-11", "en": "I mostly play with my fingers, but I can also use a pick.", "az": "Əsasən barmaqlarla çalıram, amma mizrabla da çala bilərəm.", "level": "B1", "noteAz": "Britaniyada «pick» əvəzinə «plectrum» da deyirlər." },
+        { "id": "tk-music-instruments-12", "en": "I play the tar, a traditional Azerbaijani string instrument.", "az": "Tarda çalıram, bu ənənəvi Azərbaycan simli alətidir.", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-music-genres",
+      "titleAz": "Janrlar",
+      "titleEn": "Genres",
+      "descriptionAz": "Musiqi zövqündən danışanda və öz üslubunu izah edəndə lazım olur.",
+      "unitIds": ["u-a1-07"],
+      "phrases": [
+        { "id": "tk-music-genres-01", "en": "What kind of music do you like?", "az": "Hansı musiqini sevirsən?", "level": "A2" },
+        { "id": "tk-music-genres-02", "en": "I like jazz and rock.", "az": "Caz və rok sevirəm.", "level": "A2" },
+        { "id": "tk-music-genres-03", "en": "Do you listen to rap?", "az": "Rep dinləyirsən?", "level": "A2", "noteAz": "«Listen» sözündən sonra «to» gəlir: «listen to rap»." },
+        { "id": "tk-music-genres-04", "en": "I don't like metal. It's too loud.", "az": "Metal xoşuma gəlmir. Çox gurultuludur.", "level": "A2", "noteAz": "«Too loud» «həddindən artıq yüksək səsli» deməkdir, adi «çox» üçün «very loud» deyilir." },
+        { "id": "tk-music-genres-05", "en": "I make electronic music.", "az": "Elektron musiqi yazıram.", "level": "A2", "noteAz": "Musiqi «do» yox, «make» ilə deyilir: «make music»." },
+        { "id": "tk-music-genres-06", "en": "What genre is your music?", "az": "Musiqin hansı janrdadır?", "level": "A2" },
+        { "id": "tk-music-genres-07", "en": "It's a mix of jazz and Azerbaijani folk music.", "az": "Caz ilə Azərbaycan xalq musiqisinin qarışığıdır.", "level": "B1" },
+        { "id": "tk-music-genres-08", "en": "Mugham is a traditional style of Azerbaijani music.", "az": "Muğam ənənəvi Azərbaycan musiqi janrıdır.", "level": "B1" },
+        { "id": "tk-music-genres-09", "en": "My style is somewhere between pop and electronic music.", "az": "Üslubum pop ilə elektron musiqi arasında bir yerdədir.", "level": "B1" },
+        { "id": "tk-music-genres-10", "en": "I grew up listening to jazz and classical music.", "az": "Caz və klassik musiqi dinləyərək böyümüşəm.", "level": "B1" },
+        { "id": "tk-music-genres-11", "en": "I've been listening to a lot of jazz lately.", "az": "Son vaxtlar çox caz dinləyirəm.", "level": "B1" },
+        { "id": "tk-music-genres-12", "en": "I don't like to stick to one genre. I like mixing styles.", "az": "Bir janrla məhdudlaşmaq istəmirəm. Üslubları qarışdırmağı sevirəm.", "level": "B1", "noteAz": "«Stick to» bir şeydən kənara çıxmamaq, ona sadiq qalmaq deməkdir." }
+      ]
+    },
+    {
+      "id": "tk-music-describing-songs",
+      "titleAz": "Mahnını təsvir etmək",
+      "titleEn": "Describing songs",
+      "descriptionAz": "Mahnının, səsin və əhval-ruhiyyənin necə olduğunu deyəndə lazım olur.",
+      "unitIds": ["u-a1-07"],
+      "phrases": [
+        { "id": "tk-music-describing-songs-01", "en": "I love this song.", "az": "Bu mahnını çox sevirəm.", "level": "A2" },
+        { "id": "tk-music-describing-songs-02", "en": "That sounds amazing!", "az": "Əla səslənir!", "level": "A2", "register": "informal" },
+        { "id": "tk-music-describing-songs-03", "en": "The beat is fast and full of energy.", "az": "Ritm sürətli və enerjilidir.", "level": "A2" },
+        { "id": "tk-music-describing-songs-04", "en": "This song always makes me happy.", "az": "Bu mahnı həmişə əhvalımı qaldırır.", "level": "A2" },
+        { "id": "tk-music-describing-songs-05", "en": "The chorus is catchy. I can't get it out of my head.", "az": "Nəqarət yaddaqalandır. Başımdan çıxara bilmirəm.", "level": "B1", "noteAz": "«Catchy» tez yadda qalan və adamın başında dolanan melodiyadır." },
+        { "id": "tk-music-describing-songs-06", "en": "I like the lyrics, but the melody is a bit boring.", "az": "Sözləri xoşuma gəlir, amma melodiya bir az darıxdırıcıdır.", "level": "B1", "noteAz": "«Boring» mahnının, «bored» isə adamın halını bildirir: «I'm bored»." },
+        { "id": "tk-music-describing-songs-07", "en": "The guitar sounds warm and full.", "az": "Gitaranın səsi isti və dolğundur.", "level": "B1" },
+        { "id": "tk-music-describing-songs-08", "en": "The vocals sound a bit thin.", "az": "Vokal bir az cılız səslənir.", "level": "B1", "noteAz": "Burada «thin» nazik yox, gövdəsiz və zəif səs deməkdir, «vocals» isə bir müğənni olsa da cəmdə işlənir." },
+        { "id": "tk-music-describing-songs-09", "en": "The song has a dark, mysterious mood.", "az": "Mahnının qaranlıq, sirli əhval-ruhiyyəsi var.", "level": "B1" },
+        { "id": "tk-music-describing-songs-10", "en": "It sounds a bit like pop from the eighties.", "az": "Səsi bir az 80-ci illərin popuna bənzəyir.", "level": "B1", "noteAz": "«Sound» ardınca sifət gəlir: «sounds warm», «sound like» ardınca isə isim: «sounds like pop»." },
+        { "id": "tk-music-describing-songs-11", "en": "The song is quite good, but the ending feels rushed.", "az": "Mahnı kifayət qədər yaxşıdır, amma son hissə tələsik səslənir.", "level": "B1", "noteAz": "«Quite» Britaniyada «kifayət qədər» deməkdir, ABŞ-da isə çox vaxt «çox» mənasına yaxındır." },
+        { "id": "tk-music-describing-songs-12", "en": "The song is simple, but the production sounds very professional.", "az": "Mahnı sadədir, amma səsi çox peşəkar işlənib.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-music-studio",
+      "titleAz": "Studiyada",
+      "titleEn": "In the studio",
+      "descriptionAz": "Səsyazma, miks və mastering zamanı studiya heyəti ilə danışanda lazım olur.",
+      "phrases": [
+        { "id": "tk-music-studio-01", "en": "Are we recording now?", "az": "İndi yazırıq?", "level": "A2" },
+        { "id": "tk-music-studio-02", "en": "Let's record the drums first.", "az": "Əvvəlcə barabanları yazaq.", "level": "A2" },
+        { "id": "tk-music-studio-03", "en": "Let's do another take.", "az": "Bir də yazaq.", "level": "A2", "noteAz": "«Take» eyni hissənin bir dəfəlik yazılışıdır: «first take», «another take»." },
+        { "id": "tk-music-studio-04", "en": "What key is the song in?", "az": "Mahnı hansı tonallıqdadır?", "level": "A2", "noteAz": "«Key» burada klaviş yox, tonallıq deməkdir." },
+        { "id": "tk-music-studio-05", "en": "The tempo is 120 BPM.", "az": "Tempo dəqiqədə 120 vuruşdur.", "level": "A2", "noteAz": "«BPM» «beats per minute», yəni dəqiqədə vuruş sayı deməkdir." },
+        { "id": "tk-music-studio-06", "en": "Can we use a click track?", "az": "Metronomla yaza bilərikmi?", "level": "B1", "noteAz": "«Click track» qulaqlıqda eşidilən metronom səsidir." },
+        { "id": "tk-music-studio-07", "en": "That take was great. Let's keep it.", "az": "Bu dəfə əla alındı. Elə saxlayaq.", "level": "B1" },
+        { "id": "tk-music-studio-08", "en": "Can you turn the vocals up in my headphones?", "az": "Qulaqlığımda vokalın səsini artıra bilərsən?", "level": "B1" },
+        { "id": "tk-music-studio-09", "en": "The vocals are too quiet in the mix.", "az": "Vokal miksdə çox zəif eşidilir.", "level": "B1" },
+        { "id": "tk-music-studio-10", "en": "Can we add a little reverb to the vocals?", "az": "Vokala bir az reverb əlavə edə bilərik?", "level": "B1" },
+        { "id": "tk-music-studio-11", "en": "We need to fix the timing in the second verse.", "az": "İkinci bənddə ritmi düzəltməliyik.", "level": "B1" },
+        { "id": "tk-music-studio-12", "en": "Let's finish the rough mix first. Then we can send it for mastering.", "az": "Əvvəlcə ilkin miksi bitirək. Sonra mastering üçün göndərə bilərik.", "level": "B2", "noteAz": "«Rough mix» hələ yekun olmayan ilkin miksdir, «mastering» isə son mərhələdir." }
+      ]
+    },
+    {
+      "id": "tk-music-gigs",
+      "titleAz": "Konsertlər və məşqlər",
+      "titleEn": "Gigs and rehearsals",
+      "descriptionAz": "Konsertə hazırlaşanda, səs yoxlamasında və məkanla danışanda lazım olur.",
+      "phrases": [
+        { "id": "tk-music-gigs-01", "en": "Can you hear me?", "az": "Məni eşidirsən?", "level": "A2" },
+        { "id": "tk-music-gigs-02", "en": "What time is the soundcheck?", "az": "Səs yoxlaması saat neçədədir?", "level": "A2", "noteAz": "«Soundcheck» konsertdən əvvəl səsin və avadanlığın yoxlanmasıdır." },
+        { "id": "tk-music-gigs-03", "en": "Where can I plug in my guitar?", "az": "Gitaranı haraya qoşa bilərəm?", "level": "A2" },
+        { "id": "tk-music-gigs-04", "en": "How much are the tickets?", "az": "Biletlər neçəyədir?", "level": "A2" },
+        { "id": "tk-music-gigs-05", "en": "Can you turn my guitar up in the monitor?", "az": "Monitorda gitaramın səsini artıra bilərsən?", "level": "B1", "noteAz": "«Monitor» musiqiçinin özünü eşitməsi üçün səhnədə qoyulan dinamikdir." },
+        { "id": "tk-music-gigs-06", "en": "Doors open at seven, and we go on at nine.", "az": "Qapılar saat yeddidə açılır, biz isə doqquzda səhnəyə çıxırıq.", "level": "B1", "noteAz": "«Go on» burada səhnəyə çıxmaq deməkdir." },
+        { "id": "tk-music-gigs-07", "en": "We're the support act tonight.", "az": "Bu axşam açılış qrupuyuq.", "level": "B1", "noteAz": "ABŞ-da «opening act» deyirlər." },
+        { "id": "tk-music-gigs-08", "en": "I need to warm up my voice before we go on.", "az": "Səhnəyə çıxmazdan əvvəl səsimi açmalıyam.", "level": "B1" },
+        { "id": "tk-music-gigs-09", "en": "Can we book the rehearsal room for Friday evening?", "az": "Məşq otağını cümə günü axşam üçün rezerv edə bilərik?", "level": "B1", "noteAz": "ABŞ-da çox vaxt «practice space» deyirlər." },
+        { "id": "tk-music-gigs-10", "en": "Do you provide the drums and amps, or should we bring our own?", "az": "Baraban və gücləndirici sizdə olacaq, yoxsa özümüz gətirək?", "level": "B1", "register": "formal" },
+        { "id": "tk-music-gigs-11", "en": "We'd love to play at your venue. Could we send you a demo?", "az": "Sizin məkanda çıxış etmək istərdik. Sizə demo göndərə bilərikmi?", "level": "B1", "register": "formal", "noteAz": "«Venue» konsertin və ya tədbirin keçirildiyi məkandır." },
+        { "id": "tk-music-gigs-12", "en": "What's the fee for a forty-minute set?", "az": "Qırx dəqiqəlik çıxış üçün qonorar nə qədərdir?", "level": "B2", "noteAz": "«Set» ifaçının və ya qrupun bir konsertdəki çıxış hissəsidir." }
+      ]
+    },
+    {
+      "id": "tk-music-band",
+      "titleAz": "Qrupda işləmək",
+      "titleEn": "Working in a band",
+      "descriptionAz": "Məşqdə, sərbəst çalanda, mahnı siyahısı hazırlayanda və qrup yoldaşları ilə danışanda lazım olur.",
+      "phrases": [
+        { "id": "tk-music-band-01", "en": "I'm in a band.", "az": "Bir qrupda çalıram.", "level": "A2" },
+        { "id": "tk-music-band-02", "en": "We practice twice a week.", "az": "Həftədə iki dəfə məşq edirik.", "level": "A2", "noteAz": "Britaniyada feil «practise» yazılır, ABŞ-da isə həm isim, həm feil «practice»." },
+        { "id": "tk-music-band-03", "en": "Let's start from the top.", "az": "Əvvəldən başlayaq.", "level": "A2", "noteAz": "«From the top» mahnını əvvəldən başlamaq deməkdir." },
+        { "id": "tk-music-band-04", "en": "Let's play it again.", "az": "Bir də çalaq.", "level": "A2" },
+        { "id": "tk-music-band-05", "en": "Can you count us in?", "az": "Sayıb bizi başlada bilərsən?", "level": "B1", "noteAz": "«Count in» başlamazdan əvvəl «one, two, three, four» deyib qrupu başlatmaqdır." },
+        { "id": "tk-music-band-06", "en": "Can we take it from bar sixteen?", "az": "On altıncı taktdan başlaya bilərik?", "level": "B1", "noteAz": "ABŞ-da «bar» əvəzinə çox vaxt «measure» deyirlər." },
+        { "id": "tk-music-band-07", "en": "Could you play a little softer in the verse?", "az": "Bənddə bir az daha yumşaq çala bilərsən?", "level": "B1" },
+        { "id": "tk-music-band-08", "en": "The drums are too loud. I can't hear myself.", "az": "Barabanın səsi çox ucadır. Özümü eşitmirəm.", "level": "B1" },
+        { "id": "tk-music-band-09", "en": "Let's jam for a while and see what happens.", "az": "Bir az sərbəst çalaq, görək nə alınır.", "level": "B1", "noteAz": "«Jam» əvvəlcədən hazırlıq olmadan birlikdə sərbəst çalmaq deməkdir." },
+        { "id": "tk-music-band-10", "en": "Let's decide on the setlist for Saturday.", "az": "Şənbə üçün mahnı siyahısını müəyyənləşdirək.", "level": "B1", "noteAz": "«Setlist» konsertdə çalınacaq mahnıların sıralanmış siyahısıdır." },
+        { "id": "tk-music-band-11", "en": "I think we should open with a faster song.", "az": "Məncə, daha sürətli mahnı ilə başlamalıyıq.", "level": "B1" },
+        { "id": "tk-music-band-12", "en": "How should we split the money from the gig?", "az": "Konsertdən gələn pulu necə bölək?", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-music-streaming",
+      "titleAz": "Platformalar və pleylistlər",
+      "titleEn": "Streaming and playlists",
+      "descriptionAz": "Musiqini onlayn platformalara çıxaranda, dinləmə sayından danışanda və pleylistlərə düşmək istəyəndə lazım olur.",
+      "phrases": [
+        { "id": "tk-music-streaming-01", "en": "Can I find your music online?", "az": "Musiqini internetdə tapa bilərəm?", "level": "A2" },
+        { "id": "tk-music-streaming-02", "en": "My new song is out now.", "az": "Yeni mahnım artıq çıxıb.", "level": "A2", "noteAz": "«Out» burada «yayımlanıb, çıxıb» deməkdir." },
+        { "id": "tk-music-streaming-03", "en": "Can you share my new song?", "az": "Yeni mahnımı paylaşa bilərsən?", "level": "A2" },
+        { "id": "tk-music-streaming-04", "en": "Add this song to your playlist.", "az": "Bu mahnını pleylistinə əlavə et.", "level": "A2" },
+        { "id": "tk-music-streaming-05", "en": "Which streaming platform do you use?", "az": "Hansı musiqi platformasından istifadə edirsən?", "level": "B1" },
+        { "id": "tk-music-streaming-06", "en": "I want to put my music on streaming platforms.", "az": "Musiqimi onlayn platformalara çıxarmaq istəyirəm.", "level": "B1" },
+        { "id": "tk-music-streaming-07", "en": "I use a distributor to upload my songs.", "az": "Mahnılarımı yükləmək üçün distribütordan istifadə edirəm.", "level": "B1", "noteAz": "«Distributor» musiqini platformalara çatdıran xidmətdir." },
+        { "id": "tk-music-streaming-08", "en": "How many streams did the song get this month?", "az": "Mahnı bu ay neçə dəfə dinlənib?", "level": "B1", "noteAz": "«Stream» bir dəfə dinləmə deməkdir." },
+        { "id": "tk-music-streaming-09", "en": "The song got over ten thousand streams in a week.", "az": "Mahnı bir həftədə on mindən çox dəfə dinlənib.", "level": "B1" },
+        { "id": "tk-music-streaming-10", "en": "I'm slowly building an audience.", "az": "Dinləyici kütləmi yavaş-yavaş artırıram.", "level": "B1" },
+        { "id": "tk-music-streaming-11", "en": "Could you add my song to your playlist?", "az": "Mahnımı pleylistinə əlavə edə bilərsən?", "level": "B1" },
+        { "id": "tk-music-streaming-12", "en": "I'd love to send you my new track for your playlist.", "az": "Yeni mahnımı pleylistiniz üçün göndərmək istərdim.", "level": "B2", "register": "formal" }
+      ]
+    },
+    {
+      "id": "tk-music-licensing",
+      "titleAz": "Lisenziya və müəllif hüququ",
+      "titleEn": "Licensing and copyright",
+      "descriptionAz": "Mahnıdan istifadə üçün icazə istəyəndə və öz hüquqlarını izah edəndə lazım olur.",
+      "phrases": [
+        { "id": "tk-music-licensing-01", "en": "Who wrote this song?", "az": "Bu mahnını kim yazıb?", "level": "A2" },
+        { "id": "tk-music-licensing-02", "en": "I wrote the music and the lyrics myself.", "az": "Həm musiqini, həm də sözləri özüm yazmışam.", "level": "A2" },
+        { "id": "tk-music-licensing-03", "en": "Do I need permission to use this song?", "az": "Bu mahnıdan istifadə üçün icazə lazımdır?", "level": "B1" },
+        { "id": "tk-music-licensing-04", "en": "The song is protected by copyright.", "az": "Mahnı müəllif hüququ ilə qorunur.", "level": "B1" },
+        { "id": "tk-music-licensing-05", "en": "I own all the rights to my music.", "az": "Musiqimin bütün hüquqları məndədir.", "level": "B1" },
+        { "id": "tk-music-licensing-06", "en": "Can I use your song in my video? I'll give you credit.", "az": "Mahnından videomda istifadə edə bilərəm? Müəllif kimi adını göstərəcəyəm.", "level": "B1", "noteAz": "«Give credit» müəllifin adını göstərmək deməkdir." },
+        { "id": "tk-music-licensing-07", "en": "You need a license to use this song in a video.", "az": "Bu mahnıdan videoda istifadə etmək üçün lisenziya lazımdır.", "level": "B1", "noteAz": "ABŞ-da «license» yazılır, Britaniyada isə isim kimi «licence»." },
+        { "id": "tk-music-licensing-08", "en": "Can I play other people's songs at my gig without permission?", "az": "Konsertdə başqalarının mahnılarını icazəsiz çala bilərəm?", "level": "B1" },
+        { "id": "tk-music-licensing-09", "en": "I'm worried this melody is too similar to another song.", "az": "Narahatam ki, bu melodiya başqa mahnıya çox oxşayır.", "level": "B1" },
+        { "id": "tk-music-licensing-10", "en": "This license only covers one project.", "az": "Bu lisenziya yalnız bir layihəni əhatə edir.", "level": "B1" },
+        { "id": "tk-music-licensing-11", "en": "I'd like to register my songs with a collecting society.", "az": "Mahnılarımı müəllif hüquqları təşkilatında qeydiyyatdan keçirmək istəyirəm.", "level": "B2", "noteAz": "Britaniyada və Avropada «collecting society» deyirlər, ABŞ-da isə buna «performing rights organization» (PRO) adı verilir." },
+        { "id": "tk-music-licensing-12", "en": "I used a short sample from an old song. Do I need to clear it?", "az": "Köhnə mahnıdan qısa bir parça götürmüşəm. Bunun üçün icazə almalıyam?", "level": "B2", "noteAz": "«Clear» burada götürülmüş parça üçün sahibindən icazə almaq deməkdir." }
+      ]
+    },
+    {
+      "id": "tk-music-royalties",
+      "titleAz": "Royalti",
+      "titleEn": "Royalties",
+      "descriptionAz": "Musiqidən necə pul qazandığını, ödənişləri və hesabatları soruşanda lazım olur.",
+      "phrases": [
+        { "id": "tk-music-royalties-01", "en": "What is a royalty?", "az": "Royalti nədir?", "level": "A2" },
+        { "id": "tk-music-royalties-02", "en": "How can I earn money from my music?", "az": "Musiqimdən necə pul qazana bilərəm?", "level": "A2" },
+        { "id": "tk-music-royalties-03", "en": "When will I get my first payment?", "az": "İlk ödənişi nə vaxt alacağam?", "level": "A2" },
+        { "id": "tk-music-royalties-04", "en": "I get paid every three months.", "az": "Ödənişi üç aydan bir alıram.", "level": "A2" },
+        { "id": "tk-music-royalties-05", "en": "A royalty is a payment you get when someone uses your music.", "az": "Royalti, musiqindən istifadə edənlərin sənə ödədiyi haqdır.", "level": "B1" },
+        { "id": "tk-music-royalties-06", "en": "Streaming pays very little for each play.", "az": "Onlayn platformalar hər dinləməyə görə çox az ödəyir.", "level": "B1" },
+        { "id": "tk-music-royalties-07", "en": "How much do I earn for each stream?", "az": "Hər dinləməyə görə nə qədər qazanıram?", "level": "B1" },
+        { "id": "tk-music-royalties-08", "en": "Who pays me when my song plays on the radio?", "az": "Mahnım radioda səslənəndə mənə kim ödəyir?", "level": "B1" },
+        { "id": "tk-music-royalties-09", "en": "Do I get royalties from live shows too?", "az": "Canlı çıxışlardan da royalti alıram?", "level": "B1" },
+        { "id": "tk-music-royalties-10", "en": "The label takes seventy percent, and I keep thirty.", "az": "Şirkət yetmiş faizi götürür, mənə isə otuz faiz qalır.", "level": "B1" },
+        { "id": "tk-music-royalties-11", "en": "Please send me a statement so I can check the numbers.", "az": "Rəqəmləri yoxlaya bilməyim üçün mənə hesabat göndərin.", "level": "B2", "register": "formal", "noteAz": "«Statement» burada ödənişlərin göstərildiyi hesabat deməkdir." },
+        { "id": "tk-music-royalties-12", "en": "Could you explain the difference between performance and mechanical royalties?", "az": "İfa royaltisi ilə mexaniki royalti arasındakı fərqi izah edə bilərsiniz?", "level": "B2", "register": "formal", "noteAz": "«Performance royalty» mahnı ictimai yerdə, radioda və ya onlayn səslənəndə, «mechanical royalty» isə mahnının nüsxəsi hazırlananda ödənilir." }
+      ]
+    },
+    {
+      "id": "tk-music-contracts",
+      "titleAz": "Müqavilələr və razılaşmalar",
+      "titleEn": "Contracts and deals",
+      "descriptionAz": "Səsyazma şirkəti, menecer və ya agentlə müqavilə şərtlərini müzakirə edəndə lazım olur.",
+      "phrases": [
+        { "id": "tk-music-contracts-01", "en": "Can I read the contract first?", "az": "Əvvəlcə müqaviləni oxuya bilərəm?", "level": "A2" },
+        { "id": "tk-music-contracts-02", "en": "I don't understand this part.", "az": "Bu hissəni başa düşmürəm.", "level": "A2" },
+        { "id": "tk-music-contracts-03", "en": "How long is the contract?", "az": "Müqavilənin müddəti nə qədərdir?", "level": "A2" },
+        { "id": "tk-music-contracts-04", "en": "Can you explain this in simple words?", "az": "Bunu sadə dillə izah edə bilərsiniz?", "level": "B1", "register": "formal" },
+        { "id": "tk-music-contracts-05", "en": "Do I keep the rights to my songs?", "az": "Mahnılarımın hüquqları məndə qalır?", "level": "B1" },
+        { "id": "tk-music-contracts-06", "en": "Who will own the recordings?", "az": "Səs yazılarının sahibi kim olacaq?", "level": "B1" },
+        { "id": "tk-music-contracts-07", "en": "I'd like to show this contract to a lawyer first.", "az": "Bu müqaviləni əvvəlcə hüquqşünasa göstərmək istəyirəm.", "level": "B1" },
+        { "id": "tk-music-contracts-08", "en": "What happens if I want to end the contract early?", "az": "Müqaviləni vaxtından əvvəl ləğv etmək istəsəm, nə olur?", "level": "B1" },
+        { "id": "tk-music-contracts-09", "en": "I can't sign this today. I need a few days to think about it.", "az": "Bunu bu gün imzalaya bilmərəm. Düşünmək üçün bir neçə gün lazımdır.", "level": "B1" },
+        { "id": "tk-music-contracts-10", "en": "Is the advance deducted from my future royalties?", "az": "Avans gələcək royaltilərimdən çıxılır?", "level": "B2", "noteAz": "«Advance» əvvəlcədən verilən puldur, sonra gələn royaltilərdən çıxılır." },
+        { "id": "tk-music-contracts-11", "en": "Is this an exclusive deal, or can I work with others too?", "az": "Bu razılaşma yalnız sizinlə işləməyi tələb edir, yoxsa başqaları ilə də işləyə bilərəm?", "level": "B2", "register": "formal", "noteAz": "«Exclusive» yalnız bir tərəflə işləməyi tələb edən razılaşmadır." },
+        { "id": "tk-music-contracts-12", "en": "Could we add a clause that returns the rights to me after five years?", "az": "Beş ildən sonra hüquqları mənə qaytaran bir bənd əlavə edə bilərikmi?", "level": "B2", "noteAz": "«Clause» müqavilənin ayrıca bəndidir." }
+      ]
+    },
+    {
+      "id": "tk-music-sync",
+      "titleAz": "Film və oyunlar üçün musiqi",
+      "titleEn": "Sync and placement",
+      "descriptionAz": "Musiqini film, serial, reklam və ya oyunda yerləşdirmək istəyəndə lazım olur.",
+      "phrases": [
+        { "id": "tk-music-sync-01", "en": "I make music for games and films.", "az": "Oyunlar və filmlər üçün musiqi yazıram.", "level": "A2" },
+        { "id": "tk-music-sync-02", "en": "Do you have an instrumental version?", "az": "Instrumental versiyası var?", "level": "A2" },
+        { "id": "tk-music-sync-03", "en": "How long is the scene?", "az": "Səhnə nə qədər çəkir?", "level": "A2" },
+        { "id": "tk-music-sync-04", "en": "We're looking for music for a trailer.", "az": "Treyler üçün musiqi axtarırıq.", "level": "B1" },
+        { "id": "tk-music-sync-05", "en": "Could you send me a short brief for the scene?", "az": "Səhnə üçün qısa tapşırıq göndərə bilərsiniz?", "level": "B1", "register": "formal", "noteAz": "«Brief» musiqidən nə gözlənildiyini izah edən qısa təsvirdir." },
+        { "id": "tk-music-sync-06", "en": "The track should feel tense and mysterious.", "az": "Musiqi gərgin və sirli əhval yaratmalıdır.", "level": "B1" },
+        { "id": "tk-music-sync-07", "en": "I can send you a version without vocals.", "az": "Sizə vokalsız versiya göndərə bilərəm.", "level": "B1", "register": "formal" },
+        { "id": "tk-music-sync-08", "en": "I can make a thirty-second edit for the trailer.", "az": "Treyler üçün otuz saniyəlik qısa versiya hazırlaya bilərəm.", "level": "B1", "noteAz": "«Edit» burada mahnının qısaldılmış versiyasıdır." },
+        { "id": "tk-music-sync-09", "en": "What is the license fee for this scene?", "az": "Bu səhnə üçün lisenziya haqqı nə qədərdir?", "level": "B1" },
+        { "id": "tk-music-sync-10", "en": "Can you send the final files by Friday?", "az": "Yekun faylları cümə gününə qədər göndərə bilərsiniz?", "level": "B1", "register": "formal" },
+        { "id": "tk-music-sync-11", "en": "We'll credit you in the end credits.", "az": "Adınızı son titrlərdə göstərəcəyik.", "level": "B1", "register": "formal" },
+        { "id": "tk-music-sync-12", "en": "A sync license lets someone use your music in a film, show or game.", "az": "Sinxronizasiya lisenziyası musiqindən filmdə, serialda və ya oyunda istifadə etməyə icazə verir.", "level": "B2", "noteAz": "«Sync» «synchronization» sözünün qısaltmasıdır, yəni musiqini görüntü ilə birləşdirməkdir." }
+      ]
+    },
+    {
+      "id": "tk-music-smalltalk",
+      "titleAz": "Musiqi zövqü və söhbət",
+      "titleEn": "Music small talk",
+      "descriptionAz": "Yeni adamlarla, qrup yoldaşları və dostlarla musiqi sevgisindən danışanda lazım olur.",
+      "unitIds": ["u-a1-07", "u-a1-08"],
+      "phrases": [
+        { "id": "tk-music-smalltalk-01", "en": "Who is your favorite singer?", "az": "Ən sevdiyin müğənni kimdir?", "level": "A2", "noteAz": "Britaniyada «favourite» yazılır." },
+        { "id": "tk-music-smalltalk-02", "en": "I listen to music every day.", "az": "Hər gün musiqi dinləyirəm.", "level": "A2" },
+        { "id": "tk-music-smalltalk-03", "en": "I usually listen to music while I work.", "az": "İşləyəndə adətən musiqi dinləyirəm.", "level": "A2" },
+        { "id": "tk-music-smalltalk-04", "en": "How often do you go to concerts?", "az": "Konsertlərə nə qədər tez-tez gedirsən?", "level": "A2" },
+        { "id": "tk-music-smalltalk-05", "en": "I'm a developer by day and a musician by night.", "az": "Gündüz proqramçıyam, gecə isə musiqiçi.", "level": "B1", "noteAz": "«By day» gündüzlər, «by night» isə gecələr deməkdir." },
+        { "id": "tk-music-smalltalk-06", "en": "I can't live without music.", "az": "Musiqisiz yaşaya bilmirəm.", "level": "B1" },
+        { "id": "tk-music-smalltalk-07", "en": "Everyone has a different taste in music.", "az": "Hər kəsin musiqi zövqü fərqlidir.", "level": "B1" },
+        { "id": "tk-music-smalltalk-08", "en": "I'm not really into pop music.", "az": "Pop musiqi o qədər də xoşuma gəlmir.", "level": "B1", "noteAz": "«Be into» danışıq dilində bir şeyi çox sevmək, ona maraq göstərmək deməkdir." },
+        { "id": "tk-music-smalltalk-09", "en": "When did you last go to a concert?", "az": "Sonuncu dəfə nə vaxt konsertə getmisən?", "level": "B1" },
+        { "id": "tk-music-smalltalk-10", "en": "Have you heard their new album?", "az": "Onların yeni albomunu eşitmisən?", "level": "B1" },
+        { "id": "tk-music-smalltalk-11", "en": "Music has always been a big part of my life.", "az": "Musiqi həmişə həyatımın böyük hissəsi olub.", "level": "B1" },
+        { "id": "tk-music-smalltalk-12", "en": "I'd love to hear your music. Can you send me a link?", "az": "Musiqini dinləmək istərdim. Mənə link göndərə bilərsən?", "level": "B1" }
+      ]
+    }
+  ]
+}

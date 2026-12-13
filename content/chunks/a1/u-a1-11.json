@@ -1,0 +1,124 @@
+[
+  {
+    "id": "ch-send-me-your-cv", "kind": "chunk", "text": "Please send me your CV.", "meaningAz": "Zəhmət olmasa, mənə CV göndər.",
+    "function": "request-send", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["your CV", "the file", "your phone number"] }],
+    "examples": [
+      { "id": "eg-send-me-your-cv-1", "en": "Please send me the file.", "az": "Zəhmət olmasa, mənə faylı göndər.", "highlight": "send me" },
+      { "id": "eg-send-me-your-cv-2", "en": "Please send me your phone number.", "az": "Zəhmət olmasa, mənə telefon nömrəni göndər.", "highlight": "send me" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-11", "ipaHint": "pliːz send miː jɔːr ˌsiː ˈviː"
+  },
+  {
+    "id": "ch-i-can-code", "kind": "chunk", "text": "I can code.", "meaningAz": "Kod yaza bilirəm.",
+    "function": "say-can", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "skill", "examples": ["code", "swim", "cook"] }],
+    "examples": [
+      { "id": "eg-i-can-code-1", "en": "I can code in Python.", "az": "Python dilində kod yaza bilirəm.", "highlight": "can code" },
+      { "id": "eg-i-can-code-2", "en": "I can swim.", "az": "Üzə bilirəm.", "highlight": "can swim" }
+    ],
+    "themes": ["it", "daily"], "introducedIn": "u-a1-11", "ipaHint": "aɪ kən koʊd"
+  },
+  {
+    "id": "ch-i-cant-cook", "kind": "chunk", "text": "I can't cook.", "meaningAz": "Yemək bişirə bilmirəm.",
+    "function": "say-cant", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "skill", "examples": ["cook", "dance", "swim"] }],
+    "examples": [
+      { "id": "eg-i-cant-cook-1", "en": "I can't dance.", "az": "Rəqs edə bilmirəm.", "highlight": "can't dance" },
+      { "id": "eg-i-cant-cook-2", "en": "Kamran can't dance.", "az": "Kamran rəqs edə bilmir.", "highlight": "can't dance" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-11", "ipaHint": "aɪ kænt kʊk"
+  },
+  {
+    "id": "ch-can-you-swim", "kind": "chunk", "text": "Can you swim?", "meaningAz": "Üzə bilirsən?",
+    "function": "ask-can", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "skill", "examples": ["swim", "cook", "dance"] }],
+    "examples": [
+      { "id": "eg-can-you-swim-1", "en": "Can you ride a bike?", "az": "Velosiped sürə bilirsən?", "highlight": "Can you ride" },
+      { "id": "eg-can-you-swim-2", "en": "Can you play chess?", "az": "Şahmat oynaya bilirsən?", "highlight": "Can you play" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-11", "ipaHint": "kən ju swɪm"
+  },
+  {
+    "id": "ch-yes-i-can", "kind": "chunk", "text": "Yes, I can.", "meaningAz": "Hə, bilirəm.",
+    "function": "short-answer-yes", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-yes-i-can-1", "en": "Can you cook? Yes, I can.", "az": "Yemək bişirə bilirsən? Hə, bilirəm.", "highlight": "Yes, I can." },
+      { "id": "eg-yes-i-can-2", "en": "Can she sing? Yes, she can.", "az": "O, mahnı oxuya bilir? Hə, bilir.", "highlight": "Yes, she can." }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-11"
+  },
+  {
+    "id": "ch-no-i-cant", "kind": "chunk", "text": "No, I can't.", "meaningAz": "Yox, bilmirəm.",
+    "function": "short-answer-no", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-no-i-cant-1", "en": "Can you dance? No, I can't.", "az": "Rəqs edə bilirsən? Yox, bilmirəm.", "highlight": "No, I can't." },
+      { "id": "eg-no-i-cant-2", "en": "Can he cook? No, he can't.", "az": "O, yemək bişirə bilir? Yox, bilmir.", "highlight": "No, he can't." }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-11"
+  },
+  {
+    "id": "ch-what-can-you-do", "kind": "chunk", "text": "What can you do?", "meaningAz": "Nə bacarırsan?",
+    "function": "ask-skills", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-what-can-you-do-1", "en": "What can you do, Kamran?", "az": "Kamran, nə bacarırsan?", "highlight": "What can you do" },
+      { "id": "eg-what-can-you-do-2", "en": "I can code. What can you do?", "az": "Mən kod yaza bilirəm. Bəs sən nə bacarırsan?", "highlight": "What can you do" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-11", "ipaHint": "wʌt kən ju duː"
+  },
+  {
+    "id": "ch-she-can-sing", "kind": "chunk", "text": "She can sing very well.", "meaningAz": "O, çox yaxşı mahnı oxuya bilir.",
+    "function": "say-can-third", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "person", "examples": ["she", "he", "Leyla"] },
+      { "name": "skill", "examples": ["sing", "play chess", "dance"] }
+    ],
+    "examples": [
+      { "id": "eg-she-can-sing-1", "en": "He can play the piano very well.", "az": "O, pianoda çox yaxşı çala bilir.", "highlight": "can play" },
+      { "id": "eg-she-can-sing-2", "en": "Leyla can dance.", "az": "Leyla rəqs edə bilir.", "highlight": "can dance" }
+    ],
+    "themes": ["daily", "music"], "introducedIn": "u-a1-11"
+  },
+  {
+    "id": "ch-can-she-cook", "kind": "chunk", "text": "Can she cook?", "meaningAz": "O, yemək bişirə bilir?",
+    "function": "ask-can-third", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "person", "examples": ["she", "he", "Kamran"] },
+      { "name": "skill", "examples": ["cook", "swim", "play the guitar"] }
+    ],
+    "examples": [
+      { "id": "eg-can-she-cook-1", "en": "Can Kamran cook? No, he can't.", "az": "Kamran yemək bişirə bilir? Yox, bilmir.", "highlight": "Can Kamran cook" },
+      { "id": "eg-can-she-cook-2", "en": "Can he play the guitar?", "az": "O, gitarada çala bilir?", "highlight": "Can he play" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-11", "ipaHint": "kən ʃi kʊk"
+  },
+  {
+    "id": "ch-i-can-speak-russian", "kind": "chunk", "text": "I can speak Russian.", "meaningAz": "Rus dilində danışa bilirəm.",
+    "function": "say-can-language", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "language", "examples": ["Russian", "Turkish", "English"] }],
+    "examples": [
+      { "id": "eg-i-can-speak-russian-1", "en": "I can speak Turkish.", "az": "Türk dilində danışa bilirəm.", "highlight": "can speak" },
+      { "id": "eg-i-can-speak-russian-2", "en": "I can speak English and Azerbaijani.", "az": "İngiliscə və Azərbaycanca danışa bilirəm.", "highlight": "can speak" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-11"
+  },
+  {
+    "id": "ch-i-can-work-in-a-team", "kind": "chunk", "text": "I can work in a team.", "meaningAz": "Komandada işləyə bilirəm.",
+    "function": "say-can-cv", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-i-can-work-in-a-team-1", "en": "I can learn fast.", "az": "Tez öyrənə bilirəm.", "highlight": "can learn fast" },
+      { "id": "eg-i-can-work-in-a-team-2", "en": "Kamran can work in a team.", "az": "Kamran komandada işləyə bilir.", "highlight": "can work in a team" }
+    ],
+    "themes": ["business"], "introducedIn": "u-a1-11"
+  },
+  {
+    "id": "ch-im-good-at", "kind": "chunk", "text": "I'm good at chess.", "meaningAz": "Şahmatda yaxşıyam.",
+    "function": "say-good-at", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["chess", "English", "football"] }],
+    "examples": [
+      { "id": "eg-im-good-at-1", "en": "Leyla is good at music.", "az": "Leyla musiqidə yaxşıdır.", "highlight": "good at" },
+      { "id": "eg-im-good-at-2", "en": "I'm not good at tennis.", "az": "Tennisdə yaxşı deyiləm.", "highlight": "not good at" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-11"
+  }
+]

@@ -1,0 +1,3894 @@
+[
+  {
+    "id": "pv-clean-up",
+    "verb": "clean",
+    "particle": "up",
+    "text": "clean up",
+    "separable": true,
+    "meaningAz": "yığışdırmaq, təmizləmək",
+    "topic": "home",
+    "level": "A2",
+    "example": {
+      "en": "Please clean this mess up.",
+      "az": "Bu dağınıqlığı yığışdır, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-get-up",
+    "verb": "get",
+    "particle": "up",
+    "text": "get up",
+    "separable": false,
+    "meaningAz": "yataqdan durmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "I get up at seven every day.",
+      "az": "Hər gün saat yeddidə dururam."
+    }
+  },
+  {
+    "id": "pv-give-up",
+    "verb": "give",
+    "particle": "up",
+    "text": "give up",
+    "separable": false,
+    "meaningAz": "əl çəkmək, təslim olmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Don't give up.",
+      "az": "Təslim olma."
+    }
+  },
+  {
+    "id": "pv-grow-up",
+    "verb": "grow",
+    "particle": "up",
+    "text": "grow up",
+    "separable": false,
+    "meaningAz": "böyümək",
+    "topic": "people",
+    "level": "A2",
+    "example": {
+      "en": "I want to be a musician when I grow up.",
+      "az": "Böyüyəndə musiqiçi olmaq istəyirəm."
+    }
+  },
+  {
+    "id": "pv-hang-up",
+    "verb": "hang",
+    "particle": "up",
+    "text": "hang up",
+    "separable": false,
+    "meaningAz": "zəngi bağlamaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Don't hang up. I will explain.",
+      "az": "Zəngi bağlama. İzah edəcəyəm."
+    }
+  },
+  {
+    "id": "pv-hurry-up",
+    "verb": "hurry",
+    "particle": "up",
+    "text": "hurry up",
+    "separable": false,
+    "meaningAz": "tələsmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Hurry up! The bus is here.",
+      "az": "Tələs! Avtobus gəlib."
+    }
+  },
+  {
+    "id": "pv-look-up",
+    "verb": "look",
+    "particle": "up",
+    "text": "look up",
+    "separable": true,
+    "meaningAz": "axtarıb tapmaq",
+    "topic": "study",
+    "level": "A2",
+    "example": {
+      "en": "Look the word up in the dictionary.",
+      "az": "Sözə lüğətdən bax."
+    }
+  },
+  {
+    "id": "pv-pick-up",
+    "verb": "pick",
+    "particle": "up",
+    "text": "pick up",
+    "separable": true,
+    "meaningAz": "yerdən götürmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Pick your socks up from the floor.",
+      "az": "Corablarını yerdən götür."
+    }
+  },
+  {
+    "id": "pv-set-up",
+    "verb": "set",
+    "particle": "up",
+    "text": "set up",
+    "separable": true,
+    "meaningAz": "quraşdırmaq",
+    "topic": "it",
+    "level": "A2",
+    "example": {
+      "en": "Can you set the printer up for me?",
+      "az": "Printeri mənim üçün quraşdıra bilərsən?"
+    }
+  },
+  {
+    "id": "pv-stand-up",
+    "verb": "stand",
+    "particle": "up",
+    "text": "stand up",
+    "separable": false,
+    "meaningAz": "ayağa qalxmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "The students stand up when the teacher comes in.",
+      "az": "Müəllim içəri girəndə şagirdlər ayağa qalxır."
+    }
+  },
+  {
+    "id": "pv-wake-up",
+    "verb": "wake",
+    "particle": "up",
+    "text": "wake up",
+    "separable": false,
+    "meaningAz": "oyanmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "I wake up early on Sundays.",
+      "az": "Bazar günləri tez oyanıram."
+    }
+  },
+  {
+    "id": "pv-add-up",
+    "verb": "add",
+    "particle": "up",
+    "text": "add up",
+    "separable": true,
+    "meaningAz": "toplamaq",
+    "topic": "money",
+    "level": "B1",
+    "example": {
+      "en": "Add the prices up and tell me the total.",
+      "az": "Qiymətləri topla, cəmini de mənə."
+    }
+  },
+  {
+    "id": "pv-back-up",
+    "verb": "back",
+    "particle": "up",
+    "text": "back up",
+    "separable": true,
+    "meaningAz": "ehtiyat nüsxə çıxarmaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Back your files up before the update.",
+      "az": "Yeniləmədən əvvəl fayllarının ehtiyat nüsxəsini çıxar."
+    }
+  },
+  {
+    "id": "pv-break-up",
+    "verb": "break",
+    "particle": "up",
+    "text": "break up",
+    "separable": false,
+    "meaningAz": "sevgilidən ayrılmaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "I don't want to break up with you.",
+      "az": "Səndən ayrılmaq istəmirəm."
+    }
+  },
+  {
+    "id": "pv-bring-up",
+    "verb": "bring",
+    "particle": "up",
+    "text": "bring up",
+    "separable": true,
+    "meaningAz": "böyütmək, tərbiyə etmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "It is hard to bring up kids alone.",
+      "az": "Uşaqları təkbaşına böyütmək çətindir."
+    }
+  },
+  {
+    "id": "pv-bring-up-2",
+    "verb": "bring",
+    "particle": "up",
+    "text": "bring up",
+    "separable": true,
+    "meaningAz": "mövzunu açmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "Please don't bring it up again.",
+      "az": "Zəhmət olmasa, bu mövzunu bir də açma."
+    }
+  },
+  {
+    "id": "pv-catch-up",
+    "verb": "catch",
+    "particle": "up",
+    "text": "catch up",
+    "separable": false,
+    "meaningAz": "çatmaq, yetişmək",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "I missed two lessons and must catch up.",
+      "az": "İki dərsi buraxmışam, indi başqalarına çatmalıyam."
+    }
+  },
+  {
+    "id": "pv-cheer-up",
+    "verb": "cheer",
+    "particle": "up",
+    "text": "cheer up",
+    "separable": true,
+    "meaningAz": "əhvalını qaldırmaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "A good song can cheer you up.",
+      "az": "Yaxşı mahnı insanın əhvalını qaldıra bilər."
+    }
+  },
+  {
+    "id": "pv-come-up",
+    "verb": "come",
+    "particle": "up",
+    "text": "come up",
+    "separable": false,
+    "meaningAz": "ortaya çıxmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "Sorry, something has come up.",
+      "az": "Bağışla, bir işim çıxıb."
+    }
+  },
+  {
+    "id": "pv-come-up-with",
+    "verb": "come",
+    "particle": "up with",
+    "text": "come up with",
+    "separable": false,
+    "meaningAz": "ağlına gətirmək, tapmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "Can you come up with a better idea?",
+      "az": "Bundan yaxşı fikir tapa bilərsən?"
+    }
+  },
+  {
+    "id": "pv-cut-up",
+    "verb": "cut",
+    "particle": "up",
+    "text": "cut up",
+    "separable": true,
+    "meaningAz": "doğramaq",
+    "topic": "food",
+    "level": "B1",
+    "example": {
+      "en": "Cut the tomatoes up for the salad.",
+      "az": "Salat üçün pomidorları doğra."
+    }
+  },
+  {
+    "id": "pv-dress-up",
+    "verb": "dress",
+    "particle": "up",
+    "text": "dress up",
+    "separable": false,
+    "meaningAz": "gözəl geyinmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Everyone will dress up for the wedding.",
+      "az": "Hamı toya gözəl geyinəcək."
+    }
+  },
+  {
+    "id": "pv-eat-up",
+    "verb": "eat",
+    "particle": "up",
+    "text": "eat up",
+    "separable": false,
+    "meaningAz": "hamısını yemək",
+    "topic": "food",
+    "level": "B1",
+    "example": {
+      "en": "Eat up. Your soup is getting cold.",
+      "az": "Hamısını ye. Şorban soyuyur."
+    }
+  },
+  {
+    "id": "pv-end-up",
+    "verb": "end",
+    "particle": "up",
+    "text": "end up",
+    "separable": false,
+    "meaningAz": "axırda bir vəziyyətə düşmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "If we miss the bus, we will end up walking home.",
+      "az": "Avtobusu qaçırsaq, axırda evə piyada getməli olacağıq."
+    }
+  },
+  {
+    "id": "pv-fill-up",
+    "verb": "fill",
+    "particle": "up",
+    "text": "fill up",
+    "separable": true,
+    "meaningAz": "ağzınacan doldurmaq",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Let's fill the tank up before we go.",
+      "az": "Getməmişdən əvvəl benzin çənini dolduraq."
+    }
+  },
+  {
+    "id": "pv-give-up-2",
+    "verb": "give",
+    "particle": "up",
+    "text": "give up",
+    "separable": true,
+    "meaningAz": "tərgitmək, atmaq",
+    "topic": "health",
+    "level": "B1",
+    "example": {
+      "en": "My brother wants to give up smoking.",
+      "az": "Qardaşım siqareti atmaq istəyir."
+    }
+  },
+  {
+    "id": "pv-go-up",
+    "verb": "go",
+    "particle": "up",
+    "text": "go up",
+    "separable": false,
+    "meaningAz": "artmaq, qalxmaq",
+    "topic": "money",
+    "level": "B1",
+    "example": {
+      "en": "Prices go up every year.",
+      "az": "Qiymətlər hər il artır."
+    }
+  },
+  {
+    "id": "pv-hang-up-2",
+    "verb": "hang",
+    "particle": "up",
+    "text": "hang up",
+    "separable": true,
+    "meaningAz": "asmaq",
+    "topic": "home",
+    "level": "B1",
+    "example": {
+      "en": "Hang your coat up, please.",
+      "az": "Paltonu as, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-heat-up",
+    "verb": "heat",
+    "particle": "up",
+    "text": "heat up",
+    "separable": true,
+    "meaningAz": "qızdırmaq",
+    "topic": "food",
+    "level": "B1",
+    "example": {
+      "en": "Can you heat the soup up? It's cold.",
+      "az": "Şorbanı qızdıra bilərsən? Soyuyub."
+    }
+  },
+  {
+    "id": "pv-keep-up",
+    "verb": "keep",
+    "particle": "up",
+    "text": "keep up",
+    "separable": true,
+    "meaningAz": "davam etdirmək",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Keep it up! Your English is getting better.",
+      "az": "Belə davam et! İngiliscən yaxşılaşır."
+    }
+  },
+  {
+    "id": "pv-line-up",
+    "verb": "line",
+    "particle": "up",
+    "text": "line up",
+    "separable": false,
+    "meaningAz": "növbəyə durmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Fans line up for hours to buy tickets.",
+      "az": "Pərəstişkarlar bilet almaq üçün saatlarla növbəyə durur."
+    }
+  },
+  {
+    "id": "pv-lock-up",
+    "verb": "lock",
+    "particle": "up",
+    "text": "lock up",
+    "separable": false,
+    "meaningAz": "kilidləmək",
+    "topic": "home",
+    "level": "B1",
+    "example": {
+      "en": "Don't forget to lock up when you leave.",
+      "az": "Çıxanda qapıları kilidləməyi unutma."
+    }
+  },
+  {
+    "id": "pv-make-up",
+    "verb": "make",
+    "particle": "up",
+    "text": "make up",
+    "separable": true,
+    "meaningAz": "uydurmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Did you make that story up?",
+      "az": "Bu əhvalatı özün uydurmusan?"
+    }
+  },
+  {
+    "id": "pv-make-up-2",
+    "verb": "make",
+    "particle": "up",
+    "text": "make up",
+    "separable": false,
+    "meaningAz": "barışmaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "They always make up after a fight.",
+      "az": "Dava edəndən sonra həmişə barışırlar."
+    }
+  },
+  {
+    "id": "pv-mess-up",
+    "verb": "mess",
+    "particle": "up",
+    "text": "mess up",
+    "separable": true,
+    "meaningAz": "korlamaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "I hope I don't mess the demo up.",
+      "az": "Ümid edirəm, demonu korlamaram."
+    }
+  },
+  {
+    "id": "pv-mix-up",
+    "verb": "mix",
+    "particle": "up",
+    "text": "mix up",
+    "separable": true,
+    "meaningAz": "səhvən qarışdırmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "I always mix the twins up.",
+      "az": "Əkizləri həmişə qarışdırıram."
+    }
+  },
+  {
+    "id": "pv-pick-up-2",
+    "verb": "pick",
+    "particle": "up",
+    "text": "pick up",
+    "separable": true,
+    "meaningAz": "gəlib götürmək",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Can you pick me up from the airport?",
+      "az": "Məni hava limanından gəlib götürə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-save-up",
+    "verb": "save",
+    "particle": "up",
+    "text": "save up",
+    "separable": false,
+    "meaningAz": "pul yığmaq",
+    "topic": "money",
+    "level": "B1",
+    "example": {
+      "en": "I want to save up for a new guitar.",
+      "az": "Yeni gitara üçün pul yığmaq istəyirəm."
+    }
+  },
+  {
+    "id": "pv-set-up-2",
+    "verb": "set",
+    "particle": "up",
+    "text": "set up",
+    "separable": true,
+    "meaningAz": "qurmaq, yaratmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "She wants to set up her own company.",
+      "az": "O, öz şirkətini qurmaq istəyir."
+    }
+  },
+  {
+    "id": "pv-show-up",
+    "verb": "show",
+    "particle": "up",
+    "text": "show up",
+    "separable": false,
+    "meaningAz": "gəlib çıxmaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "Emma didn't show up for the meeting.",
+      "az": "Emma iclasa gəlmədi."
+    }
+  },
+  {
+    "id": "pv-sign-up",
+    "verb": "sign",
+    "particle": "up",
+    "text": "sign up",
+    "separable": false,
+    "meaningAz": "qeydiyyatdan keçmək",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "You can sign up for free.",
+      "az": "Pulsuz qeydiyyatdan keçə bilərsən."
+    }
+  },
+  {
+    "id": "pv-speak-up",
+    "verb": "speak",
+    "particle": "up",
+    "text": "speak up",
+    "separable": false,
+    "meaningAz": "ucadan danışmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "Please speak up. I can't hear you.",
+      "az": "Zəhmət olmasa, ucadan danış. Səni eşitmirəm."
+    }
+  },
+  {
+    "id": "pv-speed-up",
+    "verb": "speed",
+    "particle": "up",
+    "text": "speed up",
+    "separable": true,
+    "meaningAz": "sürətləndirmək",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "How can we speed the website up?",
+      "az": "Saytı necə sürətləndirə bilərik?"
+    }
+  },
+  {
+    "id": "pv-split-up",
+    "verb": "split",
+    "particle": "up",
+    "text": "split up",
+    "separable": true,
+    "meaningAz": "bölüşdürmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "We should split the work up.",
+      "az": "İşi bölüşdürməliyik."
+    }
+  },
+  {
+    "id": "pv-stay-up",
+    "verb": "stay",
+    "particle": "up",
+    "text": "stay up",
+    "separable": false,
+    "meaningAz": "gec yatmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "I often stay up late to code.",
+      "az": "Kod yazmaq üçün tez-tez gec yatıram."
+    }
+  },
+  {
+    "id": "pv-throw-up",
+    "verb": "throw",
+    "particle": "up",
+    "text": "throw up",
+    "separable": false,
+    "meaningAz": "qusmaq",
+    "topic": "health",
+    "level": "B1",
+    "example": {
+      "en": "I feel like I am going to throw up.",
+      "az": "Elə bil qusacağam."
+    }
+  },
+  {
+    "id": "pv-tidy-up",
+    "verb": "tidy",
+    "particle": "up",
+    "text": "tidy up",
+    "separable": true,
+    "meaningAz": "səliqəyə salmaq",
+    "topic": "home",
+    "level": "B1",
+    "example": {
+      "en": "Tidy your room up before Dad comes.",
+      "az": "Atam gəlməmişdən əvvəl otağını səliqəyə sal."
+    }
+  },
+  {
+    "id": "pv-turn-up",
+    "verb": "turn",
+    "particle": "up",
+    "text": "turn up",
+    "separable": true,
+    "meaningAz": "səsini artırmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Can you turn the music up a bit?",
+      "az": "Musiqinin səsini bir az artıra bilərsən?"
+    }
+  },
+  {
+    "id": "pv-use-up",
+    "verb": "use",
+    "particle": "up",
+    "text": "use up",
+    "separable": true,
+    "meaningAz": "tükətmək, qurtarmaq",
+    "topic": "home",
+    "level": "B1",
+    "example": {
+      "en": "Don't use all the hot water up!",
+      "az": "Bütün isti suyu qurtarma!"
+    }
+  },
+  {
+    "id": "pv-wake-up-2",
+    "verb": "wake",
+    "particle": "up",
+    "text": "wake up",
+    "separable": true,
+    "meaningAz": "oyatmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Please wake me up at six.",
+      "az": "Məni saat altıda oyat, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-warm-up",
+    "verb": "warm",
+    "particle": "up",
+    "text": "warm up",
+    "separable": false,
+    "meaningAz": "isinmək",
+    "topic": "health",
+    "level": "B1",
+    "example": {
+      "en": "Warm up before you run.",
+      "az": "Qaçmazdan əvvəl isin."
+    }
+  },
+  {
+    "id": "pv-brush-up-on",
+    "verb": "brush",
+    "particle": "up on",
+    "text": "brush up on",
+    "separable": false,
+    "meaningAz": "təzələmək",
+    "topic": "study",
+    "level": "B2",
+    "example": {
+      "en": "I need to brush up on my English.",
+      "az": "İngiliscəmi təzələməliyəm."
+    }
+  },
+  {
+    "id": "pv-catch-up-with",
+    "verb": "catch",
+    "particle": "up with",
+    "text": "catch up with",
+    "separable": false,
+    "meaningAz": "görüşüb söhbət etmək",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "I want to catch up with my old friends.",
+      "az": "Köhnə dostlarımla görüşüb söhbət etmək istəyirəm."
+    }
+  },
+  {
+    "id": "pv-follow-up",
+    "verb": "follow",
+    "particle": "up",
+    "text": "follow up",
+    "separable": false,
+    "meaningAz": "yenidən əlaqə saxlamaq",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "I will follow up with Emma tomorrow.",
+      "az": "Sabah Emma ilə yenidən əlaqə saxlayacağam."
+    }
+  },
+  {
+    "id": "pv-keep-up-with",
+    "verb": "keep",
+    "particle": "up with",
+    "text": "keep up with",
+    "separable": false,
+    "meaningAz": "ayaq uydurmaq",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "It is hard to keep up with new technology.",
+      "az": "Yeni texnologiyaya ayaq uydurmaq çətindir."
+    }
+  },
+  {
+    "id": "pv-look-up-to",
+    "verb": "look",
+    "particle": "up to",
+    "text": "look up to",
+    "separable": false,
+    "meaningAz": "nümunə bilmək",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "I look up to my father.",
+      "az": "Atamı özümə nümunə bilirəm."
+    }
+  },
+  {
+    "id": "pv-make-up-for",
+    "verb": "make",
+    "particle": "up for",
+    "text": "make up for",
+    "separable": false,
+    "meaningAz": "əvəzini çıxmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "I will make up for it tomorrow.",
+      "az": "Bunun əvəzini sabah çıxacağam."
+    }
+  },
+  {
+    "id": "pv-open-up",
+    "verb": "open",
+    "particle": "up",
+    "text": "open up",
+    "separable": false,
+    "meaningAz": "ürəyini açmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "He finds it hard to open up to people.",
+      "az": "Ona insanlara ürəyini açmaq çətin gəlir."
+    }
+  },
+  {
+    "id": "pv-pick-up-3",
+    "verb": "pick",
+    "particle": "up",
+    "text": "pick up",
+    "separable": true,
+    "meaningAz": "yolüstü öyrənmək",
+    "topic": "study",
+    "level": "B2",
+    "example": {
+      "en": "You can pick a lot of words up from songs.",
+      "az": "Mahnılardan çoxlu söz öyrənə bilərsən."
+    }
+  },
+  {
+    "id": "pv-pop-up",
+    "verb": "pop",
+    "particle": "up",
+    "text": "pop up",
+    "separable": false,
+    "meaningAz": "birdən çıxmaq",
+    "topic": "it",
+    "level": "B2",
+    "example": {
+      "en": "A message may pop up on the screen.",
+      "az": "Ekranda birdən mesaj çıxa bilər."
+    }
+  },
+  {
+    "id": "pv-put-up-with",
+    "verb": "put",
+    "particle": "up with",
+    "text": "put up with",
+    "separable": false,
+    "meaningAz": "dözmək",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "I can't put up with this noise.",
+      "az": "Bu səs-küyə dözə bilmirəm."
+    }
+  },
+  {
+    "id": "pv-stand-up-for",
+    "verb": "stand",
+    "particle": "up for",
+    "text": "stand up for",
+    "separable": false,
+    "meaningAz": "müdafiə etmək",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "You must stand up for yourself.",
+      "az": "Özünü müdafiə etməlisən."
+    }
+  },
+  {
+    "id": "pv-stock-up-on",
+    "verb": "stock",
+    "particle": "up on",
+    "text": "stock up on",
+    "separable": false,
+    "meaningAz": "ehtiyat yığmaq",
+    "topic": "food",
+    "level": "B2",
+    "example": {
+      "en": "We should stock up on food before the storm.",
+      "az": "Fırtınadan əvvəl yemək ehtiyatı yığmalıyıq."
+    }
+  },
+  {
+    "id": "pv-top-up",
+    "verb": "top",
+    "particle": "up",
+    "text": "top up",
+    "separable": true,
+    "meaningAz": "balansı artırmaq",
+    "topic": "money",
+    "level": "B2",
+    "example": {
+      "en": "I need to top my phone up.",
+      "az": "Telefonumun balansını artırmalıyam."
+    }
+  },
+  {
+    "id": "pv-face-up-to",
+    "verb": "face",
+    "particle": "up to",
+    "text": "face up to",
+    "separable": false,
+    "meaningAz": "üzləşmək",
+    "topic": "people",
+    "level": "C1",
+    "example": {
+      "en": "You have to face up to the truth.",
+      "az": "Həqiqətlə üz-üzə gəlməlisən."
+    }
+  },
+  {
+    "id": "pv-live-up-to",
+    "verb": "live",
+    "particle": "up to",
+    "text": "live up to",
+    "separable": false,
+    "meaningAz": "doğrultmaq",
+    "topic": "business",
+    "level": "C1",
+    "example": {
+      "en": "It is hard to live up to high expectations.",
+      "az": "Yüksək gözləntiləri doğrultmaq çətindir."
+    }
+  },
+  {
+    "id": "pv-check-out",
+    "verb": "check",
+    "particle": "out",
+    "text": "check out",
+    "separable": false,
+    "meaningAz": "hoteldən çıxmaq",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "We have to check out before noon.",
+      "az": "Günortadan əvvəl hoteldən çıxmalıyıq."
+    }
+  },
+  {
+    "id": "pv-eat-out",
+    "verb": "eat",
+    "particle": "out",
+    "text": "eat out",
+    "separable": false,
+    "meaningAz": "restoranda yemək",
+    "topic": "food",
+    "level": "A2",
+    "example": {
+      "en": "We eat out every Saturday.",
+      "az": "Hər şənbə restoranda yeyirik."
+    }
+  },
+  {
+    "id": "pv-find-out",
+    "verb": "find",
+    "particle": "out",
+    "text": "find out",
+    "separable": false,
+    "meaningAz": "öyrənmək, bilmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "I want to find out more about London.",
+      "az": "London haqqında daha çox öyrənmək istəyirəm."
+    }
+  },
+  {
+    "id": "pv-get-out",
+    "verb": "get",
+    "particle": "out",
+    "text": "get out",
+    "separable": false,
+    "meaningAz": "çölə çıxmaq, düşmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Get out of the car, please.",
+      "az": "Maşından düş, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-go-out",
+    "verb": "go",
+    "particle": "out",
+    "text": "go out",
+    "separable": false,
+    "meaningAz": "gəzməyə çıxmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Do you want to go out tonight?",
+      "az": "Bu axşam harasa çıxmaq istəyirsən?"
+    }
+  },
+  {
+    "id": "pv-log-out",
+    "verb": "log",
+    "particle": "out",
+    "text": "log out",
+    "separable": false,
+    "meaningAz": "hesabdan çıxmaq",
+    "topic": "it",
+    "level": "A2",
+    "example": {
+      "en": "Don't forget to log out.",
+      "az": "Hesabdan çıxmağı unutma."
+    }
+  },
+  {
+    "id": "pv-take-out",
+    "verb": "take",
+    "particle": "out",
+    "text": "take out",
+    "separable": true,
+    "meaningAz": "çölə çıxarmaq",
+    "topic": "home",
+    "level": "A2",
+    "example": {
+      "en": "Can you take the trash out?",
+      "az": "Zibili çölə çıxara bilərsən?"
+    }
+  },
+  {
+    "id": "pv-watch-out",
+    "verb": "watch",
+    "particle": "out",
+    "text": "watch out",
+    "separable": false,
+    "meaningAz": "ehtiyatlı olmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Watch out! The floor is wet.",
+      "az": "Ehtiyatlı ol! Döşəmə islaqdır."
+    }
+  },
+  {
+    "id": "pv-ask-out",
+    "verb": "ask",
+    "particle": "out",
+    "text": "ask out",
+    "separable": true,
+    "meaningAz": "görüşə dəvət etmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "He wants to ask her out.",
+      "az": "O, ona görüş təklif etmək istəyir."
+    }
+  },
+  {
+    "id": "pv-carry-out",
+    "verb": "carry",
+    "particle": "out",
+    "text": "carry out",
+    "separable": true,
+    "meaningAz": "yerinə yetirmək, aparmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "We carry out security tests every month.",
+      "az": "Hər ay təhlükəsizlik testləri aparırıq."
+    }
+  },
+  {
+    "id": "pv-check-out-2",
+    "verb": "check",
+    "particle": "out",
+    "text": "check out",
+    "separable": true,
+    "meaningAz": "bir baxmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Check this song out! It's great.",
+      "az": "Bu mahnıya bir bax! Əladır."
+    }
+  },
+  {
+    "id": "pv-come-out",
+    "verb": "come",
+    "particle": "out",
+    "text": "come out",
+    "separable": false,
+    "meaningAz": "çıxmaq, yayımlanmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Her new album comes out on Friday.",
+      "az": "Onun yeni albomu cümə günü çıxır."
+    }
+  },
+  {
+    "id": "pv-cross-out",
+    "verb": "cross",
+    "particle": "out",
+    "text": "cross out",
+    "separable": true,
+    "meaningAz": "üstündən xətt çəkmək",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Cross the wrong answer out.",
+      "az": "Yanlış cavabın üstündən xətt çək."
+    }
+  },
+  {
+    "id": "pv-drop-out",
+    "verb": "drop",
+    "particle": "out",
+    "text": "drop out",
+    "separable": false,
+    "meaningAz": "təhsili yarımçıq qoymaq",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Many students drop out in the first year.",
+      "az": "Bir çox tələbə ilk ildə təhsilini yarımçıq qoyur."
+    }
+  },
+  {
+    "id": "pv-figure-out",
+    "verb": "figure",
+    "particle": "out",
+    "text": "figure out",
+    "separable": true,
+    "meaningAz": "başa düşmək, tapmaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "I can't figure this bug out.",
+      "az": "Bu xətanın səbəbini tapa bilmirəm."
+    }
+  },
+  {
+    "id": "pv-fill-out",
+    "verb": "fill",
+    "particle": "out",
+    "text": "fill out",
+    "separable": true,
+    "meaningAz": "doldurmaq (anketi)",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "Please fill out this form.",
+      "az": "Bu anketi doldur, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-go-out-with",
+    "verb": "go",
+    "particle": "out with",
+    "text": "go out with",
+    "separable": false,
+    "meaningAz": "görüşmək (sevgili kimi)",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "Does Emma go out with Tom?",
+      "az": "Emma Tomla görüşür?"
+    }
+  },
+  {
+    "id": "pv-hand-out",
+    "verb": "hand",
+    "particle": "out",
+    "text": "hand out",
+    "separable": true,
+    "meaningAz": "paylamaq",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "The teacher will hand the tests out.",
+      "az": "Müəllim testləri paylayacaq."
+    }
+  },
+  {
+    "id": "pv-hang-out",
+    "verb": "hang",
+    "particle": "out",
+    "text": "hang out",
+    "separable": false,
+    "meaningAz": "vaxt keçirmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "We hang out at Leyla's place on Fridays.",
+      "az": "Cümə günləri Leylanın evində vaxt keçiririk."
+    }
+  },
+  {
+    "id": "pv-leave-out",
+    "verb": "leave",
+    "particle": "out",
+    "text": "leave out",
+    "separable": true,
+    "meaningAz": "buraxmaq, kənarda qoymaq",
+    "topic": "food",
+    "level": "B1",
+    "example": {
+      "en": "Leave the salt out of the soup.",
+      "az": "Şorbaya duz qoyma."
+    }
+  },
+  {
+    "id": "pv-move-out",
+    "verb": "move",
+    "particle": "out",
+    "text": "move out",
+    "separable": false,
+    "meaningAz": "evdən köçmək",
+    "topic": "home",
+    "level": "B1",
+    "example": {
+      "en": "My flatmate will move out in June.",
+      "az": "Mənzil yoldaşım iyunda köçəcək."
+    }
+  },
+  {
+    "id": "pv-pick-out",
+    "verb": "pick",
+    "particle": "out",
+    "text": "pick out",
+    "separable": true,
+    "meaningAz": "seçmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Can you pick a gift out for my mum?",
+      "az": "Anam üçün hədiyyə seçə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-point-out",
+    "verb": "point",
+    "particle": "out",
+    "text": "point out",
+    "separable": true,
+    "meaningAz": "qeyd etmək, diqqəti çəkmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I want to point out one small problem.",
+      "az": "Bir kiçik problemi qeyd etmək istəyirəm."
+    }
+  },
+  {
+    "id": "pv-print-out",
+    "verb": "print",
+    "particle": "out",
+    "text": "print out",
+    "separable": true,
+    "meaningAz": "çap etmək",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Can you print the tickets out?",
+      "az": "Biletləri çap edə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-run-out-of",
+    "verb": "run",
+    "particle": "out of",
+    "text": "run out of",
+    "separable": false,
+    "meaningAz": "qurtarmaq, tükənmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "We always run out of coffee on Mondays.",
+      "az": "Bazar ertəsi günləri qəhvəmiz həmişə qurtarır."
+    }
+  },
+  {
+    "id": "pv-sell-out",
+    "verb": "sell",
+    "particle": "out",
+    "text": "sell out",
+    "separable": false,
+    "meaningAz": "satılıb qurtarmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "Concert tickets sell out in minutes.",
+      "az": "Konsert biletləri bir neçə dəqiqəyə satılıb qurtarır."
+    }
+  },
+  {
+    "id": "pv-sort-out",
+    "verb": "sort",
+    "particle": "out",
+    "text": "sort out",
+    "separable": true,
+    "meaningAz": "qaydaya salmaq, həll etmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "We need to sort this problem out.",
+      "az": "Bu problemi həll etməliyik."
+    }
+  },
+  {
+    "id": "pv-take-out-2",
+    "verb": "take",
+    "particle": "out",
+    "text": "take out",
+    "separable": true,
+    "meaningAz": "pul çıxarmaq",
+    "topic": "money",
+    "level": "B1",
+    "example": {
+      "en": "I need to take some cash out.",
+      "az": "Bir az nağd pul çıxarmalıyam."
+    }
+  },
+  {
+    "id": "pv-try-out",
+    "verb": "try",
+    "particle": "out",
+    "text": "try out",
+    "separable": true,
+    "meaningAz": "sınamaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Let's try the new app out.",
+      "az": "Gəl yeni tətbiqi sınayaq."
+    }
+  },
+  {
+    "id": "pv-turn-out",
+    "verb": "turn",
+    "particle": "out",
+    "text": "turn out",
+    "separable": false,
+    "meaningAz": "məlum olmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "It turns out that he is a developer.",
+      "az": "Məlum olur ki, o proqramçıdır."
+    }
+  },
+  {
+    "id": "pv-work-out",
+    "verb": "work",
+    "particle": "out",
+    "text": "work out",
+    "separable": false,
+    "meaningAz": "idman etmək",
+    "topic": "health",
+    "level": "B1",
+    "example": {
+      "en": "I work out three times a week.",
+      "az": "Həftədə üç dəfə idman edirəm."
+    }
+  },
+  {
+    "id": "pv-work-out-2",
+    "verb": "work",
+    "particle": "out",
+    "text": "work out",
+    "separable": true,
+    "meaningAz": "həll etmək, tapmaq",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Can you work this problem out?",
+      "az": "Bu məsələni həll edə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-zoom-out",
+    "verb": "zoom",
+    "particle": "out",
+    "text": "zoom out",
+    "separable": false,
+    "meaningAz": "uzaqlaşdırmaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Zoom out to see the whole map.",
+      "az": "Bütün xəritəni görmək üçün uzaqlaşdır."
+    }
+  },
+  {
+    "id": "pv-burn-out",
+    "verb": "burn",
+    "particle": "out",
+    "text": "burn out",
+    "separable": false,
+    "meaningAz": "tükənmək, əldən düşmək",
+    "topic": "health",
+    "level": "B2",
+    "example": {
+      "en": "You will burn out if you never rest.",
+      "az": "Heç dincəlməsən, tükənəcəksən."
+    }
+  },
+  {
+    "id": "pv-cut-out",
+    "verb": "cut",
+    "particle": "out",
+    "text": "cut out",
+    "separable": true,
+    "meaningAz": "rasiondan çıxarmaq",
+    "topic": "food",
+    "level": "B2",
+    "example": {
+      "en": "Try to cut sugar out of your diet.",
+      "az": "Şəkəri rasiondan çıxarmağa çalış."
+    }
+  },
+  {
+    "id": "pv-look-out-for",
+    "verb": "look",
+    "particle": "out for",
+    "text": "look out for",
+    "separable": false,
+    "meaningAz": "gözünü açıq saxlamaq",
+    "topic": "travel",
+    "level": "B2",
+    "example": {
+      "en": "Look out for pickpockets in the metro.",
+      "az": "Metroda cibgirlərə qarşı gözünü açıq saxla."
+    }
+  },
+  {
+    "id": "pv-miss-out",
+    "verb": "miss",
+    "particle": "out",
+    "text": "miss out",
+    "separable": false,
+    "meaningAz": "əldən vermək",
+    "topic": "daily",
+    "level": "B2",
+    "example": {
+      "en": "Don't miss out on this chance.",
+      "az": "Bu fürsəti əldən vermə."
+    }
+  },
+  {
+    "id": "pv-pass-out",
+    "verb": "pass",
+    "particle": "out",
+    "text": "pass out",
+    "separable": false,
+    "meaningAz": "huşunu itirmək",
+    "topic": "health",
+    "level": "B2",
+    "example": {
+      "en": "Don't stand too long or you may pass out.",
+      "az": "Çox ayaq üstə durma, huşunu itirə bilərsən."
+    }
+  },
+  {
+    "id": "pv-roll-out",
+    "verb": "roll",
+    "particle": "out",
+    "text": "roll out",
+    "separable": true,
+    "meaningAz": "istifadəyə vermək",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "We will roll the update out next week.",
+      "az": "Yeniləməni gələn həftə istifadəyə verəcəyik."
+    }
+  },
+  {
+    "id": "pv-stand-out",
+    "verb": "stand",
+    "particle": "out",
+    "text": "stand out",
+    "separable": false,
+    "meaningAz": "seçilmək",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "Her voice really stands out.",
+      "az": "Onun səsi çox seçilir."
+    }
+  },
+  {
+    "id": "pv-take-out-3",
+    "verb": "take",
+    "particle": "out",
+    "text": "take out",
+    "separable": true,
+    "meaningAz": "kredit götürmək",
+    "topic": "money",
+    "level": "B2",
+    "example": {
+      "en": "Many people take out a loan to buy a flat.",
+      "az": "Çoxları mənzil almaq üçün kredit götürür."
+    }
+  },
+  {
+    "id": "pv-branch-out",
+    "verb": "branch",
+    "particle": "out",
+    "text": "branch out",
+    "separable": false,
+    "meaningAz": "fəaliyyəti genişləndirmək",
+    "topic": "business",
+    "level": "C1",
+    "example": {
+      "en": "The band wants to branch out into film music.",
+      "az": "Qrup film musiqisi sahəsinə də addım atmaq istəyir."
+    }
+  },
+  {
+    "id": "pv-iron-out",
+    "verb": "iron",
+    "particle": "out",
+    "text": "iron out",
+    "separable": true,
+    "meaningAz": "aradan qaldırmaq",
+    "topic": "business",
+    "level": "C1",
+    "example": {
+      "en": "We still have to iron a few problems out.",
+      "az": "Hələ bir neçə problemi aradan qaldırmalıyıq."
+    }
+  },
+  {
+    "id": "pv-opt-out",
+    "verb": "opt",
+    "particle": "out",
+    "text": "opt out",
+    "separable": false,
+    "meaningAz": "imtina etmək",
+    "topic": "it",
+    "level": "C1",
+    "example": {
+      "en": "You can opt out at any time.",
+      "az": "İstənilən vaxt imtina edə bilərsən."
+    }
+  },
+  {
+    "id": "pv-get-off",
+    "verb": "get",
+    "particle": "off",
+    "text": "get off",
+    "separable": false,
+    "meaningAz": "düşmək (nəqliyyatdan)",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "Get off at the next stop.",
+      "az": "Növbəti dayanacaqda düş."
+    }
+  },
+  {
+    "id": "pv-switch-off",
+    "verb": "switch",
+    "particle": "off",
+    "text": "switch off",
+    "separable": true,
+    "meaningAz": "söndürmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Please switch your phone off.",
+      "az": "Telefonunu söndür, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-take-off",
+    "verb": "take",
+    "particle": "off",
+    "text": "take off",
+    "separable": true,
+    "meaningAz": "çıxarmaq (geyimi)",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Take your shoes off at the door.",
+      "az": "Ayaqqabılarını qapıda çıxar."
+    }
+  },
+  {
+    "id": "pv-take-off-2",
+    "verb": "take",
+    "particle": "off",
+    "text": "take off",
+    "separable": false,
+    "meaningAz": "havaya qalxmaq",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "The plane takes off at nine.",
+      "az": "Təyyarə saat doqquzda havaya qalxır."
+    }
+  },
+  {
+    "id": "pv-turn-off",
+    "verb": "turn",
+    "particle": "off",
+    "text": "turn off",
+    "separable": true,
+    "meaningAz": "söndürmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Turn the light off, please.",
+      "az": "İşığı söndür, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-call-off",
+    "verb": "call",
+    "particle": "off",
+    "text": "call off",
+    "separable": true,
+    "meaningAz": "ləğv etmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "They had to call the concert off.",
+      "az": "Konserti ləğv etməli oldular."
+    }
+  },
+  {
+    "id": "pv-drop-off",
+    "verb": "drop",
+    "particle": "off",
+    "text": "drop off",
+    "separable": true,
+    "meaningAz": "düşürmək (maşınla)",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Can you drop me off at the station?",
+      "az": "Məni qatar stansiyasında düşürə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-go-off",
+    "verb": "go",
+    "particle": "off",
+    "text": "go off",
+    "separable": false,
+    "meaningAz": "zəng çalmaq, partlamaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Your alarm will go off at six.",
+      "az": "Zəngli saatın altıda çalacaq."
+    }
+  },
+  {
+    "id": "pv-go-off-2",
+    "verb": "go",
+    "particle": "off",
+    "text": "go off",
+    "separable": false,
+    "meaningAz": "xarab olmaq",
+    "topic": "food",
+    "level": "B1",
+    "example": {
+      "en": "Milk can go off quickly in summer.",
+      "az": "Süd yayda tez xarab ola bilər."
+    }
+  },
+  {
+    "id": "pv-put-off",
+    "verb": "put",
+    "particle": "off",
+    "text": "put off",
+    "separable": true,
+    "meaningAz": "təxirə salmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "Don't put the meeting off again.",
+      "az": "İclası yenə təxirə salma."
+    }
+  },
+  {
+    "id": "pv-set-off",
+    "verb": "set",
+    "particle": "off",
+    "text": "set off",
+    "separable": false,
+    "meaningAz": "yola düşmək",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "We set off early to avoid the traffic.",
+      "az": "Tıxacdan qaçmaq üçün tezdən yola düşdük."
+    }
+  },
+  {
+    "id": "pv-show-off",
+    "verb": "show",
+    "particle": "off",
+    "text": "show off",
+    "separable": false,
+    "meaningAz": "lovğalanmaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "He loves to show off his new guitar.",
+      "az": "O, yeni gitarası ilə lovğalanmağı sevir."
+    }
+  },
+  {
+    "id": "pv-take-off-3",
+    "verb": "take",
+    "particle": "off",
+    "text": "take off",
+    "separable": true,
+    "meaningAz": "məzuniyyət götürmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I want to take Friday off.",
+      "az": "Cümə günü məzuniyyət götürmək istəyirəm."
+    }
+  },
+  {
+    "id": "pv-tell-off",
+    "verb": "tell",
+    "particle": "off",
+    "text": "tell off",
+    "separable": true,
+    "meaningAz": "danlamaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "My boss will tell me off if I'm late.",
+      "az": "Gec qalsam, müdirim məni danlayacaq."
+    }
+  },
+  {
+    "id": "pv-pay-off",
+    "verb": "pay",
+    "particle": "off",
+    "text": "pay off",
+    "separable": true,
+    "meaningAz": "tam ödəmək",
+    "topic": "money",
+    "level": "B2",
+    "example": {
+      "en": "I want to pay my loan off this year.",
+      "az": "Bu il krediti tam ödəmək istəyirəm."
+    }
+  },
+  {
+    "id": "pv-pay-off-2",
+    "verb": "pay",
+    "particle": "off",
+    "text": "pay off",
+    "separable": false,
+    "meaningAz": "nəticə vermək",
+    "topic": "daily",
+    "level": "B2",
+    "example": {
+      "en": "Hard work always pays off.",
+      "az": "Zəhmət həmişə nəticə verir."
+    }
+  },
+  {
+    "id": "pv-wear-off",
+    "verb": "wear",
+    "particle": "off",
+    "text": "wear off",
+    "separable": false,
+    "meaningAz": "təsiri keçmək",
+    "topic": "health",
+    "level": "B2",
+    "example": {
+      "en": "The pain will wear off soon.",
+      "az": "Ağrı tezliklə keçəcək."
+    }
+  },
+  {
+    "id": "pv-nod-off",
+    "verb": "nod",
+    "particle": "off",
+    "text": "nod off",
+    "separable": false,
+    "meaningAz": "mürgüləmək",
+    "topic": "health",
+    "level": "C1",
+    "example": {
+      "en": "I always nod off in long meetings.",
+      "az": "Uzun iclaslarda həmişə mürgüləyirəm."
+    }
+  },
+  {
+    "id": "pv-write-off",
+    "verb": "write",
+    "particle": "off",
+    "text": "write off",
+    "separable": true,
+    "meaningAz": "silmək, hesabdan çıxarmaq",
+    "topic": "money",
+    "level": "C1",
+    "example": {
+      "en": "The bank may write the debt off.",
+      "az": "Bank borcu silə bilər."
+    }
+  },
+  {
+    "id": "pv-get-on",
+    "verb": "get",
+    "particle": "on",
+    "text": "get on",
+    "separable": false,
+    "meaningAz": "minmək (nəqliyyata)",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "Get on the bus at the next stop.",
+      "az": "Növbəti dayanacaqda avtobusa min."
+    }
+  },
+  {
+    "id": "pv-hold-on",
+    "verb": "hold",
+    "particle": "on",
+    "text": "hold on",
+    "separable": false,
+    "meaningAz": "gözləmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Hold on. I'm coming.",
+      "az": "Bir dəqiqə gözlə. Gəlirəm."
+    }
+  },
+  {
+    "id": "pv-put-on",
+    "verb": "put",
+    "particle": "on",
+    "text": "put on",
+    "separable": true,
+    "meaningAz": "geyinmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Put your coat on. It's cold.",
+      "az": "Paltonu geyin. Hava soyuqdur."
+    }
+  },
+  {
+    "id": "pv-switch-on",
+    "verb": "switch",
+    "particle": "on",
+    "text": "switch on",
+    "separable": true,
+    "meaningAz": "qoşmaq, işə salmaq",
+    "topic": "it",
+    "level": "A2",
+    "example": {
+      "en": "Switch the router on and wait a minute.",
+      "az": "Routeri qoş və bir dəqiqə gözlə."
+    }
+  },
+  {
+    "id": "pv-try-on",
+    "verb": "try",
+    "particle": "on",
+    "text": "try on",
+    "separable": true,
+    "meaningAz": "geyinib baxmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Can I try these shoes on?",
+      "az": "Bu ayaqqabıları geyinib baxa bilərəm?"
+    }
+  },
+  {
+    "id": "pv-turn-on",
+    "verb": "turn",
+    "particle": "on",
+    "text": "turn on",
+    "separable": true,
+    "meaningAz": "yandırmaq, qoşmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Turn the TV on, please.",
+      "az": "Televizoru qoş, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-carry-on",
+    "verb": "carry",
+    "particle": "on",
+    "text": "carry on",
+    "separable": false,
+    "meaningAz": "davam etmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "We can carry on tomorrow.",
+      "az": "Sabah davam edə bilərik."
+    }
+  },
+  {
+    "id": "pv-count-on",
+    "verb": "count",
+    "particle": "on",
+    "text": "count on",
+    "separable": false,
+    "meaningAz": "güvənmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "You can count on me.",
+      "az": "Mənə güvənə bilərsən."
+    }
+  },
+  {
+    "id": "pv-go-on",
+    "verb": "go",
+    "particle": "on",
+    "text": "go on",
+    "separable": false,
+    "meaningAz": "davam etmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Go on, I'm listening.",
+      "az": "Davam et, qulaq asıram."
+    }
+  },
+  {
+    "id": "pv-keep-on",
+    "verb": "keep",
+    "particle": "on",
+    "text": "keep on",
+    "separable": false,
+    "meaningAz": "dayanmadan davam etmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Keep on trying. You will get it.",
+      "az": "Cəhd etməyə davam et. Alınacaq."
+    }
+  },
+  {
+    "id": "pv-move-on",
+    "verb": "move",
+    "particle": "on",
+    "text": "move on",
+    "separable": false,
+    "meaningAz": "həyatına davam etmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "You need to move on after a breakup.",
+      "az": "Ayrılıqdan sonra həyatına davam etməlisən."
+    }
+  },
+  {
+    "id": "pv-pass-on",
+    "verb": "pass",
+    "particle": "on",
+    "text": "pass on",
+    "separable": true,
+    "meaningAz": "ötürmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "Can you pass this message on to Leyla?",
+      "az": "Bu mesajı Leylaya ötürə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-put-on-2",
+    "verb": "put",
+    "particle": "on",
+    "text": "put on",
+    "separable": false,
+    "meaningAz": "çəki almaq",
+    "topic": "health",
+    "level": "B1",
+    "example": {
+      "en": "I don't want to put on weight.",
+      "az": "Çəki almaq istəmirəm."
+    }
+  },
+  {
+    "id": "pv-take-on",
+    "verb": "take",
+    "particle": "on",
+    "text": "take on",
+    "separable": true,
+    "meaningAz": "öz üzərinə götürmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I can take on a new project.",
+      "az": "Yeni layihəni öz üzərimə götürə bilərəm."
+    }
+  },
+  {
+    "id": "pv-work-on",
+    "verb": "work",
+    "particle": "on",
+    "text": "work on",
+    "separable": false,
+    "meaningAz": "üzərində işləmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I work on a new song every week.",
+      "az": "Hər həftə yeni mahnı üzərində işləyirəm."
+    }
+  },
+  {
+    "id": "pv-check-in",
+    "verb": "check",
+    "particle": "in",
+    "text": "check in",
+    "separable": false,
+    "meaningAz": "qeydiyyatdan keçmək",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "You should check in two hours before the flight.",
+      "az": "Uçuşdan iki saat əvvəl qeydiyyatdan keçməlisən."
+    }
+  },
+  {
+    "id": "pv-come-in",
+    "verb": "come",
+    "particle": "in",
+    "text": "come in",
+    "separable": false,
+    "meaningAz": "içəri girmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Come in and sit down.",
+      "az": "İçəri gir və otur."
+    }
+  },
+  {
+    "id": "pv-fill-in",
+    "verb": "fill",
+    "particle": "in",
+    "text": "fill in",
+    "separable": true,
+    "meaningAz": "doldurmaq",
+    "topic": "business",
+    "level": "A2",
+    "example": {
+      "en": "Fill in your details here.",
+      "az": "Məlumatlarını buraya doldur."
+    }
+  },
+  {
+    "id": "pv-get-in",
+    "verb": "get",
+    "particle": "in",
+    "text": "get in",
+    "separable": false,
+    "meaningAz": "minmək (maşına)",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "Get in. I'll drive you home.",
+      "az": "Min, səni evə aparım."
+    }
+  },
+  {
+    "id": "pv-log-in",
+    "verb": "log",
+    "particle": "in",
+    "text": "log in",
+    "separable": false,
+    "meaningAz": "daxil olmaq",
+    "topic": "it",
+    "level": "A2",
+    "example": {
+      "en": "I can't log in to my account.",
+      "az": "Hesabıma daxil ola bilmirəm."
+    }
+  },
+  {
+    "id": "pv-stay-in",
+    "verb": "stay",
+    "particle": "in",
+    "text": "stay in",
+    "separable": false,
+    "meaningAz": "evdə qalmaq",
+    "topic": "home",
+    "level": "A2",
+    "example": {
+      "en": "I want to stay in tonight.",
+      "az": "Bu axşam evdə qalmaq istəyirəm."
+    }
+  },
+  {
+    "id": "pv-call-in",
+    "verb": "call",
+    "particle": "in",
+    "text": "call in",
+    "separable": false,
+    "meaningAz": "xəstə olduğunu bildirmək",
+    "topic": "health",
+    "level": "B1",
+    "example": {
+      "en": "I need to call in sick tomorrow.",
+      "az": "Sabah zəng edib xəstə olduğumu deməliyəm."
+    }
+  },
+  {
+    "id": "pv-fit-in",
+    "verb": "fit",
+    "particle": "in",
+    "text": "fit in",
+    "separable": false,
+    "meaningAz": "uyğunlaşmaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "She wants to fit in with the group.",
+      "az": "O, qrupa uyğunlaşmaq istəyir."
+    }
+  },
+  {
+    "id": "pv-give-in",
+    "verb": "give",
+    "particle": "in",
+    "text": "give in",
+    "separable": false,
+    "meaningAz": "güzəştə getmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "My brother never gives in.",
+      "az": "Qardaşım heç vaxt güzəştə getmir."
+    }
+  },
+  {
+    "id": "pv-hand-in",
+    "verb": "hand",
+    "particle": "in",
+    "text": "hand in",
+    "separable": true,
+    "meaningAz": "təhvil vermək",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Please hand your homework in on Monday.",
+      "az": "Ev tapşırığını bazar ertəsi təhvil ver."
+    }
+  },
+  {
+    "id": "pv-move-in",
+    "verb": "move",
+    "particle": "in",
+    "text": "move in",
+    "separable": false,
+    "meaningAz": "köçüb gəlmək",
+    "topic": "home",
+    "level": "B1",
+    "example": {
+      "en": "Our new neighbours move in next week.",
+      "az": "Yeni qonşularımız gələn həftə köçüb gəlir."
+    }
+  },
+  {
+    "id": "pv-plug-in",
+    "verb": "plug",
+    "particle": "in",
+    "text": "plug in",
+    "separable": true,
+    "meaningAz": "prizə qoşmaq, şarja qoymaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Plug your phone in before you sleep.",
+      "az": "Yatmazdan əvvəl telefonunu şarja qoy."
+    }
+  },
+  {
+    "id": "pv-sleep-in",
+    "verb": "sleep",
+    "particle": "in",
+    "text": "sleep in",
+    "separable": false,
+    "meaningAz": "gec durmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "I can sleep in on Sunday.",
+      "az": "Bazar günü gec dura bilərəm."
+    }
+  },
+  {
+    "id": "pv-type-in",
+    "verb": "type",
+    "particle": "in",
+    "text": "type in",
+    "separable": true,
+    "meaningAz": "yığmaq, daxil etmək",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Type your password in again.",
+      "az": "Parolunu yenidən daxil et."
+    }
+  },
+  {
+    "id": "pv-zoom-in",
+    "verb": "zoom",
+    "particle": "in",
+    "text": "zoom in",
+    "separable": false,
+    "meaningAz": "yaxınlaşdırmaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Zoom in to read the small text.",
+      "az": "Kiçik yazını oxumaq üçün yaxınlaşdır."
+    }
+  },
+  {
+    "id": "pv-chip-in",
+    "verb": "chip",
+    "particle": "in",
+    "text": "chip in",
+    "separable": false,
+    "meaningAz": "birgə pul qoymaq",
+    "topic": "money",
+    "level": "B2",
+    "example": {
+      "en": "Everyone can chip in ten manat.",
+      "az": "Hamı on manat qoya bilər."
+    }
+  },
+  {
+    "id": "pv-dig-in",
+    "verb": "dig",
+    "particle": "in",
+    "text": "dig in",
+    "separable": false,
+    "meaningAz": "yeməyə başlamaq",
+    "topic": "food",
+    "level": "B2",
+    "example": {
+      "en": "Dinner is ready. Dig in!",
+      "az": "Şam yeməyi hazırdır. Buyur, başla!"
+    }
+  },
+  {
+    "id": "pv-kick-in",
+    "verb": "kick",
+    "particle": "in",
+    "text": "kick in",
+    "separable": false,
+    "meaningAz": "işə düşmək",
+    "topic": "it",
+    "level": "C1",
+    "example": {
+      "en": "The cache kicks in after the first request.",
+      "az": "Keş ilk sorğudan sonra işə düşür."
+    }
+  },
+  {
+    "id": "pv-calm-down",
+    "verb": "calm",
+    "particle": "down",
+    "text": "calm down",
+    "separable": false,
+    "meaningAz": "sakitləşmək",
+    "topic": "people",
+    "level": "A2",
+    "example": {
+      "en": "Calm down. Everything is fine.",
+      "az": "Sakitləş. Hər şey qaydasındadır."
+    }
+  },
+  {
+    "id": "pv-come-down",
+    "verb": "come",
+    "particle": "down",
+    "text": "come down",
+    "separable": false,
+    "meaningAz": "aşağı enmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Come down. The taxi is here.",
+      "az": "Aşağı en. Taksi gəlib."
+    }
+  },
+  {
+    "id": "pv-fall-down",
+    "verb": "fall",
+    "particle": "down",
+    "text": "fall down",
+    "separable": false,
+    "meaningAz": "yıxılmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Careful, you can fall down the stairs.",
+      "az": "Ehtiyatlı ol, pilləkəndən yıxıla bilərsən."
+    }
+  },
+  {
+    "id": "pv-lie-down",
+    "verb": "lie",
+    "particle": "down",
+    "text": "lie down",
+    "separable": false,
+    "meaningAz": "uzanmaq",
+    "topic": "health",
+    "level": "A2",
+    "example": {
+      "en": "I need to lie down for a minute.",
+      "az": "Bir dəqiqə uzanmalıyam."
+    }
+  },
+  {
+    "id": "pv-put-down",
+    "verb": "put",
+    "particle": "down",
+    "text": "put down",
+    "separable": true,
+    "meaningAz": "yerə qoymaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Put your phone down and listen.",
+      "az": "Telefonu yerə qoy və qulaq as."
+    }
+  },
+  {
+    "id": "pv-sit-down",
+    "verb": "sit",
+    "particle": "down",
+    "text": "sit down",
+    "separable": false,
+    "meaningAz": "oturmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Sit down. Dinner is ready.",
+      "az": "Otur. Şam yeməyi hazırdır."
+    }
+  },
+  {
+    "id": "pv-slow-down",
+    "verb": "slow",
+    "particle": "down",
+    "text": "slow down",
+    "separable": false,
+    "meaningAz": "yavaşlamaq",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "Slow down! The road is wet.",
+      "az": "Yavaşla! Yol islaqdır."
+    }
+  },
+  {
+    "id": "pv-write-down",
+    "verb": "write",
+    "particle": "down",
+    "text": "write down",
+    "separable": true,
+    "meaningAz": "yazmaq, qeyd etmək",
+    "topic": "study",
+    "level": "A2",
+    "example": {
+      "en": "Write the new words down.",
+      "az": "Yeni sözləri dəftərə yaz."
+    }
+  },
+  {
+    "id": "pv-break-down",
+    "verb": "break",
+    "particle": "down",
+    "text": "break down",
+    "separable": false,
+    "meaningAz": "xarab olmaq",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Our car can break down on the highway.",
+      "az": "Maşınımız magistralda xarab ola bilər."
+    }
+  },
+  {
+    "id": "pv-cut-down-on",
+    "verb": "cut",
+    "particle": "down on",
+    "text": "cut down on",
+    "separable": false,
+    "meaningAz": "azaltmaq",
+    "topic": "health",
+    "level": "B1",
+    "example": {
+      "en": "Try to cut down on sugar.",
+      "az": "Şəkəri azaltmağa çalış."
+    }
+  },
+  {
+    "id": "pv-go-down",
+    "verb": "go",
+    "particle": "down",
+    "text": "go down",
+    "separable": false,
+    "meaningAz": "sıradan çıxmaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "The server can go down at night.",
+      "az": "Server gecə sıradan çıxa bilər."
+    }
+  },
+  {
+    "id": "pv-let-down",
+    "verb": "let",
+    "particle": "down",
+    "text": "let down",
+    "separable": true,
+    "meaningAz": "ümidini qırmaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "I don't want to let you down.",
+      "az": "Ümidini qırmaq istəmirəm."
+    }
+  },
+  {
+    "id": "pv-scroll-down",
+    "verb": "scroll",
+    "particle": "down",
+    "text": "scroll down",
+    "separable": false,
+    "meaningAz": "aşağı sürüşdürmək",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Scroll down to see the prices.",
+      "az": "Qiymətlərə baxmaq üçün aşağı sürüşdür."
+    }
+  },
+  {
+    "id": "pv-shut-down",
+    "verb": "shut",
+    "particle": "down",
+    "text": "shut down",
+    "separable": true,
+    "meaningAz": "söndürmək",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "Shut the computer down before you leave.",
+      "az": "Çıxmazdan əvvəl kompüteri söndür."
+    }
+  },
+  {
+    "id": "pv-turn-down",
+    "verb": "turn",
+    "particle": "down",
+    "text": "turn down",
+    "separable": true,
+    "meaningAz": "səsini azaltmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Please turn the TV down. I'm studying.",
+      "az": "Televizorun səsini azalt, zəhmət olmasa. Dərs oxuyuram."
+    }
+  },
+  {
+    "id": "pv-turn-down-2",
+    "verb": "turn",
+    "particle": "down",
+    "text": "turn down",
+    "separable": true,
+    "meaningAz": "rədd etmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "She might turn the offer down.",
+      "az": "O, təklifi rədd edə bilər."
+    }
+  },
+  {
+    "id": "pv-back-down",
+    "verb": "back",
+    "particle": "down",
+    "text": "back down",
+    "separable": false,
+    "meaningAz": "geri çəkilmək, güzəştə getmək",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "She never backs down.",
+      "az": "O, heç vaxt geri çəkilmir."
+    }
+  },
+  {
+    "id": "pv-come-down-with",
+    "verb": "come",
+    "particle": "down with",
+    "text": "come down with",
+    "separable": false,
+    "meaningAz": "xəstələnmək",
+    "topic": "health",
+    "level": "B2",
+    "example": {
+      "en": "Kids often come down with a cold in winter.",
+      "az": "Uşaqlar qışda tez-tez soyuqlayır."
+    }
+  },
+  {
+    "id": "pv-look-down-on",
+    "verb": "look",
+    "particle": "down on",
+    "text": "look down on",
+    "separable": false,
+    "meaningAz": "yuxarıdan aşağı baxmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "Don't look down on people.",
+      "az": "İnsanlara yuxarıdan aşağı baxma."
+    }
+  },
+  {
+    "id": "pv-settle-down",
+    "verb": "settle",
+    "particle": "down",
+    "text": "settle down",
+    "separable": false,
+    "meaningAz": "sakit həyat qurmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "It's time to settle down and start a family.",
+      "az": "Sakit həyat qurub ailə yaratmaq vaxtıdır."
+    }
+  },
+  {
+    "id": "pv-boil-down-to",
+    "verb": "boil",
+    "particle": "down to",
+    "text": "boil down to",
+    "separable": false,
+    "meaningAz": "bir şeyə dirənmək",
+    "topic": "daily",
+    "level": "C1",
+    "example": {
+      "en": "It all boils down to money.",
+      "az": "Bütün məsələ pula dirənir."
+    }
+  },
+  {
+    "id": "pv-narrow-down",
+    "verb": "narrow",
+    "particle": "down",
+    "text": "narrow down",
+    "separable": true,
+    "meaningAz": "daraltmaq",
+    "topic": "it",
+    "level": "C1",
+    "example": {
+      "en": "We need to narrow the options down.",
+      "az": "Variantları daraltmalıyıq."
+    }
+  },
+  {
+    "id": "pv-wind-down",
+    "verb": "wind",
+    "particle": "down",
+    "text": "wind down",
+    "separable": false,
+    "meaningAz": "sakitləşib dincəlmək",
+    "topic": "health",
+    "level": "C1",
+    "example": {
+      "en": "I need to wind down after a gig.",
+      "az": "Konsertdən sonra sakitləşib dincəlməliyəm."
+    }
+  },
+  {
+    "id": "pv-go-away",
+    "verb": "go",
+    "particle": "away",
+    "text": "go away",
+    "separable": false,
+    "meaningAz": "getmək, uzaqlaşmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Don't go away. I'll be back in a minute.",
+      "az": "Getmə. Bir dəqiqəyə qayıdıram."
+    }
+  },
+  {
+    "id": "pv-put-away",
+    "verb": "put",
+    "particle": "away",
+    "text": "put away",
+    "separable": true,
+    "meaningAz": "yerinə qoymaq",
+    "topic": "home",
+    "level": "A2",
+    "example": {
+      "en": "Put your toys away, please.",
+      "az": "Oyuncaqlarını yerinə qoy, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-throw-away",
+    "verb": "throw",
+    "particle": "away",
+    "text": "throw away",
+    "separable": true,
+    "meaningAz": "atmaq (zibilə)",
+    "topic": "home",
+    "level": "A2",
+    "example": {
+      "en": "Don't throw it away. I still need it.",
+      "az": "Onu atma. Mənə hələ lazımdır."
+    }
+  },
+  {
+    "id": "pv-get-away",
+    "verb": "get",
+    "particle": "away",
+    "text": "get away",
+    "separable": false,
+    "meaningAz": "bir yerə çıxıb dincəlmək",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Let's get away for the weekend.",
+      "az": "Gəl həftə sonu bir yerə çıxıb dincələk."
+    }
+  },
+  {
+    "id": "pv-look-away",
+    "verb": "look",
+    "particle": "away",
+    "text": "look away",
+    "separable": false,
+    "meaningAz": "gözünü çəkmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "I can't look away from this video.",
+      "az": "Bu videodan gözümü çəkə bilmirəm."
+    }
+  },
+  {
+    "id": "pv-move-away",
+    "verb": "move",
+    "particle": "away",
+    "text": "move away",
+    "separable": false,
+    "meaningAz": "köçüb getmək",
+    "topic": "home",
+    "level": "B1",
+    "example": {
+      "en": "My best friend will move away next year.",
+      "az": "Ən yaxın dostum gələn il köçüb gedəcək."
+    }
+  },
+  {
+    "id": "pv-run-away",
+    "verb": "run",
+    "particle": "away",
+    "text": "run away",
+    "separable": false,
+    "meaningAz": "qaçıb getmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "The dog can run away if the gate is open.",
+      "az": "Qapı açıq olsa, it qaçıb gedə bilər."
+    }
+  },
+  {
+    "id": "pv-stay-away",
+    "verb": "stay",
+    "particle": "away",
+    "text": "stay away",
+    "separable": false,
+    "meaningAz": "uzaq durmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Stay away from the fire.",
+      "az": "Oddan uzaq dur."
+    }
+  },
+  {
+    "id": "pv-take-away",
+    "verb": "take",
+    "particle": "away",
+    "text": "take away",
+    "separable": true,
+    "meaningAz": "özü ilə aparmaq",
+    "topic": "food",
+    "level": "B1",
+    "example": {
+      "en": "I'd like two coffees to take away.",
+      "az": "İki qəhvəni özümlə aparmaq istəyirəm."
+    }
+  },
+  {
+    "id": "pv-get-away-with",
+    "verb": "get",
+    "particle": "away with",
+    "text": "get away with",
+    "separable": false,
+    "meaningAz": "cəzasız qurtarmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "You can't get away with this.",
+      "az": "Bundan cəzasız çıxa bilməzsən."
+    }
+  },
+  {
+    "id": "pv-bring-back",
+    "verb": "bring",
+    "particle": "back",
+    "text": "bring back",
+    "separable": true,
+    "meaningAz": "geri gətirmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Can you bring my charger back tomorrow?",
+      "az": "Şarj cihazımı sabah geri gətirə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-call-back",
+    "verb": "call",
+    "particle": "back",
+    "text": "call back",
+    "separable": true,
+    "meaningAz": "geri zəng etmək",
+    "topic": "business",
+    "level": "A2",
+    "example": {
+      "en": "I will call you back in ten minutes.",
+      "az": "Sənə on dəqiqədən sonra geri zəng edəcəyəm."
+    }
+  },
+  {
+    "id": "pv-come-back",
+    "verb": "come",
+    "particle": "back",
+    "text": "come back",
+    "separable": false,
+    "meaningAz": "qayıtmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Please come back at six.",
+      "az": "Zəhmət olmasa, saat altıda qayıt."
+    }
+  },
+  {
+    "id": "pv-get-back",
+    "verb": "get",
+    "particle": "back",
+    "text": "get back",
+    "separable": false,
+    "meaningAz": "evə qayıtmaq",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "We get back home at midnight.",
+      "az": "Evə gecə yarısı qayıdırıq."
+    }
+  },
+  {
+    "id": "pv-give-back",
+    "verb": "give",
+    "particle": "back",
+    "text": "give back",
+    "separable": true,
+    "meaningAz": "qaytarmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Please give my book back.",
+      "az": "Kitabımı qaytar, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-go-back",
+    "verb": "go",
+    "particle": "back",
+    "text": "go back",
+    "separable": false,
+    "meaningAz": "geri qayıtmaq",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "I want to go back to Baku next year.",
+      "az": "Gələn il Bakıya qayıtmaq istəyirəm."
+    }
+  },
+  {
+    "id": "pv-get-back-to",
+    "verb": "get",
+    "particle": "back to",
+    "text": "get back to",
+    "separable": false,
+    "meaningAz": "sonra cavab vermək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I will get back to you tomorrow.",
+      "az": "Sabah sənə cavab verəcəyəm."
+    }
+  },
+  {
+    "id": "pv-pay-back",
+    "verb": "pay",
+    "particle": "back",
+    "text": "pay back",
+    "separable": true,
+    "meaningAz": "borcu qaytarmaq",
+    "topic": "money",
+    "level": "B1",
+    "example": {
+      "en": "I will pay you back on Friday.",
+      "az": "Pulunu cümə günü qaytaracağam."
+    }
+  },
+  {
+    "id": "pv-take-back",
+    "verb": "take",
+    "particle": "back",
+    "text": "take back",
+    "separable": true,
+    "meaningAz": "geri qaytarmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "I want to take this shirt back.",
+      "az": "Bu köynəyi geri qaytarmaq istəyirəm."
+    }
+  },
+  {
+    "id": "pv-write-back",
+    "verb": "write",
+    "particle": "back",
+    "text": "write back",
+    "separable": false,
+    "meaningAz": "cavab yazmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I will write back tomorrow.",
+      "az": "Sabah cavab yazacağam."
+    }
+  },
+  {
+    "id": "pv-cut-back",
+    "verb": "cut",
+    "particle": "back",
+    "text": "cut back",
+    "separable": false,
+    "meaningAz": "xərci azaltmaq",
+    "topic": "money",
+    "level": "B2",
+    "example": {
+      "en": "We need to cut back on spending this month.",
+      "az": "Bu ay xərcləri azaltmalıyıq."
+    }
+  },
+  {
+    "id": "pv-get-back-together",
+    "verb": "get",
+    "particle": "back together",
+    "text": "get back together",
+    "separable": false,
+    "meaningAz": "yenidən barışmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "They want to get back together.",
+      "az": "Onlar yenidən barışmaq istəyir."
+    }
+  },
+  {
+    "id": "pv-push-back",
+    "verb": "push",
+    "particle": "back",
+    "text": "push back",
+    "separable": true,
+    "meaningAz": "başqa vaxta keçirmək",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "Can we push the meeting back to Friday?",
+      "az": "İclası cümə gününə keçirə bilərik?"
+    }
+  },
+  {
+    "id": "pv-roll-back",
+    "verb": "roll",
+    "particle": "back",
+    "text": "roll back",
+    "separable": true,
+    "meaningAz": "əvvəlki versiyaya qaytarmaq",
+    "topic": "it",
+    "level": "B2",
+    "example": {
+      "en": "We must roll the update back.",
+      "az": "Yeniləməni əvvəlki versiyaya qaytarmalıyıq."
+    }
+  },
+  {
+    "id": "pv-come-over",
+    "verb": "come",
+    "particle": "over",
+    "text": "come over",
+    "separable": false,
+    "meaningAz": "qonaq gəlmək",
+    "topic": "people",
+    "level": "A2",
+    "example": {
+      "en": "Why don't you come over for dinner?",
+      "az": "Niyə şam yeməyinə bizə gəlmirsən?"
+    }
+  },
+  {
+    "id": "pv-get-over",
+    "verb": "get",
+    "particle": "over",
+    "text": "get over",
+    "separable": false,
+    "meaningAz": "özünə gəlmək, sağalmaq",
+    "topic": "health",
+    "level": "B1",
+    "example": {
+      "en": "It takes time to get over a breakup.",
+      "az": "Ayrılıqdan sonra özünə gəlmək vaxt aparır."
+    }
+  },
+  {
+    "id": "pv-go-over",
+    "verb": "go",
+    "particle": "over",
+    "text": "go over",
+    "separable": true,
+    "meaningAz": "təkrar etmək, yoxlamaq",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Let's go over the new words again.",
+      "az": "Gəl yeni sözləri bir də təkrar edək."
+    }
+  },
+  {
+    "id": "pv-pull-over",
+    "verb": "pull",
+    "particle": "over",
+    "text": "pull over",
+    "separable": false,
+    "meaningAz": "kənara çəkmək",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Please pull over here.",
+      "az": "Burada kənara çək, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-think-over",
+    "verb": "think",
+    "particle": "over",
+    "text": "think over",
+    "separable": true,
+    "meaningAz": "götür-qoy etmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "I need to think it over.",
+      "az": "Bunu götür-qoy etməliyəm."
+    }
+  },
+  {
+    "id": "pv-turn-over",
+    "verb": "turn",
+    "particle": "over",
+    "text": "turn over",
+    "separable": true,
+    "meaningAz": "çevirmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Please turn the paper over.",
+      "az": "Vərəqi çevir, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-boil-over",
+    "verb": "boil",
+    "particle": "over",
+    "text": "boil over",
+    "separable": false,
+    "meaningAz": "daşmaq",
+    "topic": "food",
+    "level": "B2",
+    "example": {
+      "en": "Watch the milk. It can boil over.",
+      "az": "Südə fikir ver. Qaynayıb daşa bilər."
+    }
+  },
+  {
+    "id": "pv-take-over",
+    "verb": "take",
+    "particle": "over",
+    "text": "take over",
+    "separable": true,
+    "meaningAz": "devralmaq",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "Emma will take over my project next month.",
+      "az": "Emma gələn ay layihəmi devralacaq."
+    }
+  },
+  {
+    "id": "pv-win-over",
+    "verb": "win",
+    "particle": "over",
+    "text": "win over",
+    "separable": true,
+    "meaningAz": "ələ almaq",
+    "topic": "people",
+    "level": "C1",
+    "example": {
+      "en": "Her voice can win any crowd over.",
+      "az": "Onun səsi istənilən tamaşaçı kütləsini ələ ala bilər."
+    }
+  },
+  {
+    "id": "pv-look-around",
+    "verb": "look",
+    "particle": "around",
+    "text": "look around",
+    "separable": false,
+    "meaningAz": "gəzib baxmaq",
+    "topic": "travel",
+    "level": "A2",
+    "example": {
+      "en": "Let's look around the old town.",
+      "az": "Gəl köhnə şəhəri gəzib baxaq."
+    }
+  },
+  {
+    "id": "pv-turn-around",
+    "verb": "turn",
+    "particle": "around",
+    "text": "turn around",
+    "separable": false,
+    "meaningAz": "arxaya dönmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Turn around and look at me.",
+      "az": "Arxaya dön və mənə bax."
+    }
+  },
+  {
+    "id": "pv-ask-around",
+    "verb": "ask",
+    "particle": "around",
+    "text": "ask around",
+    "separable": false,
+    "meaningAz": "ətrafdan soruşmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "I will ask around about a good guitar teacher.",
+      "az": "Yaxşı gitara müəllimi barədə tanışlardan soruşacağam."
+    }
+  },
+  {
+    "id": "pv-get-around",
+    "verb": "get",
+    "particle": "around",
+    "text": "get around",
+    "separable": false,
+    "meaningAz": "şəhərdə gəzib-dolaşmaq",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "It is easy to get around Baku by metro.",
+      "az": "Bakıda metro ilə hər yerə getmək asandır."
+    }
+  },
+  {
+    "id": "pv-shop-around",
+    "verb": "shop",
+    "particle": "around",
+    "text": "shop around",
+    "separable": false,
+    "meaningAz": "qiymətləri müqayisə etmək",
+    "topic": "money",
+    "level": "B1",
+    "example": {
+      "en": "You should shop around before you buy.",
+      "az": "Almazdan əvvəl qiymətləri müqayisə etməlisən."
+    }
+  },
+  {
+    "id": "pv-show-around",
+    "verb": "show",
+    "particle": "around",
+    "text": "show around",
+    "separable": true,
+    "meaningAz": "gəzdirmək",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "I can show you around Baku.",
+      "az": "Sənə Bakını gəzdirə bilərəm."
+    }
+  },
+  {
+    "id": "pv-go-through",
+    "verb": "go",
+    "particle": "through",
+    "text": "go through",
+    "separable": false,
+    "meaningAz": "bir-bir yoxlamaq",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Let's go through the plan step by step.",
+      "az": "Gəl planı addım-addım nəzərdən keçirək."
+    }
+  },
+  {
+    "id": "pv-read-through",
+    "verb": "read",
+    "particle": "through",
+    "text": "read through",
+    "separable": true,
+    "meaningAz": "axıra qədər oxumaq",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Read the contract through before you sign.",
+      "az": "İmzalamazdan əvvəl müqaviləni axıra qədər oxu."
+    }
+  },
+  {
+    "id": "pv-fall-through",
+    "verb": "fall",
+    "particle": "through",
+    "text": "fall through",
+    "separable": false,
+    "meaningAz": "baş tutmamaq",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "The deal may fall through.",
+      "az": "Müqavilə baş tutmaya bilər."
+    }
+  },
+  {
+    "id": "pv-get-through",
+    "verb": "get",
+    "particle": "through",
+    "text": "get through",
+    "separable": false,
+    "meaningAz": "başa vurmaq",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "We have a lot of work to get through today.",
+      "az": "Bu gün başa vurmalı olduğumuz çox iş var."
+    }
+  },
+  {
+    "id": "pv-go-through-2",
+    "verb": "go",
+    "particle": "through",
+    "text": "go through",
+    "separable": false,
+    "meaningAz": "yaşamaq, keçirmək",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "Many people go through a hard time at some point.",
+      "az": "Çoxları həyatında çətin dövr keçirir."
+    }
+  },
+  {
+    "id": "pv-run-through",
+    "verb": "run",
+    "particle": "through",
+    "text": "run through",
+    "separable": false,
+    "meaningAz": "baştan sona keçmək",
+    "topic": "daily",
+    "level": "B2",
+    "example": {
+      "en": "Let's run through the set once more.",
+      "az": "Gəl proqramı bir də baştan sona keçək."
+    }
+  },
+  {
+    "id": "pv-talk-through",
+    "verb": "talk",
+    "particle": "through",
+    "text": "talk through",
+    "separable": true,
+    "meaningAz": "addım-addım izah etmək",
+    "topic": "it",
+    "level": "B2",
+    "example": {
+      "en": "Can you talk me through the code?",
+      "az": "Mənə kodu addım-addım izah edə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-break-through",
+    "verb": "break",
+    "particle": "through",
+    "text": "break through",
+    "separable": false,
+    "meaningAz": "yarıb keçmək, ad çıxarmaq",
+    "topic": "business",
+    "level": "C1",
+    "example": {
+      "en": "The band hopes to break through this year.",
+      "az": "Qrup bu il ad çıxarmağa ümid edir."
+    }
+  },
+  {
+    "id": "pv-bring-along",
+    "verb": "bring",
+    "particle": "along",
+    "text": "bring along",
+    "separable": true,
+    "meaningAz": "özü ilə gətirmək",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Bring your guitar along to the party.",
+      "az": "Gitaranı da özünlə məclisə gətir."
+    }
+  },
+  {
+    "id": "pv-come-along",
+    "verb": "come",
+    "particle": "along",
+    "text": "come along",
+    "separable": false,
+    "meaningAz": "bizimlə gəlmək",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Do you want to come along?",
+      "az": "Bizimlə gəlmək istəyirsən?"
+    }
+  },
+  {
+    "id": "pv-get-along",
+    "verb": "get",
+    "particle": "along",
+    "text": "get along",
+    "separable": false,
+    "meaningAz": "yola getmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "I get along well with my team.",
+      "az": "Komandamla yaxşı yola gedirəm."
+    }
+  },
+  {
+    "id": "pv-play-along",
+    "verb": "play",
+    "particle": "along",
+    "text": "play along",
+    "separable": false,
+    "meaningAz": "oyuna qoşulmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "I will play along for now.",
+      "az": "İndilik oyuna qoşulacağam."
+    }
+  },
+  {
+    "id": "pv-get-together",
+    "verb": "get",
+    "particle": "together",
+    "text": "get together",
+    "separable": false,
+    "meaningAz": "bir yerə yığışmaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "Let's get together on Saturday.",
+      "az": "Gəl şənbə günü bir yerə yığışaq."
+    }
+  },
+  {
+    "id": "pv-put-together",
+    "verb": "put",
+    "particle": "together",
+    "text": "put together",
+    "separable": true,
+    "meaningAz": "yığmaq, düzəltmək",
+    "topic": "home",
+    "level": "B1",
+    "example": {
+      "en": "I need to put this desk together.",
+      "az": "Bu masanı yığmalıyam."
+    }
+  },
+  {
+    "id": "pv-bring-together",
+    "verb": "bring",
+    "particle": "together",
+    "text": "bring together",
+    "separable": true,
+    "meaningAz": "bir araya gətirmək",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "Music can bring people together.",
+      "az": "Musiqi insanları bir araya gətirə bilər."
+    }
+  },
+  {
+    "id": "pv-stick-together",
+    "verb": "stick",
+    "particle": "together",
+    "text": "stick together",
+    "separable": false,
+    "meaningAz": "bir yerdə qalmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "We should stick together in the crowd.",
+      "az": "İzdihamda ayrılmamalıyıq."
+    }
+  },
+  {
+    "id": "pv-throw-together",
+    "verb": "throw",
+    "particle": "together",
+    "text": "throw together",
+    "separable": true,
+    "meaningAz": "tələsik hazırlamaq",
+    "topic": "food",
+    "level": "B2",
+    "example": {
+      "en": "I can throw a salad together in five minutes.",
+      "az": "Beş dəqiqəyə salat hazırlaya bilərəm."
+    }
+  },
+  {
+    "id": "pv-book-ahead",
+    "verb": "book",
+    "particle": "ahead",
+    "text": "book ahead",
+    "separable": false,
+    "meaningAz": "əvvəlcədən yer ayırtmaq",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "You should book ahead in summer.",
+      "az": "Yayda əvvəlcədən yer ayırtmalısan."
+    }
+  },
+  {
+    "id": "pv-go-ahead",
+    "verb": "go",
+    "particle": "ahead",
+    "text": "go ahead",
+    "separable": false,
+    "meaningAz": "başlamaq, buyur demək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Go ahead and start without me.",
+      "az": "Mənsiz başla."
+    }
+  },
+  {
+    "id": "pv-plan-ahead",
+    "verb": "plan",
+    "particle": "ahead",
+    "text": "plan ahead",
+    "separable": false,
+    "meaningAz": "qabaqcadan planlaşdırmaq",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "It is better to plan ahead for the trip.",
+      "az": "Səfər üçün qabaqcadan planlaşdırmaq daha yaxşıdır."
+    }
+  },
+  {
+    "id": "pv-get-ahead",
+    "verb": "get",
+    "particle": "ahead",
+    "text": "get ahead",
+    "separable": false,
+    "meaningAz": "irəli getmək",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "She works hard to get ahead.",
+      "az": "O, irəli getmək üçün çox işləyir."
+    }
+  },
+  {
+    "id": "pv-check-with",
+    "verb": "check",
+    "particle": "with",
+    "text": "check with",
+    "separable": false,
+    "meaningAz": "soruşmaq, razılaşdırmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I need to check with my manager first.",
+      "az": "Əvvəlcə müdirimdən soruşmalıyam."
+    }
+  },
+  {
+    "id": "pv-cope-with",
+    "verb": "cope",
+    "particle": "with",
+    "text": "cope with",
+    "separable": false,
+    "meaningAz": "öhdəsindən gəlmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "I can't cope with this pressure.",
+      "az": "Bu təzyiqin öhdəsindən gələ bilmirəm."
+    }
+  },
+  {
+    "id": "pv-deal-with",
+    "verb": "deal",
+    "particle": "with",
+    "text": "deal with",
+    "separable": false,
+    "meaningAz": "məşğul olmaq, həll etmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I will deal with this problem.",
+      "az": "Bu problemlə mən məşğul olacağam."
+    }
+  },
+  {
+    "id": "pv-go-with",
+    "verb": "go",
+    "particle": "with",
+    "text": "go with",
+    "separable": false,
+    "meaningAz": "yaraşmaq, uyğun gəlmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Does this shirt go with these trousers?",
+      "az": "Bu köynək bu şalvara yaraşır?"
+    }
+  },
+  {
+    "id": "pv-ask-for",
+    "verb": "ask",
+    "particle": "for",
+    "text": "ask for",
+    "separable": false,
+    "meaningAz": "istəmək, xahiş etmək",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "Don't be afraid to ask for help.",
+      "az": "Kömək istəməkdən çəkinmə."
+    }
+  },
+  {
+    "id": "pv-look-for",
+    "verb": "look",
+    "particle": "for",
+    "text": "look for",
+    "separable": false,
+    "meaningAz": "axtarmaq",
+    "topic": "daily",
+    "level": "A2",
+    "example": {
+      "en": "I look for my keys every morning.",
+      "az": "Hər səhər açarlarımı axtarıram."
+    }
+  },
+  {
+    "id": "pv-pay-for",
+    "verb": "pay",
+    "particle": "for",
+    "text": "pay for",
+    "separable": false,
+    "meaningAz": "pulunu ödəmək",
+    "topic": "money",
+    "level": "A2",
+    "example": {
+      "en": "I will pay for lunch.",
+      "az": "Nahar pulunu mən verəcəyəm."
+    }
+  },
+  {
+    "id": "pv-apply-for",
+    "verb": "apply",
+    "particle": "for",
+    "text": "apply for",
+    "separable": false,
+    "meaningAz": "müraciət etmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "You should apply for this job.",
+      "az": "Bu vəzifəyə müraciət etməlisən."
+    }
+  },
+  {
+    "id": "pv-go-for",
+    "verb": "go",
+    "particle": "for",
+    "text": "go for",
+    "separable": false,
+    "meaningAz": "seçmək",
+    "topic": "food",
+    "level": "B1",
+    "example": {
+      "en": "I will go for the pasta.",
+      "az": "Mən makaron seçirəm."
+    }
+  },
+  {
+    "id": "pv-stand-for",
+    "verb": "stand",
+    "particle": "for",
+    "text": "stand for",
+    "separable": false,
+    "meaningAz": "nəyin qısaltması olmaq",
+    "topic": "it",
+    "level": "B1",
+    "example": {
+      "en": "What does HTML stand for?",
+      "az": "HTML nəyin qısaltmasıdır?"
+    }
+  },
+  {
+    "id": "pv-cover-for",
+    "verb": "cover",
+    "particle": "for",
+    "text": "cover for",
+    "separable": false,
+    "meaningAz": "əvəzinə işləmək",
+    "topic": "business",
+    "level": "B2",
+    "example": {
+      "en": "Can you cover for me on Friday?",
+      "az": "Cümə günü mənim əvəzimə işləyə bilərsən?"
+    }
+  },
+  {
+    "id": "pv-fall-for",
+    "verb": "fall",
+    "particle": "for",
+    "text": "fall for",
+    "separable": false,
+    "meaningAz": "aldanmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "Don't fall for that trick.",
+      "az": "Bu hiyləyə aldanma."
+    }
+  },
+  {
+    "id": "pv-get-into",
+    "verb": "get",
+    "particle": "into",
+    "text": "get into",
+    "separable": false,
+    "meaningAz": "qəbul olmaq",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "I hope to get into a good university.",
+      "az": "Yaxşı universitetə qəbul olmaq istəyirəm."
+    }
+  },
+  {
+    "id": "pv-look-into",
+    "verb": "look",
+    "particle": "into",
+    "text": "look into",
+    "separable": false,
+    "meaningAz": "araşdırmaq",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "We will look into the problem.",
+      "az": "Problemi araşdıracağıq."
+    }
+  },
+  {
+    "id": "pv-run-into",
+    "verb": "run",
+    "particle": "into",
+    "text": "run into",
+    "separable": false,
+    "meaningAz": "təsadüfən rast gəlmək",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "You may run into Leyla at the cafe.",
+      "az": "Leylaya kafedə rast gələ bilərsən."
+    }
+  },
+  {
+    "id": "pv-turn-into",
+    "verb": "turn",
+    "particle": "into",
+    "text": "turn into",
+    "separable": false,
+    "meaningAz": "çevrilmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Water turns into ice at zero.",
+      "az": "Su sıfır dərəcədə buza çevrilir."
+    }
+  },
+  {
+    "id": "pv-break-into",
+    "verb": "break",
+    "particle": "into",
+    "text": "break into",
+    "separable": false,
+    "meaningAz": "zorla girmək",
+    "topic": "home",
+    "level": "B2",
+    "example": {
+      "en": "Thieves can break into a car in seconds.",
+      "az": "Oğrular maşına bir neçə saniyəyə zorla girə bilər."
+    }
+  },
+  {
+    "id": "pv-dig-into",
+    "verb": "dig",
+    "particle": "into",
+    "text": "dig into",
+    "separable": false,
+    "meaningAz": "dərindən araşdırmaq",
+    "topic": "it",
+    "level": "C1",
+    "example": {
+      "en": "Let's dig into the logs.",
+      "az": "Gəl logları dərindən araşdıraq."
+    }
+  },
+  {
+    "id": "pv-fall-apart",
+    "verb": "fall",
+    "particle": "apart",
+    "text": "fall apart",
+    "separable": false,
+    "meaningAz": "dağılmaq",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "My old laptop can fall apart any day.",
+      "az": "Köhnə noutbukum istənilən gün dağıla bilər."
+    }
+  },
+  {
+    "id": "pv-grow-apart",
+    "verb": "grow",
+    "particle": "apart",
+    "text": "grow apart",
+    "separable": false,
+    "meaningAz": "uzaqlaşmaq",
+    "topic": "people",
+    "level": "B2",
+    "example": {
+      "en": "Friends can grow apart over time.",
+      "az": "Dostlar zamanla bir-birindən uzaqlaşa bilər."
+    }
+  },
+  {
+    "id": "pv-take-apart",
+    "verb": "take",
+    "particle": "apart",
+    "text": "take apart",
+    "separable": true,
+    "meaningAz": "sökmək",
+    "topic": "it",
+    "level": "B2",
+    "example": {
+      "en": "Let's take the old PC apart.",
+      "az": "Gəl köhnə kompüteri sökək."
+    }
+  },
+  {
+    "id": "pv-tell-apart",
+    "verb": "tell",
+    "particle": "apart",
+    "text": "tell apart",
+    "separable": true,
+    "meaningAz": "ayırd etmək",
+    "topic": "daily",
+    "level": "B2",
+    "example": {
+      "en": "I can't tell these two guitars apart.",
+      "az": "Bu iki gitaranı bir-birindən ayırd edə bilmirəm."
+    }
+  },
+  {
+    "id": "pv-tear-apart",
+    "verb": "tear",
+    "particle": "apart",
+    "text": "tear apart",
+    "separable": true,
+    "meaningAz": "param-parça etmək",
+    "topic": "people",
+    "level": "C1",
+    "example": {
+      "en": "Critics can tear a new album apart.",
+      "az": "Tənqidçilər yeni albomu param-parça edə bilər."
+    }
+  },
+  {
+    "id": "pv-come-across",
+    "verb": "come",
+    "particle": "across",
+    "text": "come across",
+    "separable": false,
+    "meaningAz": "təsadüfən rast gəlmək",
+    "topic": "daily",
+    "level": "B2",
+    "example": {
+      "en": "I often come across new words in songs.",
+      "az": "Mahnılarda tez-tez yeni sözlərə rast gəlirəm."
+    }
+  },
+  {
+    "id": "pv-look-after",
+    "verb": "look",
+    "particle": "after",
+    "text": "look after",
+    "separable": false,
+    "meaningAz": "qayğısına qalmaq, baxmaq",
+    "topic": "people",
+    "level": "A2",
+    "example": {
+      "en": "Can you look after my dog?",
+      "az": "İtimə baxa bilərsən?"
+    }
+  },
+  {
+    "id": "pv-take-after",
+    "verb": "take",
+    "particle": "after",
+    "text": "take after",
+    "separable": false,
+    "meaningAz": "oxşamaq",
+    "topic": "people",
+    "level": "B1",
+    "example": {
+      "en": "He takes after his father.",
+      "az": "O, atasına oxşayır."
+    }
+  },
+  {
+    "id": "pv-put-aside",
+    "verb": "put",
+    "particle": "aside",
+    "text": "put aside",
+    "separable": true,
+    "meaningAz": "kənara qoymaq",
+    "topic": "money",
+    "level": "B2",
+    "example": {
+      "en": "I put 50 manat aside every month.",
+      "az": "Hər ay 50 manat kənara qoyuram."
+    }
+  },
+  {
+    "id": "pv-fall-behind",
+    "verb": "fall",
+    "particle": "behind",
+    "text": "fall behind",
+    "separable": false,
+    "meaningAz": "geri qalmaq",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Don't fall behind in class.",
+      "az": "Dərsdə geri qalma."
+    }
+  },
+  {
+    "id": "pv-stay-behind",
+    "verb": "stay",
+    "particle": "behind",
+    "text": "stay behind",
+    "separable": false,
+    "meaningAz": "qalmaq (başqaları gedəndə)",
+    "topic": "study",
+    "level": "B1",
+    "example": {
+      "en": "Please stay behind after class.",
+      "az": "Dərsdən sonra qal, zəhmət olmasa."
+    }
+  },
+  {
+    "id": "pv-pass-by",
+    "verb": "pass",
+    "particle": "by",
+    "text": "pass by",
+    "separable": false,
+    "meaningAz": "yanından keçmək",
+    "topic": "travel",
+    "level": "B1",
+    "example": {
+      "en": "Does this bus pass by the station?",
+      "az": "Bu avtobus stansiyanın yanından keçir?"
+    }
+  },
+  {
+    "id": "pv-get-by",
+    "verb": "get",
+    "particle": "by",
+    "text": "get by",
+    "separable": false,
+    "meaningAz": "dolanmaq, keçinmək",
+    "topic": "money",
+    "level": "B2",
+    "example": {
+      "en": "It is hard to get by on a small salary.",
+      "az": "Kiçik maaşla dolanmaq çətindir."
+    }
+  },
+  {
+    "id": "pv-look-forward-to",
+    "verb": "look",
+    "particle": "forward to",
+    "text": "look forward to",
+    "separable": false,
+    "meaningAz": "səbirsizliklə gözləmək",
+    "topic": "business",
+    "level": "B1",
+    "example": {
+      "en": "I look forward to the weekend.",
+      "az": "Həftə sonunu səbirsizliklə gözləyirəm."
+    }
+  },
+  {
+    "id": "pv-stick-to",
+    "verb": "stick",
+    "particle": "to",
+    "text": "stick to",
+    "separable": false,
+    "meaningAz": "sadiq qalmaq, riayət etmək",
+    "topic": "daily",
+    "level": "B1",
+    "example": {
+      "en": "Stick to the plan.",
+      "az": "Plana sadiq qal."
+    }
+  }
+]

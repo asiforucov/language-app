@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-19-1", "level": "A1", "unitId": "u-a1-19",
+    "scenarioAz": "Onlayn English Club. Hannah Kamrandan həftə sonu planlarını soruşur.",
+    "scenarioEn": "Online English Club. Hannah asks Kamran about his weekend plans.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-19-1-l1", "speaker": "hannah", "en": "Hi, Kamran! What are you going to do this weekend?", "az": "Salam, Kamran! Bu həftə sonu nə edəcəksən?", "chunkIds": ["ch-what-are-you-going-to-do"] },
+      { "id": "dl-a1-19-1-l2", "speaker": "kamran", "en": "I'm going to relax. And I'm going to practice English.", "az": "Dincələcəyəm. Bir də ingiliscə məşq edəcəyəm." },
+      { "id": "dl-a1-19-1-l3", "speaker": "hannah", "en": "Good plan! Are you going to travel this summer?", "az": "Yaxşı plandır! Bu yay səyahətə çıxacaqsan?", "chunkIds": ["ch-are-you-going-to-practice"] },
+      { "id": "dl-a1-19-1-l4", "speaker": "kamran", "en": "Maybe. First, I'm going to save money.", "az": "Bəlkə. Əvvəl pul yığacağam." },
+      { "id": "dl-a1-19-1-l5", "speaker": "hannah", "en": "Where are you going to go?", "az": "Hara gedəcəksən?" },
+      { "id": "dl-a1-19-1-l6", "speaker": "kamran", "en": "Maybe Ganja. I'm going to take the train.", "az": "Bəlkə Gəncəyə. Qatarla gedəcəyəm.", "chunkIds": ["ch-were-going-to-take-the-train"] },
+      { "id": "dl-a1-19-1-l7", "speaker": "hannah", "en": "Nice! Are you going to stay in a hotel?", "az": "Əla! Oteldə qalacaqsan?", "chunkIds": ["ch-are-you-going-to-practice"] },
+      { "id": "dl-a1-19-1-l8", "speaker": "kamran", "en": "No, I'm not. I'm going to stay with my uncle.", "az": "Yox, qalmayacağam. Dayımgildə qalacağam.", "chunkIds": ["ch-no-im-not"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-19-2", "level": "A1", "unitId": "u-a1-19",
+    "scenarioAz": "Axşam, evdə. Leyla Kamranın çamadanı haqqında soruşur.",
+    "scenarioEn": "Evening at home. Leyla asks Kamran about his suitcase.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-19-2-l1", "speaker": "leyla", "en": "Kamran, are you going to pack tonight?", "az": "Kamran, bu axşam çamadanı yığacaqsan?", "chunkIds": ["ch-are-you-going-to-practice"] },
+      { "id": "dl-a1-19-2-l2", "speaker": "kamran", "en": "No, I'm not. I'm going to pack tomorrow.", "az": "Yox. Sabah yığacağam.", "chunkIds": ["ch-no-im-not"] },
+      { "id": "dl-a1-19-2-l3", "speaker": "leyla", "en": "What are you going to take?", "az": "Nə götürəcəksən?", "chunkIds": ["ch-what-are-you-going-to-do"] },
+      { "id": "dl-a1-19-2-l4", "speaker": "kamran", "en": "My laptop, my camera and a small suitcase.", "az": "Noutbukumu, kameramı və kiçik çamadanı." },
+      { "id": "dl-a1-19-2-l5", "speaker": "leyla", "en": "Is Nene going to help?", "az": "Nənə kömək edəcək?" },
+      { "id": "dl-a1-19-2-l6", "speaker": "kamran", "en": "Yes, she is. She's going to pack tea and cheese!", "az": "Hə, edəcək. Çay və pendir yığacaq!", "chunkIds": ["ch-yes-she-is", "ch-shes-going-to-pack"] },
+      { "id": "dl-a1-19-2-l7", "speaker": "leyla", "en": "Maybe I'm going to visit London too!", "az": "Bəlkə mən də Londona gedəcəyəm!", "chunkIds": ["ch-im-going-to-visit"] },
+      { "id": "dl-a1-19-2-l8", "speaker": "kamran", "en": "Great! See you in London!", "az": "Əla! Londonda görüşərik!", "chunkIds": ["ch-see-you"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

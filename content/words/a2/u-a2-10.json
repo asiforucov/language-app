@@ -1,0 +1,560 @@
+[
+  {
+    "id": "w-future", "kind": "word", "lemma": "future", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈfjuːtʃər/", "uk": "/ˈfjuːtʃə/" },
+    "respellAz": { "us": "ˈfyuuçır", "uk": "ˈfyuuçı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gələcək"],
+        "examples": [
+          { "id": "eg-future-1", "en": "Kamran often thinks about the future.", "az": "Kamran tez-tez gələcək haqqında düşünür.", "highlight": "future", "cefr": "A2" },
+          { "id": "eg-future-2", "en": "In the future, robots will help us at home.", "az": "Gələcəkdə robotlar evdə bizə kömək edəcək.", "highlight": "future", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["in the future", "the near future", "future plans"],
+    "cognate": "false",
+    "noteAz": "«In the future» gələcəkdə deməkdir. «Future» sözündən əvvəl «the» yazılır.",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-forecast", "kind": "word", "lemma": "forecast", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈfɔːrkæst/", "uk": "/ˈfɔːkɑːst/" },
+    "respellAz": { "us": "ˈfoorkəst", "uk": "ˈfookaast" },
+    "forms": { "plural": "forecasts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hava proqnozu", "proqnoz"],
+        "examples": [
+          { "id": "eg-forecast-1", "en": "The forecast says it will rain on Friday.", "az": "Proqnoza görə cümə günü yağış yağacaq.", "highlight": "forecast", "cefr": "A2" },
+          { "id": "eg-forecast-2", "en": "What's the forecast for tomorrow?", "az": "Sabah üçün proqnoz necədir?", "highlight": "forecast", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["weather forecast", "check the forecast", "the forecast says"],
+    "image": { "kind": "emoji", "value": "1f326", "altAz": "yağışlı buludun arxasında günəş" },
+    "cognate": "false",
+    "noteAz": "«Forecast» çox vaxt hava proqnozudur: «weather forecast». Vurğu birinci hecadadır: FORE-cast.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-predict", "kind": "word", "lemma": "predict", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/prɪˈdɪkt/", "uk": "/prɪˈdɪkt/" },
+    "respellAz": { "us": "priˈdikt" },
+    "forms": { "third": "predicts", "ing": "predicting", "past": "predicted", "pp": "predicted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["proqnoz vermək", "qabaqcadan demək"],
+        "examples": [
+          { "id": "eg-predict-1", "en": "Can you predict the future?", "az": "Gələcəyi qabaqcadan deyə bilərsən?", "highlight": "predict", "cefr": "A2" },
+          { "id": "eg-predict-2", "en": "Emma predicts a very busy week.", "az": "Emma çox məşğul bir həftə olacağını qabaqcadan deyir.", "highlight": "predicts", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["predict the weather", "predict the future", "hard to predict"],
+    "cognate": "false",
+    "noteAz": "«Pre» əvvəl, «dict» demək deməkdir: əvvəlcədən demək. Vurğu ikinci hecadadır: pre-DICT.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-expect", "kind": "word", "lemma": "expect", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ɪkˈspekt/", "uk": "/ɪkˈspekt/" },
+    "respellAz": { "us": "ikˈspekt" },
+    "forms": { "third": "expects", "ing": "expecting", "past": "expected", "pp": "expected" },
+    "senses": [
+      { "n": 1, "meaningAz": ["güman etmək", "gözləmək (ehtimal etmək)"],
+        "examples": [
+          { "id": "eg-expect-1", "en": "I expect it will rain tomorrow.", "az": "Güman edirəm ki, sabah yağış yağacaq.", "highlight": "expect", "cefr": "A2" },
+          { "id": "eg-expect-2", "en": "Olivia expects the best work from the team.", "az": "Olivia komandadan ən yaxşı işi gözləyir.", "highlight": "expects", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["expect rain", "expect the best", "I expect so"],
+    "cognate": "false",
+    "noteAz": "«Expect» nəticəni gözləməkdir. Növbə və ya adam gözləmək üçün «wait» işlənir.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-probably", "kind": "word", "lemma": "probably", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈprɑːbəbli/", "uk": "/ˈprɒbəbli/" },
+    "respellAz": { "us": "ˈpraabıbli", "uk": "ˈprobıbli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çox güman ki", "ehtimal ki"],
+        "examples": [
+          { "id": "eg-probably-1", "en": "It will probably rain tomorrow.", "az": "Çox güman ki, sabah yağış yağacaq.", "highlight": "probably", "cefr": "A2" },
+          { "id": "eg-probably-2", "en": "Marcus will probably order pizza.", "az": "Marcus çox güman ki, pitsa sifariş edəcək.", "highlight": "probably", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["will probably", "probably not", "probably the best"],
+    "cognate": "false",
+    "noteAz": "«Probably» «will» sözündən sonra gəlir: «will probably». İnkarda isə əvvəl: «probably won't».",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-definitely", "kind": "word", "lemma": "definitely", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈdefɪnətli/", "uk": "/ˈdefɪnətli/" },
+    "respellAz": { "us": "ˈdefinıtli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mütləq", "şübhəsiz ki"],
+        "examples": [
+          { "id": "eg-definitely-1", "en": "I'll definitely call you tonight.", "az": "Bu axşam sənə mütləq zəng edəcəyəm.", "highlight": "definitely", "cefr": "A2" },
+          { "id": "eg-definitely-2", "en": "This will definitely work.", "az": "Bu mütləq işləyəcək.", "highlight": "definitely", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["will definitely", "definitely not", "definitely yes"],
+    "cognate": "false",
+    "noteAz": "Yazılışda «finite» var: de-FINITE-ly. «Definately» yazmaq tez-tez edilən səhvdir.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-guess", "kind": "word", "lemma": "guess", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ɡes/", "uk": "/ɡes/" },
+    "respellAz": { "us": "ges" },
+    "forms": { "third": "guesses", "ing": "guessing", "past": "guessed", "pp": "guessed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təxmin etmək", "güman etmək"],
+        "examples": [
+          { "id": "eg-guess-1", "en": "I guess it will be fine.", "az": "Güman edirəm ki, hər şey yaxşı olacaq.", "highlight": "guess", "cefr": "A2" },
+          { "id": "eg-guess-2", "en": "Can you guess the price?", "az": "Qiyməti təxmin edə bilərsən?", "highlight": "guess", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["guess the answer", "I guess so", "guess right"],
+    "cognate": "false",
+    "noteAz": "«I guess» danışıqda «güman edirəm» deməkdir. Əmin deyilsən, amma fikrini deyirsən.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cloud", "kind": "word", "lemma": "cloud", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/klaʊd/", "uk": "/klaʊd/" },
+    "respellAz": { "us": "klaud" },
+    "forms": { "plural": "clouds" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bulud"],
+        "examples": [
+          { "id": "eg-cloud-1", "en": "Look at those dark clouds!", "az": "Bu tünd buludlara bax!", "highlight": "clouds", "cefr": "A2" },
+          { "id": "eg-cloud-2", "en": "There are no clouds today.", "az": "Bu gün heç bir bulud yoxdur.", "highlight": "clouds", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["cloudy"],
+    "collocations": ["dark clouds", "gray clouds", "white clouds"],
+    "image": { "kind": "emoji", "value": "2601", "altAz": "bulud" },
+    "cognate": "false",
+    "noteAz": "«Cloud» bulud, «cloudy» isə buludlu deməkdir: «It's cloudy today.»",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-technology", "kind": "word", "lemma": "technology", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/tekˈnɑːlədʒi/", "uk": "/tekˈnɒlədʒi/" },
+    "respellAz": { "us": "tekˈnaalıci", "uk": "tekˈnolıci" },
+    "forms": { "plural": "technologies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["texnologiya"],
+        "examples": [
+          { "id": "eg-technology-1", "en": "Technology changes fast.", "az": "Texnologiya sürətlə dəyişir.", "highlight": "Technology", "cefr": "A2" },
+          { "id": "eg-technology-2", "en": "Orbit Labs uses new technology.", "az": "Orbit Labs yeni texnologiyadan istifadə edir.", "highlight": "technology", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["new technology", "modern technology", "music technology"],
+    "cognate": "true",
+    "noteAz": "«Tech» hissəsində «ch» «k» kimi oxunur. Vurğu ikinci hecadadır: tech-NOL-o-gy.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-electric", "kind": "word", "lemma": "electric", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ɪˈlektrɪk/", "uk": "/ɪˈlektrɪk/" },
+    "respellAz": { "us": "iˈlektrik" },
+    "senses": [
+      { "n": 1, "meaningAz": ["elektrik", "elektrikli"],
+        "examples": [
+          { "id": "eg-electric-1", "en": "I think cars will be electric in the future.", "az": "Məncə, gələcəkdə maşınlar elektrikli olacaq.", "highlight": "electric", "cefr": "A2" },
+          { "id": "eg-electric-2", "en": "Some buses in London are electric.", "az": "Londonda bəzi avtobuslar elektriklidir.", "highlight": "electric", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["electric car", "electric bus", "electric guitar"],
+    "cognate": "true",
+    "noteAz": "«Electric» elektriklə işləyən deməkdir. Vurğu ikinci hecadadır: e-LEC-tric.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-holiday", "kind": "word", "lemma": "holiday", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈhɑːlədeɪ/", "uk": "/ˈhɒlədeɪ/" },
+    "respellAz": { "us": "ˈhaalıdey", "uk": "ˈholıdey" },
+    "forms": { "plural": "holidays" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tətil", "istirahət günü"],
+        "usukNote": "Amerikada «vacation» deyirlər.",
+        "examples": [
+          { "id": "eg-holiday-1", "en": "We're going to take a holiday in August.", "az": "Avqustda tətilə çıxacağıq.", "highlight": "holiday", "cefr": "A2" },
+          { "id": "eg-holiday-2", "en": "Hannah is on holiday next week.", "az": "Hannah gələn həftə tətildədir.", "highlight": "holiday", "cefr": "A2" }
+        ] }
+    ],
+    "synonyms": ["vacation"],
+    "collocations": ["on holiday", "take a holiday", "summer holiday"],
+    "image": { "kind": "emoji", "value": "1f3d6", "altAz": "çimərlikdə çətir" },
+    "cognate": "false",
+    "noteAz": "Britaniyada «holiday», Amerikada «vacation» deyirlər. «On holiday» tətildə deməkdir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-decision", "kind": "word", "lemma": "decision", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/dɪˈsɪʒən/", "uk": "/dɪˈsɪʒən/" },
+    "respellAz": { "us": "diˈsijın" },
+    "forms": { "plural": "decisions" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qərar"],
+        "examples": [
+          { "id": "eg-decision-1", "en": "It's a big decision.", "az": "Bu, böyük qərardır.", "highlight": "decision", "cefr": "A2" },
+          { "id": "eg-decision-2", "en": "Kamran makes a quick decision.", "az": "Kamran tez qərar verir.", "highlight": "decision", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["decide"],
+    "collocations": ["make a decision", "a quick decision", "a good decision"],
+    "cognate": "false",
+    "noteAz": "Qərar vermək «make a decision» deyilir, «do a decision» yox. Vurğu ikinci hecadadır.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-promise", "kind": "word", "lemma": "promise", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈprɑːmɪs/", "uk": "/ˈprɒmɪs/" },
+    "respellAz": { "us": "ˈpraamis", "uk": "ˈpromis" },
+    "forms": { "third": "promises", "ing": "promising", "past": "promised", "pp": "promised" },
+    "senses": [
+      { "n": 1, "meaningAz": ["söz vermək", "vəd etmək"],
+        "examples": [
+          { "id": "eg-promise-1", "en": "I promise I won't be late.", "az": "Söz verirəm, gecikməyəcəyəm.", "highlight": "promise", "cefr": "A2" },
+          { "id": "eg-promise-2", "en": "Emma promises she will write a list.", "az": "Emma söz verir ki, siyahı yazacaq.", "highlight": "promises", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["I promise", "keep a promise", "promise to call"],
+    "cognate": "false",
+    "noteAz": "«Promise» həm feildir, həm isim: «I promise», «a promise». Vurğu birinci hecadadır.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-favor", "kind": "word", "lemma": "favor", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈfeɪvər/", "uk": "/ˈfeɪvə/" },
+    "respellAz": { "us": "ˈfeyvır", "uk": "ˈfeyvı" },
+    "forms": { "plural": "favors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["köməklik", "yaxşılıq"],
+        "usukNote": "Britaniyada «favour» yazılır.",
+        "examples": [
+          { "id": "eg-favor-1", "en": "Can you do me a favor?", "az": "Mənə bir köməklik edə bilərsən?", "highlight": "favor", "cefr": "A2" },
+          { "id": "eg-favor-2", "en": "Marcus does Emma a favor.", "az": "Marcus Emmaya köməklik edir.", "highlight": "favor", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["do me a favor", "ask a favor", "a small favor"],
+    "cognate": "false",
+    "noteAz": "«Do a favor» deyirik, «make a favor» yox. Britaniyada «favour» yazılır.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-borrow", "kind": "word", "lemma": "borrow", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈbɑːroʊ/", "uk": "/ˈbɒrəʊ/" },
+    "respellAz": { "us": "ˈbaarou", "uk": "ˈborou" },
+    "forms": { "third": "borrows", "ing": "borrowing", "past": "borrowed", "pp": "borrowed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müvəqqəti götürmək", "borc almaq"],
+        "examples": [
+          { "id": "eg-borrow-1", "en": "Can I borrow your charger?", "az": "Şarj cihazını götürə bilərəm?", "highlight": "borrow", "cefr": "A2" },
+          { "id": "eg-borrow-2", "en": "Hannah borrows Kamran's charger.", "az": "Hannah Kamranın şarj cihazını götürür.", "highlight": "borrows", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["borrow a pen", "borrow money", "borrow from a friend"],
+    "cognate": "false",
+    "noteAz": "Alan «borrow», verən «lend» deyir: «Can I borrow your pen?» və «I'll lend you a pen.»",
+    "themes": ["daily", "money"],
+    "confusableWith": ["w-lend"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lend", "kind": "word", "lemma": "lend", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/lend/", "uk": "/lend/" },
+    "respellAz": { "us": "lend" },
+    "forms": { "third": "lends", "ing": "lending", "past": "lent", "pp": "lent" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müvəqqəti vermək", "borc vermək"],
+        "examples": [
+          { "id": "eg-lend-1", "en": "I'll lend you my charger.", "az": "Şarj cihazımı sənə müvəqqəti verərəm.", "highlight": "lend", "cefr": "A2" },
+          { "id": "eg-lend-2", "en": "Can you lend me ten pounds?", "az": "Mənə on funt borc verə bilərsən?", "highlight": "lend", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["lend a pen", "lend money", "lend me"],
+    "cognate": "false",
+    "noteAz": "«Lend» qaydasız feildir: lend, lent, lent. «Lend me a pen» deyirik, «borrow me» yox.",
+    "themes": ["daily", "money"],
+    "confusableWith": ["w-borrow"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-remind", "kind": "word", "lemma": "remind", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rɪˈmaɪnd/", "uk": "/rɪˈmaɪnd/" },
+    "respellAz": { "us": "riˈmaynd" },
+    "forms": { "third": "reminds", "ing": "reminding", "past": "reminded", "pp": "reminded" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xatırlatmaq"],
+        "examples": [
+          { "id": "eg-remind-1", "en": "Please remind me at five.", "az": "Zəhmət olmasa, saat beşdə mənə xatırlat.", "highlight": "remind", "cefr": "A2" },
+          { "id": "eg-remind-2", "en": "Emma reminds the team about the meeting.", "az": "Emma komandaya iclas barədə xatırladır.", "highlight": "reminds", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["remind me", "remind the team", "remind me later"],
+    "cognate": "false",
+    "noteAz": "«Remind» başqasına xatırladır: «remind me». Özün xatırlayanda «remember» deyilir.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-text", "kind": "word", "lemma": "text", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/tekst/", "uk": "/tekst/" },
+    "respellAz": { "us": "tekst" },
+    "forms": { "third": "texts", "ing": "texting", "past": "texted", "pp": "texted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mesaj yazmaq", "SMS göndərmək"],
+        "examples": [
+          { "id": "eg-text-1", "en": "I'll text you tonight.", "az": "Bu axşam sənə mesaj yazacağam.", "highlight": "text", "cefr": "A2" },
+          { "id": "eg-text-2", "en": "Hannah texts Kamran at nine.", "az": "Hannah saat doqquzda Kamrana mesaj yazır.", "highlight": "texts", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["text me", "text a friend", "text back"],
+    "cognate": "false",
+    "noteAz": "Feil kimi «text me» mənə mesaj yaz deməkdir. İsim kimi «text» mətndir.",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-instead", "kind": "word", "lemma": "instead", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ɪnˈsted/", "uk": "/ɪnˈsted/" },
+    "respellAz": { "us": "inˈsted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əvəzinə", "onun yerinə"],
+        "examples": [
+          { "id": "eg-instead-1", "en": "I don't want tea. I'll have coffee instead.", "az": "Çay istəmirəm. Onun yerinə qəhvə içərəm.", "highlight": "instead", "cefr": "A2" },
+          { "id": "eg-instead-2", "en": "It's raining. We'll take a taxi instead.", "az": "Yağış yağır. Onun yerinə taksi tutarıq.", "highlight": "instead", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["instead of", "do it instead", "have coffee instead"],
+    "cognate": "false",
+    "noteAz": "«Instead» cümlənin sonunda gəlir: «coffee instead». «Instead of» isə adın əvvəlində: «instead of tea».",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-worry", "kind": "word", "lemma": "worry", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈwɜːri/", "uk": "/ˈwʌri/" },
+    "respellAz": { "us": "ˈwöri", "uk": "ˈwari" },
+    "forms": { "third": "worries", "ing": "worrying", "past": "worried", "pp": "worried" },
+    "senses": [
+      { "n": 1, "meaningAz": ["narahat olmaq", "təşvişə düşmək"],
+        "examples": [
+          { "id": "eg-worry-1", "en": "Don't worry about me.", "az": "Mənim barəmdə narahat olma.", "highlight": "worry", "cefr": "A2" },
+          { "id": "eg-worry-2", "en": "Emma worries about every bug.", "az": "Emma hər xəta barədə narahat olur.", "highlight": "worries", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["worry about", "don't worry", "worry too much"],
+    "cognate": "false",
+    "noteAz": "«Worry» sözündən sonra «about» gəlir: «worry about the test». «Worry for» demirik.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-accept", "kind": "word", "lemma": "accept", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/əkˈsept/", "uk": "/əkˈsept/" },
+    "respellAz": { "us": "ıkˈsept" },
+    "forms": { "third": "accepts", "ing": "accepting", "past": "accepted", "pp": "accepted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qəbul etmək"],
+        "examples": [
+          { "id": "eg-accept-1", "en": "Hannah accepts Kamran's offer.", "az": "Hannah Kamranın təklifini qəbul edir.", "highlight": "accepts", "cefr": "A2" },
+          { "id": "eg-accept-2", "en": "Marcus accepts the job.", "az": "Marcus bu işi qəbul edir.", "highlight": "accepts", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["accept an offer", "accept a job", "accept help"],
+    "cognate": "false",
+    "noteAz": "«Accept» təklifi və ya işi qəbul etmək deməkdir. Yazılışda iki «c» var. «Except» («-dan başqa») ilə qarışdırma.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-print", "kind": "word", "lemma": "print", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/prɪnt/", "uk": "/prɪnt/" },
+    "respellAz": { "us": "print" },
+    "forms": { "third": "prints", "ing": "printing", "past": "printed", "pp": "printed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çap etmək"],
+        "examples": [
+          { "id": "eg-print-1", "en": "I'll print the list for you.", "az": "Siyahını sənin üçün çap edərəm.", "highlight": "print", "cefr": "A2" },
+          { "id": "eg-print-2", "en": "Emma prints her list every morning.", "az": "Emma hər səhər siyahısını çap edir.", "highlight": "prints", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["print a list", "print the file", "print it"],
+    "cognate": "partial",
+    "noteAz": "«Print» çap etməkdir. Çap edən cihaz «printer» adlanır: «print» + «-er».",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-crash", "kind": "word", "lemma": "crash", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/kræʃ/", "uk": "/kræʃ/" },
+    "respellAz": { "us": "krəş" },
+    "forms": { "third": "crashes", "ing": "crashing", "past": "crashed", "pp": "crashed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çökmək", "qəfil dayanmaq"],
+        "examples": [
+          { "id": "eg-crash-1", "en": "The app crashes every time.", "az": "Tətbiq hər dəfə çökür.", "highlight": "crashes", "cefr": "A2" },
+          { "id": "eg-crash-2", "en": "Marcus says the server is going to crash.", "az": "Marcus deyir ki, server çökəcək.", "highlight": "crash", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the app crashes", "the server crashed", "crash again"],
+    "cognate": "false",
+    "noteAz": "«Crash» proqramın qəfil dayanmasıdır. Maşın qəzasına da «crash» deyirlər.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sky", "kind": "word", "lemma": "sky", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/skaɪ/", "uk": "/skaɪ/" },
+    "respellAz": { "us": "skay" },
+    "forms": { "plural": "skies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["göy", "səma"],
+        "examples": [
+          { "id": "eg-sky-1", "en": "Look at the sky. It's going to rain.", "az": "Göyə bax. Yağış yağacaq.", "highlight": "sky", "cefr": "A2" },
+          { "id": "eg-sky-2", "en": "The sky is gray today.", "az": "Bu gün göy boz rəngdədir.", "highlight": "sky", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["in the sky", "a gray sky", "look at the sky"],
+    "cognate": "false",
+    "noteAz": "«In the sky» göydə deməkdir. «Sky» sözündən əvvəl çox vaxt «the» yazılır: «the sky».",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-storm", "kind": "word", "lemma": "storm", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/stɔːrm/", "uk": "/stɔːm/" },
+    "respellAz": { "us": "stoorm", "uk": "stoom" },
+    "forms": { "plural": "storms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fırtına"],
+        "examples": [
+          { "id": "eg-storm-1", "en": "A big storm is coming tonight.", "az": "Bu axşam böyük fırtına gəlir.", "highlight": "storm", "cefr": "A2" },
+          { "id": "eg-storm-2", "en": "The forecast says a storm will come.", "az": "Proqnoza görə fırtına gələcək.", "highlight": "storm", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a big storm", "storm clouds", "a storm is coming"],
+    "image": { "kind": "emoji", "value": "26c8", "altAz": "ildırımlı yağış buludu" },
+    "cognate": "false",
+    "noteAz": "«Storm» güclü külək və yağışlı havadır. Adi yağışa isə sadəcə «rain» deyirik.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-install", "kind": "word", "lemma": "install", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ɪnˈstɔːl/", "uk": "/ɪnˈstɔːl/" },
+    "respellAz": { "us": "inˈstool" },
+    "forms": { "third": "installs", "ing": "installing", "past": "installed", "pp": "installed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["quraşdırmaq"],
+        "examples": [
+          { "id": "eg-install-1", "en": "Can you install the new app?", "az": "Yeni tətbiqi quraşdıra bilərsən?", "highlight": "install", "cefr": "A2" },
+          { "id": "eg-install-2", "en": "Marcus installs a new tool on Kamran's laptop.", "az": "Marcus Kamranın noutbukuna yeni alət quraşdırır.", "highlight": "installs", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["install an app", "install a tool", "install it again"],
+    "cognate": "partial",
+    "noteAz": "Vurğu ikinci hecadadır: in-STALL. Yazılışda «l» ikiqat yazılır: install.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-restart", "kind": "word", "lemma": "restart", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˌriːˈstɑːrt/", "uk": "/ˌriːˈstɑːt/" },
+    "respellAz": { "us": "riiˈstaart", "uk": "riiˈstaat" },
+    "forms": { "third": "restarts", "ing": "restarting", "past": "restarted", "pp": "restarted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yenidən işə salmaq", "yenidən başlatmaq"],
+        "examples": [
+          { "id": "eg-restart-1", "en": "I'll restart the server.", "az": "Serveri yenidən işə salacağam.", "highlight": "restart", "cefr": "A2" },
+          { "id": "eg-restart-2", "en": "Please restart your laptop.", "az": "Zəhmət olmasa, noutbukunu yenidən işə sal.", "highlight": "restart", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["restart the server", "restart the app", "restart your laptop"],
+    "cognate": "partial",
+    "noteAz": "«Re» yenidən deməkdir: «restart» yenidən başlatmaqdır. Vurğu ikinci hecadadır: re-START.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-solve", "kind": "word", "lemma": "solve", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/sɑːlv/", "uk": "/sɒlv/" },
+    "respellAz": { "us": "saalv", "uk": "solv" },
+    "forms": { "third": "solves", "ing": "solving", "past": "solved", "pp": "solved" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həll etmək"],
+        "examples": [
+          { "id": "eg-solve-1", "en": "I'll solve the problem.", "az": "Problemi həll edəcəyəm.", "highlight": "solve", "cefr": "A2" },
+          { "id": "eg-solve-2", "en": "Marcus can solve any problem.", "az": "Marcus istənilən problemi həll edə bilər.", "highlight": "solve", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["solve a problem", "solve it", "easy to solve"],
+    "cognate": "false",
+    "noteAz": "«Solve» problemi həll etməkdir. Xətanı düzəldəndə «fix a bug» daha təbii səslənir.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-slice", "kind": "word", "lemma": "slice", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/slaɪs/", "uk": "/slaɪs/" },
+    "respellAz": { "us": "slays" },
+    "forms": { "plural": "slices" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dilim"],
+        "examples": [
+          { "id": "eg-slice-1", "en": "I'll have a slice of pizza.", "az": "Bir dilim pitsa götürərəm.", "highlight": "slice", "cefr": "A2" },
+          { "id": "eg-slice-2", "en": "Marcus eats two slices.", "az": "Marcus iki dilim yeyir.", "highlight": "slices", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a slice of pizza", "a slice of cake", "a slice of bread"],
+    "image": { "kind": "emoji", "value": "1f355", "altAz": "pitsa dilimi" },
+    "cognate": "false",
+    "noteAz": "«A slice of» + yemək adı: «a slice of cake». Çörək, pitsa və tort dilimləri üçün işlənir.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-10",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

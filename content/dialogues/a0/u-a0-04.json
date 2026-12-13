@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a0-04-1", "level": "A0", "unitId": "u-a0-04",
+    "scenarioAz": "Axşam, evdə oyun. Leyla Kamranın hansı ölkədən olduğunu tapmağa çalışır.",
+    "scenarioEn": "Evening at home. A game: Leyla guesses where Kamran is from.",
+    "setting": "living room, evening",
+    "lines": [
+      { "id": "dl-a0-04-1-l1", "speaker": "leyla", "en": "Are you from Turkey?", "az": "Sən Türkiyədənsən?", "chunkIds": ["ch-are-you-from-place"] },
+      { "id": "dl-a0-04-1-l2", "speaker": "kamran", "en": "No, I'm not.", "az": "Xeyr, deyiləm.", "chunkIds": ["ch-no-im-not"] },
+      { "id": "dl-a0-04-1-l3", "speaker": "leyla", "en": "Are you from Georgia?", "az": "Sən Gürcüstandansan?", "chunkIds": ["ch-are-you-from-place"] },
+      { "id": "dl-a0-04-1-l4", "speaker": "kamran", "en": "No, I'm not!", "az": "Xeyr, deyiləm!", "chunkIds": ["ch-no-im-not"] },
+      { "id": "dl-a0-04-1-l5", "speaker": "leyla", "en": "Are you from Azerbaijan?", "az": "Sən Azərbaycandansan?", "chunkIds": ["ch-are-you-from-place"] },
+      { "id": "dl-a0-04-1-l6", "speaker": "kamran", "en": "Yes, I am!", "az": "Bəli!", "chunkIds": ["ch-yes-i-am"] },
+      { "id": "dl-a0-04-1-l7", "speaker": "leyla", "en": "Are you from Ganja?", "az": "Sən Gəncədənsən?", "chunkIds": ["ch-are-you-from-place"] },
+      { "id": "dl-a0-04-1-l8", "speaker": "kamran", "en": "No! I'm from Baku.", "az": "Xeyr! Mən Bakıdanam.", "chunkIds": ["ch-i-am-from-place"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a0-04-2", "level": "A0", "unitId": "u-a0-04",
+    "scenarioAz": "Axşam, evdə oyun. Leylanın gizli peşəsi var. Kamran onu tapmağa çalışır.",
+    "scenarioEn": "Evening at home. A game: Leyla has a secret job. Kamran guesses.",
+    "setting": "living room, evening",
+    "lines": [
+      { "id": "dl-a0-04-2-l1", "speaker": "kamran", "en": "Are you a doctor?", "az": "Sən həkimsən?", "chunkIds": ["ch-are-you-a-job"] },
+      { "id": "dl-a0-04-2-l2", "speaker": "leyla", "en": "No, I'm not.", "az": "Xeyr, deyiləm.", "chunkIds": ["ch-no-im-not"] },
+      { "id": "dl-a0-04-2-l3", "speaker": "kamran", "en": "Are you an engineer?", "az": "Sən mühəndissən?", "chunkIds": ["ch-are-you-a-job"] },
+      { "id": "dl-a0-04-2-l4", "speaker": "leyla", "en": "No, I'm not.", "az": "Xeyr, deyiləm.", "chunkIds": ["ch-no-im-not"] },
+      { "id": "dl-a0-04-2-l5", "speaker": "kamran", "en": "Are you a singer?", "az": "Sən müğənnisən?", "chunkIds": ["ch-are-you-a-job"] },
+      { "id": "dl-a0-04-2-l6", "speaker": "leyla", "en": "Yes, I am!", "az": "Bəli!", "chunkIds": ["ch-yes-i-am"] },
+      { "id": "dl-a0-04-2-l7", "speaker": "kamran", "en": "You're a singer, Leyla!", "az": "Sən müğənnisən, Leyla!", "chunkIds": ["ch-you-are-a-job"] },
+      { "id": "dl-a0-04-2-l8", "speaker": "leyla", "en": "And you're a developer!", "az": "Sən isə proqramçısan!", "chunkIds": ["ch-you-are-a-job"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

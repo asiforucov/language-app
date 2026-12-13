@@ -1,0 +1,141 @@
+{
+  "id": "g-a1-adverbs-frequency",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Tezlik sözləri: həmişə, bəzən, heç vaxt",
+  "titleEn": "Adverbs of frequency",
+  "summaryAz": "always, usually, often, sometimes və never bir işin nə qədər tez-tez olduğunu deyir. Onlar əsas feildən əvvəl gəlir. Be feili (am / is / are) olanda isə ondan sonra gəlir.",
+  "discovery": {
+    "examples": [
+      { "en": "I always play games on Saturday.", "az": "Şənbə günləri həmişə oyun oynayıram.", "highlight": ["always"] },
+      { "en": "I am always at home on Saturday.", "az": "Şənbə günləri həmişə evdəyəm.", "highlight": ["am always"] },
+      { "en": "We sometimes swim in the sea.", "az": "Bəzən dənizdə üzürük.", "highlight": ["sometimes"] },
+      { "en": "I never run in the park.", "az": "Mən heç vaxt parkda qaçmıram.", "highlight": ["never"] }
+    ],
+    "questionAz": "Azərbaycanca «həmişə», «bəzən», «heç vaxt» cümlədə müxtəlif yerlərdə dura bilir. İngiliscə cümlələrdə bu sözlər harada dayanır? Be feili (am) olanda nə dəyişir?",
+    "answerAz": "Əsas feildən əvvəl: I always play, We sometimes swim, I never run. Am / is / are olanda isə ondan sonra: I am always at home. Bir də diqqət et: «heç vaxt qaçmıram» ifadəsində feil də inkardır, ingiliscədə isə yalnız never inkar edir."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "**always**, **usually**, **often**, **sometimes** və **never** bir işin nə qədər tez-tez olduğunu deyir. Sıra çoxdan aza doğru gedir:"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**always**: həmişə, hər dəfə",
+        "**usually**: adətən, çox vaxt",
+        "**often**: tez-tez",
+        "**sometimes**: bəzən",
+        "**never**: heç vaxt, bir dəfə də yox"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Əsas feildən əvvəl: **I always play games.** **We often watch a movie.**"
+    },
+    {
+      "kind": "p",
+      "textAz": "Am / is / are olanda isə tezlik sözü ondan sonra gəlir: **I am always at home.** **Kamran is always on the sofa.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "**Sometimes** cümlənin əvvəlinə də keçə bilər: **Sometimes I swim in the sea.** Digər sözləri əsas feildən əvvəl saxla."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**never** özü inkardır, yanına **don't** qoyma: **I never run.** Azərbaycanca «heç vaxt qaçmıram» ifadəsində feil də inkardır, ingiliscədə isə yox. «I don't never run» deyilmir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «evdəyəm» sözündə «-əm» şəkilçisi var, ingiliscədə isə **am** yazılır: **I am always at home.** «I always at home» və «I always am at home» deyilmir."
+    },
+    {
+      "kind": "example",
+      "en": "I never run, but I sometimes swim.",
+      "az": "Mən heç vaxt qaçmıram, amma bəzən üzürəm.",
+      "highlight": "never"
+    }
+  ],
+  "forms": {
+    "caption": "Tezlik sözlərinin yeri",
+    "columns": ["", "Əsas feildən əvvəl", "Am / is / are olanda"],
+    "rows": [
+      ["always (həmişə)", "I always play games.", "I am always at home."],
+      ["usually (adətən)", "We usually watch a movie.", "We are usually at home."],
+      ["often (tez-tez)", "I often ride my bike.", "I am often at the cinema."],
+      ["sometimes (bəzən)", "I sometimes swim in the sea.", "I am sometimes in the kitchen."],
+      ["never (heç vaxt)", "I never run in the park.", "I am never at the park."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Mən həmişə oyun oynayıram.",
+      "en": "I always play games.",
+      "noteAz": "Azərbaycanca «həmişə» cümləni də başlaya bilir. İngiliscədə always, I sözündən sonra və əsas feildən əvvəl dayanır."
+    },
+    {
+      "az": "Mən həmişə evdəyəm.",
+      "en": "I am always at home.",
+      "noteAz": "«-əm» şəkilçisi ingiliscədə ayrıca söz olur: am. Tezlik sözü ondan sonra gəlir: am always."
+    },
+    {
+      "az": "Mən heç vaxt qaçmıram.",
+      "en": "I never run.",
+      "noteAz": "Azərbaycanca feil də inkardır (qaçmıram). İngiliscədə never inkarı özü verir, feil isə adi qalır: run."
+    },
+    {
+      "az": "Bəzən dənizdə üzürəm.",
+      "en": "Sometimes I swim in the sea.",
+      "noteAz": "Sometimes cümlənin əvvəlində də ola bilər. Sonra I və feil gəlir: Sometimes I swim."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I watch always movies.",
+      "right": "I always watch movies.",
+      "whyAz": "always feildən sonra yox, əsas feildən əvvəl gəlir.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "Always I play games.",
+      "right": "I always play games.",
+      "whyAz": "Azərbaycanca «həmişə» cümləni başlaya bilir, ingiliscədə isə I sözündən sonra gəlir.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "I always at home.",
+      "right": "I am always at home.",
+      "whyAz": "Azərbaycanca «evdəyəm» sözündəki «-əm» ingiliscədə am olur. Am olmasa cümlə tamam olmur.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "I always am at home.",
+      "right": "I am always at home.",
+      "whyAz": "Be feili olanda tezlik sözü ondan sonra gəlir: am always.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "I don't never run.",
+      "right": "I never run.",
+      "whyAz": "never özü inkardır. don't əlavə edəndə inkar iki dəfə olur.",
+      "tag": "double-negative"
+    },
+    {
+      "wrong": "I sometime swim in the sea.",
+      "right": "I sometimes swim in the sea.",
+      "whyAz": "Tezlik sözü sondakı s ilə yazılır: sometimes.",
+      "tag": "spelling"
+    }
+  ],
+  "related": ["g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a1-08-009",
+    "ex-a1-08-010",
+    "ex-a1-08-011",
+    "ex-a1-08-012",
+    "ex-a1-08-013",
+    "ex-a1-08-014"
+  ],
+  "taughtIn": ["u-a1-08"]
+}

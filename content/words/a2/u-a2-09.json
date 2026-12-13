@@ -1,0 +1,559 @@
+[
+  {
+    "id": "w-happen", "kind": "word", "lemma": "happen", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈhæpən/", "uk": "/ˈhæpən/" },
+    "respellAz": { "us": "ˈhəpın" },
+    "forms": { "third": "happens", "ing": "happening", "past": "happened", "pp": "happened" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baş vermək", "olmaq"],
+        "examples": [
+          { "id": "eg-happen-1", "en": "What happened to your shirt?", "az": "Köynəyinə nə oldu?", "highlight": "happened", "cefr": "A2" },
+          { "id": "eg-happen-2", "en": "It happened last night.", "az": "Bu, dünən gecə baş verdi.", "highlight": "happened", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["What happened?", "happen to me", "It happened last night"],
+    "cognate": "false",
+    "noteAz": "«Sənə nə oldu?» ingiliscədə «What happened to you?» olur: «to» sözünü unutma.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-notice", "kind": "word", "lemma": "notice", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈnoʊtɪs/", "uk": "/ˈnəʊtɪs/" },
+    "respellAz": { "us": "ˈnoutis" },
+    "forms": { "third": "notices", "ing": "noticing", "past": "noticed", "pp": "noticed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fərq etmək", "görüb anlamaq"],
+        "examples": [
+          { "id": "eg-notice-1", "en": "I didn't notice the sign.", "az": "Lövhəni fərq etmədim.", "highlight": "notice", "cefr": "A2" },
+          { "id": "eg-notice-2", "en": "Did you notice the new poster?", "az": "Yeni afişanı fərq etdin?", "highlight": "notice", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["notice a sign", "didn't notice", "notice something"],
+    "cognate": "false",
+    "noteAz": "«See» sadəcə görməkdir. «Notice» isə gördüyünü fərq etməkdir: «I didn't notice the sign.»",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-drop", "kind": "word", "lemma": "drop", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/drɑːp/", "uk": "/drɒp/" },
+    "respellAz": { "us": "draap", "uk": "drop" },
+    "forms": { "third": "drops", "ing": "dropping", "past": "dropped", "pp": "dropped" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əldən salmaq", "düşürmək"],
+        "examples": [
+          { "id": "eg-drop-1", "en": "Don't drop your phone!", "az": "Telefonunu əlindən salma!", "highlight": "drop", "cefr": "A2" },
+          { "id": "eg-drop-2", "en": "Kamran dropped his cup.", "az": "Kamran fincanı əlindən saldı.", "highlight": "dropped", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["drop a phone", "drop a cup", "dropped it"],
+    "cognate": "false",
+    "noteAz": "Bir şeyi əlindən salanda «drop» deyirik: «I dropped my phone.» Şeyin özü düşəndə «fall»: «The phone fell.»",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fall", "kind": "word", "lemma": "fall", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/fɔːl/", "uk": "/fɔːl/" },
+    "respellAz": { "us": "fool" },
+    "forms": { "third": "falls", "ing": "falling", "past": "fell", "pp": "fallen" },
+    "senses": [
+      { "n": 1, "meaningAz": ["düşmək", "yıxılmaq"],
+        "examples": [
+          { "id": "eg-fall-1", "en": "The card fell out of his pocket.", "az": "Kart cibindən düşdü.", "highlight": "fell", "cefr": "A2" },
+          { "id": "eg-fall-2", "en": "Be careful! You can fall here.", "az": "Ehtiyatlı ol! Burada yıxıla bilərsən.", "highlight": "fall", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["fall out of", "fall down", "fell on the road"],
+    "cognate": "false",
+    "noteAz": "«Fall» qaydasız feildir: fall → fell → fallen. Keçmişdə «fell» yazırıq: «The card fell.»",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ring", "kind": "word", "lemma": "ring", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rɪŋ/", "uk": "/rɪŋ/" },
+    "respellAz": { "us": "riŋ" },
+    "forms": { "third": "rings", "ing": "ringing", "past": "rang", "pp": "rung" },
+    "senses": [
+      { "n": 1, "meaningAz": ["zəng çalmaq"],
+        "examples": [
+          { "id": "eg-ring-1", "en": "My phone is ringing.", "az": "Telefonum zəng çalır.", "highlight": "ringing", "cefr": "A2" },
+          { "id": "eg-ring-2", "en": "The phone rang at six o'clock.", "az": "Telefon saat altıda zəng çaldı.", "highlight": "rang", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the phone rings", "the phone rang", "the bell rings"],
+    "cognate": "false",
+    "noteAz": "«Ring» qaydasız feildir: ring → rang. Telefon zəng çalanda «ring», sən zəng edəndə isə «call» deyirik.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-slip", "kind": "word", "lemma": "slip", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/slɪp/", "uk": "/slɪp/" },
+    "respellAz": { "us": "slip" },
+    "forms": { "third": "slips", "ing": "slipping", "past": "slipped", "pp": "slipped" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sürüşmək"],
+        "examples": [
+          { "id": "eg-slip-1", "en": "Emma slipped on the wet pavement.", "az": "Emma yaş səkidə sürüşdü.", "highlight": "slipped", "cefr": "A2" },
+          { "id": "eg-slip-2", "en": "Be careful. You can slip here.", "az": "Ehtiyatlı ol. Burada sürüşə bilərsən.", "highlight": "slip", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["slip on the pavement", "slip on the stairs", "slipped and fell"],
+    "cognate": "false",
+    "noteAz": "«Slip» qısa «i» ilə deyilir, «sleep» ilə qarışdırma. Yazılışda «p» ikiqat olur: slipped, slipping.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-spill", "kind": "word", "lemma": "spill", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/spɪl/", "uk": "/spɪl/" },
+    "respellAz": { "us": "spil" },
+    "forms": { "third": "spills", "ing": "spilling", "past": "spilled", "pp": "spilled" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səhvən tökmək"],
+        "examples": [
+          { "id": "eg-spill-1", "en": "I spilled my coffee on the table.", "az": "Qəhvəmi stolun üstünə tökdüm.", "highlight": "spilled", "cefr": "A2" },
+          { "id": "eg-spill-2", "en": "Don't spill the tea!", "az": "Çayı tökmə!", "highlight": "spill", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["spill coffee", "spill tea", "spilled on the table"],
+    "cognate": "false",
+    "noteAz": "«Spill» maye səhvən töküləndə işlənir: «I spilled my tea.» Qəsdən tökmək deyil.",
+    "themes": ["daily", "food"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-carry", "kind": "word", "lemma": "carry", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈkæri/", "uk": "/ˈkæri/" },
+    "respellAz": { "us": "ˈkəri" },
+    "forms": { "third": "carries", "ing": "carrying", "past": "carried", "pp": "carried" },
+    "senses": [
+      { "n": 1, "meaningAz": ["daşımaq", "özü ilə aparmaq"],
+        "examples": [
+          { "id": "eg-carry-1", "en": "She carries her laptop to work.", "az": "O, noutbukunu özü ilə işə aparır.", "highlight": "carries", "cefr": "A2" },
+          { "id": "eg-carry-2", "en": "Can you carry this box for me?", "az": "Bu qutunu mənim üçün apara bilərsən?", "highlight": "carry", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["carry a bag", "carry a box", "carry your card"],
+    "cognate": "false",
+    "noteAz": "«Carry» əşyanı özünlə aparmaqdır. «Carry-on» sözü də buradandır: təyyarəyə özünlə apardığın çanta.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cancel", "kind": "word", "lemma": "cancel", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈkænsəl/", "uk": "/ˈkænsəl/" },
+    "respellAz": { "us": "ˈkənsıl" },
+    "forms": { "third": "cancels", "ing": "canceling", "past": "canceled", "pp": "canceled" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ləğv etmək", "bloklamaq (kartı)"],
+        "examples": [
+          { "id": "eg-cancel-1", "en": "We canceled the meeting.", "az": "Görüşü ləğv etdik.", "highlight": "canceled", "cefr": "A2" },
+          { "id": "eg-cancel-2", "en": "The bank canceled my card.", "az": "Bank kartımı blokladı.", "highlight": "canceled", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["cancel a card", "cancel a meeting", "cancel an order"],
+    "cognate": "false",
+    "noteAz": "Azərbaycanca itən kartı «bloklayırlar», ingiliscədə isə «cancel the card» deyirlər. Amerikada «canceled», Britaniyada «cancelled» yazılır.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-steal", "kind": "word", "lemma": "steal", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/stiːl/", "uk": "/stiːl/" },
+    "respellAz": { "us": "stiil" },
+    "forms": { "third": "steals", "ing": "stealing", "past": "stole", "pp": "stolen" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oğurlamaq"],
+        "examples": [
+          { "id": "eg-steal-1", "en": "Someone stole my bike.", "az": "Kimsə velosipedimi oğurladı.", "highlight": "stole", "cefr": "A2" },
+          { "id": "eg-steal-2", "en": "Did someone steal your card, or did you lose it?", "az": "Kartını kimsə oğurladı, yoxsa özün itirdin?", "highlight": "steal", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["steal a bike", "steal a card", "someone stole it"],
+    "cognate": "false",
+    "noteAz": "«Steal» qaydasız feildir: steal → stole. Oğurlamaq «steal», itirmək isə «lose»: ikisini qarışdırma.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-accident", "kind": "word", "lemma": "accident", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈæksɪdənt/", "uk": "/ˈæksɪdənt/" },
+    "respellAz": { "us": "ˈəksidınt" },
+    "forms": { "plural": "accidents" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qəza", "təsadüfən baş verən hadisə"],
+        "examples": [
+          { "id": "eg-accident-1", "en": "There was an accident on the road.", "az": "Yolda qəza baş verdi.", "highlight": "accident", "cefr": "A2" },
+          { "id": "eg-accident-2", "en": "It was an accident. I'm sorry!", "az": "Bu, təsadüfən oldu. Üzr istəyirəm!", "highlight": "accident", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a car accident", "have an accident", "by accident"],
+    "cognate": "false",
+    "noteAz": "«Accident» sözündə vurğu birinci hecadadır: «ˈəksidınt». «By accident» təsadüfən deməkdir.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-police", "kind": "word", "lemma": "police", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/pəˈliːs/", "uk": "/pəˈliːs/" },
+    "respellAz": { "us": "pıˈliis" },
+    "senses": [
+      { "n": 1, "meaningAz": ["polis"],
+        "examples": [
+          { "id": "eg-police-1", "en": "Call the police!", "az": "Polisi çağır!", "highlight": "police", "cefr": "A2" },
+          { "id": "eg-police-2", "en": "The police are at the station.", "az": "Polis stansiyadadır.", "highlight": "police", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["call the police", "the police station", "tell the police"],
+    "image": { "kind": "emoji", "value": "1f693", "altAz": "polis maşını" },
+    "cognate": "true",
+    "noteAz": "«Police» cəm kimi işlənir: «The police are here.» Vurğu ikinci hecadadır: «pıˈliis».",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pavement", "kind": "word", "lemma": "pavement", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpeɪvmənt/", "uk": "/ˈpeɪvmənt/" },
+    "respellAz": { "us": "ˈpeyvmınt" },
+    "forms": { "plural": "pavements" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səki"],
+        "usukNote": "Britaniyada səkiyə «pavement», Amerikada isə «sidewalk» deyirlər.",
+        "examples": [
+          { "id": "eg-pavement-1", "en": "The pavement was wet.", "az": "Səki yaş idi.", "highlight": "pavement", "cefr": "A2" },
+          { "id": "eg-pavement-2", "en": "Walk on the pavement, not on the road.", "az": "Yolda yox, səki ilə yeri.", "highlight": "pavement", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a wet pavement", "on the pavement", "walk on the pavement"],
+    "cognate": "false",
+    "noteAz": "«Pavement» sözündə «v» səsi var, «w» yox: «ˈpeyvmınt». Səki üçündür, maşın yolu üçün isə «road» deyilir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-moment", "kind": "word", "lemma": "moment", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈmoʊmənt/", "uk": "/ˈməʊmənt/" },
+    "respellAz": { "us": "ˈmoumınt" },
+    "forms": { "plural": "moments" },
+    "senses": [
+      { "n": 1, "meaningAz": ["an", "məqam"],
+        "examples": [
+          { "id": "eg-moment-1", "en": "Wait a moment, please.", "az": "Bir dəqiqə gözlə, zəhmət olmasa.", "highlight": "moment", "cefr": "A2" },
+          { "id": "eg-moment-2", "en": "At that moment, the phone rang.", "az": "Elə o anda telefon zəng çaldı.", "highlight": "moment", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["wait a moment", "at that moment", "at the moment"],
+    "cognate": "true",
+    "noteAz": "«At the moment» hazırda deməkdir, «at that moment» isə keçmişdə o anda: «At that moment, the phone rang.»",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-mistake", "kind": "word", "lemma": "mistake", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/mɪˈsteɪk/", "uk": "/mɪˈsteɪk/" },
+    "respellAz": { "us": "miˈsteyk" },
+    "forms": { "plural": "mistakes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səhv"],
+        "examples": [
+          { "id": "eg-mistake-1", "en": "I made a mistake.", "az": "Səhv etdim.", "highlight": "mistake", "cefr": "A2" },
+          { "id": "eg-mistake-2", "en": "It was my mistake, not yours.", "az": "Bu, mənim səhvim idi, sənin yox.", "highlight": "mistake", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["make a mistake", "a big mistake", "my mistake"],
+    "cognate": "false",
+    "noteAz": "«Səhv etmək» ingiliscədə «make a mistake» olur. «Do a mistake» deyilmir.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wet", "kind": "word", "lemma": "wet", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/wɛt/", "uk": "/wɛt/" },
+    "respellAz": { "us": "wet" },
+    "forms": { "comp": "wetter", "sup": "wettest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaş", "islaq"],
+        "examples": [
+          { "id": "eg-wet-1", "en": "My shoes are wet.", "az": "Ayaqqabılarım yaşdır.", "highlight": "wet", "cefr": "A2" },
+          { "id": "eg-wet-2", "en": "It was a cold, wet evening.", "az": "Soyuq, yağışlı axşam idi.", "highlight": "wet", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a wet road", "wet shoes", "wet and cold"],
+    "cognate": "false",
+    "noteAz": "«Wet» sözündə «w» var: dodaqları «u» kimi yumru et, dişlər alt dodağa dəyməsin. «Vet» deyil.",
+    "themes": ["daily", "nature"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-calm", "kind": "word", "lemma": "calm", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/kɑːm/", "uk": "/kɑːm/" },
+    "respellAz": { "us": "kaam" },
+    "forms": { "comp": "calmer", "sup": "calmest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sakit", "arxayın"],
+        "examples": [
+          { "id": "eg-calm-1", "en": "Stay calm. We can fix it.", "az": "Sakit ol. Biz bunu düzəldə bilərik.", "highlight": "calm", "cefr": "A2" },
+          { "id": "eg-calm-2", "en": "The person on the phone was calm and kind.", "az": "Telefondakı adam sakit və mehriban idi.", "highlight": "calm", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["stay calm", "a calm voice", "calm and kind"],
+    "cognate": "false",
+    "noteAz": "«Calm» sözündə «l» oxunmur: «kaam». Sakit yer üçün «quiet», həyəcanlanmayan adam üçün «calm» işlənir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-careful", "kind": "word", "lemma": "careful", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈkɛrfəl/", "uk": "/ˈkeəfəl/" },
+    "respellAz": { "us": "ˈkerfıl", "uk": "ˈkeəfıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ehtiyatlı", "diqqətli"],
+        "examples": [
+          { "id": "eg-careful-1", "en": "Be careful on the wet pavement.", "az": "Yaş səkidə ehtiyatlı ol.", "highlight": "careful", "cefr": "A2" },
+          { "id": "eg-careful-2", "en": "She is a careful driver.", "az": "O, ehtiyatlı sürücüdür.", "highlight": "careful", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["carefully"],
+    "collocations": ["Be careful!", "a careful driver", "very careful"],
+    "cognate": "false",
+    "noteAz": "«Careful» sifətdir: «a careful driver», «Be careful!» Hərəkətin necə edildiyini isə «carefully» deyir: «Drive carefully!»",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-suddenly", "kind": "word", "lemma": "suddenly", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈsʌdənli/", "uk": "/ˈsʌdənli/" },
+    "respellAz": { "us": "ˈsadınli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["birdən", "qəfildən"],
+        "examples": [
+          { "id": "eg-suddenly-1", "en": "Suddenly, the lights went out.", "az": "Birdən işıqlar söndü.", "highlight": "Suddenly", "cefr": "A2" },
+          { "id": "eg-suddenly-2", "en": "Suddenly, a bus came around the corner.", "az": "Birdən döngədən avtobus çıxdı.", "highlight": "Suddenly", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["Suddenly, ...", "stop suddenly", "suddenly quiet"],
+    "cognate": "false",
+    "noteAz": "«Suddenly» hekayədə yeni hadisəni başladır və adətən vergüllə ayrılır: «Suddenly, my phone rang.»",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-everywhere", "kind": "word", "lemma": "everywhere", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈɛvriwɛr/", "uk": "/ˈɛvriweə/" },
+    "respellAz": { "us": "ˈevriwer", "uk": "ˈevriweə" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hər yerdə", "hər yerə"],
+        "examples": [
+          { "id": "eg-everywhere-1", "en": "I looked everywhere, but I didn't find it.", "az": "Hər yerə baxdım, amma tapmadım.", "highlight": "everywhere", "cefr": "A2" },
+          { "id": "eg-everywhere-2", "en": "There were people everywhere.", "az": "Hər yerdə adamlar var idi.", "highlight": "everywhere", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["look everywhere", "people everywhere", "everywhere in London"],
+    "cognate": "false",
+    "noteAz": "«Everywhere» özü «hər yerdə» və «hər yerə» deməkdir, «in» və «to» lazım deyil: «I looked everywhere.»",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-quickly", "kind": "word", "lemma": "quickly", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈkwɪkli/", "uk": "/ˈkwɪkli/" },
+    "respellAz": { "us": "ˈkwikli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tez", "sürətlə"],
+        "examples": [
+          { "id": "eg-quickly-1", "en": "The bank canceled my card quickly.", "az": "Bank kartımı tez blokladı.", "highlight": "quickly", "cefr": "A2" },
+          { "id": "eg-quickly-2", "en": "She ran quickly to the gate.", "az": "O, qapıya tez qaçdı.", "highlight": "quickly", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["quick"],
+    "collocations": ["walk quickly", "run quickly", "very quickly"],
+    "cognate": "false",
+    "noteAz": "«Quick» sifət, «quickly» zərfdir. «Fast» isə hər ikisi üçün eyni qalır: «a fast bus», «runs fast».",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-carefully", "kind": "word", "lemma": "carefully", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈkɛrfəli/", "uk": "/ˈkeəfəli/" },
+    "respellAz": { "us": "ˈkerfıli", "uk": "ˈkeəfıli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ehtiyatla", "diqqətlə"],
+        "examples": [
+          { "id": "eg-carefully-1", "en": "Please drive carefully.", "az": "Zəhmət olmasa, ehtiyatla sür.", "highlight": "carefully", "cefr": "A2" },
+          { "id": "eg-carefully-2", "en": "She opened the door carefully.", "az": "O, qapını ehtiyatla açdı.", "highlight": "carefully", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["careful"],
+    "collocations": ["drive carefully", "walk carefully", "listen carefully"],
+    "cognate": "false",
+    "noteAz": "«Careful» sözünə «-ly» əlavə edəndə «l» ikiqat olur: carefully. Bu söz tez-tez səhv yazılır.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-quietly", "kind": "word", "lemma": "quietly", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈkwaɪətli/", "uk": "/ˈkwaɪətli/" },
+    "respellAz": { "us": "ˈkwayıtli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səssizcə", "yavaşca"],
+        "examples": [
+          { "id": "eg-quietly-1", "en": "Please talk quietly. People are working.", "az": "Zəhmət olmasa, yavaş danış. Adamlar işləyir.", "highlight": "quietly", "cefr": "A2" },
+          { "id": "eg-quietly-2", "en": "Nene listened quietly.", "az": "Nənə səssizcə qulaq asdı.", "highlight": "quietly", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["quiet"],
+    "collocations": ["talk quietly", "speak quietly", "listen quietly"],
+    "cognate": "false",
+    "noteAz": "«Quiet» sifət, «quietly» zərfdir: «a quiet street», «talk quietly». Azərbaycanca ikisini də «sakit» deyirik.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-loudly", "kind": "word", "lemma": "loudly", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈlaʊdli/", "uk": "/ˈlaʊdli/" },
+    "respellAz": { "us": "ˈlaudli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ucadan", "yüksək səslə"],
+        "examples": [
+          { "id": "eg-loudly-1", "en": "The music was playing loudly.", "az": "Musiqi ucadan çalırdı.", "highlight": "loudly", "cefr": "A2" },
+          { "id": "eg-loudly-2", "en": "Marcus laughs very loudly.", "az": "Marcus çox ucadan gülür.", "highlight": "loudly", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["loud"],
+    "collocations": ["laugh loudly", "talk loudly", "play loudly"],
+    "cognate": "false",
+    "noteAz": "«Loud» sifət, «loudly» zərfdir: «loud music», «laugh loudly».",
+    "themes": ["daily", "music"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-politely", "kind": "word", "lemma": "politely", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/pəˈlaɪtli/", "uk": "/pəˈlaɪtli/" },
+    "respellAz": { "us": "pıˈlaytli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nəzakətlə", "ədəblə"],
+        "examples": [
+          { "id": "eg-politely-1", "en": "She spoke slowly and politely.", "az": "O, yavaş və nəzakətlə danışdı.", "highlight": "politely", "cefr": "A2" },
+          { "id": "eg-politely-2", "en": "Kamran always asks politely.", "az": "Kamran həmişə nəzakətlə soruşur.", "highlight": "politely", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["polite"],
+    "collocations": ["ask politely", "speak politely", "answer politely"],
+    "cognate": "false",
+    "noteAz": "«Polite» sifət, «politely» zərfdir: «a polite person», «ask politely». Sonda «e» hərfi qalır.",
+    "themes": ["daily", "people", "business"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-calmly", "kind": "word", "lemma": "calmly", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈkɑːmli/", "uk": "/ˈkɑːmli/" },
+    "respellAz": { "us": "ˈkaamli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sakitcə", "təmkinlə"],
+        "examples": [
+          { "id": "eg-calmly-1", "en": "Leyla spoke calmly on the phone.", "az": "Leyla telefonda sakitcə danışdı.", "highlight": "calmly", "cefr": "A2" },
+          { "id": "eg-calmly-2", "en": "He answered calmly.", "az": "O, təmkinlə cavab verdi.", "highlight": "calmly", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["calm"],
+    "collocations": ["speak calmly", "answer calmly", "think calmly"],
+    "cognate": "false",
+    "noteAz": "«Calmly» sözündə də «l» oxunmur: «ˈkaamli». «Calm» sifət, «calmly» isə zərfdir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-easily", "kind": "word", "lemma": "easily", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈiːzəli/", "uk": "/ˈiːzɪli/" },
+    "respellAz": { "us": "ˈiizıli", "uk": "ˈiizili" },
+    "senses": [
+      { "n": 1, "meaningAz": ["asanlıqla", "asanca"],
+        "examples": [
+          { "id": "eg-easily-1", "en": "She found the station easily.", "az": "O, stansiyanı asanlıqla tapdı.", "highlight": "easily", "cefr": "A2" },
+          { "id": "eg-easily-2", "en": "You can cancel the card easily.", "az": "Kartı asanlıqla bloklaya bilərsən.", "highlight": "easily", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["easy"],
+    "collocations": ["find easily", "win easily", "very easily"],
+    "cognate": "false",
+    "noteAz": "«Easy» → «easily»: «y» düşür, yerinə «-ily» gəlir. Eyni qayda: happy → happily.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-badly", "kind": "word", "lemma": "badly", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈbædli/", "uk": "/ˈbædli/" },
+    "respellAz": { "us": "ˈbədli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pis", "pis cür"],
+        "examples": [
+          { "id": "eg-badly-1", "en": "He slept badly last night.", "az": "O, dünən gecə pis yatdı.", "highlight": "badly", "cefr": "A2" },
+          { "id": "eg-badly-2", "en": "I sing badly, but I love singing.", "az": "Mən pis oxuyuram, amma oxumağı sevirəm.", "highlight": "badly", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["bad"],
+    "antonyms": ["well"],
+    "collocations": ["sleep badly", "sing badly", "play badly"],
+    "cognate": "false",
+    "noteAz": "«Bad» sifət, «badly» zərfdir: «a bad day», «sleep badly». «Well» sözünün əksidir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hard", "kind": "word", "lemma": "hard", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/hɑːrd/", "uk": "/hɑːd/" },
+    "respellAz": { "us": "haard", "uk": "haad" },
+    "forms": { "comp": "harder", "sup": "hardest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çətin"],
+        "examples": [
+          { "id": "eg-hard-1", "en": "The test was hard.", "az": "Test çətin idi.", "highlight": "hard", "cefr": "A2" },
+          { "id": "eg-hard-2", "en": "This is a hard question.", "az": "Bu çətin sualdır.", "highlight": "hard", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["bərk", "çox çalışaraq"],
+        "examples": [
+          { "id": "eg-hard-3", "en": "It was raining hard.", "az": "Yağış bərk yağırdı.", "highlight": "hard", "cefr": "A2" },
+          { "id": "eg-hard-4", "en": "Leyla works hard every day.", "az": "Leyla hər gün çox çalışır.", "highlight": "hard", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["easy"],
+    "collocations": ["a hard test", "work hard", "rain hard"],
+    "cognate": "false",
+    "noteAz": "«Hard» həm sifətdir (çətin), həm zərf (bərk, çox): «work hard». «Hardly» başqa sözdür: demək olar ki, yox.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a2-09",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

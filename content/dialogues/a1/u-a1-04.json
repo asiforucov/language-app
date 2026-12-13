@@ -1,0 +1,35 @@
+[
+  {
+    "id": "dl-a1-04-1", "level": "A1", "unitId": "u-a1-04",
+    "scenarioAz": "Evdə, səhər. Kamran şarj cihazını axtarır, Leyla isə ona kömək edir.",
+    "scenarioEn": "At home, in the morning. Kamran looks for his charger and Leyla helps him.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-04-1-l1", "speaker": "kamran", "en": "Leyla, where is my charger?", "az": "Leyla, şarj cihazım haradadır?", "chunkIds": ["ch-where-is-my-phone"] },
+      { "id": "dl-a1-04-1-l2", "speaker": "leyla", "en": "Is it on the desk?", "az": "İş masasının üstündədir?" },
+      { "id": "dl-a1-04-1-l3", "speaker": "kamran", "en": "No, it isn't. There is a cup on the desk.", "az": "Xeyr, deyil. İş masasının üstündə fincan var." },
+      { "id": "dl-a1-04-1-l4", "speaker": "leyla", "en": "Look behind the sofa!", "az": "Divanın arxasına bax!", "chunkIds": ["ch-look-behind-the-sofa"] },
+      { "id": "dl-a1-04-1-l5", "speaker": "kamran", "en": "Yes! There is a charger behind the sofa.", "az": "Hə! Divanın arxasında şarj cihazı var.", "chunkIds": ["ch-there-is-a-phone"] },
+      { "id": "dl-a1-04-1-l6", "speaker": "leyla", "en": "And there are two pens!", "az": "Bir də iki qələm var!" },
+      { "id": "dl-a1-04-1-l7", "speaker": "kamran", "en": "Thank you, Leyla!", "az": "Sağ ol, Leyla!" },
+      { "id": "dl-a1-04-1-l8", "speaker": "leyla", "en": "You're welcome!", "az": "Dəyməz!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-04-2", "level": "A1", "unitId": "u-a1-04",
+    "scenarioAz": "Onlayn English Club. Hannah Kamrandan otağı haqqında soruşur.",
+    "scenarioEn": "Online English Club. Hannah asks Kamran about his room.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-04-2-l1", "speaker": "hannah", "en": "Kamran, is there a desk in your room?", "az": "Kamran, otağında iş masası varmı?" },
+      { "id": "dl-a1-04-2-l2", "speaker": "kamran", "en": "Yes, there is. There is a desk and a chair.", "az": "Bəli, var. İş masası və stul var." },
+      { "id": "dl-a1-04-2-l3", "speaker": "hannah", "en": "Is there a lamp on the desk?", "az": "İş masasının üstündə lampa varmı?", "chunkIds": ["ch-is-there-a-charger"] },
+      { "id": "dl-a1-04-2-l4", "speaker": "kamran", "en": "No, there isn't. The lamp is next to the bed.", "az": "Xeyr, yoxdur. Lampa çarpayının yanındadır.", "chunkIds": ["ch-no-there-isnt", "ch-its-next-to-the-lamp"] },
+      { "id": "dl-a1-04-2-l5", "speaker": "hannah", "en": "And where is your phone?", "az": "Bəs telefonun haradadır?" },
+      { "id": "dl-a1-04-2-l6", "speaker": "kamran", "en": "I think it's in the kitchen!", "az": "Məncə, mətbəxdədir!", "chunkIds": ["ch-i-think-its-in-the-kitchen"] },
+      { "id": "dl-a1-04-2-l7", "speaker": "hannah", "en": "Very good, Kamran!", "az": "Çox yaxşı, Kamran!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

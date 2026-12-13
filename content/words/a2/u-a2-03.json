@@ -1,0 +1,617 @@
+[
+  {
+    "id": "w-tube", "kind": "word", "lemma": "tube", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/tuːb/", "uk": "/tjuːb/" },
+    "respellAz": { "us": "tuub", "uk": "tyuub" },
+    "forms": { "plural": "tubes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["London metrosu"],
+        "usukNote": "Britaniyada metronu «the Tube» adlandırırlar. Amerikada isə «subway» deyilir.",
+        "examples": [
+          { "id": "eg-tube-1", "en": "I take the Tube to work every day.", "az": "Hər gün işə metro ilə gedirəm.", "highlight": "Tube", "cefr": "A2" },
+          { "id": "eg-tube-2", "en": "The Tube is very busy in the morning.", "az": "Səhərlər metroda adam çox olur.", "highlight": "Tube", "cefr": "A2" }
+        ] }
+    ],
+    "synonyms": ["underground", "metro"],
+    "collocations": ["take the Tube", "on the Tube", "a Tube station", "the Tube map"],
+    "image": { "kind": "emoji", "value": "1f687", "altAz": "metro qatarı" },
+    "cognate": "false",
+    "noteAz": "«Tube» əslində «boru» deməkdir: dərin metro tunelləri boru formasındadır. Sözü «tuub» kimi de, «tüb» demə.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-underground", "kind": "word", "lemma": "underground", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈʌndərɡraʊnd/", "uk": "/ˈʌndəɡraʊnd/" },
+    "respellAz": { "us": "ˈandırqraund", "uk": "ˈandıqraund" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yeraltı metro"],
+        "examples": [
+          { "id": "eg-underground-1", "en": "The London Underground has many lines.", "az": "London metrosunda çoxlu xətt var.", "highlight": "Underground", "cefr": "A2" },
+          { "id": "eg-underground-2", "en": "Is there an Underground station near here?", "az": "Buralarda metro stansiyası var?", "highlight": "Underground", "cefr": "A2" }
+        ] }
+    ],
+    "synonyms": ["tube", "metro"],
+    "collocations": ["the London Underground", "an Underground station", "the Underground map"],
+    "cognate": "false",
+    "noteAz": "London metrosunun rəsmi adı «the Underground» olur. Danışıqda isə çox vaxt «the Tube» deyirlər.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-platform", "kind": "word", "lemma": "platform", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈplætfɔːrm/", "uk": "/ˈplætfɔːm/" },
+    "respellAz": { "us": "ˈplətfoorm", "uk": "ˈplətfoom" },
+    "forms": { "plural": "platforms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["platforma", "perron"],
+        "examples": [
+          { "id": "eg-platform-1", "en": "The train leaves from platform four.", "az": "Qatar dördüncü platformadan gedir.", "highlight": "platform", "cefr": "A2" },
+          { "id": "eg-platform-2", "en": "Wait on the platform, please.", "az": "Zəhmət olmasa, platformada gözlə.", "highlight": "platform", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["on the platform", "platform four", "along the platform"],
+    "image": { "kind": "emoji", "value": "1f689", "altAz": "qatar stansiyası" },
+    "cognate": "true",
+    "noteAz": "«Platform» sözündə vurğu birinci hecadadır: «ˈplətfoorm». İlk saitin səsi «ə» kimidir, «a» yox.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-line", "kind": "word", "lemma": "line", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/laɪn/", "uk": "/laɪn/" },
+    "respellAz": { "us": "layn" },
+    "forms": { "plural": "lines" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xətt"],
+        "examples": [
+          { "id": "eg-line-1", "en": "Take the Victoria line to Oxford Circus.", "az": "Victoria xəttinə min, Oxford Circus stansiyasında düş.", "highlight": "line", "cefr": "A2" },
+          { "id": "eg-line-2", "en": "The Central line is red on the map.", "az": "Xəritədə Central xətti qırmızıdır.", "highlight": "line", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the Victoria line", "the Central line", "the end of the line"],
+    "cognate": "partial",
+    "noteAz": "Londonda hər metro xəttinin öz adı və rəngi var: the Victoria line, the Central line.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-end", "kind": "word", "lemma": "end", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/end/", "uk": "/end/" },
+    "respellAz": { "us": "end" },
+    "forms": { "plural": "ends" },
+    "senses": [
+      { "n": 1, "meaningAz": ["son", "axır"],
+        "examples": [
+          { "id": "eg-end-1", "en": "Brixton is at the end of the Victoria line.", "az": "Brixton stansiyası Victoria xəttinin sonundadır.", "highlight": "end", "cefr": "A2" },
+          { "id": "eg-end-2", "en": "Walk to the end of the street.", "az": "Küçənin sonuna qədər get.", "highlight": "end", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the end of the line", "at the end of the street", "at the end"],
+    "cognate": "false",
+    "noteAz": "«The end of the line» metroda son stansiyadır. Qatar orada dayanır və hamı düşür.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-escalator", "kind": "word", "lemma": "escalator", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈeskəleɪtər/", "uk": "/ˈeskəleɪtə/" },
+    "respellAz": { "us": "ˈeskıleytır", "uk": "ˈeskıleytı" },
+    "forms": { "plural": "escalators" },
+    "senses": [
+      { "n": 1, "meaningAz": ["eskalator"],
+        "examples": [
+          { "id": "eg-escalator-1", "en": "Go up the escalator and turn left.", "az": "Eskalatorla yuxarı qalx və sola dön.", "highlight": "escalator", "cefr": "A2" },
+          { "id": "eg-escalator-2", "en": "The escalator is very long.", "az": "Eskalator çox uzundur.", "highlight": "escalator", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["up the escalator", "down the escalator", "on the escalator"],
+    "cognate": "true",
+    "noteAz": "Londonda eskalatorda sağda dayanırlar, sol tərəfdən tələsənlər keçir: «Stand on the right».",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "confusableWith": ["w-elevator"],
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tunnel", "kind": "word", "lemma": "tunnel", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtʌnəl/", "uk": "/ˈtʌnəl/" },
+    "respellAz": { "us": "ˈtanıl" },
+    "forms": { "plural": "tunnels" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tunel"],
+        "examples": [
+          { "id": "eg-tunnel-1", "en": "The train goes through a long tunnel.", "az": "Qatar uzun tunelin içindən keçir.", "highlight": "tunnel", "cefr": "A2" },
+          { "id": "eg-tunnel-2", "en": "Walk through the tunnel to the platform.", "az": "Tunelin içindən keçib platformaya get.", "highlight": "tunnel", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a long tunnel", "through the tunnel", "in the tunnel"],
+    "cognate": "true",
+    "noteAz": "Yazılışda iki «n» var, səsdə isə biri: «ˈtanıl». Vurğu birinci hecadadır.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-gap", "kind": "word", "lemma": "gap", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ɡæp/", "uk": "/ɡæp/" },
+    "respellAz": { "us": "gəp" },
+    "forms": { "plural": "gaps" },
+    "senses": [
+      { "n": 1, "meaningAz": ["boşluq", "aralıq"],
+        "examples": [
+          { "id": "eg-gap-1", "en": "Mind the gap between the train and the platform.", "az": "Qatarla platforma arasındakı boşluğa diqqət et.", "highlight": "gap", "cefr": "A2" },
+          { "id": "eg-gap-2", "en": "There is a small gap near the door.", "az": "Qapının yanında kiçik boşluq var.", "highlight": "gap", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["mind the gap", "a small gap", "a big gap"],
+    "cognate": "false",
+    "noteAz": "«Gap» «gəp» kimi oxunur. Burada «ə» səsi var, «a» yox.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-mind", "kind": "word", "lemma": "mind", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/maɪnd/", "uk": "/maɪnd/" },
+    "respellAz": { "us": "maynd" },
+    "forms": { "third": "minds", "ing": "minding", "past": "minded", "pp": "minded" },
+    "senses": [
+      { "n": 1, "meaningAz": ["diqqət etmək", "ehtiyatlı olmaq"],
+        "usukNote": "«Mind the gap» Britaniya ifadəsidir. Amerikada daha çox «Watch the gap» deyirlər.",
+        "examples": [
+          { "id": "eg-mind-1", "en": "Mind the gap!", "az": "Boşluğa diqqət et!", "highlight": "Mind", "cefr": "A2" },
+          { "id": "eg-mind-2", "en": "Mind your head!", "az": "Başına diqqət et!", "highlight": "Mind", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["mind the gap", "mind the step", "mind your head"],
+    "cognate": "false",
+    "noteAz": "«Mind the gap!» Britaniya ifadəsidir. Burada «mind» «ehtiyatlı ol» deməkdir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fare", "kind": "word", "lemma": "fare", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/fer/", "uk": "/feə/" },
+    "respellAz": { "us": "fer", "uk": "feə" },
+    "forms": { "plural": "fares" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gediş haqqı"],
+        "examples": [
+          { "id": "eg-fare-1", "en": "How much is the fare?", "az": "Gediş haqqı nə qədərdir?", "highlight": "fare", "cefr": "A2" },
+          { "id": "eg-fare-2", "en": "The fare is on the screen.", "az": "Gediş haqqı ekranda yazılıb.", "highlight": "fare", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["bus fare", "Tube fare", "pay the fare"],
+    "cognate": "false",
+    "noteAz": "«Fare» gediş haqqıdır, biletin özü isə «ticket» olur. «Fare» və «fair» eyni oxunur.",
+    "themes": ["travel", "money"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-journey", "kind": "word", "lemma": "journey", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdʒɜːrni/", "uk": "/ˈdʒɜːni/" },
+    "respellAz": { "us": "ˈcörni", "uk": "ˈcöni" },
+    "forms": { "plural": "journeys" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səyahət", "yol"],
+        "examples": [
+          { "id": "eg-journey-1", "en": "The journey takes fifteen minutes.", "az": "Yol on beş dəqiqə çəkir.", "highlight": "journey", "cefr": "A2" },
+          { "id": "eg-journey-2", "en": "Have a good journey!", "az": "Yolun açıq olsun!", "highlight": "journey", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a long journey", "the journey home", "have a good journey"],
+    "cognate": "false",
+    "noteAz": "«Journey» yolda keçən vaxtdır. Bütöv səfər isə «trip» olur. Sözü «ˈcörni» kimi de.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-03",
+    "confusableWith": ["w-trip"],
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-machine", "kind": "word", "lemma": "machine", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/məˈʃiːn/", "uk": "/məˈʃiːn/" },
+    "respellAz": { "us": "mıˈşiin" },
+    "forms": { "plural": "machines" },
+    "senses": [
+      { "n": 1, "meaningAz": ["avtomat", "aparat"],
+        "examples": [
+          { "id": "eg-machine-1", "en": "The ticket machine is next to the stairs.", "az": "Bilet avtomatı pilləkənin yanındadır.", "highlight": "machine", "cefr": "A2" },
+          { "id": "eg-machine-2", "en": "I can't use this machine.", "az": "Bu aparatdan istifadə edə bilmirəm.", "highlight": "machine", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["ticket machine", "coffee machine", "washing machine"],
+    "falseFriend": { "trapAz": "maşın", "noteAz": "Azərbaycanca «maşın» avtomobildir. İngiliscə machine aparat, avtomat deməkdir. Avtomobil üçün car deyilir." },
+    "cognate": "partial",
+    "noteAz": "«Machine» «mıˈşiin» kimi oxunur: «ch» burada «ş» səsidir, sonda uzun «ii» var.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-contactless", "kind": "word", "lemma": "contactless", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈkɑːntæktləs/", "uk": "/ˈkɒntæktləs/" },
+    "respellAz": { "us": "ˈkaantəktlıs", "uk": "ˈkontəktlıs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təmassız"],
+        "examples": [
+          { "id": "eg-contactless-1", "en": "I pay with my contactless card.", "az": "Təmassız kartımla ödəyirəm.", "highlight": "contactless", "cefr": "A2" },
+          { "id": "eg-contactless-2", "en": "You can pay with a contactless card on the Tube.", "az": "Metroda təmassız kartla ödəniş edə bilərsən.", "highlight": "contactless", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["contactless card", "contactless payment", "a contactless phone"],
+    "cognate": "partial",
+    "noteAz": "«Contactless» «təmassız» deməkdir. Vurğu birinci hecadadır: «ˈkaantəktlıs».",
+    "themes": ["travel", "money"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tap", "kind": "word", "lemma": "tap", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/tæp/", "uk": "/tæp/" },
+    "respellAz": { "us": "təp" },
+    "forms": { "third": "taps", "ing": "tapping", "past": "tapped", "pp": "tapped" },
+    "senses": [
+      { "n": 1, "meaningAz": ["toxundurmaq", "yüngülcə vurmaq"],
+        "examples": [
+          { "id": "eg-tap-1", "en": "Tap your card and go through.", "az": "Kartını toxundur və keç.", "highlight": "Tap", "cefr": "A2" },
+          { "id": "eg-tap-2", "en": "She taps her card every morning.", "az": "O, hər səhər kartını toxundurur.", "highlight": "taps", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["tap your card", "tap in", "tap out"],
+    "cognate": "false",
+    "noteAz": "London metrosunda girişdə kartı toxundurmaq «tap in», çıxışda isə «tap out» olur.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-change", "kind": "word", "lemma": "change", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/tʃeɪndʒ/", "uk": "/tʃeɪndʒ/" },
+    "respellAz": { "us": "çeync" },
+    "forms": { "third": "changes", "ing": "changing", "past": "changed", "pp": "changed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["başqa qatara keçmək", "başqa xəttə keçmək"],
+        "examples": [
+          { "id": "eg-change-1", "en": "Change at Oxford Circus for the Central line.", "az": "Oxford Circus stansiyasında Central xəttinə keç.", "highlight": "Change", "cefr": "A2" },
+          { "id": "eg-change-2", "en": "Do I need to change trains?", "az": "Başqa qatara keçməliyəm?", "highlight": "change", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["dəyişmək"],
+        "examples": [
+          { "id": "eg-change-3", "en": "I want to change my plan.", "az": "Planımı dəyişmək istəyirəm.", "highlight": "change", "cefr": "A2" },
+          { "id": "eg-change-4", "en": "Kamran changed his shirt before dinner.", "az": "Kamran şam yeməyindən əvvəl köynəyini dəyişdi.", "highlight": "changed", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["change trains", "change at Victoria", "change your plans"],
+    "cognate": "false",
+    "noteAz": "Nəqliyyatda «change at Victoria» deyirik: yer sözü at olur. «Change» həm də «dəyişmək» deməkdir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-road", "kind": "word", "lemma": "road", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/roʊd/", "uk": "/rəʊd/" },
+    "respellAz": { "us": "roud" },
+    "forms": { "plural": "roads" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yol"],
+        "examples": [
+          { "id": "eg-road-1", "en": "Cross the road here.", "az": "Yolu burada keç.", "highlight": "road", "cefr": "A2" },
+          { "id": "eg-road-2", "en": "There are many cars on this road.", "az": "Bu yolda çoxlu maşın var.", "highlight": "road", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["cross the road", "on the road", "the main road"],
+    "cognate": "false",
+    "noteAz": "«Road» maşınların getdiyi yoldur. Hər iki tərəfdə ev olan yol isə «street» olur.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "confusableWith": ["w-street"],
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-square", "kind": "word", "lemma": "square", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/skwer/", "uk": "/skweə/" },
+    "respellAz": { "us": "skwer", "uk": "skweə" },
+    "forms": { "plural": "squares" },
+    "senses": [
+      { "n": 1, "meaningAz": ["meydan"],
+        "examples": [
+          { "id": "eg-square-1", "en": "We walked across the square.", "az": "Meydanı keçib getdik.", "highlight": "square", "cefr": "A2" },
+          { "id": "eg-square-2", "en": "Trafalgar Square is in London.", "az": "Trafalgar meydanı Londondadır.", "highlight": "Square", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["across the square", "in the square", "a town square"],
+    "cognate": "partial",
+    "noteAz": "«Square» həm «meydan», həm də «kvadrat» deməkdir: a square box.",
+    "themes": ["travel", "culture"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-direction", "kind": "word", "lemma": "direction", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/dəˈrekʃən/", "uk": "/dɪˈrekʃən/" },
+    "respellAz": { "us": "dıˈrekşın", "uk": "diˈrekşın" },
+    "forms": { "plural": "directions" },
+    "senses": [
+      { "n": 1, "meaningAz": ["istiqamət"],
+        "examples": [
+          { "id": "eg-direction-1", "en": "We are going in the wrong direction.", "az": "Biz yanlış istiqamətə gedirik.", "highlight": "direction", "cefr": "A2" },
+          { "id": "eg-direction-2", "en": "Which direction is the station?", "az": "Stansiya hansı istiqamətdədir?", "highlight": "direction", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["yol göstərişi", "yolun izahı"],
+        "examples": [
+          { "id": "eg-direction-3", "en": "Can you give me directions?", "az": "Mənə yolu izah edə bilərsən?", "highlight": "directions", "cefr": "A2" },
+          { "id": "eg-direction-4", "en": "Kamran asked Hannah for directions.", "az": "Kamran Hannahdan yol soruşdu.", "highlight": "directions", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["direct", "directly"],
+    "collocations": ["ask for directions", "give directions", "the wrong direction"],
+    "cognate": "false",
+    "noteAz": "«Directions» yol göstərişi mənasında həmişə cəmdə işlənir: «ask for directions».",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-crowded", "kind": "word", "lemma": "crowded", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈkraʊdɪd/", "uk": "/ˈkraʊdɪd/" },
+    "respellAz": { "us": "ˈkraudid" },
+    "senses": [
+      { "n": 1, "meaningAz": ["adamla dolu", "izdihamlı"],
+        "examples": [
+          { "id": "eg-crowded-1", "en": "The Tube is very crowded at eight.", "az": "Saat səkkizdə metro adamla dolu olur.", "highlight": "crowded", "cefr": "A2" },
+          { "id": "eg-crowded-2", "en": "The platform was crowded.", "az": "Platforma adamla dolu idi.", "highlight": "crowded", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["crowd"],
+    "antonyms": ["empty"],
+    "collocations": ["a crowded train", "very crowded", "a crowded platform"],
+    "cognate": "false",
+    "noteAz": "«Crowded» sonu «-id» kimi oxunur: «ˈkraudid». Buradakı «-ed» ayrıca hecadır.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-empty", "kind": "word", "lemma": "empty", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈempti/", "uk": "/ˈempti/" },
+    "respellAz": { "us": "ˈempti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["boş"],
+        "examples": [
+          { "id": "eg-empty-1", "en": "The train was empty on Sunday morning.", "az": "Bazar günü səhər qatar boş idi.", "highlight": "empty", "cefr": "A2" },
+          { "id": "eg-empty-2", "en": "The platform is empty now.", "az": "Platforma indi boşdur.", "highlight": "empty", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["full", "crowded"],
+    "collocations": ["an empty train", "an empty platform", "an empty street"],
+    "cognate": "false",
+    "noteAz": "«Empty» sözündə «p» səsi də eşidilir: «ˈempti». Onu buraxma.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-rush-hour", "kind": "word", "lemma": "rush hour", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈrʌʃ ˌaʊər/", "uk": "/ˈrʌʃ ˌaʊə/" },
+    "respellAz": { "us": "ˈraş auır", "uk": "ˈraş auı" },
+    "forms": { "plural": "rush hours" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pik saat"],
+        "examples": [
+          { "id": "eg-rush-hour-1", "en": "The Tube is very crowded in the rush hour.", "az": "Pik saatda metro adamla dolu olur.", "highlight": "rush hour", "cefr": "A2" },
+          { "id": "eg-rush-hour-2", "en": "I leave home before the rush hour.", "az": "Pik saatdan əvvəl evdən çıxıram.", "highlight": "rush hour", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["in the rush hour", "the morning rush hour", "before the rush hour"],
+    "cognate": "false",
+    "noteAz": "Pik saat səhər işə gedəndə və axşam işdən qayıdanda olur. Adı «saat» olsa da, bir saatdan uzun çəkir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wrong", "kind": "word", "lemma": "wrong", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/rɔːŋ/", "uk": "/rɒŋ/" },
+    "respellAz": { "us": "rooŋ", "uk": "roŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yanlış"],
+        "examples": [
+          { "id": "eg-wrong-1", "en": "This is the wrong platform.", "az": "Bu, yanlış platformadır.", "highlight": "wrong", "cefr": "A2" },
+          { "id": "eg-wrong-2", "en": "You're on the wrong train!", "az": "Sən yanlış qatardasan!", "highlight": "wrong", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["right"],
+    "collocations": ["the wrong way", "the wrong train", "the wrong stop"],
+    "cognate": "false",
+    "noteAz": "«Wrong» sözündə «w» oxunmur: «rooŋ». Əksi «right» sözüdür: the right train.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "confusableWith": ["w-right"],
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-follow", "kind": "word", "lemma": "follow", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈfɑːloʊ/", "uk": "/ˈfɒləʊ/" },
+    "respellAz": { "us": "ˈfaalou", "uk": "ˈfolou" },
+    "forms": { "third": "follows", "ing": "following", "past": "followed", "pp": "followed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["izləmək", "dalınca getmək"],
+        "examples": [
+          { "id": "eg-follow-1", "en": "Follow me, please.", "az": "Mənim dalımca gəl, zəhmət olmasa.", "highlight": "Follow", "cefr": "A2" },
+          { "id": "eg-follow-2", "en": "Follow the road to the bridge.", "az": "Yol boyu körpüyə qədər get.", "highlight": "Follow", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["follow me", "follow the road", "follow the map"],
+    "cognate": "false",
+    "noteAz": "«Follow» «ˈfaalou» kimi oxunur. Vurğu birinci hecadadır.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-keep", "kind": "word", "lemma": "keep", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/kiːp/", "uk": "/kiːp/" },
+    "respellAz": { "us": "kiip" },
+    "forms": { "third": "keeps", "ing": "keeping", "past": "kept", "pp": "kept" },
+    "senses": [
+      { "n": 1, "meaningAz": ["davam etmək"],
+        "examples": [
+          { "id": "eg-keep-1", "en": "Keep going straight.", "az": "Düz getməyə davam et.", "highlight": "Keep", "cefr": "A2" },
+          { "id": "eg-keep-2", "en": "Keep left on the stairs.", "az": "Pilləkəndə solda qal.", "highlight": "Keep", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["saxlamaq"],
+        "examples": [
+          { "id": "eg-keep-3", "en": "Keep your card in your bag.", "az": "Kartını çantanda saxla.", "highlight": "Keep", "cefr": "A2" },
+          { "id": "eg-keep-4", "en": "Please keep your ticket.", "az": "Zəhmət olmasa, biletini saxla.", "highlight": "keep", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["keep going", "keep left", "keep walking", "keep the ticket"],
+    "cognate": "false",
+    "noteAz": "«Keep going» davam et deməkdir. «Keep» + -ing: keep walking, keep going.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-enter", "kind": "word", "lemma": "enter", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈentər/", "uk": "/ˈentə/" },
+    "respellAz": { "us": "ˈentır", "uk": "ˈentı" },
+    "forms": { "third": "enters", "ing": "entering", "past": "entered", "pp": "entered" },
+    "senses": [
+      { "n": 1, "meaningAz": ["girmək", "daxil olmaq"],
+        "examples": [
+          { "id": "eg-enter-1", "en": "Enter the station and go down the stairs.", "az": "Stansiyaya gir və pilləkənlə aşağı düş.", "highlight": "Enter", "cefr": "A2" },
+          { "id": "eg-enter-2", "en": "Kamran entered the tunnel slowly.", "az": "Kamran tunelə yavaş-yavaş girdi.", "highlight": "entered", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["entrance", "entry"],
+    "collocations": ["enter the station", "enter a room", "enter a code"],
+    "cognate": "partial",
+    "noteAz": "«Enter» özü «girmək» deməkdir. «Enter into the station» yox, «enter the station» yaz.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hurry", "kind": "word", "lemma": "hurry", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈhɜːri/", "uk": "/ˈhʌri/" },
+    "respellAz": { "us": "ˈhöri", "uk": "ˈhari" },
+    "forms": { "third": "hurries", "ing": "hurrying", "past": "hurried", "pp": "hurried" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tələsmək"],
+        "examples": [
+          { "id": "eg-hurry-1", "en": "Hurry! The train is leaving.", "az": "Tələs! Qatar gedir.", "highlight": "Hurry", "cefr": "A2" },
+          { "id": "eg-hurry-2", "en": "Don't hurry. We have time.", "az": "Tələsmə. Vaxtımız var.", "highlight": "hurry", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["hurry up", "in a hurry", "don't hurry"],
+    "cognate": "false",
+    "noteAz": "«Hurry up!» «Tələs!» deməkdir və əmr kimi işlənir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ahead", "kind": "word", "lemma": "ahead", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/əˈhed/", "uk": "/əˈhed/" },
+    "respellAz": { "us": "ıˈhed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["irəlidə", "irəli"],
+        "examples": [
+          { "id": "eg-ahead-1", "en": "Go straight ahead.", "az": "Düz irəli get.", "highlight": "ahead", "cefr": "A2" },
+          { "id": "eg-ahead-2", "en": "The bank is just ahead.", "az": "Bank elə irəlidədir.", "highlight": "ahead", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["straight ahead", "just ahead", "go ahead"],
+    "cognate": "false",
+    "noteAz": "«Ahead» sözündə vurğu ikinci hecadadır: «ıˈhed». «h» səsini de.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-nearby", "kind": "word", "lemma": "nearby", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˌnɪrˈbaɪ/", "uk": "/ˌnɪəˈbaɪ/" },
+    "respellAz": { "us": "nirˈbay", "uk": "niəˈbay" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaxınlıqda"],
+        "examples": [
+          { "id": "eg-nearby-1", "en": "Is there a Tube station nearby?", "az": "Yaxınlıqda metro stansiyası var?", "highlight": "nearby", "cefr": "A2" },
+          { "id": "eg-nearby-2", "en": "There is a cafe nearby.", "az": "Yaxınlıqda kafe var.", "highlight": "nearby", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a cafe nearby", "live nearby", "is there a bank nearby"],
+    "cognate": "false",
+    "noteAz": "«Nearby» bir sözdür və cümlənin sonunda gəlir: «Is there a bank nearby?»",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-upstairs", "kind": "word", "lemma": "upstairs", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˌʌpˈsterz/", "uk": "/ˌʌpˈsteəz/" },
+    "respellAz": { "us": "apˈsterz", "uk": "apˈsteəz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yuxarı mərtəbədə", "yuxarı mərtəbəyə"],
+        "examples": [
+          { "id": "eg-upstairs-1", "en": "Let's sit upstairs on the bus.", "az": "Avtobusda yuxarıda oturaq.", "highlight": "upstairs", "cefr": "A2" },
+          { "id": "eg-upstairs-2", "en": "Nene is upstairs with a cup of tea.", "az": "Nənə yuxarı mərtəbədə çay içir.", "highlight": "upstairs", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["downstairs"],
+    "collocations": ["go upstairs", "sit upstairs", "upstairs on the bus"],
+    "cognate": "false",
+    "noteAz": "«Upstairs» bir sözdür və yer sözü tələb etmir: «go upstairs», «go to upstairs» yox.",
+    "themes": ["travel", "home"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-downstairs", "kind": "word", "lemma": "downstairs", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˌdaʊnˈsterz/", "uk": "/ˌdaʊnˈsteəz/" },
+    "respellAz": { "us": "daunˈsterz", "uk": "daunˈsteəz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["aşağı mərtəbədə", "aşağı mərtəbəyə"],
+        "examples": [
+          { "id": "eg-downstairs-1", "en": "The ticket machine is downstairs.", "az": "Bilet avtomatı aşağı mərtəbədədir.", "highlight": "downstairs", "cefr": "A2" },
+          { "id": "eg-downstairs-2", "en": "Go downstairs and wait for me.", "az": "Aşağı mərtəbəyə düş və məni gözlə.", "highlight": "downstairs", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["upstairs"],
+    "collocations": ["go downstairs", "wait downstairs", "downstairs on the bus"],
+    "cognate": "false",
+    "noteAz": "«Downstairs» da bir sözdür: «go downstairs». Qarşısında to yazılmır.",
+    "themes": ["travel", "home"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-double-decker", "kind": "word", "lemma": "double-decker", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˌdʌbl ˈdekər/", "uk": "/ˌdʌbl ˈdekə/" },
+    "respellAz": { "us": "dabl ˈdekır", "uk": "dabl ˈdekı" },
+    "forms": { "plural": "double-deckers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ikimərtəbəli avtobus"],
+        "usukNote": "London avtobuslarının çoxu qırmızıdır və bir çoxu ikimərtəbəlidir.",
+        "examples": [
+          { "id": "eg-double-decker-1", "en": "London has many red double-deckers.", "az": "Londonda çoxlu qırmızı ikimərtəbəli avtobus var.", "highlight": "double-deckers", "cefr": "A2" },
+          { "id": "eg-double-decker-2", "en": "I like sitting upstairs on a double-decker.", "az": "İkimərtəbəli avtobusda yuxarıda oturmağı xoşlayıram.", "highlight": "double-decker", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a red double-decker", "upstairs on a double-decker", "a double-decker bus"],
+    "cognate": "false",
+    "noteAz": "«Double-decker» ikimərtəbəli avtobusdur: yuxarı mərtəbədə «upstairs» oturmaq olur.",
+    "themes": ["travel", "culture"],
+    "introducedIn": "u-a2-03",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "id": "g-a1-present-simple-questions",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Do / Does sualları: «sevirsən?»",
+  "titleEn": "Present simple questions (Do / Does)",
+  "summaryAz": "Azərbaycanca «Caz sevirsən?» sadəcə səsi qaldırmaqla və ya -mı şəkilçisi ilə soruşulur. İngiliscədə sualı do və ya does açır: Do you like jazz? Cavabda da do / does təkrarlanır: Yes, I do.",
+  "discovery": {
+    "examples": [
+      { "en": "Do you like jazz?", "az": "Caz sevirsən?", "highlight": ["Do you like"] },
+      { "en": "Does she like rock?", "az": "O, roku sevir?", "highlight": ["Does she like"] },
+      { "en": "Yes, I do. No, I don't.", "az": "Bəli, sevirəm. Xeyr, sevmirəm.", "highlight": ["Yes, I do", "No, I don't"] },
+      { "en": "What music do you like?", "az": "Hansı musiqini sevirsən?", "highlight": ["do you like"] }
+    ],
+    "questionAz": "Bu suallar Do və ya Does ilə başlayır (sual sözü olanda onun arxasında gəlir). Do nə vaxt, Does nə vaxt işlənir? like sözü dəyişirmi?",
+    "answerAz": "I / you / we / they ilə Do, he / she / it və bir adla Does işlənir. like həmişə eynidir: Does she like (likes yox). Qısa cavabda da do / does təkrarlanır: Yes, she does."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Artıq «Do you speak English?» sualını bilirsən. Eyni qayda bütün feillərdə işləyir: **Do you like** jazz? **Do you play** the piano?"
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca «Caz sevirsən?» tək feillə və səsi qaldırmaqla soruşulur. İngiliscədə feildən əvvəl kiçik bir söz gəlir: **Do** və ya **Does**. Sualı o açır, mənanı like daşıyır."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Do** + I / you / we / they: **Do you** like jazz? **Do they** like pop?",
+        "**Does** + he / she / it və ya bir ad: **Does she** like rock? **Does Kamran** like jazz?",
+        "like, play, sing əsas formada qalır: Does she **like**, Does she **play**. Üçüncü şəxsin -s şəkilçisi feildən does sözünə keçir."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Qısa cavabda like yazmırıq, onun əvəzinə do / does deyirik: **Yes, I do.** / **No, I don't.** **Yes, she does.** / **No, she doesn't.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual sözü olanda onu əvvələ qoyuruq, sonra do gəlir: **What music do you like?** Qayda eynidir."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Bəli-xeyr sualının sonunda səsini azca qaldır: Do you like jazz? Qısa cavabda isə səs enir: Yes, I do."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Are you like jazz?** deyilmir. **You like jazz?** yalnız təəccüb bildirəndə işlənir, adi sual isə **Do you like jazz?** olur. Azərbaycanca tək feil kifayət edir, ingiliscədə isə do lazımdır. Are yalnız be feilinin sualıdır: Are you happy?"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Does she likes** deyilmir. Does artıq -s daşıyır, ona görə like əsas formada qalır: **Does she like**."
+    },
+    {
+      "kind": "example",
+      "en": "Does she like rock? No, she doesn't.",
+      "az": "O, roku sevir? Xeyr, sevmir.",
+      "highlight": "No, she doesn't"
+    }
+  ],
+  "forms": {
+    "caption": "Do / Does sualları və qısa cavablar",
+    "columns": ["", "Sual", "Bəli", "Xeyr"],
+    "rows": [
+      ["you", "Do you like jazz?", "Yes, I do.", "No, I don't."],
+      ["we / they", "Do they like pop?", "Yes, they do.", "No, they don't."],
+      ["he / she / it", "Does she like rock?", "Yes, she does.", "No, she doesn't."],
+      ["bir ad", "Does Kamran like jazz?", "Yes, he does.", "No, he doesn't."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Caz sevirsən?",
+      "en": "Do you like jazz?",
+      "noteAz": "Azərbaycanca sual səsi qaldırmaqla və ya -mı ilə qurulur. İngiliscədə sualı Do açır."
+    },
+    {
+      "az": "O, roku sevir?",
+      "en": "Does she like rock?",
+      "noteAz": "«O» he, she və ya it ola bilər. Üçüncü şəxs üçün Does lazımdır, like isə əsas formada qalır."
+    },
+    {
+      "az": "Bəli, sevirəm.",
+      "en": "Yes, I do.",
+      "noteAz": "Azərbaycanca feili təkrar edirik: «sevirəm». İngiliscədə feilin yerinə do deyirik."
+    },
+    {
+      "az": "Xeyr, sevmir.",
+      "en": "No, she doesn't.",
+      "noteAz": "«sevmir» tək sözdür. İngiliscədə doesn't işlənir: does + not."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "You like jazz?",
+      "right": "Do you like jazz?",
+      "whyAz": "do buraxılıb. Azərbaycanca «Caz sevirsən?» tək feillə soruşulur, ingiliscədə isə do lazımdır.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Are you like jazz?",
+      "right": "Do you like jazz?",
+      "whyAz": "Are be feilidir. like ilə sualı do açır.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Does she likes rock?",
+      "right": "Does she like rock?",
+      "whyAz": "Does artıq -s daşıyır, ona görə like əsas formada qalır.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "Do she like rock?",
+      "right": "Does she like rock?",
+      "whyAz": "he / she / it ilə Does lazımdır.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "Yes, I like.",
+      "right": "Yes, I do.",
+      "whyAz": "Qısa cavabda like təkrar olunmur, do deyilir.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "What music you like?",
+      "right": "What music do you like?",
+      "whyAz": "Sual sözündən sonra da do lazımdır.",
+      "tag": "question-form"
+    }
+  ],
+  "related": ["g-a1-be-present", "g-a1-subject-pronouns", "g-a1-like-ing"],
+  "testYourselfIds": [
+    "ex-a1-07-005",
+    "ex-a1-07-006",
+    "ex-a1-07-007",
+    "ex-a1-07-008",
+    "ex-a1-07-009",
+    "ex-a1-07-010"
+  ],
+  "taughtIn": ["u-a1-07"]
+}

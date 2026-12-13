@@ -1,0 +1,113 @@
+{
+  "id": "st-a0-03",
+  "level": "A0",
+  "unitId": "u-a0-03",
+  "episode": 3,
+  "titleEn": "I Know This!",
+  "titleAz": "Bunu bilirəm!",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": {
+        "setting": "A busy street in Baku, morning. Taxis, a hotel and a bank along the road.",
+        "characters": ["kamran", "leyla"],
+        "mood": "curious",
+        "altAz": "Bakıda səhər, işlək küçə. Leyla ilə Kamran gəzir. Ətrafda taksilər, otel və bank var."
+      },
+      "paragraphs": [
+        {
+          "id": "st-a0-03-p1",
+          "speaker": "narrator",
+          "en": "Taxi. Hotel. Bank. Pizza.",
+          "az": "Taksi. Otel. Bank. Pitsa."
+        },
+        {
+          "id": "st-a0-03-p2",
+          "speaker": "leyla",
+          "en": "What is this, Kamran?",
+          "az": "Bu nədir, Kamran?"
+        },
+        { "id": "st-a0-03-p3", "speaker": "kamran", "en": "It's a taxi!", "az": "Taksidir!" }
+      ]
+    },
+    {
+      "scene": {
+        "setting": "The same street. Leyla points at a tall building across the road.",
+        "characters": ["kamran", "leyla"],
+        "mood": "proud",
+        "altAz": "Leyla yolun o biri tərəfindəki hündür binanı göstərir. Kamran fəxrlə gülümsəyir."
+      },
+      "paragraphs": [
+        { "id": "st-a0-03-p4", "speaker": "leyla", "en": "And that?", "az": "Bəs o?" },
+        { "id": "st-a0-03-p5", "speaker": "kamran", "en": "That is a hotel!", "az": "O, oteldir!" },
+        { "id": "st-a0-03-p6", "speaker": "kamran", "en": "I know this!", "az": "Bunu bilirəm!" }
+      ]
+    },
+    {
+      "scene": {
+        "setting": "In front of a pizza place. A board shows pizza, coffee, burger and salad.",
+        "characters": ["kamran", "leyla"],
+        "mood": "funny",
+        "altAz": "Pitsaxananın lövhəsində pitsa, qəhvə, burger və salat yazılıb. Leyla pitsanı göstərib soruşur, Kamran başını bulayır."
+      },
+      "paragraphs": [
+        { "id": "st-a0-03-p7", "speaker": "leyla", "en": "Is it a burger?", "az": "Bu burgerdir?" },
+        {
+          "id": "st-a0-03-p8",
+          "speaker": "kamran",
+          "en": "No, it isn't. It's a pizza!",
+          "az": "Xeyr, deyil. Pitsadır!"
+        }
+      ]
+    },
+    {
+      "scene": {
+        "setting": "A clothes shop window. Kamran points at it. Leyla holds up a magazine and laughs.",
+        "characters": ["kamran", "leyla"],
+        "mood": "funny",
+        "altAz": "Kamran geyim mağazasının vitrinini göstərir. Leyla gülüb əlindəki jurnalı qaldırır."
+      },
+      "paragraphs": [
+        {
+          "id": "st-a0-03-p9",
+          "speaker": "kamran",
+          "en": "Look! A magazine!",
+          "az": "Bax! Jurnal!"
+        },
+        { "id": "st-a0-03-p10", "speaker": "leyla", "en": "No, it isn't!", "az": "Xeyr, deyil!" },
+        {
+          "id": "st-a0-03-p11",
+          "speaker": "leyla",
+          "en": "This is a magazine.",
+          "az": "Jurnal budur."
+        }
+      ]
+    },
+    {
+      "scene": {
+        "setting": "Home, evening. Nene drinks tea and laughs. Leyla holds a spoon and puts out her other hand for a bet.",
+        "characters": ["kamran", "leyla", "nene"],
+        "mood": "playful",
+        "altAz": "Axşam evdə. Nənə çay içib gülür. Leyla bir əlində qaşıq tutub, o biri əlini mərc üçün Kamrana uzadır."
+      },
+      "paragraphs": [
+        {
+          "id": "st-a0-03-p12",
+          "speaker": "leyla",
+          "en": "And what is this?",
+          "az": "Bəs bu nədir?"
+        },
+        { "id": "st-a0-03-p13", "speaker": "kamran", "en": "Is it a taxi?", "az": "Taksidir?" },
+        {
+          "id": "st-a0-03-p14",
+          "speaker": "leyla",
+          "en": "No! Not a taxi!",
+          "az": "Yox! Taksi deyil!"
+        }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a0-03-056", "ex-a0-03-057"],
+  "newWordIds": ["w-taxi", "w-hotel", "w-bank", "w-pizza", "w-burger", "w-magazine"],
+  "targetForms": ["This is a", "That is a", "It's a", "Is it a", "No, it isn't"]
+}

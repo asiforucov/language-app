@@ -1,0 +1,454 @@
+[
+  {
+    "id": "w-street", "kind": "word", "lemma": "street", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/striːt/", "uk": "/striːt/" },
+    "respellAz": { "us": "striit" },
+    "forms": { "plural": "streets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["küçə"],
+        "examples": [
+          { "id": "eg-street-1", "en": "Cross the street here.", "az": "Küçəni burada keç.", "highlight": "street", "cefr": "A1" },
+          { "id": "eg-street-2", "en": "The bank is on this street.", "az": "Bank bu küçədədir.", "highlight": "street", "cefr": "A1" },
+          { "id": "eg-street-3", "en": "My street is quiet.", "az": "Mənim küçəm sakitdir.", "highlight": "street", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["cross the street", "on this street", "the second street"],
+    "image": { "kind": "emoji", "value": "1f6e3", "altAz": "uzanan yol" },
+    "cognate": "false",
+    "noteAz": "«street» bir hecadır: «striit». «ii» səsi uzundur, «strit» demə. Üç samit (s-t-r) birlikdə başlayır.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-corner", "kind": "word", "lemma": "corner", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈkɔːrnər/", "uk": "/ˈkɔːnə/" },
+    "respellAz": { "us": "ˈkoornır", "uk": "ˈkoonı" },
+    "forms": { "plural": "corners" },
+    "senses": [
+      { "n": 1, "meaningAz": ["döngə", "künc"],
+        "examples": [
+          { "id": "eg-corner-1", "en": "Turn left at the corner.", "az": "Döngədə sola dön.", "highlight": "corner", "cefr": "A1" },
+          { "id": "eg-corner-2", "en": "The studio is on the corner.", "az": "Studiya döngədədir.", "highlight": "corner", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["at the corner", "on the corner", "the second corner"],
+    "cognate": "false",
+    "noteAz": "«corner» həm küçə döngəsi, həm də otağın küncüdür. Vurğu birinci hecadadır: KOR-nır.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bridge", "kind": "word", "lemma": "bridge", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/brɪdʒ/", "uk": "/brɪdʒ/" },
+    "respellAz": { "us": "bric" },
+    "forms": { "plural": "bridges" },
+    "senses": [
+      { "n": 1, "meaningAz": ["körpü"],
+        "examples": [
+          { "id": "eg-bridge-1", "en": "The school is next to the bridge.", "az": "Məktəb körpünün yanındadır.", "highlight": "bridge", "cefr": "A1" },
+          { "id": "eg-bridge-2", "en": "Go across the bridge.", "az": "Körpüdən keç.", "highlight": "bridge", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["cross the bridge", "across the bridge", "next to the bridge"],
+    "image": { "kind": "emoji", "value": "1f309", "altAz": "gecə körpüsü" },
+    "cognate": "false",
+    "noteAz": "Sondakı «dge» bir səsdir: «c». Sözü «bric» kimi de.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-map", "kind": "word", "lemma": "map", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/mæp/", "uk": "/mæp/" },
+    "respellAz": { "us": "məp" },
+    "forms": { "plural": "maps" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xəritə"],
+        "examples": [
+          { "id": "eg-map-1", "en": "I have a map of Baku.", "az": "Məndə Bakının xəritəsi var.", "highlight": "map", "cefr": "A1" },
+          { "id": "eg-map-2", "en": "Look at the map, please.", "az": "Xəritəyə bax, zəhmət olmasa.", "highlight": "map", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a map of Baku", "look at the map", "a big map"],
+    "image": { "kind": "emoji", "value": "1f5fa", "altAz": "xəritə" },
+    "cognate": "false",
+    "noteAz": "«map» «məp» kimi oxunur. Burada «ə» səsi var, «a» yox.",
+    "themes": ["travel"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-traffic-light", "kind": "word", "lemma": "traffic light", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈtræfɪk ˌlaɪt/", "uk": "/ˈtræfɪk ˌlaɪt/" },
+    "respellAz": { "us": "ˈtrəfik layt" },
+    "forms": { "plural": "traffic lights" },
+    "senses": [
+      { "n": 1, "meaningAz": ["işıqfor"],
+        "usukNote": "Britaniyada çox vaxt cəmdə deyirlər: at the traffic lights.",
+        "examples": [
+          { "id": "eg-traffic-light-1", "en": "Turn right at the traffic light.", "az": "İşıqforda sağa dön.", "highlight": "traffic light", "cefr": "A1" },
+          { "id": "eg-traffic-light-2", "en": "Wait at the traffic light.", "az": "İşıqforda gözlə.", "highlight": "traffic light", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["at the traffic light", "turn at the traffic light", "wait at the traffic light"],
+    "image": { "kind": "emoji", "value": "1f6a6", "altAz": "işıqfor" },
+    "cognate": "false",
+    "noteAz": "«traffic» sözündə vurğu birinci hecadadır: TRƏ-fik. Sondakı «c» «k» kimi oxunur.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-school", "kind": "word", "lemma": "school", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/skuːl/", "uk": "/skuːl/" },
+    "respellAz": { "us": "skuul" },
+    "forms": { "plural": "schools" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məktəb"],
+        "examples": [
+          { "id": "eg-school-1", "en": "The music school is next to the park.", "az": "Musiqi məktəbi parkın yanındadır.", "highlight": "school", "cefr": "A1" },
+          { "id": "eg-school-2", "en": "The children are at school now.", "az": "Uşaqlar indi məktəbdədir.", "highlight": "school", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["go to school", "at school", "near the school"],
+    "image": { "kind": "emoji", "value": "1f3eb", "altAz": "məktəb binası" },
+    "cognate": "false",
+    "noteAz": "«sch» «sk» kimi oxunur: «skuul». Burada «ş» və ya «ç» səsi yoxdur.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hospital", "kind": "word", "lemma": "hospital", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈhɑːspɪtl/", "uk": "/ˈhɒspɪtl/" },
+    "respellAz": { "us": "ˈhaaspitl", "uk": "ˈhospitl" },
+    "forms": { "plural": "hospitals" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xəstəxana"],
+        "examples": [
+          { "id": "eg-hospital-1", "en": "The hospital is near the bridge.", "az": "Xəstəxana körpünün yaxınlığındadır.", "highlight": "hospital", "cefr": "A1" },
+          { "id": "eg-hospital-2", "en": "The nurse works at the hospital.", "az": "Tibb bacısı xəstəxanada işləyir.", "highlight": "hospital", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["go to the hospital", "at the hospital", "near the hospital"],
+    "image": { "kind": "emoji", "value": "1f3e5", "altAz": "xəstəxana binası" },
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: HOS-pi-tal. Sondakı «tal» çox zəif deyilir.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pharmacy", "kind": "word", "lemma": "pharmacy", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈfɑːrməsi/", "uk": "/ˈfɑːməsi/" },
+    "respellAz": { "us": "ˈfaarmısi", "uk": "ˈfaamısi" },
+    "forms": { "plural": "pharmacies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["aptek"],
+        "examples": [
+          { "id": "eg-pharmacy-1", "en": "Is there a pharmacy near here?", "az": "Buralarda aptek varmı?", "highlight": "pharmacy", "cefr": "A1" },
+          { "id": "eg-pharmacy-2", "en": "The pharmacy is on the corner.", "az": "Aptek döngədədir.", "highlight": "pharmacy", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a pharmacy near here", "at the pharmacy", "go to the pharmacy"],
+    "image": { "kind": "emoji", "value": "1f48a", "altAz": "dərman həbi" },
+    "cognate": "partial",
+    "noteAz": "«ph» «f» kimi oxunur: «faarmısi». Vurğu birinci hecadadır.",
+    "themes": ["health", "daily", "travel"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-left", "kind": "word", "lemma": "left", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/left/", "uk": "/left/" },
+    "respellAz": { "us": "left" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sol", "sola"],
+        "examples": [
+          { "id": "eg-left-1", "en": "Turn left at the school.", "az": "Məktəbin yanında sola dön.", "highlight": "left", "cefr": "A1" },
+          { "id": "eg-left-2", "en": "The bank is on the left.", "az": "Bank sol tərəfdədir.", "highlight": "left", "cefr": "A1" },
+          { "id": "eg-left-3", "en": "Look left, then look right.", "az": "Əvvəlcə sola, sonra sağa bax.", "highlight": "left", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["right"],
+    "collocations": ["turn left", "on the left", "look left"],
+    "image": { "kind": "emoji", "value": "2b05", "altAz": "sola ox" },
+    "cognate": "false",
+    "noteAz": "«Turn left» sola dön deməkdir: «to» və «the» yoxdur. Yer üçün isə «on the left» deyilir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-right", "kind": "word", "lemma": "right", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/raɪt/", "uk": "/raɪt/" },
+    "respellAz": { "us": "rayt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sağ", "sağa"],
+        "examples": [
+          { "id": "eg-right-1", "en": "Turn right at the traffic light.", "az": "İşıqforda sağa dön.", "highlight": "right", "cefr": "A1" },
+          { "id": "eg-right-2", "en": "The pharmacy is on the right.", "az": "Aptek sağ tərəfdədir.", "highlight": "right", "cefr": "A1" },
+          { "id": "eg-right-3", "en": "Is the school on the right?", "az": "Məktəb sağ tərəfdədir?", "highlight": "right", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["left"],
+    "collocations": ["turn right", "on the right", "look right"],
+    "image": { "kind": "emoji", "value": "27a1", "altAz": "sağa ox" },
+    "cognate": "false",
+    "noteAz": "«right» həm «sağ», həm də «düzgün» deməkdir: «That's right!» = «Düzdür!». «right now» isə «elə indi» deməkdir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-straight", "kind": "word", "lemma": "straight", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/streɪt/", "uk": "/streɪt/" },
+    "respellAz": { "us": "streyt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["düz"],
+        "examples": [
+          { "id": "eg-straight-1", "en": "Go straight for two minutes.", "az": "İki dəqiqə düz get.", "highlight": "straight", "cefr": "A1" },
+          { "id": "eg-straight-2", "en": "Go straight, then turn left.", "az": "Düz get, sonra sola dön.", "highlight": "straight", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["go straight", "walk straight", "straight, then left"],
+    "image": { "kind": "emoji", "value": "2b06", "altAz": "irəli ox" },
+    "cognate": "false",
+    "noteAz": "«Go straight» və «Go straight ahead» eyni mənadadır. «gh» yazılır, amma oxunmur: «streyt».",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-turn", "kind": "word", "lemma": "turn", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/tɜːrn/", "uk": "/tɜːn/" },
+    "respellAz": { "us": "törn", "uk": "tön" },
+    "forms": { "third": "turns", "ing": "turning", "past": "turned", "pp": "turned" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dönmək"],
+        "examples": [
+          { "id": "eg-turn-1", "en": "Turn left at the bank.", "az": "Bankın yanında sola dön.", "highlight": "Turn", "cefr": "A1" },
+          { "id": "eg-turn-2", "en": "Don't turn right here.", "az": "Burada sağa dönmə.", "highlight": "turn", "cefr": "A1" },
+          { "id": "eg-turn-3", "en": "The bus turns at the corner.", "az": "Avtobus döngədə dönür.", "highlight": "turns", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["turn left", "turn right", "turn at the corner"],
+    "cognate": "false",
+    "noteAz": "«turn left» sola dönmək deməkdir. «turn on» və «turn off» sözlərindəki «turn» də eyni sözdür.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cross", "kind": "word", "lemma": "cross", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/krɔːs/", "uk": "/krɒs/" },
+    "respellAz": { "us": "kroos", "uk": "kros" },
+    "forms": { "third": "crosses", "ing": "crossing", "past": "crossed", "pp": "crossed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["keçmək"],
+        "examples": [
+          { "id": "eg-cross-1", "en": "Cross the bridge, then turn left.", "az": "Körpüdən keç, sonra sola dön.", "highlight": "Cross", "cefr": "A1" },
+          { "id": "eg-cross-2", "en": "Look left and right, then cross.", "az": "Sola və sağa bax, sonra keç.", "highlight": "cross", "cefr": "A1" },
+          { "id": "eg-cross-3", "en": "Don't cross the street here.", "az": "Küçəni burada keçmə.", "highlight": "cross", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["cross the street", "cross the bridge", "don't cross here"],
+    "cognate": "false",
+    "noteAz": "«cross» feildir: Cross the street. «across» yer sözüdür: across the street. İkisini qarışdırma.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-far", "kind": "word", "lemma": "far", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/fɑːr/", "uk": "/fɑː/" },
+    "respellAz": { "us": "faar", "uk": "faa" },
+    "senses": [
+      { "n": 1, "meaningAz": ["uzaq"],
+        "examples": [
+          { "id": "eg-far-1", "en": "Is it far from here?", "az": "Buradan uzaqdır?", "highlight": "far", "cefr": "A1" },
+          { "id": "eg-far-2", "en": "No, it isn't far.", "az": "Yox, uzaq deyil.", "highlight": "far", "cefr": "A1" },
+          { "id": "eg-far-3", "en": "The airport is far from the city.", "az": "Hava limanı şəhərdən uzaqdır.", "highlight": "far", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["near"],
+    "collocations": ["far from here", "not far", "How far is it?"],
+    "cognate": "false",
+    "noteAz": "Azərbaycanca «buradan uzaq» deyirik. İngiliscədə «far from here»: «from» lazımdır.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-near", "kind": "word", "lemma": "near", "pos": "prep", "cefr": "A1",
+    "ipa": { "us": "/nɪr/", "uk": "/nɪə/" },
+    "respellAz": { "us": "nir", "uk": "niə" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaxın", "yaxınlığında"],
+        "examples": [
+          { "id": "eg-near-1", "en": "The cafe is near the station.", "az": "Kafe stansiyanın yaxınlığındadır.", "highlight": "near", "cefr": "A1" },
+          { "id": "eg-near-2", "en": "Is there a bank near here?", "az": "Buralarda bank varmı?", "highlight": "near", "cefr": "A1" },
+          { "id": "eg-near-3", "en": "Is it near?", "az": "Yaxındır?", "highlight": "near", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["far"],
+    "collocations": ["near here", "near the station", "very near"],
+    "cognate": "false",
+    "noteAz": "«near here» buralarda, yaxınlıqda deməkdir. Əksi «far» sözüdür.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-opposite", "kind": "word", "lemma": "opposite", "pos": "prep", "cefr": "A1",
+    "ipa": { "us": "/ˈɑːpəzɪt/", "uk": "/ˈɒpəzɪt/" },
+    "respellAz": { "us": "ˈaapızit", "uk": "ˈopızit" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qarşısında", "üzbəüz"],
+        "usukNote": "Amerikada çox vaxt «across from» deyirlər: The bank is across from the park.",
+        "examples": [
+          { "id": "eg-opposite-1", "en": "The bank is opposite the park.", "az": "Bank parkın qarşısındadır.", "highlight": "opposite", "cefr": "A1" },
+          { "id": "eg-opposite-2", "en": "The hotel is opposite the station.", "az": "Otel stansiyanın qarşısındadır.", "highlight": "opposite", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["opposite the park", "opposite the station", "opposite the school"],
+    "cognate": "false",
+    "noteAz": "Vurğu birinci hecadadır: OP-ə-zit. Yazılışda iki p var: opposite.",
+    "themes": ["travel"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lost", "kind": "word", "lemma": "lost", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/lɔːst/", "uk": "/lɒst/" },
+    "respellAz": { "us": "loost", "uk": "lost" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yolunu itirmiş", "yolunu azmış"],
+        "examples": [
+          { "id": "eg-lost-1", "en": "Excuse me, I'm lost.", "az": "Bağışlayın, yolumu itirmişəm.", "highlight": "lost", "cefr": "A1" },
+          { "id": "eg-lost-2", "en": "Are you lost?", "az": "Yolunuzu itirmisiniz?", "highlight": "lost", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["I'm lost", "Are you lost?"],
+    "cognate": "false",
+    "noteAz": "Azərbaycanca «yolumu itirmişəm» tək feildir. İngiliscədə «I'm lost» deyilir: am + lost.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-take", "kind": "word", "lemma": "take", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/teɪk/", "uk": "/teɪk/" },
+    "respellAz": { "us": "teyk" },
+    "forms": { "third": "takes", "ing": "taking", "past": "took", "pp": "taken" },
+    "senses": [
+      { "n": 1, "meaningAz": ["minmək", "getmək (küçə ilə, yolla)"],
+        "examples": [
+          { "id": "eg-take-1", "en": "Take the metro to the museum.", "az": "Muzeyə metroya min.", "highlight": "Take", "cefr": "A1" },
+          { "id": "eg-take-2", "en": "Take a taxi.", "az": "Taksiyə min.", "highlight": "Take", "cefr": "A1" },
+          { "id": "eg-take-3", "en": "Take the second street on the left.", "az": "Soldan ikinci küçəyə dön.", "highlight": "Take", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["götürmək"],
+        "examples": [
+          { "id": "eg-take-4", "en": "Take your map, please.", "az": "Xəritəni götür, zəhmət olmasa.", "highlight": "Take", "cefr": "A1" },
+          { "id": "eg-take-5", "en": "Take my umbrella.", "az": "Çətirimi götür.", "highlight": "Take", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["take the metro", "take a taxi", "take the first street"],
+    "cognate": "false",
+    "noteAz": "«take the bus» avtobusa minmək deməkdir. Azərbaycanca «-a» (avtobusa) var, ingiliscədə «the bus» kifayətdir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-stop", "kind": "word", "lemma": "stop", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/stɑːp/", "uk": "/stɒp/" },
+    "respellAz": { "us": "staap", "uk": "stop" },
+    "forms": { "third": "stops", "ing": "stopping", "past": "stopped", "pp": "stopped", "plural": "stops" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dayanmaq"],
+        "examples": [
+          { "id": "eg-stop-1", "en": "Stop at the traffic light.", "az": "İşıqforda dayan.", "highlight": "Stop", "cefr": "A1" },
+          { "id": "eg-stop-2", "en": "The bus stops here.", "az": "Avtobus burada dayanır.", "highlight": "stops", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["dayanacaq"],
+        "examples": [
+          { "id": "eg-stop-3", "en": "The bus stop is next to the school.", "az": "Avtobus dayanacağı məktəbin yanındadır.", "highlight": "stop", "cefr": "A1" },
+          { "id": "eg-stop-4", "en": "I wait at the bus stop.", "az": "Mən avtobus dayanacağında gözləyirəm.", "highlight": "stop", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["stop at the traffic light", "bus stop", "stop here"],
+    "image": { "kind": "emoji", "value": "1f6d1", "altAz": "dayan işarəsi" },
+    "cognate": "true",
+    "noteAz": "«stop» sözünə -ing əlavə olanda son p ikilənir: stopping. «bus stop» dayanacaq deməkdir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-first", "kind": "word", "lemma": "first", "pos": "num", "cefr": "A1",
+    "ipa": { "us": "/fɜːrst/", "uk": "/fɜːst/" },
+    "respellAz": { "us": "först", "uk": "föst" },
+    "senses": [
+      { "n": 1, "meaningAz": ["birinci", "ilk"],
+        "examples": [
+          { "id": "eg-first-1", "en": "Take the first street on the left.", "az": "Soldan birinci küçəyə dön.", "highlight": "first", "cefr": "A1" },
+          { "id": "eg-first-2", "en": "First, go straight. Then turn right.", "az": "Əvvəlcə düz get. Sonra sağa dön.", "highlight": "First", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["the first street", "first, go straight"],
+    "image": { "kind": "emoji", "value": "1f947", "altAz": "birinci yer medalı" },
+    "cognate": "false",
+    "noteAz": "«first» «först» kimi oxunur: «ir» səsi «ör» kimidir. «third» sözündə də belədir.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-second", "kind": "word", "lemma": "second", "pos": "num", "cefr": "A1",
+    "ipa": { "us": "/ˈsekənd/", "uk": "/ˈsekənd/" },
+    "respellAz": { "us": "ˈsekınd" },
+    "forms": { "plural": "seconds" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ikinci"],
+        "examples": [
+          { "id": "eg-second-1", "en": "Take the second street on the left.", "az": "Soldan ikinci küçəyə dön.", "highlight": "second", "cefr": "A1" },
+          { "id": "eg-second-2", "en": "Turn right at the second corner.", "az": "İkinci döngədə sağa dön.", "highlight": "second", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["saniyə"],
+        "examples": [
+          { "id": "eg-second-3", "en": "One second, please.", "az": "Bir saniyə, zəhmət olmasa.", "highlight": "second", "cefr": "A1" },
+          { "id": "eg-second-4", "en": "Wait a second!", "az": "Bir saniyə gözlə!", "highlight": "second", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["the second street", "the second corner", "one second"],
+    "image": { "kind": "emoji", "value": "1f948", "altAz": "ikinci yer medalı" },
+    "cognate": "false",
+    "noteAz": "«second» həm «ikinci», həm «saniyə» deməkdir. Vurğu birinci hecadadır: SEK-ınd.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-third", "kind": "word", "lemma": "third", "pos": "num", "cefr": "A1",
+    "ipa": { "us": "/θɜːrd/", "uk": "/θɜːd/" },
+    "respellAz": { "us": "θörd", "uk": "θöd" },
+    "senses": [
+      { "n": 1, "meaningAz": ["üçüncü"],
+        "examples": [
+          { "id": "eg-third-1", "en": "Take the third street on the right.", "az": "Sağdan üçüncü küçəyə dön.", "highlight": "third", "cefr": "A1" },
+          { "id": "eg-third-2", "en": "Leyla's room is on the third floor.", "az": "Leylanın otağı üçüncü mərtəbədədir.", "highlight": "third", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["the third street", "the third floor"],
+    "image": { "kind": "emoji", "value": "1f949", "altAz": "üçüncü yer medalı" },
+    "cognate": "false",
+    "noteAz": "Diqqət: «third» eşidiləndə Azərbaycanca «dörd» sözünə oxşayır, amma «dörd» deyil, üçüncü deməkdir: three, third.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-13",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

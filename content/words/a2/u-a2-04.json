@@ -1,0 +1,606 @@
+[
+  {
+    "id": "w-introduce", "kind": "word", "lemma": "introduce", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˌɪntrəˈduːs/", "uk": "/ˌɪntrəˈdjuːs/" },
+    "respellAz": { "us": "intrıˈduus" },
+    "forms": { "third": "introduces", "ing": "introducing", "past": "introduced", "pp": "introduced" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təqdim etmək", "tanış etmək"],
+        "examples": [
+          { "id": "eg-introduce-1", "en": "Let me introduce myself.", "az": "Özümü təqdim edim.", "highlight": "introduce", "cefr": "A2" },
+          { "id": "eg-introduce-2", "en": "Emma introduces Kamran to the team.", "az": "Emma Kamranı komanda ilə tanış edir.", "highlight": "introduces", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["introduce yourself", "introduce a friend", "let me introduce"],
+    "cognate": "false",
+    "noteAz": "«Introduce yourself» özünü təqdim etməkdir. Kimisə tanış edəndə «to» işlənir: «introduce Kamran to Emma». Vurğu üçüncü hecadadır.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-role", "kind": "word", "lemma": "role", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/roʊl/", "uk": "/rəʊl/" },
+    "respellAz": { "us": "roul" },
+    "forms": { "plural": "roles" },
+    "senses": [
+      { "n": 1, "meaningAz": ["vəzifə", "rol"],
+        "examples": [
+          { "id": "eg-role-1", "en": "What's your role here?", "az": "Burada vəzifən nədir?", "highlight": "role", "cefr": "A2" },
+          { "id": "eg-role-2", "en": "Everyone in the team has a role.", "az": "Komandada hər kəsin öz vəzifəsi var.", "highlight": "role", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["my role", "your role in the team", "an important role"],
+    "cognate": "true",
+    "noteAz": "«Role» komandadakı vəzifə və ya rol deməkdir. «Job» isə işin, peşənin özüdür.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-member", "kind": "word", "lemma": "member", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈmɛmbər/", "uk": "/ˈmɛmbə/" },
+    "respellAz": { "us": "ˈmembır" },
+    "forms": { "plural": "members" },
+    "senses": [
+      { "n": 1, "meaningAz": ["üzv", "komanda üzvü"],
+        "examples": [
+          { "id": "eg-member-1", "en": "Kamran is a new member of the team.", "az": "Kamran komandanın yeni üzvüdür.", "highlight": "member", "cefr": "A2" },
+          { "id": "eg-member-2", "en": "Every member of the team has a desk.", "az": "Komandanın hər üzvünün öz masası var.", "highlight": "member", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a team member", "a new member", "member of the team"],
+    "cognate": "false",
+    "noteAz": "«Member of the team» və «team member» eyni mənanı verir: komandanın üzvü.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-mentor", "kind": "word", "lemma": "mentor", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈmɛntɔːr/", "uk": "/ˈmɛntɔː/" },
+    "respellAz": { "us": "ˈmentoor" },
+    "forms": { "plural": "mentors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mentor", "yol göstərən təcrübəli həmkar"],
+        "examples": [
+          { "id": "eg-mentor-1", "en": "Marcus is Kamran's mentor.", "az": "Marcus Kamranın mentorudur.", "highlight": "mentor", "cefr": "A2" },
+          { "id": "eg-mentor-2", "en": "A good mentor answers your questions.", "az": "Yaxşı mentor suallarına cavab verir.", "highlight": "mentor", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a good mentor", "my mentor", "find a mentor"],
+    "cognate": "true",
+    "noteAz": "Mentor yeni gələnə kömək edən təcrübəli iş yoldaşıdır. Vurğu birinci hecadadır: MEN-tor.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-senior", "kind": "word", "lemma": "senior", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈsiːnjər/", "uk": "/ˈsiːniə/" },
+    "respellAz": { "us": "ˈsiinyır" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təcrübəli", "vəzifəcə yuxarı"],
+        "examples": [
+          { "id": "eg-senior-1", "en": "Marcus is a senior engineer.", "az": "Marcus təcrübəli mühəndisdir.", "highlight": "senior", "cefr": "A2" },
+          { "id": "eg-senior-2", "en": "A senior developer has many years of experience.", "az": "Təcrübəli proqramçının illərlə iş təcrübəsi olur.", "highlight": "senior", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a senior engineer", "a senior developer", "senior manager"],
+    "antonyms": ["junior"],
+    "cognate": "partial",
+    "noteAz": "İş elanlarında «senior» təcrübəli və vəzifəcə yuxarı işçidir. Əksi: «junior», yəni yeni başlayan.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-founder", "kind": "word", "lemma": "founder", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈfaʊndər/", "uk": "/ˈfaʊndə/" },
+    "respellAz": { "us": "ˈfaundır" },
+    "forms": { "plural": "founders" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qurucu", "təsisçi"],
+        "examples": [
+          { "id": "eg-founder-1", "en": "Olivia Bennett is the founder of Orbit Labs.", "az": "Olivia Bennett Orbit Labs şirkətinin qurucusudur.", "highlight": "founder", "cefr": "A2" },
+          { "id": "eg-founder-2", "en": "A founder needs a big idea.", "az": "Qurucuya böyük ideya lazımdır.", "highlight": "founder", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["founder and CEO", "the founder of a startup", "a company founder"],
+    "cognate": "false",
+    "noteAz": "«Founder» şirkəti quran adamdır. «Founder and CEO» deyəndə qurucu eyni zamanda şirkəti idarə edir.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ceo", "kind": "word", "lemma": "CEO", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˌsiː iː ˈoʊ/", "uk": "/ˌsiː iː ˈəʊ/" },
+    "respellAz": { "us": "sii ii ˈou" },
+    "forms": { "plural": "CEOs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baş direktor", "icraçı direktor"],
+        "examples": [
+          { "id": "eg-ceo-1", "en": "Olivia is the CEO of Orbit Labs.", "az": "Olivia Orbit Labs şirkətinin baş direktorudur.", "highlight": "CEO", "cefr": "A2" },
+          { "id": "eg-ceo-2", "en": "The CEO talks to the team on Mondays.", "az": "Baş direktor bazar ertəsi günləri komanda ilə söhbət edir.", "highlight": "CEO", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the CEO of a company", "founder and CEO", "a new CEO"],
+    "cognate": "partial",
+    "noteAz": "«CEO» hərf-hərf oxunur: «sii-ii-ou». Bu, şirkətin ən yüksək rəhbəridir.",
+    "themes": ["business"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-product", "kind": "word", "lemma": "product", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈprɑːdʌkt/", "uk": "/ˈprɒdʌkt/" },
+    "respellAz": { "us": "ˈpraadakt" },
+    "forms": { "plural": "products" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məhsul"],
+        "examples": [
+          { "id": "eg-product-1", "en": "Emma is the product manager.", "az": "Emma məhsul meneceridir.", "highlight": "product", "cefr": "A2" },
+          { "id": "eg-product-2", "en": "Our product is an app for musicians.", "az": "Bizim məhsulumuz musiqiçilər üçün tətbiqdir.", "highlight": "product", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["product manager", "a new product", "our product"],
+    "image": { "kind": "emoji", "value": "1f4e6", "altAz": "bağlama qutusu" },
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: PROD-uct. Texnologiyada «product» tətbiq və ya xidmət kimi hazır məhsuldur.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-startup", "kind": "word", "lemma": "startup", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈstɑːrtʌp/", "uk": "/ˈstɑːtʌp/" },
+    "respellAz": { "us": "ˈstaartap" },
+    "forms": { "plural": "startups" },
+    "senses": [
+      { "n": 1, "meaningAz": ["startap", "yeni qurulan kiçik şirkət"],
+        "examples": [
+          { "id": "eg-startup-1", "en": "Orbit Labs is a small startup in London.", "az": "Orbit Labs Londonda kiçik bir startapdır.", "highlight": "startup", "cefr": "A2" },
+          { "id": "eg-startup-2", "en": "A startup has a small team and a big idea.", "az": "Startapın komandası kiçik, ideyası isə böyük olur.", "highlight": "startup", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a tech startup", "work at a startup", "a small startup"],
+    "image": { "kind": "emoji", "value": "1f680", "altAz": "havaya qalxan raket" },
+    "cognate": "true",
+    "noteAz": "«Startup» yeni qurulmuş, kiçik və sürətlə böyüməyə çalışan şirkətdir. Vurğu birinci hecadadır.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-gamer", "kind": "word", "lemma": "gamer", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈɡeɪmər/", "uk": "/ˈɡeɪmə/" },
+    "respellAz": { "us": "ˈgeymır" },
+    "forms": { "plural": "gamers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kompüter oyunçusu", "oyun həvəskarı"],
+        "examples": [
+          { "id": "eg-gamer-1", "en": "Marcus is a gamer. He plays games every night.", "az": "Marcus kompüter oyunçusudur. O, hər gecə oyun oynayır.", "highlight": "gamer", "cefr": "A2" },
+          { "id": "eg-gamer-2", "en": "I'm not a gamer, but I like chess.", "az": "Mən kompüter oyunçusu deyiləm, amma şahmatı sevirəm.", "highlight": "gamer", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a big gamer", "a gamer and a drummer", "a game developer"],
+    "image": { "kind": "emoji", "value": "1f3ae", "altAz": "oyun pultu" },
+    "cognate": "true",
+    "noteAz": "«Gamer» kompüter və ya telefon oyunlarını çox sevən adamdır. Vurğu birinci hecadadır.",
+    "themes": ["games", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-joke", "kind": "word", "lemma": "joke", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/dʒoʊk/", "uk": "/dʒəʊk/" },
+    "respellAz": { "us": "couk" },
+    "forms": { "plural": "jokes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["zarafat", "lətifə"],
+        "examples": [
+          { "id": "eg-joke-1", "en": "Marcus loves bad jokes.", "az": "Marcus məzəsiz zarafatları çox sevir.", "highlight": "jokes", "cefr": "A2" },
+          { "id": "eg-joke-2", "en": "Do you know a good joke?", "az": "Yaxşı lətifə bilirsən?", "highlight": "joke", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["tell a joke", "a bad joke", "a good joke"],
+    "cognate": "false",
+    "noteAz": "«Tell a joke» zarafat etmək və ya lətifə danışmaq deməkdir. «Bad joke» çox vaxt məzəsiz, amma sevimli zarafat deməkdir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-serious", "kind": "word", "lemma": "serious", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈsɪriəs/", "uk": "/ˈsɪəriəs/" },
+    "respellAz": { "us": "ˈsiriıs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ciddi"],
+        "examples": [
+          { "id": "eg-serious-1", "en": "Olivia is very serious at work.", "az": "Olivia işdə çox ciddidir.", "highlight": "serious", "cefr": "A2" },
+          { "id": "eg-serious-2", "en": "This is a serious problem.", "az": "Bu ciddi problemdir.", "highlight": "serious", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a serious person", "a serious problem", "very serious"],
+    "antonyms": ["funny"],
+    "cognate": "false",
+    "noteAz": "«Serious» ciddi adam üçün də, ciddi problem üçün də işlənir. Vurğu birinci hecadadır: SE-ri-ous.",
+    "themes": ["people", "business"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-quick", "kind": "word", "lemma": "quick", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/kwɪk/", "uk": "/kwɪk/" },
+    "respellAz": { "us": "kwik" },
+    "forms": { "comp": "quicker", "sup": "quickest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tez", "qısa", "sürətli"],
+        "examples": [
+          { "id": "eg-quick-1", "en": "Can I ask a quick question?", "az": "Qısa bir sual verə bilərəm?", "highlight": "quick", "cefr": "A2" },
+          { "id": "eg-quick-2", "en": "Emma gives Kamran a quick tour.", "az": "Emma Kamrana ofisi qısaca gəzdirir.", "highlight": "quick", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a quick question", "a quick tour", "a quick break"],
+    "antonyms": ["slow"],
+    "cognate": "false",
+    "noteAz": "«Quick» vaxtı az çəkən şey üçündür: «quick question», «quick tour». Sürət üçün «fast» da deyilir.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-list", "kind": "word", "lemma": "list", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/lɪst/", "uk": "/lɪst/" },
+    "respellAz": { "us": "list" },
+    "forms": { "plural": "lists" },
+    "senses": [
+      { "n": 1, "meaningAz": ["siyahı"],
+        "examples": [
+          { "id": "eg-list-1", "en": "Emma likes lists.", "az": "Emma siyahıları sevir.", "highlight": "lists", "cefr": "A2" },
+          { "id": "eg-list-2", "en": "There are three things on my list.", "az": "Siyahımda üç şey var.", "highlight": "list", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a to-do list", "write a list", "on my list"],
+    "image": { "kind": "emoji", "value": "1f4dd", "altAz": "siyahı yazılmış vərəq" },
+    "cognate": "false",
+    "noteAz": "«To-do list» görüləcək işlərin siyahısıdır. Cəmi: «lists».",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-prefer", "kind": "word", "lemma": "prefer", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/prɪˈfɜːr/", "uk": "/prɪˈfɜː/" },
+    "respellAz": { "us": "priˈför" },
+    "forms": { "third": "prefers", "ing": "preferring", "past": "preferred", "pp": "preferred" },
+    "senses": [
+      { "n": 1, "meaningAz": ["üstünlük vermək", "daha çox sevmək"],
+        "examples": [
+          { "id": "eg-prefer-1", "en": "I prefer tea, but Marcus prefers coffee.", "az": "Mən çaya üstünlük verirəm, Marcus isə qəhvəyə.", "highlight": "prefer", "cefr": "A2" },
+          { "id": "eg-prefer-2", "en": "Emma prefers short meetings.", "az": "Emma qısa iclaslara üstünlük verir.", "highlight": "prefers", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["I prefer tea", "prefer coffee", "prefer short meetings"],
+    "cognate": "false",
+    "noteAz": "«Prefer» hərəkət yox, vəziyyət bildirir: «I'm preferring» deyilmir. Həmişə sadə forma: «I prefer tea».",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-remember", "kind": "word", "lemma": "remember", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rɪˈmɛmbər/", "uk": "/rɪˈmɛmbə/" },
+    "respellAz": { "us": "riˈmembır" },
+    "forms": { "third": "remembers", "ing": "remembering", "past": "remembered", "pp": "remembered" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xatırlamaq", "yadında saxlamaq"],
+        "examples": [
+          { "id": "eg-remember-1", "en": "Do you remember my name?", "az": "Adımı xatırlayırsan?", "highlight": "remember", "cefr": "A2" },
+          { "id": "eg-remember-2", "en": "I don't remember the password.", "az": "Parolu xatırlamıram.", "highlight": "remember", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["remember a name", "remember the password", "I don't remember"],
+    "antonyms": ["forget"],
+    "cognate": "false",
+    "noteAz": "«Remember» də vəziyyət bildirir: «I remember». «I'm remembering» deyilmir. Əksi: «forget».",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-software", "kind": "word", "lemma": "software", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈsɔːftwɛr/", "uk": "/ˈsɒftweə/" },
+    "respellAz": { "us": "ˈsooftwer" },
+    "senses": [
+      { "n": 1, "meaningAz": ["proqram təminatı", "proqram"],
+        "examples": [
+          { "id": "eg-software-1", "en": "Orbit Labs makes music software.", "az": "Orbit Labs şirkəti musiqi üçün proqram təminatı hazırlayır.", "highlight": "software", "cefr": "A2" },
+          { "id": "eg-software-2", "en": "Is this software free?", "az": "Bu proqram pulsuzdur?", "highlight": "software", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["music software", "new software", "free software"],
+    "cognate": "partial",
+    "noteAz": "«Software» sayılmayan isimdir: «a software» və «softwares» deyilmir. Vurğu birinci hecadadır.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-app", "kind": "word", "lemma": "app", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/æp/", "uk": "/æp/" },
+    "respellAz": { "us": "əp" },
+    "forms": { "plural": "apps" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tətbiq", "mobil tətbiq"],
+        "examples": [
+          { "id": "eg-app-1", "en": "Tempo is an app for musicians.", "az": "Tempo musiqiçilər üçün tətbiqdir.", "highlight": "app", "cefr": "A2" },
+          { "id": "eg-app-2", "en": "I use this app every day.", "az": "Bu tətbiqdən hər gün istifadə edirəm.", "highlight": "app", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a music app", "download an app", "use an app"],
+    "image": { "kind": "emoji", "value": "1f4f1", "altAz": "ekranında tətbiq olan telefon" },
+    "cognate": "true",
+    "noteAz": "«App» sözü «application» sözünün qısaltmasıdır. Telefon və kompüter üçün işlənir.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tool", "kind": "word", "lemma": "tool", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/tuːl/", "uk": "/tuːl/" },
+    "respellAz": { "us": "tuul" },
+    "forms": { "plural": "tools" },
+    "senses": [
+      { "n": 1, "meaningAz": ["alət", "vasitə"],
+        "examples": [
+          { "id": "eg-tool-1", "en": "We use a new tool for tests.", "az": "Testlər üçün yeni alətdən istifadə edirik.", "highlight": "tool", "cefr": "A2" },
+          { "id": "eg-tool-2", "en": "A good tool saves time.", "az": "Yaxşı alət vaxta qənaət edir.", "highlight": "tool", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a useful tool", "a tool for tests", "work tools"],
+    "image": { "kind": "emoji", "value": "1f527", "altAz": "qayka açarı" },
+    "cognate": "false",
+    "noteAz": "«Tool» əl alətinə də, proqram alətinə də deyilir. İş yerində çox vaxt proqram alətidir.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-feature", "kind": "word", "lemma": "feature", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈfiːtʃər/", "uk": "/ˈfiːtʃə/" },
+    "respellAz": { "us": "ˈfiiçır" },
+    "forms": { "plural": "features" },
+    "senses": [
+      { "n": 1, "meaningAz": ["funksiya", "xüsusiyyət"],
+        "examples": [
+          { "id": "eg-feature-1", "en": "Kamran is building a new feature.", "az": "Kamran yeni funksiya hazırlayır.", "highlight": "feature", "cefr": "A2" },
+          { "id": "eg-feature-2", "en": "This app has a great feature.", "az": "Bu tətbiqin əla funksiyası var.", "highlight": "feature", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a new feature", "build a feature", "the best feature"],
+    "cognate": "false",
+    "noteAz": "«Feature» proqramın bir funksiyasıdır: yeni düymə, yeni imkan. Vurğu birinci hecadadır.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bug", "kind": "word", "lemma": "bug", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/bʌɡ/", "uk": "/bʌɡ/" },
+    "respellAz": { "us": "baq" },
+    "forms": { "plural": "bugs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["proqram xətası", "böcək"],
+        "examples": [
+          { "id": "eg-bug-1", "en": "Marcus is fixing a bug.", "az": "Marcus proqramdakı xətanı düzəldir.", "highlight": "bug", "cefr": "A2" },
+          { "id": "eg-bug-2", "en": "A small bug can stop the app.", "az": "Kiçik xəta tətbiqi dayandıra bilər.", "highlight": "bug", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["fix a bug", "a small bug", "find a bug"],
+    "image": { "kind": "emoji", "value": "1f41b", "altAz": "böcək" },
+    "cognate": "false",
+    "noteAz": "«Bug» əslində böcək deməkdir. Proqramda isə xəta mənasında işlənir.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-user", "kind": "word", "lemma": "user", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈjuːzər/", "uk": "/ˈjuːzə/" },
+    "respellAz": { "us": "ˈyuuzır" },
+    "forms": { "plural": "users" },
+    "senses": [
+      { "n": 1, "meaningAz": ["istifadəçi"],
+        "examples": [
+          { "id": "eg-user-1", "en": "Tempo has many users.", "az": "Tempo tətbiqinin çoxlu istifadəçisi var.", "highlight": "users", "cefr": "A2" },
+          { "id": "eg-user-2", "en": "A good app helps its users.", "az": "Yaxşı tətbiq öz istifadəçilərinə kömək edir.", "highlight": "users", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["app users", "a new user", "many users"],
+    "image": { "kind": "emoji", "value": "1f464", "altAz": "insan silueti" },
+    "cognate": "partial",
+    "noteAz": "«User» sözü «use» feilindən düzəlib: «use» istifadə etməkdir, «user» isə istifadə edən adamdır.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-mouse", "kind": "word", "lemma": "mouse", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/maʊs/", "uk": "/maʊs/" },
+    "respellAz": { "us": "maus" },
+    "forms": { "plural": "mice" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kompüter siçanı", "siçan"],
+        "examples": [
+          { "id": "eg-mouse-1", "en": "Marcus gives Kamran a mouse.", "az": "Marcus Kamrana kompüter siçanı verir.", "highlight": "mouse", "cefr": "A2" },
+          { "id": "eg-mouse-2", "en": "I use a mouse and a keyboard.", "az": "Mən siçan və klaviatura ilə işləyirəm.", "highlight": "mouse", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a computer mouse", "a mouse and a keyboard", "click the mouse"],
+    "image": { "kind": "emoji", "value": "1f5b1", "altAz": "kompüter siçanı" },
+    "cognate": "false",
+    "noteAz": "«Mouse» həm kompüter siçanı, həm də heyvandır. Cəmi qaydasızdır: «mice».",
+    "themes": ["it"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-calendar", "kind": "word", "lemma": "calendar", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkæləndər/", "uk": "/ˈkæləndə/" },
+    "respellAz": { "us": "ˈkəlındır" },
+    "forms": { "plural": "calendars" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təqvim", "iş təqvimi"],
+        "examples": [
+          { "id": "eg-calendar-1", "en": "Check the team calendar, please.", "az": "Zəhmət olmasa, komanda təqvimini yoxla.", "highlight": "calendar", "cefr": "A2" },
+          { "id": "eg-calendar-2", "en": "There are three meetings in my calendar today.", "az": "Bu gün təqvimimdə üç iclas var.", "highlight": "calendar", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the team calendar", "a shared calendar", "in my calendar"],
+    "image": { "kind": "emoji", "value": "1f4c5", "altAz": "təqvim vərəqi" },
+    "cognate": "true",
+    "noteAz": "«Calendar» iş yerində iclasların yazıldığı təqvimdir. Vurğu birinci hecadadır: CAL-en-dar.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-schedule", "kind": "word", "lemma": "schedule", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈskɛdʒuːl/", "uk": "/ˈʃɛdjuːl/" },
+    "respellAz": { "us": "ˈskecuul" },
+    "forms": { "plural": "schedules" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cədvəl", "iş qrafiki"],
+        "usukNote": "Britaniyada «şedyul», Amerikada «skedyul» kimi deyirlər.",
+        "examples": [
+          { "id": "eg-schedule-1", "en": "Here is today's schedule.", "az": "Bu da bu günün cədvəli.", "highlight": "schedule", "cefr": "A2" },
+          { "id": "eg-schedule-2", "en": "My schedule is easy this week.", "az": "Bu həftə cədvəlim rahatdır.", "highlight": "schedule", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["today's schedule", "a busy schedule", "my schedule"],
+    "image": { "kind": "emoji", "value": "1f4cb", "altAz": "siyahısı olan lövhə" },
+    "cognate": "false",
+    "noteAz": "«Schedule» günün və ya həftənin cədvəlidir. Yazılışdakı «sch» Amerikada «sk», Britaniyada «ş» kimi oxunur.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tour", "kind": "word", "lemma": "tour", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/tʊr/", "uk": "/tʊə/" },
+    "respellAz": { "us": "tur" },
+    "forms": { "plural": "tours" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gəzinti (bələdçi ilə)", "tur"],
+        "examples": [
+          { "id": "eg-tour-1", "en": "Emma gives Kamran a tour of the office.", "az": "Emma Kamrana ofisi gəzdirir.", "highlight": "tour", "cefr": "A2" },
+          { "id": "eg-tour-2", "en": "We take a tour of the studio.", "az": "Biz studiya turuna gedirik.", "highlight": "tour", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["give a tour", "take a tour", "a quick tour"],
+    "cognate": "true",
+    "noteAz": "«Tour» göstərilən qısa gəzintidir: «give a tour» (gəzdirmək), «take a tour» (turda iştirak etmək).",
+    "themes": ["business", "travel"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-manage", "kind": "word", "lemma": "manage", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈmænɪdʒ/", "uk": "/ˈmænɪdʒ/" },
+    "respellAz": { "us": "ˈmənic" },
+    "forms": { "third": "manages", "ing": "managing", "past": "managed", "pp": "managed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["idarə etmək", "rəhbərlik etmək"],
+        "examples": [
+          { "id": "eg-manage-1", "en": "Emma manages the product.", "az": "Emma məhsulu idarə edir.", "highlight": "manages", "cefr": "A2" },
+          { "id": "eg-manage-2", "en": "Who manages the project?", "az": "Layihəni kim idarə edir?", "highlight": "manages", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["manager"],
+    "collocations": ["manage a team", "manage a project", "manage the product"],
+    "cognate": "partial",
+    "noteAz": "«Manage» idarə etməkdir. «Manager» sözünü artıq bilirsən: «manager» «manage» edən adamdır.",
+    "themes": ["business"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-explain", "kind": "word", "lemma": "explain", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ɪkˈspleɪn/", "uk": "/ɪkˈspleɪn/" },
+    "respellAz": { "us": "ikˈspleyn" },
+    "forms": { "third": "explains", "ing": "explaining", "past": "explained", "pp": "explained" },
+    "senses": [
+      { "n": 1, "meaningAz": ["izah etmək", "başa salmaq"],
+        "examples": [
+          { "id": "eg-explain-1", "en": "Marcus explains the code to Kamran.", "az": "Marcus kodu Kamrana izah edir.", "highlight": "explains", "cefr": "A2" },
+          { "id": "eg-explain-2", "en": "Can you explain this word?", "az": "Bu sözü izah edə bilərsən?", "highlight": "explain", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["explain the code", "explain a word", "explain to me"],
+    "cognate": "false",
+    "noteAz": "Qayda: «explain» + nəyi + «to» + kimə: «explain the code to me». «Explain me the code» deyilmir.",
+    "themes": ["business", "study"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-organize", "kind": "word", "lemma": "organize", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈɔːrɡənaɪz/", "uk": "/ˈɔːɡənaɪz/" },
+    "respellAz": { "us": "ˈoorqınayz" },
+    "forms": { "third": "organizes", "ing": "organizing", "past": "organized", "pp": "organized" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təşkil etmək", "nizama salmaq"],
+        "usukNote": "Britaniyada çox vaxt «organise» yazırlar.",
+        "examples": [
+          { "id": "eg-organize-1", "en": "Emma organizes the work of the team.", "az": "Emma komandanın işini təşkil edir.", "highlight": "organizes", "cefr": "A2" },
+          { "id": "eg-organize-2", "en": "I organize my day with a list.", "az": "Günümü siyahı ilə nizama salıram.", "highlight": "organize", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["organize the work", "organize a meeting", "organize my day"],
+    "cognate": "true",
+    "noteAz": "«Organize» işi və ya günü nizama salmaq deməkdir. Vurğu birinci hecadadır.",
+    "themes": ["business"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sell", "kind": "word", "lemma": "sell", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/sɛl/", "uk": "/sɛl/" },
+    "respellAz": { "us": "sel" },
+    "forms": { "third": "sells", "ing": "selling", "past": "sold", "pp": "sold" },
+    "senses": [
+      { "n": 1, "meaningAz": ["satmaq"],
+        "examples": [
+          { "id": "eg-sell-1", "en": "Musicians sell their music on Tempo.", "az": "Musiqiçilər musiqilərini Tempo tətbiqində satırlar.", "highlight": "sell", "cefr": "A2" },
+          { "id": "eg-sell-2", "en": "We don't sell tickets here.", "az": "Biz burada bilet satmırıq.", "highlight": "sell", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["sell music", "sell tickets", "sell online"],
+    "antonyms": ["buy"],
+    "cognate": "false",
+    "noteAz": "«Sell» satmaq, «buy» almaq deməkdir. Keçmiş zamanı: «sold».",
+    "themes": ["business", "money"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-currently", "kind": "word", "lemma": "currently", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈkɜːrəntli/", "uk": "/ˈkʌrəntli/" },
+    "respellAz": { "us": "ˈkörıntli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hazırda", "hal-hazırda"],
+        "examples": [
+          { "id": "eg-currently-1", "en": "I'm currently working on a new feature.", "az": "Hazırda yeni funksiya üzərində işləyirəm.", "highlight": "currently", "cefr": "A2" },
+          { "id": "eg-currently-2", "en": "Emma is currently in a meeting.", "az": "Emma hazırda iclasdadır.", "highlight": "currently", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["currently working on", "currently busy", "currently in a meeting"],
+    "cognate": "partial",
+    "noteAz": "«Currently» ilə «at the moment» eyni mənadadır və çox vaxt davam edən formada işlənir.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-04",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

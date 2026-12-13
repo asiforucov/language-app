@@ -1,0 +1,79 @@
+{
+  "ipa-us": {
+    "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/master/data/en_US.txt",
+    "file": "ipa-en_US.txt",
+    "licence": "MIT (CMUdict derived)",
+    "date": "2026-12-11",
+    "sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67"
+  },
+  "ipa-uk": {
+    "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/master/data/en_UK.txt",
+    "file": "ipa-en_UK.txt",
+    "licence": "MIT",
+    "date": "2026-12-11",
+    "sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77"
+  },
+  "freq": {
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+    "file": "freq-en-50k.txt",
+    "licence": "CC BY-SA 4.0 (OpenSubtitles counts)",
+    "date": "2026-12-11",
+    "sha256": "5351ff405b1126ef555791dd4d9798a48e3e9a501a9fc481a9da957752cfb458"
+  },
+  "cefrj": {
+    "url": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-vocabulary-profile-1.5.csv",
+    "file": "cefrj-vocab.csv",
+    "licence": "CEFR-J, Tono Laboratory TUFS, free with citation",
+    "date": "2026-12-11",
+    "sha256": "b0dd3c635f1c9a4fdf1490c7e5b7c48e8bbe55b652ad0c9860a95f98e10ae498"
+  },
+  "octanove": {
+    "url": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/octanove-vocabulary-profile-c1c2-1.0.csv",
+    "file": "octanove-c1c2.csv",
+    "licence": "Octanove Labs, free with citation",
+    "date": "2026-12-11",
+    "sha256": "18c33a407f2f89f7b8de9671c6d45fe3ea0bce45e7d2d7dcaab48d73e0f7b380"
+  },
+  "tat-aze": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/aze/aze_sentences.tsv.bz2",
+    "file": "tatoeba-aze.tsv",
+    "licence": "CC BY 2.0 FR",
+    "date": "2026-12-11",
+    "sha256": "c1f9a829782ca0bb6d32d12dc688fb5939cd1e4074366ece20ecc7096c5ae15d"
+  },
+  "tat-links": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/aze/aze-eng_links.tsv.bz2",
+    "file": "tatoeba-aze-eng-links.tsv",
+    "licence": "CC BY 2.0 FR",
+    "date": "2026-12-11",
+    "sha256": "20e670cc88b151e659cab0f7d6951e3724f3fbc49519b36e0b20a50ae94ef35f"
+  },
+  "tat-eng": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+    "file": "tatoeba-eng.tsv",
+    "licence": "CC BY 2.0 FR",
+    "date": "2026-12-11",
+    "sha256": "af42e5364e65df6b6c8b0ac5b1c1e28dcd080e10fe67e3e7748d2846fc67419b"
+  },
+  "wikt-az": {
+    "url": "https://kaikki.org/dictionary/Azerbaijani/kaikki.org-dictionary-Azerbaijani.jsonl",
+    "file": "wikt-az.jsonl",
+    "licence": "CC BY-SA (Wiktionary)",
+    "date": "2026-12-11",
+    "sha256": "8b17fec6310f7285fcbd8a08aa09f1c65fe3b98778bc1fa129b3de20bb50321e"
+  },
+  "wikt-en-az": {
+    "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl (filtered)",
+    "file": "wikt-en-az.jsonl",
+    "licence": "CC BY-SA (Wiktionary)",
+    "date": "2026-12-11",
+    "sha256": "186218a572e3b2b349f50da202a07f4870f443c577bd979e3814e7e090919699"
+  },
+  "wikt-en-meta": {
+    "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl (filtered)",
+    "file": "wikt-en-meta.jsonl",
+    "licence": "CC BY-SA (Wiktionary)",
+    "date": "2026-12-12",
+    "sha256": "3e7d93d200ab89434408e6311930bdf5635d465d5f187a1a403f479e51b753fe"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-03", "level": "A1", "unitId": "u-a1-03", "episode": 3,
+  "titleEn": "Kamran's Family", "titleAz": "Kamranın ailəsi",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening. Kamran holds a family photo up to the laptop camera. Leyla leans in beside him. Nene sits on the sofa behind them.", "characters": ["kamran", "leyla", "nene"], "mood": "playful", "altAz": "Axşam, Kamranın otağı. Kamran ailə şəklini noutbukun kamerasına tutub. Leyla onun yanında dayanıb, Nənə isə arxada divanda oturub." },
+      "paragraphs": [
+        { "id": "st-a1-03-p1", "speaker": "narrator", "en": "This is Kamran's family.", "az": "Bu, Kamranın ailəsidir." },
+        { "id": "st-a1-03-p2", "speaker": "kamran", "en": "This is my sister. Her name is Leyla.", "az": "Bu, mənim bacımdır. Onun adı Leyladır." },
+        { "id": "st-a1-03-p3", "speaker": "leyla", "en": "Hi! I'm Kamran's sister. I'm twenty-two.", "az": "Salam! Mən Kamranın bacısıyam. Mən iyirmi iki yaşındayam." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room. Kamran points at Nene on the sofa. Leyla covers her mouth to hide a laugh. Nene waves, because she hears her name.", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Kamran divandakı Nənəni göstərir. Leyla gülməyini gizlətmək üçün ağzını tutur. Nənə öz adını eşidib əl edir." },
+      "paragraphs": [
+        { "id": "st-a1-03-p4", "speaker": "kamran", "en": "And this is my grandmother. His name is Nene.", "az": "Bu da mənim nənəmdir. Onun adı Nənədir." },
+        { "id": "st-a1-03-p5", "speaker": "leyla", "en": "Her name, Kamran! She is our grandmother.", "az": "«His» yox, «her», Kamran! O, bizim nənəmizdir." },
+        { "id": "st-a1-03-p6", "speaker": "kamran", "en": "Sorry! Her name is Nene.", "az": "Bağışla! Onun adı Nənədir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room. Leyla acts like a strict teacher with a notebook. Kamran sits up straight. Nene watches them and nods.", "characters": ["kamran", "leyla", "nene"], "mood": "playful", "altAz": "Leyla dəftəri ciddi müəllim kimi tutub. Kamran düz oturub. Nənə hər ikisinə baxıb başını tərpədir." },
+      "paragraphs": [
+        { "id": "st-a1-03-p7", "speaker": "leyla", "en": "Good! How old is she?", "az": "Yaxşı! O, neçə yaşındadır?" },
+        { "id": "st-a1-03-p8", "speaker": "kamran", "en": "She is seventy.", "az": "O, yetmiş yaşındadır." },
+        { "id": "st-a1-03-p9", "speaker": "leyla", "en": "Is she kind?", "az": "O, mehribandır?" },
+        { "id": "st-a1-03-p10", "speaker": "kamran", "en": "Yes, she is. She is very kind and very funny.", "az": "Bəli, mehribandır. O, çox mehriban və çox məzəlidir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room. All three sit together on the sofa. Nene puts an arm around Kamran and Leyla.", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Üçü də divanda yan-yana oturub. Nənə Kamranı və Leylanı qucaqlayır." },
+      "paragraphs": [
+        { "id": "st-a1-03-p11", "speaker": "leyla", "en": "Our family is small, but very happy.", "az": "Bizim ailəmiz kiçikdir, amma çox xoşbəxtdir." },
+        { "id": "st-a1-03-p12", "speaker": "narrator", "en": "Nene's English? Zero. But she is very happy!", "az": "Nənənin ingiliscəsi? Sıfır. Amma o, çox xoşbəxtdir!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-03-001", "ex-a1-03-029"],
+  "newWordIds": ["w-family", "w-sister", "w-grandmother", "w-kind", "w-funny", "w-small", "w-happy"],
+  "targetForms": ["my", "her", "his", "our", "Kamran's", "How old is she?"]
+}

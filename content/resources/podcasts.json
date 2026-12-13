@@ -1,0 +1,152 @@
+[
+  {
+    "id": "r-pod-the-english-we-speak", "type": "podcast", "title": "The English We Speak", "creator": "BBC Learning English",
+    "searchUrl": "https://open.spotify.com/search/The%20English%20We%20Speak",
+    "levels": ["B1", "B2"], "themes": ["study"], "accent": "uk",
+    "descriptionAz": "Hər epizod 3 dəqiqədə bir idiom və ya danışıq ifadəsini izah edir. Gündəlik ingiliscənin canlı tərəfini öyrənmək üçün yaxşıdır.",
+    "howToUseAz": {
+      "B1": "Hər gün 1 epizod dinlə. İfadəni kartlarına əlavə et və öz həyatından 1 cümlə qur.",
+      "B2": "Epizodu əvvəl transkriptsiz dinlə, sonra transkriptlə yoxla. Həmin ifadəni gün ərzində bir söhbətdə işlətməyə çalış."
+    },
+    "minutes": 3
+  },
+  {
+    "id": "r-pod-voa-learning-english", "type": "podcast", "title": "VOA Learning English podcasts", "creator": "VOA Learning English",
+    "searchUrl": "https://open.spotify.com/search/VOA%20Learning%20English%20podcasts",
+    "levels": ["A2", "B1"], "themes": ["culture"], "accent": "us",
+    "descriptionAz": "Amerikanın Səsi (VOA) xəbər xidmətinin ingilis dili öyrənənlər üçün podkastları: yavaş və aydın danışılır. Mövzular əsasən xəbərlərdir.",
+    "howToUseAz": {
+      "A2": "Yazılı mətni açıb dinlə. Eyni epizodu 2 dəfə dinlə: ikincidə mətnə baxma.",
+      "B1": "Epizodu 1x sürətlə, mətnsiz dinlə. Sonra 3 yeni sözü kartlarına əlavə et."
+    }
+  },
+  {
+    "id": "r-pod-british-council-learnenglish", "type": "podcast", "title": "British Council LearnEnglish podcasts", "creator": "British Council",
+    "searchUrl": "https://open.spotify.com/search/British%20Council%20LearnEnglish%20podcasts",
+    "levels": ["A2", "B1"], "themes": ["daily"], "accent": "uk",
+    "descriptionAz": "British Council ingilis dili öyrənənlər üçün tapşırıqlı podkastlar hazırlayır. Mövzular gündəlik həyatdandır.",
+    "howToUseAz": {
+      "A2": "Epizodu dinlə, sonra saytdakı tapşırıqları həll et. Başa düşmədiyin yerləri yenidən dinlə.",
+      "B1": "Əvvəl tapşırıqlara baxmadan dinlə, sonra cavabları yoxla. Hər epizoddan 3 söz seçib kartlarına əlavə et."
+    }
+  },
+  {
+    "id": "r-pod-all-ears-english", "type": "podcast", "title": "All Ears English",
+    "searchUrl": "https://open.spotify.com/search/All%20Ears%20English",
+    "levels": ["B1", "B2"], "themes": ["study"], "accent": "us",
+    "descriptionAz": "İki aparıcı təbii ingiliscə söhbət tərzini izah edir. Sərbəst danışıq üçün praktik məsləhətlər verir.",
+    "howToUseAz": {
+      "B1": "Epizodu 2 dəfə dinlə, ikincidə dayanıb 3 ifadəni kartlarına əlavə et.",
+      "B2": "Eşitdiyin ifadələrdən ikisini seç və onları öz həyatından nümunələrlə 1 dəqiqə ucadan işlət."
+    }
+  },
+  {
+    "id": "r-pod-speak-english-with-tiffani", "type": "podcast", "title": "Speak English with Tiffani",
+    "searchUrl": "https://open.spotify.com/search/Speak%20English%20with%20Tiffani",
+    "levels": ["B1", "B2"], "themes": ["study"], "accent": "us",
+    "descriptionAz": "Amerikalı müəllimdən ingiliscə danışmaq üçün praktik məsləhətlər. Epizodlar aydındır, başa düşmək asandır.",
+    "howToUseAz": {
+      "B1": "Epizodu 1x sürətlə dinlə və məsləhətlərdən birini həmin gün sına.",
+      "B2": "Epizoddan sonra mövzu barədə 1 dəqiqə ucadan danış."
+    }
+  },
+  {
+    "id": "r-pod-business-english-pod", "type": "podcast", "title": "Business English Pod",
+    "searchUrl": "https://open.spotify.com/search/Business%20English%20Pod",
+    "levels": ["B1", "B2", "C1"], "themes": ["business"], "accent": "mixed",
+    "descriptionAz": "İş yerində lazım olan ingiliscə: real iş vəziyyətləri üzərində qurulmuş dərslər.",
+    "howToUseAz": {
+      "B1": "Epizodu 1x sürətlə dinlə. Hər dəfə iş ilə bağlı 5 ifadə seçib kartlarına əlavə et.",
+      "B2": "Epizodu əvvəl transkriptsiz dinlə, sonra yoxla. Öyrəndiyin ifadələrlə qısa bir e-poçt yaz.",
+      "C1": "Sürətli iş söhbətlərini dinləyib epizodun əsas fikirlərini 5-6 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-pod-lukes-english-podcast", "type": "podcast", "title": "Luke's English Podcast",
+    "searchUrl": "https://open.spotify.com/search/Luke%27s%20English%20Podcast",
+    "levels": ["B2", "C1"], "themes": ["culture"], "accent": "uk",
+    "descriptionAz": "Britaniyalı müəllimin uzun və gülməli podkastı. Hekayələr, Britaniya mədəniyyəti və sərbəst söhbətlər.",
+    "howToUseAz": {
+      "B2": "Epizodu 1x sürətlə dinlə, uzundursa 2 hissəyə böl. 5 yeni ifadəni kartlarına əlavə et.",
+      "C1": "Epizodu yarıda kəsmədən dinlə. Sonda nələrdən danışıldığını 5-6 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-pod-thinking-in-english", "type": "podcast", "title": "Thinking in English",
+    "searchUrl": "https://open.spotify.com/search/Thinking%20in%20English",
+    "levels": ["B2", "C1"], "themes": ["culture"], "accent": "uk",
+    "descriptionAz": "Maraqlı mövzularda müzakirələr olan podkast. Fikir bildirmək və razılaşmamaq üçün ifadələr öyrənə bilərsən.",
+    "howToUseAz": {
+      "B2": "Epizodu transkriptsiz dinlə. Sonra mövzu haqqında öz fikrini 3 cümləyə sığdırıb ucadan de.",
+      "C1": "Müzakirədə tərəflərin fikirlərini ayırd et və hansına yaxın olduğunu 5-6 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-pod-english-learning-for-curious-minds", "type": "podcast", "title": "English Learning for Curious Minds",
+    "searchUrl": "https://open.spotify.com/search/English%20Learning%20for%20Curious%20Minds",
+    "levels": ["B2", "C1"], "themes": ["culture"], "accent": "uk",
+    "descriptionAz": "Öyrənənlərin başa düşəcəyi sürətdə danışılan maraqlı hekayələr. Mövzular rəngarəngdir.",
+    "howToUseAz": {
+      "B2": "Hekayəni 1x sürətlə dinlə, sonra öz sözlərinlə 3 cümlə ilə danış.",
+      "C1": "Epizodu 2 dəfə dinlə, ikincidə yeni söz və ifadələri qeyd et."
+    }
+  },
+  {
+    "id": "r-pod-how-i-built-this", "type": "podcast", "title": "How I Built This", "creator": "NPR",
+    "searchUrl": "https://open.spotify.com/search/How%20I%20Built%20This",
+    "levels": ["B2", "C1"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Məşhur şirkətlərin qurucuları öz hekayələrini danışır. Biznes hekayələri və real müsahibə dili.",
+    "howToUseAz": {
+      "B2": "Epizodu 1x sürətlə dinlə. Qurucunun qərarlarını 3 cümlə ilə ingiliscə danış.",
+      "C1": "Epizodu transkriptsiz dinlə, sonra qurucunun hekayəsini 5-6 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-pod-planet-money", "type": "podcast", "title": "Planet Money", "creator": "NPR",
+    "searchUrl": "https://open.spotify.com/search/Planet%20Money",
+    "levels": ["C1"], "themes": ["business", "money"], "accent": "us",
+    "descriptionAz": "İqtisadiyyatı hekayələrlə izah edən podkast. Mürəkkəb anlayışları sadə nümunələrlə göstərir.",
+    "howToUseAz": {
+      "C1": "Epizodu transkriptsiz dinlə. Eşitdiyin bir iqtisadi anlayışı öz sözlərinlə 1 dəqiqə izah et."
+    }
+  },
+  {
+    "id": "r-pod-song-exploder", "type": "podcast", "title": "Song Exploder",
+    "searchUrl": "https://open.spotify.com/search/Song%20Exploder",
+    "levels": ["B2", "C1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Musiqiçilər bir mahnını necə yaratdıqlarını addım-addım danışır. Musiqi və yaradıcılıq sözləri üçün yaxşıdır.",
+    "howToUseAz": {
+      "B2": "Əvvəl mahnını dinlə, sonra epizodu. Studiya və yaradıcılıq haqqında 5 söz seçib kartlarına əlavə et.",
+      "C1": "Epizoddan sonra mahnının necə yarandığını öz sözlərinlə 1 dəqiqə danış."
+    }
+  },
+  {
+    "id": "r-pod-syntax", "type": "podcast", "title": "Syntax",
+    "searchUrl": "https://open.spotify.com/search/Syntax%20web%20development%20podcast",
+    "levels": ["B2", "C1"], "themes": ["it"], "accent": "other",
+    "descriptionAz": "Veb proqramlaşdırma haqqında söhbət podkastı. Texniki söhbətin canlı dilini öyrənmək üçün yaxşıdır.",
+    "howToUseAz": {
+      "B2": "Epizodu 1x sürətlə dinlə. Texniki söhbətdə rast gəldiyin 5 yeni sözü kartlarına əlavə et.",
+      "C1": "Texniki mübahisəni dinləyib hansı tərəfin fikrinə yaxın olduğunu ingiliscə izah et."
+    }
+  },
+  {
+    "id": "r-pod-darknet-diaries", "type": "podcast", "title": "Darknet Diaries",
+    "searchUrl": "https://open.spotify.com/search/Darknet%20Diaries",
+    "levels": ["C1"], "themes": ["it"], "accent": "us",
+    "descriptionAz": "Hakerlik və kiberhücumlar haqqında həqiqi hekayələr. Aparıcı hər hekayəni maraqlı danışır.",
+    "howToUseAz": {
+      "C1": "Epizodu transkriptsiz dinlə. Hadisələrin ardıcıllığını 5-6 cümlə ilə ingiliscə yaz."
+    },
+    "ageNote": "16+"
+  },
+  {
+    "id": "r-pod-masters-of-scale", "type": "podcast", "title": "Masters of Scale",
+    "searchUrl": "https://open.spotify.com/search/Masters%20of%20Scale",
+    "levels": ["C1"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Şirkətlərin necə böyüdüyü haqqında qurucularla söhbətlər. Biznes strategiyasından danışılan dil sürətli və aydındır.",
+    "howToUseAz": {
+      "C1": "Epizodu transkriptsiz dinlə. Qonağın məsləhətlərindən birini öz sözlərinlə 1 dəqiqə danış."
+    }
+  }
+]

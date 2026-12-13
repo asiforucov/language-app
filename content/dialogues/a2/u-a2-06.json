@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-06-1", "level": "A2", "unitId": "u-a2-06",
+    "scenarioAz": "Cümə axşamı günortadan sonra, Orbit Labs ofisinin mətbəxi. Kamran sabahkı komanda naharı üçün Emmadan və Marcusdan məsləhət istəyir.",
+    "scenarioEn": "Thursday afternoon in the Orbit Labs kitchen. Kamran asks Emma and Marcus for advice about tomorrow's team lunch.",
+    "setting": "office kitchen",
+    "lines": [
+      { "id": "dl-a2-06-1-l1", "speaker": "kamran", "en": "Emma, can I ask for some advice?", "az": "Emma, səndən bir məsləhət istəyə bilərəm?" },
+      { "id": "dl-a2-06-1-l2", "speaker": "emma", "en": "Sure. What do you want to know?", "az": "Əlbəttə. Nəyi bilmək istəyirsən?" },
+      { "id": "dl-a2-06-1-l3", "speaker": "kamran", "en": "We're going to have lunch at a pub tomorrow. What do you recommend?", "az": "Sabah pabda nahar edəcəyik. Nəyi tövsiyə edirsən?", "chunkIds": ["ch-what-do-you-recommend"] },
+      { "id": "dl-a2-06-1-l4", "speaker": "marcus", "en": "You should try the fish and chips, Kamran!", "az": "Balıq və kartof fri yeməyini sınamalısan, Kamran!", "chunkIds": ["ch-you-should-try-the-fish-and-chips"] },
+      { "id": "dl-a2-06-1-l5", "speaker": "kamran", "en": "Is it spicy?", "az": "Acıdır?", "chunkIds": ["ch-is-it-spicy"] },
+      { "id": "dl-a2-06-1-l6", "speaker": "marcus", "en": "No, it isn't. It's just fish and chips.", "az": "Yox, acı deyil. Sadəcə balıq və kartof fridir." },
+      { "id": "dl-a2-06-1-l7", "speaker": "emma", "en": "And you shouldn't order a starter. The portions are big.", "az": "İlk yemək sifariş verməməlisən. Porsiyalar böyükdür." },
+      { "id": "dl-a2-06-1-l8", "speaker": "kamran", "en": "OK. Should I leave a tip?", "az": "Yaxşı. Çay pulu qoymalıyam?", "chunkIds": ["ch-should-i-leave-a-tip"] },
+      { "id": "dl-a2-06-1-l9", "speaker": "emma", "en": "In a pub, no. In a restaurant, check the bill first.", "az": "Pabda yox. Restoranda isə əvvəlcə hesaba bax." },
+      { "id": "dl-a2-06-1-l10", "speaker": "marcus", "en": "Sometimes service is included. Then you shouldn't leave a tip.", "az": "Bəzən xidmət haqqı daxil olur. Onda çay pulu qoymamalısan." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-06-2", "level": "A2", "unitId": "u-a2-06",
+    "scenarioAz": "Cümə axşamı axşam, ofisdə. Hannah ofisiantın rolunu oynayır, Kamran isə restoranda sifariş verməyi və hesabı ödəməyi məşq edir.",
+    "scenarioEn": "Thursday evening at the office. Hannah plays the waiter, and Kamran practices ordering and paying at a restaurant.",
+    "setting": "restaurant role-play",
+    "lines": [
+      { "id": "dl-a2-06-2-l1", "speaker": "hannah", "en": "Good evening! Are you ready to order?", "az": "Axşamınız xeyir! Sifariş verməyə hazırsınız?", "chunkIds": ["ch-are-you-ready-to-order"] },
+      { "id": "dl-a2-06-2-l2", "speaker": "kamran", "en": "Yes, please. What's today's special?", "az": "Hə, zəhmət olmasa. Günün yeməyi nədir?", "chunkIds": ["ch-whats-todays-special"] },
+      { "id": "dl-a2-06-2-l3", "speaker": "hannah", "en": "The chicken pie. It's very good.", "az": "Toyuqlu piroq. Çox dadlıdır." },
+      { "id": "dl-a2-06-2-l4", "speaker": "kamran", "en": "Does it come with chips?", "az": "Yanında kartof fri gəlir?", "chunkIds": ["ch-does-it-come-with-chips"] },
+      { "id": "dl-a2-06-2-l5", "speaker": "hannah", "en": "Yes, it does. Would you like a starter?", "az": "Hə, gəlir. İlk yemək istərdinizmi?" },
+      { "id": "dl-a2-06-2-l6", "speaker": "kamran", "en": "Yes, I'd like the soup as a starter, please.", "az": "Hə, zəhmət olmasa, ilk yemək kimi şorba istərdim.", "chunkIds": ["ch-id-like-the-soup-as-a-starter"] },
+      { "id": "dl-a2-06-2-l7", "speaker": "hannah", "en": "Lovely. Enjoy your meal!", "az": "Çox gözəl. Nuş olsun!", "chunkIds": ["ch-enjoy-your-meal"] },
+      { "id": "dl-a2-06-2-l8", "speaker": "kamran", "en": "That was delicious! Could we have the bill, please?", "az": "Çox dadlı idi! Zəhmət olmasa, hesabı gətirərsiniz?", "chunkIds": ["ch-could-we-have-the-bill"] },
+      { "id": "dl-a2-06-2-l9", "speaker": "hannah", "en": "Of course. Here you are. Service is included.", "az": "Əlbəttə. Buyurun. Xidmət haqqı daxildir." },
+      { "id": "dl-a2-06-2-l10", "speaker": "kamran", "en": "Great. Can we split the bill?", "az": "Əla. Hesabı bölüşə bilərik?", "chunkIds": ["ch-can-we-split-the-bill"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

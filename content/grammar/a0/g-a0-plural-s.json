@@ -1,0 +1,122 @@
+{
+  "id": "g-a0-plural-s",
+  "kind": "grammar",
+  "cefr": "A0",
+  "titleAz": "Çoxluq: -s",
+  "titleEn": "Plural -s",
+  "summaryAz": "İngiliscədə əşya birdən çox olanda sözün sonuna -s əlavə edirik: book → books. Azərbaycanca «iki kitab» deyirik, ingiliscədə isə «two books» lazımdır.",
+  "discovery": {
+    "examples": [
+      { "en": "I have a key.", "az": "Mənim bir açarım var.", "highlight": ["key"] },
+      { "en": "I have two keys.", "az": "Mənim iki açarım var.", "highlight": ["keys"] },
+      { "en": "One book. Three books.", "az": "Bir kitab. Üç kitab.", "highlight": ["book", "books"] },
+      { "en": "One box. Two boxes.", "az": "Bir qutu. İki qutu.", "highlight": ["box", "boxes"] }
+    ],
+    "questionAz": "Azərbaycanca «bir açar» və «iki açar» deyirik: «açar» sözü dəyişmir. İngiliscədə key sözünün sonunda nə dəyişir?",
+    "answerAz": "Sonuna -s əlavə olunur: key → keys. Azərbaycanca saydan sonra isim təkdə qalır (iki açar), ingiliscədə isə isim də dəyişir (two keys)."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Bir əşya: **a book**. İki və ya daha çox əşya: **two books**. Sözün sonuna **-s** əlavə edirik."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Əksər sözlərə yalnız **-s** əlavə olunur: key → keys, door → doors, chair → chairs.",
+        "s, x, ch, sh ilə bitən sözlərə **-es** əlavə olunur: box → boxes, watch → watches, bus → buses."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Oxunuşu: **-s** bəzən «s», bəzən «z» kimi eşidilir: books = «buks», keys = «kiiz». **-es** ayrıca hecadır, «iz» kimi oxunur: boxes = «baaksiz». Qaydanı əzbərləməyə ehtiyac yoxdur: sözü səsli dinlə."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Say yanında da isim çoxluqda olmalıdır: **two books**. «Two book» səhvdir. Azərbaycanca «iki kitab» deyirik, ona görə bu səhv çox olur."
+    },
+    {
+      "kind": "tip",
+      "textAz": "«a» / an yalnız tək əşyada işlənir: a key, an album. Çoxluqda a yoxdur: two keys, three albums."
+    },
+    {
+      "kind": "example",
+      "en": "I have two keys.",
+      "az": "Mənim iki açarım var.",
+      "highlight": "two keys"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Bəzi sözlərin çoxluğu başqa cür düzəlir. Onları sonra öyrənəcəksən. İndi yalnız -s və -es."
+    }
+  ],
+  "forms": {
+    "caption": "Çoxluq: -s və -es",
+    "columns": ["Qayda", "Tək", "Çoxluq"],
+    "rows": [
+      ["+ s", "a key", "two keys"],
+      ["+ s", "a door", "two doors"],
+      ["+ es", "a box", "two boxes"],
+      ["+ es", "a watch", "two watches"],
+      ["+ es", "a bus", "two buses"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "iki açar",
+      "en": "two keys",
+      "noteAz": "Azərbaycanca saydan sonra isim təkdə qalır. İngiliscədə isə isim çoxluqda olur: -s."
+    },
+    {
+      "az": "beş qutu",
+      "en": "five boxes",
+      "noteAz": "«x» ilə bitən sözə -es əlavə olunur: boxes. Oxunuşu «baaksiz»."
+    },
+    {
+      "az": "Mənim üç kitabım var.",
+      "en": "I have three books.",
+      "noteAz": "Azərbaycanca «kitabım» sözündə heç nə dəyişmir. İngiliscədə books sözündə -s mütləq lazımdır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I have two book.",
+      "right": "I have two books.",
+      "whyAz": "Saydan sonra da isim çoxluqda olmalıdır.",
+      "tag": "plural"
+    },
+    {
+      "wrong": "two boxs",
+      "right": "two boxes",
+      "whyAz": "x ilə bitən sözə -es əlavə olunur.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "two watchs",
+      "right": "two watches",
+      "whyAz": "ch ilə bitən sözə -es əlavə olunur.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "a keys",
+      "right": "two keys",
+      "whyAz": "a yalnız tək əşyada işlənir. Çoxluqda a yoxdur.",
+      "tag": "article"
+    },
+    {
+      "wrong": "I have key.",
+      "right": "I have a key.",
+      "whyAz": "Tək əşyadan əvvəl a / an lazımdır. Azərbaycanca «bir» demək məcburi deyil, ingiliscədə a məcburidir.",
+      "tag": "article"
+    }
+  ],
+  "related": ["g-a0-a-an-intro", "g-a0-this-that"],
+  "testYourselfIds": [
+    "ex-a0-06-009",
+    "ex-a0-06-010",
+    "ex-a0-06-011",
+    "ex-a0-06-012",
+    "ex-a0-06-013"
+  ],
+  "taughtIn": ["u-a0-06"]
+}

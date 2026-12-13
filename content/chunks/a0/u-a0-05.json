@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ch-how-old-are-you", "kind": "chunk", "text": "How old are you?", "meaningAz": "Neçə yaşındasan?",
+    "function": "ask-age", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-how-old-are-you-1", "en": "How old are you, Leyla?", "az": "Neçə yaşındasan, Leyla?", "highlight": "How old are you" },
+      { "id": "eg-how-old-are-you-2", "en": "How old are you? I'm nineteen.", "az": "Neçə yaşındasan? Mən on doqquz yaşındayam.", "highlight": "How old" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a0-05", "ipaHint": "haʊ oʊld ɑːr ju"
+  },
+  {
+    "id": "ch-im-twenty-five", "kind": "chunk", "text": "I'm twenty-five.", "meaningAz": "Mən iyirmi beş yaşındayam.",
+    "function": "say-age", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "yaş", "examples": ["twenty", "twenty-five", "thirty-two"] }],
+    "examples": [
+      { "id": "eg-im-twenty-five-1", "en": "I'm thirty-two.", "az": "Mən otuz iki yaşındayam.", "highlight": "I'm" },
+      { "id": "eg-im-twenty-five-2", "en": "I'm twenty-five. And you?", "az": "Mən iyirmi beş yaşındayam. Bəs sən?", "highlight": "I'm twenty-five" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a0-05", "ipaHint": "aɪm ˈtwenti faɪv"
+  },
+  {
+    "id": "ch-is-it-thirteen-or-thirty", "kind": "chunk", "text": "Is it thirteen or thirty?", "meaningAz": "On üç, yoxsa otuz?",
+    "function": "check-number", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "rəqəmlər", "examples": ["thirteen or thirty", "fourteen or forty", "fifteen or fifty"] }],
+    "examples": [
+      { "id": "eg-is-it-thirteen-or-thirty-1", "en": "Is it fourteen or forty?", "az": "On dörd, yoxsa qırx?", "highlight": "Is it" },
+      { "id": "eg-is-it-thirteen-or-thirty-2", "en": "Is it sixteen or sixty?", "az": "On altı, yoxsa altmış?", "highlight": "Is it" }
+    ],
+    "themes": ["daily", "money"], "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "ch-how-much-is-it", "kind": "chunk", "text": "How much is it?", "meaningAz": "Bu neçəyədir?",
+    "function": "ask-price", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "əşya", "examples": ["it", "this", "that"] }],
+    "examples": [
+      { "id": "eg-how-much-is-it-1", "en": "How much is this?", "az": "Bu neçəyədir?", "highlight": "How much" },
+      { "id": "eg-how-much-is-it-2", "en": "How much is it? Ten manat.", "az": "Bu neçəyədir? On manat.", "highlight": "How much is it" }
+    ],
+    "themes": ["money", "daily", "travel"], "introducedIn": "u-a0-05", "ipaHint": "haʊ mʌtʃ ɪz ɪt"
+  },
+  {
+    "id": "ch-its-five-manat", "kind": "chunk", "text": "It's five manat.", "meaningAz": "Beş manatdır.",
+    "function": "say-price", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "qiymət", "examples": ["five manat", "ten dollars", "twenty euros"] }],
+    "examples": [
+      { "id": "eg-its-five-manat-1", "en": "It's three manat.", "az": "Üç manatdır.", "highlight": "It's" },
+      { "id": "eg-its-five-manat-2", "en": "It's fifty euros.", "az": "Əlli avrodur.", "highlight": "It's" }
+    ],
+    "themes": ["money", "daily", "travel"], "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "ch-thats-too-expensive", "kind": "chunk", "text": "That's too expensive.", "meaningAz": "Bu çox bahadır.",
+    "function": "react-price-high", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-thats-too-expensive-1", "en": "One hundred manat? That's too expensive!", "az": "Yüz manat? Bu çox bahadır!", "highlight": "That's too expensive" },
+      { "id": "eg-thats-too-expensive-2", "en": "Eighty euros. That's too expensive.", "az": "Səksən avro. Bu çox bahadır.", "highlight": "too expensive" }
+    ],
+    "themes": ["money", "daily", "travel"], "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "ch-thats-a-good-price", "kind": "chunk", "text": "That's a good price!", "meaningAz": "Bu yaxşı qiymətdir!",
+    "function": "react-price-good", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-thats-a-good-price-1", "en": "Twenty manat? That's a good price!", "az": "İyirmi manat? Bu yaxşı qiymətdir!", "highlight": "That's a good price" },
+      { "id": "eg-thats-a-good-price-2", "en": "Two for five manat. That's a good price.", "az": "Beş manata iki dənə. Bu yaxşı qiymətdir.", "highlight": "good price" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "ch-is-it-expensive", "kind": "chunk", "text": "Is it expensive?", "meaningAz": "Bu bahadır?",
+    "function": "ask-expensive", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-is-it-expensive-1", "en": "Is it expensive? No, it isn't.", "az": "Bu bahadır? Xeyr, deyil.", "highlight": "Is it expensive" },
+      { "id": "eg-is-it-expensive-2", "en": "Is it cheap? Yes, it is.", "az": "Bu ucuzdur? Bəli, ucuzdur.", "highlight": "Is it" }
+    ],
+    "themes": ["money", "daily", "travel"], "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "ch-one-hundred-manat", "kind": "chunk", "text": "It's one hundred manat.", "meaningAz": "Yüz manatdır.",
+    "function": "say-price-hundred", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "pul", "examples": ["manat", "dollars", "euros"] }],
+    "examples": [
+      { "id": "eg-one-hundred-manat-1", "en": "It's one hundred euros.", "az": "Yüz avrodur.", "highlight": "one hundred" },
+      { "id": "eg-one-hundred-manat-2", "en": "It's one hundred dollars.", "az": "Yüz dollardır.", "highlight": "one hundred" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a0-05"
+  },
+  {
+    "id": "ch-two-for-five-manat", "kind": "chunk", "text": "Two for five manat.", "meaningAz": "Beş manata iki dənə.",
+    "function": "offer-price", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "qiymət", "examples": ["five manat", "ten manat", "twenty euros"] }],
+    "examples": [
+      { "id": "eg-two-for-five-manat-1", "en": "Three for ten manat.", "az": "On manata üç dənə.", "highlight": "for" },
+      { "id": "eg-two-for-five-manat-2", "en": "Two for twenty euros.", "az": "İyirmi avroya iki dənə.", "highlight": "for" }
+    ],
+    "themes": ["money", "daily", "travel"], "introducedIn": "u-a0-05"
+  }
+]

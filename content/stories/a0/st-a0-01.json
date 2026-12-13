@@ -1,0 +1,41 @@
+{
+  "id": "st-a0-01", "level": "A0", "unitId": "u-a0-01", "episode": 1,
+  "titleEn": "Letters, Yes. Words, No.", "titleAz": "Hərflər hə, sözlər yox",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening; on the laptop screen a long English job ad", "characters": ["kamran"], "mood": "puzzled", "altAz": "Kamran axşam otağında noutbukun qarşısında oturub. Ekranda uzun ingiliscə iş elanı var, amma o, heç nə başa düşmür." },
+      "paragraphs": [
+        { "id": "st-a0-01-p1", "speaker": "narrator", "en": "Baku. Evening.", "az": "Bakı. Axşam." },
+        { "id": "st-a0-01-p2", "speaker": "kamran", "en": "English? No, no, no!", "az": "İngiliscə? Yox, yox, yox!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran's room; Leyla stands in the doorway, smiling; Nene sits in the armchair with a glass of tea", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Leyla qapıda dayanıb gülümsəyir. Nənə kresloda armudu stəkanda çay içərək onlara baxır." },
+      "paragraphs": [
+        { "id": "st-a0-01-p3", "speaker": "leyla", "en": "Hi there, Kamran!", "az": "Salam, Kamran!" },
+        { "id": "st-a0-01-p4", "speaker": "leyla", "en": "Letters, yes? Words, no?", "az": "Hərflər hə, sözlər yox?" },
+        { "id": "st-a0-01-p5", "speaker": "kamran", "en": "Letters, yes. Words, no.", "az": "Hərflər hə, sözlər yox." }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran's room; Leyla points at one word on the screen: HELLO", "characters": ["kamran", "leyla"], "mood": "playful", "altAz": "Leyla ekrandakı bir sözü göstərir: «Hello». Kamran ekrana yaxınlaşıb baxır." },
+      "paragraphs": [
+        { "id": "st-a0-01-p6", "speaker": "leyla", "en": "Hello? Yes or no?", "az": "«Hello»? Bilirsən, ya yox?" },
+        { "id": "st-a0-01-p7", "speaker": "kamran", "en": "Yes! Hello! Hello!", "az": "Bəli! Salam! Salam!" },
+        { "id": "st-a0-01-p8", "speaker": "narrator", "en": "Letters. Sounds. Words.", "az": "Hərflər. Səslər. Sözlər." }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran's room at night; Kamran closes the laptop and smiles; Leyla at the door; Nene asleep in the armchair", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Gecədir. Kamran noutbuku bağlayıb gülümsəyir. Leyla qapıdan baxır, Nənə isə kresloda yuxuya gedib." },
+      "paragraphs": [
+        { "id": "st-a0-01-p9", "speaker": "kamran", "en": "English? Yes!", "az": "İngiliscə? Bəli!" },
+        { "id": "st-a0-01-p10", "speaker": "leyla", "en": "Good night, Kamran. See you!", "az": "Gecən xeyrə, Kamran. Görüşərik!" },
+        { "id": "st-a0-01-p11", "speaker": "narrator", "en": "Baku. Night.", "az": "Bakı. Gecə." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a0-01-001", "ex-a0-01-036", "ex-a0-01-037"],
+  "newWordIds": ["w-evening", "w-english", "w-no", "w-hi", "w-letter", "w-yes", "w-word", "w-hello", "w-sound", "w-good", "w-night"],
+  "targetForms": ["Hi there", "Yes or no", "Good night", "See you"]
+}

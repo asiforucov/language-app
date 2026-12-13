@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-04", "level": "A1", "unitId": "u-a1-04", "episode": 4,
+  "titleEn": "The Missing Phone", "titleAz": "Yoxa çıxan telefon",
+  "characters": ["narrator", "kamran", "leyla", "nene", "hannah"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's bedroom in Baku, morning; the clock shows half past eight; clothes and books lie on the floor; Kamran searches the bed while Leyla looks in from the door", "characters": ["kamran", "leyla"], "mood": "panic", "altAz": "Səhərdir, saat səkkiz yarımdır. Otaq dağınıqdır. Kamran çarpayıda telefonunu axtarır, Leyla isə qapıdan baxır." },
+      "paragraphs": [
+        { "id": "st-a1-04-p1", "speaker": "narrator", "en": "It's half past eight. The call is at nine.", "az": "Saat səkkiz yarımdır. Zəng saat doqquzdadır." },
+        { "id": "st-a1-04-p2", "speaker": "kamran", "en": "Where is my phone? Is it on the bed?", "az": "Telefonum haradadır? Çarpayının üstündədir?" },
+        { "id": "st-a1-04-p3", "speaker": "leyla", "en": "No, it isn't. Look under the bed!", "az": "Xeyr, orada deyil. Çarpayının altına bax!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran is on his knees and looks under the bed; Leyla stands in the doorway with a cup of coffee", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Kamran dizləri üstə çarpayının altına baxır. Orada iki ayaqqabı və bir qutu var. Leyla qapıda qəhvə fincanı ilə dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-04-p4", "speaker": "kamran", "en": "There are two shoes and a box. There isn't a phone.", "az": "İki ayaqqabı və bir qutu var. Telefon yoxdur." },
+        { "id": "st-a1-04-p5", "speaker": "leyla", "en": "Is it in your bag?", "az": "Çantandadır?" },
+        { "id": "st-a1-04-p6", "speaker": "kamran", "en": "No! There is a notebook, but there isn't a phone.", "az": "Xeyr! Dəftər var, amma telefon yoxdur." }
+      ]
+    },
+    {
+      "scene": { "setting": "Living room; Leyla holds her phone to her ear; Kamran stands still and listens; Nene waits at the kitchen door with a tea tray; a faint buzz comes from the open fridge", "characters": ["kamran", "leyla", "nene"], "mood": "curious", "altAz": "Qonaq otağıdır. Leyla telefonu qulağına tutub, Kamran isə susub dinləyir. Nənə mətbəxin qapısında çay nimçəsi ilə dayanıb. Açıq soyuducudan zəif səs gəlir." },
+      "paragraphs": [
+        { "id": "st-a1-04-p7", "speaker": "kamran", "en": "Leyla, call me, please!", "az": "Leyla, mənə zəng et, zəhmət olmasa!" },
+        { "id": "st-a1-04-p8", "speaker": "leyla", "en": "OK. Listen! I think it is in the kitchen.", "az": "Yaxşı. Dinlə! Məncə, mətbəxdədir." },
+        { "id": "st-a1-04-p9", "speaker": "narrator", "en": "There is a phone in the fridge. It is next to the coffee.", "az": "Soyuducuda telefon var. Qəhvənin yanındadır." }
+      ]
+    },
+    {
+      "scene": { "setting": "Kitchen; Kamran holds the phone in one hand and a cup of coffee in the other; Leyla laughs; Nene smiles with her tea tray; Hannah waves on the laptop screen", "characters": ["kamran", "leyla", "nene", "hannah"], "mood": "happy", "altAz": "Mətbəxdir. Kamran bir əlində telefon, o biri əlində qəhvə tutub. Leyla gülür, Nənə gülümsəyir. Noutbukun ekranında Hannah əl yelləyir." },
+      "paragraphs": [
+        { "id": "st-a1-04-p10", "speaker": "kamran", "en": "Yes! It's my phone! Thank you, Leyla!", "az": "Hə! Bu, mənim telefonumdur! Sağ ol, Leyla!" },
+        { "id": "st-a1-04-p11", "speaker": "leyla", "en": "You're welcome! It's nine o'clock.", "az": "Dəyməz! Saat doqquzdur." },
+        { "id": "st-a1-04-p12", "speaker": "kamran", "en": "Hello, Hannah! Good morning!", "az": "Salam, Hannah! Sabahın xeyir!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-04-001", "ex-a1-04-031"],
+  "newWordIds": ["w-kitchen", "w-fridge", "w-shoe", "w-think"],
+  "targetForms": ["There is", "There are", "There isn't", "under", "in", "next to"]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "g-a1-can-ability",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "can / can't: «yaza bilirəm»",
+  "titleEn": "can and can't (ability)",
+  "summaryAz": "Azərbaycanca «Kod yaza bilirəm» feilə -a bil- əlavə etməklə deyilir. İngiliscədə feildən əvvəl can qoyulur və feil dəyişmir: I can code. Sual da, inkar da can ilə qurulur: Can you code? I can't code.",
+  "discovery": {
+    "examples": [
+      { "en": "I can code.", "az": "Kod yaza bilirəm.", "highlight": ["can code"] },
+      { "en": "She can sing very well.", "az": "O, çox yaxşı mahnı oxuya bilir.", "highlight": ["can sing"] },
+      { "en": "Can you swim? Yes, I can. No, I can't.", "az": "Üzə bilirsən? Hə, bilirəm. Yox, bilmirəm.", "highlight": ["Can you swim", "Yes, I can", "No, I can't"] },
+      { "en": "I can't cook.", "az": "Yemək bişirə bilmirəm.", "highlight": ["can't cook"] }
+    ],
+    "questionAz": "can sözündən sonra feil dəyişirmi? she ilə can sözünə -s əlavə olunurmu? Sual necə qurulur, do lazımdır?",
+    "answerAz": "can sözündən sonra feil həmişə əsas formada qalır, she ilə də can dəyişmir. Sualda can öndə gəlir, do lazım deyil: Can you swim? Qısa cavabda da can təkrar olunur: Yes, I can."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Artıq «Can you help me?» və «Can you spell it?» suallarını bilirsən. Eyni **can** indi bacarıq da bildirir: **I can code.**"
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca bacarıq feilin içindədir: yaz-**a bil**-irəm. İngiliscədə isə ayrıca söz var: **can**. O, feildən əvvəl durur, feilin özü isə heç dəyişmir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Təsdiq: **I / you / we / they / he / she + can + feil**. I **can** code. She **can** sing. They **can** swim.",
+        "**can** bütün şəxslərdə eynidir: he **can**, she **can**. «cans» deyilmir, sonra gələn feil də -s almır.",
+        "İnkar: **can't** (can + not): I **can't** cook. Yazıda bəzən bir sözlə **cannot** da yazılır.",
+        "Sual: **Can** + şəxs + feil: **Can** you drive? **Can** she cook? Do və Does lazım deyil.",
+        "Qısa cavab: **Yes, I can.** / **No, I can't.** **Yes, she can.** / **No, she can't.**"
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "«Çox yaxşı» demək üçün feildən sonra **well** əlavə et: She can sing very **well**. good isə isimlə işlənir: a good CV."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I know swim** deyilmir. «Üzə bilirəm» cümləsindəki «bilirəm» ingiliscədə know yox, can olur: **I can swim.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "Bunlar yanlışdır: **Do you can swim?**, **I don't can swim**, **She cans swim**, **I can to swim**, **I can swimming**. can sözündən sonra do, don't, -s, to və -ing yoxdur: **can + əsas feil**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Cümlədə can zəif deyilir: «kən». can't isə aydın səslənir. I can swim və I can't swim fərqini sondakı t səsindən eşidirsən."
+    },
+    {
+      "kind": "example",
+      "en": "She can sing, but she can't dance.",
+      "az": "O, mahnı oxuya bilir, amma rəqs edə bilmir.",
+      "highlight": "can't dance"
+    }
+  ],
+  "forms": {
+    "caption": "can / can't hər şəxs üçün eynidir",
+    "columns": ["", "Təsdiq", "İnkar", "Sual", "Qısa cavab"],
+    "rows": [
+      ["I / you / we / they", "I can swim.", "I can't swim.", "Can you swim?", "Yes, I can. / No, I can't."],
+      ["he / she / it", "She can sing.", "She can't sing.", "Can she sing?", "Yes, she can. / No, she can't."],
+      ["bir ad", "Kamran can code.", "Kamran can't code.", "Can Kamran code?", "Yes, he can. / No, he can't."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Kod yaza bilirəm.",
+      "en": "I can code.",
+      "noteAz": "Azərbaycanca «-a bil-» feilin içindədir. İngiliscədə can ayrıca söz kimi feildən əvvəl durur."
+    },
+    {
+      "az": "O, mahnı oxuya bilir.",
+      "en": "She can sing.",
+      "noteAz": "«bilir» şəxs şəkilçisi daşıyır. İngiliscədə can həmişə eynidir: she can, «cans» yox."
+    },
+    {
+      "az": "Üzə bilirsən?",
+      "en": "Can you swim?",
+      "noteAz": "Azərbaycanca sual yenə eyni feildədir. İngiliscədə can sualı açır, do lazım deyil."
+    },
+    {
+      "az": "Yemək bişirə bilmirəm.",
+      "en": "I can't cook.",
+      "noteAz": "«bilmirəm» ingiliscədə can't olur. İnkar elə can't sözündədir, don't lazım deyil."
+    },
+    {
+      "az": "Üzməyi bilirəm.",
+      "en": "I can swim.",
+      "noteAz": "«Bilirəm» burada know deyil. «Üzməyi bilirəm» də, «üzə bilirəm» də ingiliscədə I can swim olur."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Do you can swim?",
+      "right": "Can you swim?",
+      "whyAz": "do burada artıqdır. can özü sualı açır.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "I don't can swim.",
+      "right": "I can't swim.",
+      "whyAz": "can sözünün inkarı can't olur, don't can deyilmir.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "She cans swim.",
+      "right": "She can swim.",
+      "whyAz": "can heç vaxt -s almır.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "I can to swim.",
+      "right": "I can swim.",
+      "whyAz": "can sözündən sonra to işlənmir.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "I can swimming.",
+      "right": "I can swim.",
+      "whyAz": "-ing like kimi sözlərdən sonra işlənir, can sözündən sonra yox.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "I know swim.",
+      "right": "I can swim.",
+      "whyAz": "Azərbaycanca «bilirəm» burada ingiliscədə can olur.",
+      "tag": "vocabulary"
+    },
+    {
+      "wrong": "Yes, I do.",
+      "right": "Yes, I can.",
+      "whyAz": "Can you …? sualına cavabda can təkrar olunur.",
+      "tag": "modal"
+    },
+    {
+      "wrong": "I can speak English good.",
+      "right": "I can speak English well.",
+      "whyAz": "Feili izah edən söz well sözüdür, good yox.",
+      "tag": "vocabulary"
+    }
+  ],
+  "related": ["g-a1-present-simple-questions", "g-a1-like-ing", "g-a1-third-person-s"],
+  "testYourselfIds": [
+    "ex-a1-11-005",
+    "ex-a1-11-006",
+    "ex-a1-11-007",
+    "ex-a1-11-008",
+    "ex-a1-11-009",
+    "ex-a1-11-011"
+  ],
+  "taughtIn": ["u-a1-11"]
+}

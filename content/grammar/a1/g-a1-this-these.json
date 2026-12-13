@@ -1,0 +1,140 @@
+{
+  "id": "g-a1-this-these",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "this / these, that / those: «bu» və «o»",
+  "titleEn": "This, these, that, those",
+  "summaryAz": "Azərbaycanca «bu köynək» və «bu köynəklər» eyni «bu» ilə deyilir. İngiliscədə say dəyişir: this shirt, amma these shirts. Yaxındakı şeyə this / these, uzaqdakına that / those deyirik.",
+  "discovery": {
+    "examples": [
+      { "en": "This shirt is blue.", "az": "Bu köynək mavidir.", "highlight": ["This", "is"] },
+      { "en": "These shirts are blue.", "az": "Bu köynəklər mavidir.", "highlight": ["These", "are"] },
+      { "en": "That tie is cheap.", "az": "O qalstuk ucuzdur.", "highlight": ["That", "is"] },
+      { "en": "Those ties are cheap.", "az": "O qalstuklar ucuzdur.", "highlight": ["Those", "are"] }
+    ],
+    "questionAz": "Tək və cəm cümlələrini müqayisə et. this, that və is hansı sözlərə çevrilir? Azərbaycanca «bu» və «o» dəyişirmi?",
+    "answerAz": "this → these, that → those, is → are. Hər şey birlikdə dəyişir: shirt → shirts. Azərbaycanca «bu» və «o» dəyişmir, ona görə ingiliscədə sayı unutmaq asandır."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "**this** və **that** tək sayda şey üçündür. **these** və **those** isə cəm üçündür. Yaxındakı şeyə **this / these**, uzaqdakına **that / those** deyirik."
+    },
+    {
+      "kind": "p",
+      "textAz": "Üç söz birlikdə dəyişir: işarə əvəzliyi, isim və be feili. **This shirt is** nice. **These shirts are** nice. Əvvəl öyrəndiyin This is … / That is … cəmdə belə olur: **These are** … / **Those are** …"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**this + tək isim**: this shirt, this tie (yaxında)",
+        "**these + cəm isim**: these shirts, these shoes (yaxında)",
+        "**that + tək isim**: that dress, that jacket (uzaqda)",
+        "**those + cəm isim**: those ties, those pants (uzaqda)"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "İşarə əvəzliyi təkbaşına da işlənir: **This is nice.** **These are nice.** **I like this one.** **I like these.** Sual: **What is this?** / **What are these?** Cavab: **It's …** / **They're …**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Qiymət soruşanda da eynidir: **How much is this shirt?** (tək), **How much are these shoes?** (cəm). Cavabda tək üçün **it's**, cəm üçün **they're** de: **It's forty manat.** / **They're fifty manat.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**jeans** və **pants** həmişə cəmdədir, çünki iki balaqdan ibarətdir. Azərbaycanca «bu şalvar» deyirik, ingiliscədə isə **these jeans** / **these pants** olur: **How much are these jeans?** (is yox, are). Bir dənəsi üçün **a pair of jeans** de."
+    },
+    {
+      "kind": "tip",
+      "textAz": "this və these sözlərində th «d» və ya «z» deyil: dilinin ucunu dişlərinin arasına qoy və səs çıxar. this qısa «i» və kar s ilə deyilir: ðis. these uzun «ii» və səsli z ilə deyilir: ðiiz."
+    },
+    {
+      "kind": "example",
+      "en": "These jeans are too small.",
+      "az": "Bu cins şalvar mənə çox kiçikdir.",
+      "highlight": "These jeans are"
+    }
+  ],
+  "forms": {
+    "caption": "this / these / that / those",
+    "columns": ["", "Tək sayda", "Cəm"],
+    "rows": [
+      ["yaxında", "this shirt is", "these shirts are"],
+      ["uzaqda", "that tie is", "those ties are"],
+      ["sual", "How much is this?", "How much are these?"],
+      ["cavab", "It's forty manat.", "They're fifty manat."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Bu köynək neçəyədir?",
+      "en": "How much is this shirt?",
+      "noteAz": "Azərbaycanca «bu» tək sayda da, cəmdə də eynidir. İngiliscədə tək sayda this və is lazımdır."
+    },
+    {
+      "az": "Bu köynəklər neçəyədir?",
+      "en": "How much are these shirts?",
+      "noteAz": "Azərbaycanca yalnız isim cəm şəkilçisi alır: «köynəklər». İngiliscədə these, shirts və are üçü də cəmə keçir."
+    },
+    {
+      "az": "Bu şalvar mənə çox uzundur.",
+      "en": "These pants are too long.",
+      "noteAz": "Azərbaycanca «şalvar» tək sayda deyilir. İngiliscədə pants və jeans həmişə cəmdədir: these pants, are."
+    },
+    {
+      "az": "Bunlar nədir?",
+      "en": "What are these?",
+      "noteAz": "Azərbaycanca «Bunlar nədir?» deyirik. İngiliscədə sual sözündən sonra are gəlir, ondan sonra these: What are these?"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "This shirts are cheap.",
+      "right": "These shirts are cheap.",
+      "whyAz": "shirts cəmdir, ona görə this yox, these lazımdır. Azərbaycanca «bu» dəyişmir, ingiliscədə dəyişir.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "These shirt is cheap.",
+      "right": "This shirt is cheap.",
+      "whyAz": "shirt tək sayda şeydir, ona görə this lazımdır. these yalnız cəmlə işlənir.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "How much is these jeans?",
+      "right": "How much are these jeans?",
+      "whyAz": "jeans cəmdir, ona görə is yox, are lazımdır.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "What is these?",
+      "right": "What are these?",
+      "whyAz": "these cəmdir, ona görə is yox, are lazımdır.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "That shoes are expensive.",
+      "right": "Those shoes are expensive.",
+      "whyAz": "shoes cəmdir, ona görə that yox, those lazımdır.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "I need a jeans.",
+      "right": "I need a pair of jeans.",
+      "whyAz": "jeans həmişə cəmdədir, qarşısında a işlənmir. Bir dənəsi üçün a pair of jeans deyirik.",
+      "tag": "plural"
+    }
+  ],
+  "related": ["g-a0-this-that", "g-a0-plural-s", "g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a1-10-006",
+    "ex-a1-10-007",
+    "ex-a1-10-009",
+    "ex-a1-10-010",
+    "ex-a1-10-011",
+    "ex-a1-10-012",
+    "ex-a1-10-013"
+  ],
+  "taughtIn": ["u-a1-10"]
+}

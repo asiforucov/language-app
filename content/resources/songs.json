@@ -1,0 +1,252 @@
+[
+  {
+    "id": "r-song-dont-worry-be-happy", "type": "song", "title": "Don't Worry, Be Happy", "creator": "Bobby McFerrin",
+    "searchUrl": "https://www.youtube.com/results?search_query=Bobby+McFerrin+Don%27t+Worry+Be+Happy+official",
+    "levels": ["A1", "A2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Sakit və sadə mahnı. Mahnının adındakı «Don't worry» və «Be happy» kimi əmr formaları (imperatives) burada çox işlənir.",
+    "howToUseAz": {
+      "A1": "Mahnını 2 dəfə dinlə. İkinci dəfə mahnının adındakı iki ifadəni eşidəndə ucadan təkrarla.",
+      "A2": "Mahnını dinlə. Sonra mahnının adındakı kimi 3 əmr cümləsi yaz: biri «Don't» ilə başlasın."
+    },
+    "minutes": 4
+  },
+  {
+    "id": "r-song-count-on-me", "type": "song", "title": "Count on Me", "creator": "Bruno Mars",
+    "searchUrl": "https://www.youtube.com/results?search_query=Bruno+Mars+Count+on+Me+official",
+    "levels": ["A2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Orta templi, aydın oxunan mahnı. Fokus: «if», «will» və «can» ilə cümlələr.",
+    "howToUseAz": {
+      "A2": "Mahnını dinlə və «can» sözünü eşitdiyin yerləri say. Sonra bir dostuna 2 cümlə ilə vəd yaz: biri «I will», digəri «I can» ilə başlasın."
+    },
+    "minutes": 3
+  },
+  {
+    "id": "r-song-stand-by-me", "type": "song", "title": "Stand by Me", "creator": "Ben E. King",
+    "searchUrl": "https://www.youtube.com/results?search_query=Ben+E.+King+Stand+by+Me+official",
+    "levels": ["A2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Yavaş templi, aydın mahnı. Fokus: gələcək zaman (will) və «as long as» ifadəsi.",
+    "howToUseAz": {
+      "A2": "Mahnını 3 dəfə dinlə. Sonra «As long as» ilə başlayan 2 cümlə yaz."
+    },
+    "minutes": 3
+  },
+  {
+    "id": "r-song-let-it-be", "type": "song", "title": "Let It Be", "creator": "The Beatles",
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Beatles+Let+It+Be+official",
+    "levels": ["A2"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "The Beatles qrupunun sakit mahnısı. Fokus: «let» + feil və present simple.",
+    "howToUseAz": {
+      "A2": "Mahnını dinlə. Sonra «let» sözü ilə 3 cümlə yaz: kiməsə nəyə icazə verirsən?"
+    },
+    "minutes": 4
+  },
+  {
+    "id": "r-song-yesterday", "type": "song", "title": "Yesterday", "creator": "The Beatles",
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Beatles+Yesterday+official",
+    "levels": ["A2"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Qısa və yavaş mahnı. Fokus: keçmiş zaman (past simple).",
+    "howToUseAz": {
+      "A2": "Mahnını 2 dəfə dinlə və keçmiş zaman feillərini eşitməyə çalış. Sonra dünən nə etdiyini 3 cümlə ilə yaz."
+    },
+    "minutes": 2
+  },
+  {
+    "id": "r-song-what-a-wonderful-world", "type": "song", "title": "What a Wonderful World", "creator": "Louis Armstrong",
+    "searchUrl": "https://www.youtube.com/results?search_query=Louis+Armstrong+What+a+Wonderful+World+official",
+    "levels": ["A2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Yavaş və sakit mahnı. Fokus: təbiət sözləri və «I see» quruluşu.",
+    "howToUseAz": {
+      "A2": "Mahnını dinlə və təbiətlə bağlı eşitdiyin 5 sözü yaz. Sonra pəncərədən nə gördüyünü «I see» ilə 3 cümlə yaz."
+    },
+    "minutes": 2
+  },
+  {
+    "id": "r-song-imagine", "type": "song", "title": "Imagine", "creator": "John Lennon",
+    "searchUrl": "https://www.youtube.com/results?search_query=John+Lennon+Imagine+official",
+    "levels": ["A2", "B1"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Çox sadə və yavaş mahnı. Fokus: əmr formaları və «there is / there are».",
+    "howToUseAz": {
+      "A2": "Mahnını dinlə. Sonra otağında nələr olduğunu «There is» və «There are» ilə 3 cümlə yaz.",
+      "B1": "LyricsTraining saytında mahnını tap və «Beginner» rejimində oyna. Səhv yazdığın sözləri kartlarına əlavə et."
+    },
+    "minutes": 3
+  },
+  {
+    "id": "r-song-perfect", "type": "song", "title": "Perfect", "creator": "Ed Sheeran",
+    "searchUrl": "https://www.youtube.com/results?search_query=Ed+Sheeran+Perfect+official",
+    "levels": ["A2", "B1"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Yavaş sevgi mahnısı. Fokus: insanı təsvir etmək və present simple.",
+    "howToUseAz": {
+      "A2": "Mahnını dinlə. Sonra yaxın birini 3 cümlə ilə təsvir et: necə görünür, nəyi sevir?",
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra eyni adamı 5 cümlə ilə daha ətraflı təsvir et."
+    },
+    "minutes": 4
+  },
+  {
+    "id": "r-song-photograph", "type": "song", "title": "Photograph", "creator": "Ed Sheeran",
+    "searchUrl": "https://www.youtube.com/results?search_query=Ed+Sheeran+Photograph+official",
+    "levels": ["A2", "B1"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Duyğulu, yavaş mahnı. Fokus: present perfect və hisslər.",
+    "howToUseAz": {
+      "A2": "Mahnını dinlə və hisslərlə bağlı eşitdiyin sözləri say. Sonra bu gün necə hiss etdiyini 2 cümlə ilə yaz.",
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra «have» və «has» ilə öz 3 cümləni yaz."
+    },
+    "minutes": 4
+  },
+  {
+    "id": "r-song-someone-like-you", "type": "song", "title": "Someone Like You", "creator": "Adele",
+    "searchUrl": "https://www.youtube.com/results?search_query=Adele+Someone+Like+You+official",
+    "levels": ["B1"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Yavaş və duyğulu mahnı. Fokus: past simple ilə present perfect arasındakı fərq.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra past simple ilə bir, present perfect ilə bir cümlə yaz və fərqi izah et."
+    },
+    "minutes": 5
+  },
+  {
+    "id": "r-song-hello", "type": "song", "title": "Hello", "creator": "Adele",
+    "searchUrl": "https://www.youtube.com/results?search_query=Adele+Hello+official",
+    "levels": ["B1"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Güclü səsli, yavaş mahnı. Fokus: present perfect və telefon zəngi.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra telefon danışığına aid 3 ifadəni kartlarına əlavə et."
+    },
+    "minutes": 5
+  },
+  {
+    "id": "r-song-all-of-me", "type": "song", "title": "All of Me", "creator": "John Legend",
+    "searchUrl": "https://www.youtube.com/results?search_query=John+Legend+All+of+Me+official",
+    "levels": ["A2", "B1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Sakit sevgi mahnısı. Fokus: bədən üzvləri və hisslər.",
+    "howToUseAz": {
+      "A2": "Mahnını dinlə və bədən üzvlərini eşitdiyin yerləri say. Sonra 5 bədən üzvünü ingiliscə yaz və kartlarına əlavə et.",
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra hisslərlə bağlı 5 sözü kartlarına əlavə et."
+    },
+    "minutes": 4
+  },
+  {
+    "id": "r-song-thinking-out-loud", "type": "song", "title": "Thinking Out Loud", "creator": "Ed Sheeran",
+    "searchUrl": "https://www.youtube.com/results?search_query=Ed+Sheeran+Thinking+Out+Loud+official",
+    "levels": ["B1"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Yavaş sevgi mahnısı. Fokus: gələcək zaman (will).",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra 10 il sonra həyatının necə olacağını «will» ilə 4 cümlə yaz."
+    },
+    "minutes": 5
+  },
+  {
+    "id": "r-song-counting-stars", "type": "song", "title": "Counting Stars", "creator": "OneRepublic",
+    "searchUrl": "https://www.youtube.com/results?search_query=OneRepublic+Counting+Stars+official",
+    "levels": ["B1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Orta templi, ritmik mahnı. Fokus: -ing formaları.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra «-ing» ilə bitən 5 sözü kartlarına əlavə et."
+    },
+    "minutes": 4
+  },
+  {
+    "id": "r-song-believer", "type": "song", "title": "Believer", "creator": "Imagine Dragons",
+    "searchUrl": "https://www.youtube.com/results?search_query=Imagine+Dragons+Believer+official",
+    "levels": ["B1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Güclü ritmli mahnı. Fokus: keçmiş vərdişlər və hisslər.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra keçmişdə sahib olduğun bir vərdiş haqqında «used to» ilə 3 cümlə yaz."
+    },
+    "minutes": 3
+  },
+  {
+    "id": "r-song-viva-la-vida", "type": "song", "title": "Viva la Vida", "creator": "Coldplay",
+    "searchUrl": "https://www.youtube.com/results?search_query=Coldplay+Viva+la+Vida+official",
+    "levels": ["B1", "B2"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Orta templi mahnı. Fokus: «used to» və keçmiş zaman.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra «used to» ilə öz uşaqlığın haqqında 3 cümlə yaz.",
+      "B2": "LyricsTraining saytında daha çətin rejimi sına. Sonra mahnının mövzusunu ingiliscə 4 cümlə ilə izah et."
+    },
+    "minutes": 4
+  },
+  {
+    "id": "r-song-fix-you", "type": "song", "title": "Fix You", "creator": "Coldplay",
+    "searchUrl": "https://www.youtube.com/results?search_query=Coldplay+Fix+You+official",
+    "levels": ["B1"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Yavaş başlayıb get-gedə güclənən mahnı. Fokus: «when» ilə cümlələr və «try» feili.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra «When» ilə başlayan öz 3 cümləni yaz."
+    },
+    "minutes": 5
+  },
+  {
+    "id": "r-song-hotel-california", "type": "song", "title": "Hotel California", "creator": "Eagles",
+    "searchUrl": "https://www.youtube.com/results?search_query=Eagles+Hotel+California+official",
+    "levels": ["B1", "B2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Hekayə kimi danışılan, orta templi mahnı. Fokus: keçmiş zamanda hekayə.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra mahnının hekayəsini keçmiş zamanda 3 cümlə ilə yaz.",
+      "B2": "LyricsTraining saytında daha çətin rejimi sına. Sonra hekayəni 5 cümlə ilə yaz və nəqarəti 1 dəqiqə kölgə kimi təkrarla."
+    },
+    "minutes": 6
+  },
+  {
+    "id": "r-song-fast-car", "type": "song", "title": "Fast Car", "creator": "Tracy Chapman",
+    "searchUrl": "https://www.youtube.com/results?search_query=Tracy+Chapman+Fast+Car+official",
+    "levels": ["B1", "B2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Hekayə danışan, orta templi mahnı. Fokus: şərt cümlələri (conditionals) və planlar.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra öz planların haqqında «If» və «will» ilə 3 cümlə yaz.",
+      "B2": "LyricsTraining saytında daha çətin rejimi sına. Sonra «If» və «would» ilə 3 xəyali vəziyyət yaz."
+    },
+    "minutes": 5
+  },
+  {
+    "id": "r-song-we-are-the-champions", "type": "song", "title": "We Are the Champions", "creator": "Queen",
+    "searchUrl": "https://www.youtube.com/results?search_query=Queen+We+Are+the+Champions+official",
+    "levels": ["B1"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Hamının oxuya biləcəyi, ritmi aydın mahnı. Fokus: present perfect.",
+    "howToUseAz": {
+      "B1": "LyricsTraining saytında «Beginner» rejimində oyna. Sonra həyatda etdiyin 4 şeyi «I have» ilə yaz."
+    },
+    "minutes": 3
+  },
+  {
+    "id": "r-song-bohemian-rhapsody", "type": "song", "title": "Bohemian Rhapsody", "creator": "Queen",
+    "searchUrl": "https://www.youtube.com/results?search_query=Queen+Bohemian+Rhapsody+official",
+    "levels": ["B2"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Altı dəqiqəlik, bir neçə hissədən ibarət məşhur mahnı. Fokus: hekayə danışmaq və məcazi dil.",
+    "howToUseAz": {
+      "B2": "LyricsTraining saytında daha çətin rejimi sına. Sonra mahnının necə qurulduğunu ingiliscə 5 cümlə ilə təsvir et."
+    },
+    "minutes": 6
+  },
+  {
+    "id": "r-song-the-sound-of-silence", "type": "song", "title": "The Sound of Silence", "creator": "Simon & Garfunkel",
+    "searchUrl": "https://www.youtube.com/results?search_query=Simon+%26+Garfunkel+The+Sound+of+Silence+official",
+    "levels": ["B2", "C1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Yavaş və sakit mahnı, mətni şeir kimidir. Fokus: poetik dil.",
+    "howToUseAz": {
+      "B2": "LyricsTraining saytında daha çətin rejimi sına. Sonra mahnının ümumi mənasını ingiliscə 3 cümlə ilə yaz.",
+      "C1": "Mahnını bir neçə dəfə dinlə, sonra mənasını öz sözlərinlə 5 cümlə ilə izah et. 5 poetik sözü kartlarına əlavə et."
+    },
+    "minutes": 3
+  },
+  {
+    "id": "r-song-space-oddity", "type": "song", "title": "Space Oddity", "creator": "David Bowie",
+    "searchUrl": "https://www.youtube.com/results?search_query=David+Bowie+Space+Oddity+official",
+    "levels": ["B2"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Kosmosa uçan astronavt haqqında mahnı. Fokus: göstərişlər və kosmos sözləri.",
+    "howToUseAz": {
+      "B2": "LyricsTraining saytında daha çətin rejimi sına. Sonra kosmosla bağlı 5 sözü kartlarına əlavə et."
+    },
+    "minutes": 5
+  },
+  {
+    "id": "r-song-lose-yourself", "type": "song", "title": "Lose Yourself", "creator": "Eminem",
+    "searchUrl": "https://www.youtube.com/results?search_query=Eminem+Lose+Yourself+official",
+    "levels": ["C1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Sürətli rep mahnısı. Fokus: sürətli danışıq və deyimlər (idioms).",
+    "howToUseAz": {
+      "C1": "YouTube-da oxutma sürətini 0,75x et və dinlə. Sonra normal sürətdə dinlə və bir bəndin mənasını öz sözlərinlə yaz."
+    },
+    "minutes": 5,
+    "ageNote": "18+. Mahnının «explicit» versiyasında kobud sözlər var."
+  }
+]

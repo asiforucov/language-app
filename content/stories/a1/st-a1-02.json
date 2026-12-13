@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-02", "level": "A1", "unitId": "u-a1-02", "episode": 2,
+  "titleEn": "The Team Photo", "titleAz": "Komanda şəkli",
+  "characters": ["narrator", "kamran", "hannah", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening; Hannah smiles on the laptop screen; Kamran holds up a team photo; Leyla stands behind him; Nene waits at the door with a tea tray", "characters": ["kamran", "hannah", "leyla", "nene"], "mood": "curious", "altAz": "Axşam, Kamranın otağında. Noutbukun ekranında Hannah gülümsəyir. Kamran komanda şəklini göstərir. Leyla onun arxasında dayanıb, Nənə isə qapıda çay nimçəsi ilə gözləyir." },
+      "paragraphs": [
+        { "id": "st-a1-02-p1", "speaker": "hannah", "en": "Hi, Kamran! Who is in your team?", "az": "Salam, Kamran! Komandanda kimlər var?" },
+        { "id": "st-a1-02-p2", "speaker": "kamran", "en": "Look! This is Aysel.", "az": "Bax! Bu, Ayseldir." },
+        { "id": "st-a1-02-p3", "speaker": "hannah", "en": "Is she a designer?", "az": "O, dizaynerdir?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Close-up of the team photo: Aysel at a desk with a keyboard and a screen full of code; a young man with a notebook stands next to her", "characters": ["kamran", "hannah"], "mood": "funny", "altAz": "Komanda şəkli yaxından: Aysel stolun arxasında oturub, qarşısında klaviatura və kodla dolu ekran var. Yanında dəftərli gənc oğlan dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-02-p4", "speaker": "kamran", "en": "No, she isn't. She is an engineer.", "az": "Xeyr, deyil. O, mühəndisdir." },
+        { "id": "st-a1-02-p5", "speaker": "hannah", "en": "An engineer! And is he an intern?", "az": "Mühəndis! Bəs o, təcrübəçidir?" },
+        { "id": "st-a1-02-p6", "speaker": "kamran", "en": "Yes, he is. This is Rauf.", "az": "Bəli. Bu, Raufdur." }
+      ]
+    },
+    {
+      "scene": { "setting": "The team photo again: a big cat sleeps on the best chair in the middle of the office; Aysel and Rauf stand around it", "characters": ["kamran", "hannah"], "mood": "funny", "altAz": "Şəkildə ofisin ortasında, ən yaxşı kreslonun üstündə iri bir pişik yatıb. Aysel və Rauf onun yanında dayanıblar." },
+      "paragraphs": [
+        { "id": "st-a1-02-p7", "speaker": "hannah", "en": "And what is that?", "az": "Bəs o nədir?" },
+        { "id": "st-a1-02-p8", "speaker": "kamran", "en": "That is Bug. It is a cat.", "az": "Bu, Bug adlı pişikdir." },
+        { "id": "st-a1-02-p9", "speaker": "hannah", "en": "Is it a tester?", "az": "O, testerdir?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran's room again; Kamran laughs; Leyla covers her mouth; Nene looks at the laptop, then at the cat in the photo, with her hands on her hips", "characters": ["kamran", "hannah", "leyla", "nene"], "mood": "happy", "altAz": "Kamranın otağı. Kamran gülür, Leyla əli ilə ağzını tutub. Nənə əllərini belinə qoyub ekrandakı pişiyə baxır." },
+      "paragraphs": [
+        { "id": "st-a1-02-p10", "speaker": "kamran", "en": "No, it isn't. It is the boss!", "az": "Xeyr, deyil. O, müdirdir!" },
+        { "id": "st-a1-02-p11", "speaker": "hannah", "en": "The cat is the boss? Very good!", "az": "Pişik müdirdir? Çox yaxşı!" },
+        { "id": "st-a1-02-p12", "speaker": "narrator", "en": "Nene looks at the cat. Nene is the boss.", "az": "Nənə pişiyə baxır. Müdir Nənədir!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-02-030", "ex-a1-02-031"],
+  "newWordIds": ["w-intern", "w-boss"],
+  "targetForms": ["Is she a", "No, she isn't", "an engineer", "a cat", "the cat", "the boss"]
+}

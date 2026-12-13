@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a0-07-1", "level": "A0", "unitId": "u-a0-07",
+    "scenarioAz": "Axşam, evdə. Kamran Leylanın konsertinin ayını, gününü və saatını soruşur.",
+    "scenarioEn": "Evening at home. Kamran asks Leyla when her concert is: the month, the day and the time.",
+    "setting": "living room, evening",
+    "lines": [
+      { "id": "dl-a0-07-1-l1", "speaker": "kamran", "en": "Is the concert in May?", "az": "Konsert may ayındadır?" },
+      { "id": "dl-a0-07-1-l2", "speaker": "leyla", "en": "Yes, it is!", "az": "Hə, elədir!" },
+      { "id": "dl-a0-07-1-l3", "speaker": "kamran", "en": "What day is the concert?", "az": "Konsert həftənin hansı günüdür?" },
+      { "id": "dl-a0-07-1-l4", "speaker": "leyla", "en": "It's on Saturday.", "az": "Şənbə günüdür.", "chunkIds": ["ch-the-concert-is-on-saturday"] },
+      { "id": "dl-a0-07-1-l5", "speaker": "kamran", "en": "What time is the concert?", "az": "Konsert saat neçədədir?", "chunkIds": ["ch-what-time-is-it"] },
+      { "id": "dl-a0-07-1-l6", "speaker": "leyla", "en": "It's at eight o'clock.", "az": "Saat səkkizdədir.", "chunkIds": ["ch-the-concert-is-at-eight"] },
+      { "id": "dl-a0-07-1-l7", "speaker": "kamran", "en": "Saturday, eight o'clock. Very good!", "az": "Şənbə, saat səkkiz. Əla!" },
+      { "id": "dl-a0-07-1-l8", "speaker": "leyla", "en": "See you on Saturday!", "az": "Şənbə günü görüşərik!", "chunkIds": ["ch-see-you-on-friday"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a0-07-2", "level": "A0", "unitId": "u-a0-07",
+    "scenarioAz": "Axşam, evdə oyun. Kamran Leylanın gitarasının rəngini tapmağa çalışır.",
+    "scenarioEn": "Evening at home. A game: Kamran guesses the color of Leyla's guitar.",
+    "setting": "living room, evening",
+    "lines": [
+      { "id": "dl-a0-07-2-l1", "speaker": "leyla", "en": "What color is my guitar?", "az": "Gitaram hansı rəngdədir?", "chunkIds": ["ch-what-color-is-it"] },
+      { "id": "dl-a0-07-2-l2", "speaker": "kamran", "en": "Is it black?", "az": "Qaradır?" },
+      { "id": "dl-a0-07-2-l3", "speaker": "leyla", "en": "No, it isn't.", "az": "Xeyr, deyil." },
+      { "id": "dl-a0-07-2-l4", "speaker": "kamran", "en": "Is it blue?", "az": "Mavidir?" },
+      { "id": "dl-a0-07-2-l5", "speaker": "leyla", "en": "No, it isn't!", "az": "Xeyr, deyil!" },
+      { "id": "dl-a0-07-2-l6", "speaker": "kamran", "en": "Is it white?", "az": "Ağdır?" },
+      { "id": "dl-a0-07-2-l7", "speaker": "leyla", "en": "No! It's red.", "az": "Xeyr! Qırmızıdır." },
+      { "id": "dl-a0-07-2-l8", "speaker": "kamran", "en": "Red! Very good!", "az": "Qırmızı! Əla!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

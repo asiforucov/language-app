@@ -1,0 +1,39 @@
+[
+  {
+    "id": "dl-a0-02-1", "level": "A0", "unitId": "u-a0-02",
+    "scenarioAz": "Leyla ilə Kamran hərf-hərf demək oyunu oynayırlar. Leyla soruşur, Kamran adını hərflərlə deyir.",
+    "scenarioEn": "Leyla and Kamran play a spelling game. Leyla asks, Kamran spells his name.",
+    "setting": "kitchen table, evening",
+    "lines": [
+      { "id": "dl-a0-02-1-l1", "speaker": "leyla", "en": "What's your name?", "az": "Adın nədir?", "chunkIds": ["ch-whats-your-name"] },
+      { "id": "dl-a0-02-1-l2", "speaker": "kamran", "en": "It's Kamran.", "az": "Kamranam." },
+      { "id": "dl-a0-02-1-l3", "speaker": "leyla", "en": "How do you spell it?", "az": "Bu necə yazılır?", "chunkIds": ["ch-how-do-you-spell-it"] },
+      { "id": "dl-a0-02-1-l4", "speaker": "kamran", "en": "It's spelled K-A-M-R-A-N.", "az": "Belə yazılır: K-A-M-R-A-N.", "chunkIds": ["ch-its-spelled"] },
+      { "id": "dl-a0-02-1-l5", "speaker": "leyla", "en": "And Mammadov? Can you spell it?", "az": "Bəs Mammadov? Hərf-hərf deyə bilərsən?", "chunkIds": ["ch-can-you-spell-it"] },
+      { "id": "dl-a0-02-1-l6", "speaker": "kamran", "en": "M-A-double M-A-D-O-V.", "az": "M, A, iki M, A, D, O, V." },
+      { "id": "dl-a0-02-1-l7", "speaker": "leyla", "en": "Is it W or V?", "az": "W, yoxsa V?", "chunkIds": ["ch-is-it-w-or-v"] },
+      { "id": "dl-a0-02-1-l8", "speaker": "kamran", "en": "V as in van.", "az": "V, «van» sözündəki V.", "chunkIds": ["ch-v-as-in-van"] },
+      { "id": "dl-a0-02-1-l9", "speaker": "leyla", "en": "Very good, Kamran!", "az": "Çox yaxşı, Kamran!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a0-02-2", "level": "A0", "unitId": "u-a0-02",
+    "scenarioAz": "Leyla nömrələri Nənənin telefonuna yazır. Əvvəl Kamran öz nömrəsini deyir, sonra Leyla öz nömrəsini deyir.",
+    "scenarioEn": "Leyla saves numbers on Nene's phone. Kamran says his number, then Leyla says hers.",
+    "setting": "kitchen, evening",
+    "lines": [
+      { "id": "dl-a0-02-2-l1", "speaker": "leyla", "en": "What's your phone number?", "az": "Telefon nömrən nədir?", "chunkIds": ["ch-whats-your-phone-number"] },
+      { "id": "dl-a0-02-2-l2", "speaker": "kamran", "en": "My number is five five five.", "az": "Nömrəm 5 5 5.", "chunkIds": ["ch-my-number-is"] },
+      { "id": "dl-a0-02-2-l3", "speaker": "kamran", "en": "Seven three zero one.", "az": "7 3 0 1." },
+      { "id": "dl-a0-02-2-l4", "speaker": "leyla", "en": "Can you say it again?", "az": "Bir daha deyə bilərsən?", "chunkIds": ["ch-can-you-say-it-again"] },
+      { "id": "dl-a0-02-2-l5", "speaker": "kamran", "en": "Five five five.", "az": "5 5 5." },
+      { "id": "dl-a0-02-2-l6", "speaker": "kamran", "en": "Seven three zero one.", "az": "7 3 0 1." },
+      { "id": "dl-a0-02-2-l7", "speaker": "leyla", "en": "Very good!", "az": "Çox yaxşı!" },
+      { "id": "dl-a0-02-2-l8", "speaker": "kamran", "en": "And your number?", "az": "Bəs sənin nömrən?" },
+      { "id": "dl-a0-02-2-l9", "speaker": "leyla", "en": "It's two four six eight.", "az": "Nömrəm: 2 4 6 8." },
+      { "id": "dl-a0-02-2-l10", "speaker": "leyla", "en": "Call me!", "az": "Mənə zəng et!", "chunkIds": ["ch-call-me"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-13-1", "level": "A2", "unitId": "u-a2-13",
+    "scenarioAz": "English Club görüşünün fasiləsidir. Bu axşam pul haqqında danışırlar. Hannah Kamrandan qəhvəyə nə qədər pul xərclədiyini soruşur.",
+    "scenarioEn": "A break at the English Club. Tonight the club talks about money, and Hannah asks Kamran about coffee.",
+    "setting": "English Club",
+    "lines": [
+      { "id": "dl-a2-13-1-l1", "speaker": "hannah", "en": "Tonight we talk about money. Do you spend a lot on coffee, Kamran?", "az": "Bu axşam pul haqqında danışırıq. Qəhvəyə çox pul xərcləyirsən, Kamran?" },
+      { "id": "dl-a2-13-1-l2", "speaker": "kamran", "en": "Yes, I do! I drink a lot of coffee.", "az": "Hə, xərcləyirəm! Çox qəhvə içirəm." },
+      { "id": "dl-a2-13-1-l3", "speaker": "hannah", "en": "How many coffees do you drink every day?", "az": "Gündə neçə qəhvə içirsən?" },
+      { "id": "dl-a2-13-1-l4", "speaker": "kamran", "en": "Four, sometimes five.", "az": "Dörd, bəzən beş." },
+      { "id": "dl-a2-13-1-l5", "speaker": "hannah", "en": "A coffee costs three pounds. Four coffees cost twelve pounds!", "az": "Bir qəhvə üç funta başa gəlir. Dörd qəhvə on iki funt edir!" },
+      { "id": "dl-a2-13-1-l6", "speaker": "kamran", "en": "Twelve pounds a day? I don't have much money for that!", "az": "Gündə on iki funt? Buna çox pulum yoxdur!", "chunkIds": ["ch-i-dont-have-much-money"] },
+      { "id": "dl-a2-13-1-l7", "speaker": "hannah", "en": "How much money do you save every month?", "az": "Hər ay nə qədər pul yığırsan?" },
+      { "id": "dl-a2-13-1-l8", "speaker": "kamran", "en": "Not much. But I'm going to open a bank account in London tomorrow.", "az": "Elə də çox yox. Amma sabah Londonda bank hesabı açacağam.", "chunkIds": ["ch-not-much"] },
+      { "id": "dl-a2-13-1-l9", "speaker": "hannah", "en": "Good idea! And remember: London has a lot of free museums.", "az": "Yaxşı fikirdir! Yadında saxla: Londonda çox pulsuz muzey var." },
+      { "id": "dl-a2-13-1-l10", "speaker": "kamran", "en": "Free museums? That's great news. Thanks a lot, Hannah!", "az": "Pulsuz muzeylər? Əla xəbərdir. Çox sağ ol, Hannah!", "chunkIds": ["ch-thanks-a-lot"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-13-2", "level": "A2", "unitId": "u-a2-13",
+    "scenarioAz": "Bank görüşündən əvvəl Kamran Emma ilə məşq edir. Emma bank əməkdaşının, Kamran isə müştərinin rolunu oynayır.",
+    "scenarioEn": "Before the bank visit, Kamran practices with Emma. Emma plays the bank assistant, and Kamran plays the customer.",
+    "setting": "role-play at the office",
+    "lines": [
+      { "id": "dl-a2-13-2-l1", "speaker": "emma", "en": "Welcome to the bank. How can I help you?", "az": "Banka xoş gəlmisiniz. Sizə necə kömək edə bilərəm?" },
+      { "id": "dl-a2-13-2-l2", "speaker": "kamran", "en": "Good morning. I'd like to open an account, please.", "az": "Sabahınız xeyir. Zəhmət olmasa, hesab açmaq istəyirəm.", "chunkIds": ["ch-id-like-to-open-an-account"] },
+      { "id": "dl-a2-13-2-l3", "speaker": "emma", "en": "Of course. Do you have your passport?", "az": "Əlbəttə. Pasportunuz var?" },
+      { "id": "dl-a2-13-2-l4", "speaker": "kamran", "en": "Yes, here it is. I also have a letter from Orbit Labs.", "az": "Hə, buyurun. Orbit Labs şirkətindən məktubum da var." },
+      { "id": "dl-a2-13-2-l5", "speaker": "emma", "en": "Thank you. Do you want a debit card?", "az": "Təşəkkür edirəm. Debet kart istəyirsiniz?" },
+      { "id": "dl-a2-13-2-l6", "speaker": "kamran", "en": "Yes, please. Is there a monthly fee?", "az": "Hə, zəhmət olmasa. Aylıq xidmət haqqı var?", "chunkIds": ["ch-is-there-a-monthly-fee"] },
+      { "id": "dl-a2-13-2-l7", "speaker": "emma", "en": "No, there isn't. A lot of our customers like free accounts.", "az": "Yox, yoxdur. Müştərilərimizin çoxu pulsuz hesabları sevir." },
+      { "id": "dl-a2-13-2-l8", "speaker": "kamran", "en": "How many days does it take?", "az": "Neçə gün çəkir?", "chunkIds": ["ch-how-many-days-does-it-take"] },
+      { "id": "dl-a2-13-2-l9", "speaker": "emma", "en": "Not many. The card comes in five days. Please keep your PIN safe.", "az": "Çox deyil. Kart beş günə gəlir. PİN kodunuzu qoruyun.", "chunkIds": ["ch-keep-your-pin-safe"] },
+      { "id": "dl-a2-13-2-l10", "speaker": "kamran", "en": "I will. Thank you very much!", "az": "Qoruyacağam. Çox sağ olun!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

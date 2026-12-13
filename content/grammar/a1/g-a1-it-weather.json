@@ -1,0 +1,150 @@
+{
+  "id": "g-a1-it-weather",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "It's cold: hava, temperatur, fəsil",
+  "titleEn": "It + be + adjective (weather)",
+  "summaryAz": "Azərbaycanca «Soyuqdur» və ya «Hava soyuqdur» deyirik. İngiliscədə cümlə mübtədasız olmur: hava, temperatur və fəsil haqqında həmişə It's cold, It's sunny kimi deyilir.",
+  "discovery": {
+    "examples": [
+      { "en": "It's cold today.", "az": "Bu gün hava soyuqdur.", "highlight": ["It's cold"] },
+      { "en": "It's sunny in Baku.", "az": "Bakıda hava günəşlidir.", "highlight": ["It's sunny"] },
+      { "en": "It's 25 degrees.", "az": "Hava 25 dərəcədir.", "highlight": ["It's 25 degrees"] },
+      { "en": "Is it cold outside?", "az": "Çöldə hava soyuqdur?", "highlight": ["Is it cold"] },
+      { "en": "It isn't very hot.", "az": "Hava çox isti deyil.", "highlight": ["It isn't"] }
+    ],
+    "questionAz": "Azərbaycanca «Soyuqdur» deyirik, ayrıca söz lazım deyil. İngiliscə cümlələr hansı sözlə başlayır? Bu söz nəyə aiddir?",
+    "answerAz": "«It» sözü ilə: It's cold, It's sunny. Bu «it» heç bir əşyaya aid deyil, sadəcə mübtəda yerini doldurur. Sonra «is» və sifət gəlir. Sualda «is» irəli keçir: Is it cold?"
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Hava, temperatur və fəsil haqqında cümlə **It** + **is** + sifət ilə qurulur: **It is cold.** Danışıqda qısa forma işlənir: **It's cold.** Azərbaycanca ayrıca mübtəda demək lazım deyil, ingiliscədə isə cümlə **It** olmadan qurulmur."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Hava: **It's sunny.** **It's cloudy.** **It's windy.**",
+        "Temperatur: **It's hot.** **It's cold.** **It's 25 degrees.**",
+        "Fəsil: **It's summer.** **It's winter in London.**",
+        "İnkar: **It isn't cold.** Sual: **Is it cold?** Qısa cavab: **Yes, it is.** / **No, it isn't.**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Sifətdən sonra isim gəlirsə, **a** lazımdır: **It's a sunny day.** Təkcə sifət olanda isə **a** yoxdur: **It's sunny.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Bu «it» sənə tanışdır: **It's three o'clock. It's Monday.** Hava üçün də eyni qəlib işləyir."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Havanı soruşmağın iki yolu var: **How's the weather?** və **What's the weather like?** Burada «like» «sevmək» deyil, «necə» mənasındadır. Cavab hər ikisində eynidir: **It's sunny.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**It's cold** və **I'm cold** eyni deyil. **It's cold** havanın soyuq olmasıdır: «Hava soyuqdur». **I'm cold** isə sənin üşüdüyünü deyir: «Üşüyürəm». Hava haqqında **I'm** işlətmə."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Rəqəmdən sonra **degrees** cəmdə yazılır: **It's 20 degrees.** Azərbaycanca «iyirmi dərəcə» tək qalır, ingiliscədə isə -s lazımdır."
+    },
+    {
+      "kind": "example",
+      "en": "Is it cold in London in winter? Yes, it is.",
+      "az": "Londonda qışda hava soyuqdur? Hə, soyuqdur.",
+      "highlight": "Yes, it is"
+    }
+  ],
+  "forms": {
+    "caption": "It is + sifət",
+    "columns": ["", "Təsdiq", "İnkar", "Sual", "Qısa cavab"],
+    "rows": [
+      ["hava", "It's sunny.", "It isn't sunny.", "Is it sunny?", "Yes, it is. / No, it isn't."],
+      ["temperatur", "It's 25 degrees.", "It isn't 25 degrees.", "Is it 25 degrees?", "Yes, it is. / No, it isn't."],
+      ["fəsil", "It's summer.", "It isn't summer.", "Is it summer?", "Yes, it is. / No, it isn't."],
+      ["sənin hissin", "I'm cold.", "I'm not cold.", "Are you cold?", "Yes, I am. / No, I'm not."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Soyuqdur.",
+      "en": "It's cold.",
+      "noteAz": "Azərbaycanca mübtəda düşür, ingiliscədə düşmür: «Is cold» yox, It's cold."
+    },
+    {
+      "az": "Bu gün hava günəşlidir.",
+      "en": "It's sunny today.",
+      "noteAz": "«hava» sözünü tərcümə etmirik: onun yerini «It» tutur. «The weather is sunny» da düzdür, amma «It's sunny» daha təbiidir."
+    },
+    {
+      "az": "Bakıda yayda hava çox istidir.",
+      "en": "It's very hot in Baku in summer.",
+      "noteAz": "Yer və vaxt sonda gəlir: in Baku, in summer. «yayda» → in summer, «at summer» yox."
+    },
+    {
+      "az": "Mənə soyuqdur.",
+      "en": "I'm cold.",
+      "noteAz": "«Mənə» ingiliscədə mübtəda olur: «I» + «am» + «cold». Öz hissini deyəndə «It» yox, «I» işlənir."
+    },
+    {
+      "az": "Hava iyirmi dərəcədir.",
+      "en": "It's twenty degrees.",
+      "noteAz": "«dərəcə» Azərbaycanca tək qalır. İngiliscədə rəqəmdən sonra degrees yazılır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Is cold today.",
+      "right": "It's cold today.",
+      "whyAz": "Mübtəda düşüb. Azərbaycanca «Soyuqdur» demək olur, ingiliscədə isə cümlə «It» ilə başlayır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "It cold today.",
+      "right": "It's cold today.",
+      "whyAz": "«is» düşüb. Sifətdən əvvəl həmişə «is» lazımdır: It's cold.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "Weather is cold today.",
+      "right": "It's cold today.",
+      "whyAz": "«weather» sözü ilə «the» lazımdır: The weather is cold. Danışıqda isə sadəcə «It's cold» deyirik.",
+      "tag": "article"
+    },
+    {
+      "wrong": "It's sunny day.",
+      "right": "It's a sunny day.",
+      "whyAz": "Sifətdən sonra isim gəlirsə, «a» lazımdır. İsimsiz isə «a» yoxdur: It's sunny.",
+      "tag": "article"
+    },
+    {
+      "wrong": "It's twenty degree.",
+      "right": "It's twenty degrees.",
+      "whyAz": "Rəqəmdən sonra isim cəmdə yazılır. Azərbaycanca «iyirmi dərəcə» tək qalır, ingiliscədə isə -s lazımdır.",
+      "tag": "plural"
+    },
+    {
+      "wrong": "It's very hot in Baku at summer.",
+      "right": "It's very hot in Baku in summer.",
+      "whyAz": "Fəsillərlə «in» işlənir: in summer, in winter. «yayda» → in summer.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "How is the weather like?",
+      "right": "What's the weather like?",
+      "whyAz": "İki sual qarışıb. Ya «How's the weather?», ya da «What's the weather like?» de.",
+      "tag": "question-form"
+    }
+  ],
+  "related": ["g-a1-be-present", "g-a1-subject-pronouns", "g-a1-articles-basic"],
+  "testYourselfIds": [
+    "ex-a1-14-007",
+    "ex-a1-14-008",
+    "ex-a1-14-009",
+    "ex-a1-14-010",
+    "ex-a1-14-013"
+  ],
+  "taughtIn": ["u-a1-14"]
+}

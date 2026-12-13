@@ -1,0 +1,159 @@
+[
+  {
+    "id": "ch-what-happened", "kind": "chunk", "text": "What happened?", "meaningAz": "Nə oldu?",
+    "function": "ask-what-happened", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-happened-1", "en": "You look tired. What happened?", "az": "Yorğun görünürsən. Nə oldu?", "highlight": "What happened" },
+      { "id": "eg-what-happened-2", "en": "What happened to your phone?", "az": "Telefonuna nə oldu?", "highlight": "What happened" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-i-was-walking-when-my-phone-rang", "kind": "chunk", "text": "I was walking when my phone rang.", "meaningAz": "Yeriyirdim ki, telefonum zəng çaldı.",
+    "function": "tell-an-interrupted-action", "register": "neutral", "cefr": "A2",
+    "slots": [
+      { "name": "activity", "examples": ["walking", "cooking", "working"] },
+      { "name": "event", "examples": ["my phone rang", "the lights went out", "Emma came in"] }
+    ],
+    "examples": [
+      { "id": "eg-i-was-walking-when-my-phone-rang-1", "en": "I was cooking when the lights went out.", "az": "Yemək bişirirdim ki, işıqlar söndü.", "highlight": "was cooking when" },
+      { "id": "eg-i-was-walking-when-my-phone-rang-2", "en": "Kamran was working when Emma came in.", "az": "Kamran işləyirdi ki, Emma içəri girdi.", "highlight": "was working when" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-while-i-was-walking", "kind": "chunk", "text": "While I was walking, I lost my card.", "meaningAz": "Yeriyərkən kartımı itirdim.",
+    "function": "tell-a-long-action-and-an-event", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "activity", "examples": ["walking", "crossing the road", "talking on the phone"] }],
+    "examples": [
+      { "id": "eg-while-i-was-walking-1", "en": "While I was waiting, I read the news.", "az": "Gözləyərkən xəbərləri oxudum.", "highlight": "While I was waiting" },
+      { "id": "eg-while-i-was-walking-2", "en": "While we were talking, the bus left.", "az": "Danışarkən avtobus yola düşdü.", "highlight": "While we were talking" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-what-were-you-doing-when-it-happened", "kind": "chunk", "text": "What were you doing when it happened?", "meaningAz": "Bu olanda nə edirdin?",
+    "function": "ask-about-the-background-action", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-were-you-doing-when-it-happened-1", "en": "What were you doing at six o'clock?", "az": "Saat altıda nə edirdin?", "highlight": "What were you doing" },
+      { "id": "eg-what-were-you-doing-when-it-happened-2", "en": "What was Kamran doing when you called?", "az": "Sən zəng edəndə Kamran nə edirdi?", "highlight": "What was Kamran doing" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-where-were-you-going", "kind": "chunk", "text": "Where were you going?", "meaningAz": "Hara gedirdin?",
+    "function": "ask-where-someone-was-going", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-where-were-you-going-1", "en": "Where were you going when you lost it?", "az": "Onu itirəndə hara gedirdin?", "highlight": "Where were you going" },
+      { "id": "eg-where-were-you-going-2", "en": "Where was Kamran going at six o'clock?", "az": "Kamran saat altıda hara gedirdi?", "highlight": "Where was Kamran going" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-i-wasnt-looking-at-my-bag", "kind": "chunk", "text": "I wasn't looking at my bag.", "meaningAz": "Çantama baxmırdım.",
+    "function": "say-what-you-were-not-doing", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["my bag", "my pocket", "the road"] }],
+    "examples": [
+      { "id": "eg-i-wasnt-looking-at-my-bag-1", "en": "I wasn't looking at the road.", "az": "Yola baxmırdım.", "highlight": "wasn't looking" },
+      { "id": "eg-i-wasnt-looking-at-my-bag-2", "en": "We weren't listening.", "az": "Biz qulaq asmırdıq.", "highlight": "weren't listening" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-suddenly-my-phone-rang", "kind": "chunk", "text": "Suddenly, my phone rang.", "meaningAz": "Birdən telefonum zəng çaldı.",
+    "function": "tell-a-sudden-event", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "event", "examples": ["my phone rang", "a bus came", "the lights went out"] }],
+    "examples": [
+      { "id": "eg-suddenly-my-phone-rang-1", "en": "Suddenly, Marcus came in.", "az": "Birdən Marcus içəri girdi.", "highlight": "Suddenly" },
+      { "id": "eg-suddenly-my-phone-rang-2", "en": "Suddenly, it was very quiet.", "az": "Birdən hər yer çox sakit oldu.", "highlight": "Suddenly" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-i-was-walking-and-talking-at-the-same-time", "kind": "chunk", "text": "I was walking and talking at the same time.", "meaningAz": "Həm yeriyirdim, həm də danışırdım.",
+    "function": "say-two-actions-together", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-was-walking-and-talking-at-the-same-time-1", "en": "Leyla was working and listening to music at the same time.", "az": "Leyla həm işləyirdi, həm də musiqiyə qulaq asırdı.", "highlight": "at the same time" },
+      { "id": "eg-i-was-walking-and-talking-at-the-same-time-2", "en": "You can't drive and talk on the phone at the same time.", "az": "Eyni vaxtda həm maşın sürüb, həm telefonla danışmaq olmaz.", "highlight": "at the same time" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-it-was-raining-hard", "kind": "chunk", "text": "It was raining hard.", "meaningAz": "Yağış bərk yağırdı.",
+    "function": "describe-the-background", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "weather", "examples": ["raining hard", "very cold", "getting dark"] }],
+    "examples": [
+      { "id": "eg-it-was-raining-hard-1", "en": "It was raining hard, and the road was wet.", "az": "Yağış bərk yağırdı, yol da yaş idi.", "highlight": "was raining hard" },
+      { "id": "eg-it-was-raining-hard-2", "en": "It was getting dark, and the street was empty.", "az": "Hava qaralırdı, küçə də boş idi.", "highlight": "was getting dark" }
+    ],
+    "themes": ["daily", "nature"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-i-cant-find-my-card", "kind": "chunk", "text": "I can't find my card!", "meaningAz": "Kartımı tapa bilmirəm!",
+    "function": "report-a-missing-thing", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["my card", "my keys", "my phone"] }],
+    "examples": [
+      { "id": "eg-i-cant-find-my-card-1", "en": "I can't find my keys. Where are they?", "az": "Açarlarımı tapa bilmirəm. Haradadırlar?", "highlight": "can't find" },
+      { "id": "eg-i-cant-find-my-card-2", "en": "Kamran can't find his wallet.", "az": "Kamran pulqabısını tapa bilmir.", "highlight": "can't find" }
+    ],
+    "themes": ["daily", "money"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-i-think-i-lost-it", "kind": "chunk", "text": "I think I lost it.", "meaningAz": "Deyəsən, onu itirdim.",
+    "function": "say-you-lost-something", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["it", "my card", "my keys"] }],
+    "examples": [
+      { "id": "eg-i-think-i-lost-it-1", "en": "I think I lost my keys on the bus.", "az": "Deyəsən, açarlarımı avtobusda itirdim.", "highlight": "I lost my keys" },
+      { "id": "eg-i-think-i-lost-it-2", "en": "I think I lost it at the station.", "az": "Deyəsən, onu stansiyada itirdim.", "highlight": "I lost it" }
+    ],
+    "themes": ["daily", "money"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-when-did-you-last-see-it", "kind": "chunk", "text": "When did you last see it?", "meaningAz": "Onu axırıncı dəfə nə vaxt gördün?",
+    "function": "ask-when-you-last-saw-something", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-when-did-you-last-see-it-1", "en": "When did you last see your phone?", "az": "Telefonunu axırıncı dəfə nə vaxt gördün?", "highlight": "When did you last see" },
+      { "id": "eg-when-did-you-last-see-it-2", "en": "I last saw it at six o'clock.", "az": "Onu axırıncı dəfə saat altıda gördüm.", "highlight": "last saw it" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-can-you-cancel-my-card", "kind": "chunk", "text": "Can you cancel my card, please?", "meaningAz": "Kartımı bloklaya bilərsiniz, zəhmət olmasa?",
+    "function": "ask-the-bank-to-cancel-a-card", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["my card", "my order", "the booking"] }],
+    "examples": [
+      { "id": "eg-can-you-cancel-my-card-1", "en": "Can you cancel my card now, please?", "az": "Kartımı indi bloklaya bilərsiniz, zəhmət olmasa?", "highlight": "cancel my card" },
+      { "id": "eg-can-you-cancel-my-card-2", "en": "Can you cancel my order, please?", "az": "Sifarişimi ləğv edə bilərsiniz, zəhmət olmasa?", "highlight": "cancel my order" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-it-can-happen-to-anyone", "kind": "chunk", "text": "It can happen to anyone.", "meaningAz": "Bu hər kəsin başına gələ bilər.",
+    "function": "comfort-someone", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-it-can-happen-to-anyone-1", "en": "Don't worry. It can happen to anyone.", "az": "Narahat olma. Bu hər kəsin başına gələ bilər.", "highlight": "It can happen to anyone" },
+      { "id": "eg-it-can-happen-to-anyone-2", "en": "I lost my card last year. It can happen to anyone.", "az": "Keçən il kartımı itirdim. Bu hər kəsin başına gələ bilər.", "highlight": "It can happen to anyone" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-she-speaks-english-very-well", "kind": "chunk", "text": "She speaks English very well.", "meaningAz": "O, ingiliscə çox yaxşı danışır.",
+    "function": "say-how-well-someone-does-something", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "adverb", "examples": ["very well", "really well", "well"] }],
+    "examples": [
+      { "id": "eg-she-speaks-english-very-well-1", "en": "Leyla sings very well.", "az": "Leyla çox yaxşı oxuyur.", "highlight": "very well" },
+      { "id": "eg-she-speaks-english-very-well-2", "en": "You speak English really well!", "az": "Sən ingiliscə həqiqətən yaxşı danışırsan!", "highlight": "really well" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-09"
+  },
+  {
+    "id": "ch-drive-carefully", "kind": "chunk", "text": "Drive carefully!", "meaningAz": "Ehtiyatla sür!",
+    "function": "tell-someone-to-be-careful", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "verb", "examples": ["drive", "walk", "cross"] }],
+    "examples": [
+      { "id": "eg-drive-carefully-1", "en": "Drive carefully. The road is wet!", "az": "Ehtiyatla sür. Yol yaşdır!", "highlight": "Drive carefully" },
+      { "id": "eg-drive-carefully-2", "en": "Walk carefully on the stairs.", "az": "Pilləkəndə ehtiyatla yeri.", "highlight": "Walk carefully" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-09"
+  }
+]

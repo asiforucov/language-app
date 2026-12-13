@@ -1,0 +1,210 @@
+[
+  {
+    "id": "q-daily-reviews-20",
+    "cadence": "daily",
+    "titleAz": "20 kartı təkrar et",
+    "rule": {
+      "kind": "reviews",
+      "count": 20
+    },
+    "xp": 15,
+    "achievable": true
+  },
+  {
+    "id": "q-daily-reviews-50",
+    "cadence": "daily",
+    "titleAz": "50 kartı təkrar et və 85 faizinə düzgün cavab ver",
+    "rule": {
+      "kind": "reviews",
+      "count": 50,
+      "minAccuracy": 0.85
+    },
+    "xp": 25
+  },
+  {
+    "id": "q-daily-lessons-1",
+    "cadence": "daily",
+    "titleAz": "Bir dərs bitir",
+    "rule": {
+      "kind": "lessons",
+      "count": 1
+    },
+    "xp": 15,
+    "achievable": true
+  },
+  {
+    "id": "q-daily-lessons-2",
+    "cadence": "daily",
+    "titleAz": "2 dərs bitir",
+    "rule": {
+      "kind": "lessons",
+      "count": 2
+    },
+    "xp": 25
+  },
+  {
+    "id": "q-daily-new-words-5",
+    "cadence": "daily",
+    "titleAz": "5 yeni söz öyrən",
+    "rule": {
+      "kind": "new-words",
+      "count": 5
+    },
+    "xp": 15,
+    "achievable": true
+  },
+  {
+    "id": "q-daily-new-words-12",
+    "cadence": "daily",
+    "titleAz": "12 yeni söz öyrən",
+    "rule": {
+      "kind": "new-words",
+      "count": 12
+    },
+    "xp": 20
+  },
+  {
+    "id": "q-daily-game-1",
+    "cadence": "daily",
+    "titleAz": "Bir oyun raundu oyna",
+    "rule": {
+      "kind": "game-rounds",
+      "count": 1
+    },
+    "xp": 15,
+    "achievable": true
+  },
+  {
+    "id": "q-daily-game-3",
+    "cadence": "daily",
+    "titleAz": "3 oyun raundu oyna",
+    "rule": {
+      "kind": "game-rounds",
+      "count": 3
+    },
+    "xp": 20
+  },
+  {
+    "id": "q-daily-talk-1",
+    "cadence": "daily",
+    "titleAz": "Taymerlə bir mövzuda danış",
+    "rule": {
+      "kind": "talks",
+      "count": 1
+    },
+    "xp": 20
+  },
+  {
+    "id": "q-daily-writing-1",
+    "cadence": "daily",
+    "titleAz": "Bir yazı tapşırığı bitir",
+    "rule": {
+      "kind": "writing",
+      "count": 1
+    },
+    "xp": 25
+  },
+  {
+    "id": "q-daily-immersion-15",
+    "cadence": "daily",
+    "titleAz": "15 dəqiqə ingiliscə izlə və ya dinlə",
+    "rule": {
+      "kind": "immersion-minutes",
+      "minutes": 15
+    },
+    "xp": 20
+  },
+  {
+    "id": "q-daily-immersion-30",
+    "cadence": "daily",
+    "titleAz": "30 dəqiqə ingiliscə izlə və ya dinlə",
+    "rule": {
+      "kind": "immersion-minutes",
+      "minutes": 30
+    },
+    "xp": 30
+  },
+  {
+    "id": "q-weekly-games-5",
+    "cadence": "weekly",
+    "titleAz": "5 oyun raundu oyna",
+    "rule": {
+      "kind": "game-rounds",
+      "count": 5
+    },
+    "xp": 50
+  },
+  {
+    "id": "q-weekly-new-words-30",
+    "cadence": "weekly",
+    "titleAz": "30 yeni söz öyrən",
+    "rule": {
+      "kind": "new-words",
+      "count": 30
+    },
+    "xp": 55
+  },
+  {
+    "id": "q-weekly-lessons-5",
+    "cadence": "weekly",
+    "titleAz": "5 dərs bitir",
+    "rule": {
+      "kind": "lessons",
+      "count": 5
+    },
+    "xp": 60
+  },
+  {
+    "id": "q-weekly-reviews-150",
+    "cadence": "weekly",
+    "titleAz": "150 kartı təkrar et və 85 faizinə düzgün cavab ver",
+    "rule": {
+      "kind": "reviews",
+      "count": 150,
+      "minAccuracy": 0.85
+    },
+    "xp": 70
+  },
+  {
+    "id": "q-weekly-talks-3",
+    "cadence": "weekly",
+    "titleAz": "Taymerlə 3 mövzuda danış",
+    "rule": {
+      "kind": "talks",
+      "count": 3
+    },
+    "xp": 75
+  },
+  {
+    "id": "q-weekly-immersion-60",
+    "cadence": "weekly",
+    "titleAz": "60 dəqiqə ingiliscə izlə və ya dinlə",
+    "rule": {
+      "kind": "immersion-minutes",
+      "minutes": 60
+    },
+    "xp": 80,
+    "freeze": true
+  },
+  {
+    "id": "q-weekly-writing-3",
+    "cadence": "weekly",
+    "titleAz": "3 yazı tapşırığı bitir",
+    "rule": {
+      "kind": "writing",
+      "count": 3
+    },
+    "xp": 85
+  },
+  {
+    "id": "q-weekly-bosses-2",
+    "cadence": "weekly",
+    "titleAz": "2 bossu keç",
+    "rule": {
+      "kind": "bosses",
+      "count": 2
+    },
+    "xp": 110,
+    "freeze": true
+  }
+]

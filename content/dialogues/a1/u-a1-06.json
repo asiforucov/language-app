@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-06-1", "level": "A1", "unitId": "u-a1-06",
+    "scenarioAz": "Video zəng. Cümə günü Kamranın komandası ilə iclas var. Hannah kimin harada işlədiyini soruşur.",
+    "scenarioEn": "Video call. Hannah has a meeting with Kamran's team on Friday. She asks who works where.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-06-1-l1", "speaker": "hannah", "en": "I have a meeting with your team on Friday.", "az": "Cümə günü sənin komandanla iclasım var." },
+      { "id": "dl-a1-06-1-l2", "speaker": "kamran", "en": "OK! Aysel works in the office on Friday.", "az": "Yaxşı! Cümə günü Aysel ofisdə işləyir.", "chunkIds": ["ch-he-works-in-an-office"] },
+      { "id": "dl-a1-06-1-l3", "speaker": "hannah", "en": "And Rauf?", "az": "Bəs Rauf?" },
+      { "id": "dl-a1-06-1-l4", "speaker": "kamran", "en": "Rauf works from home on Friday.", "az": "Rauf cümə günü evdən işləyir.", "chunkIds": ["ch-she-works-from-home"] },
+      { "id": "dl-a1-06-1-l5", "speaker": "hannah", "en": "And Bug? Is Bug at home too?", "az": "Bəs Bug? Bug da evdədir?" },
+      { "id": "dl-a1-06-1-l6", "speaker": "kamran", "en": "No! Bug doesn't work from home. It is the boss!", "az": "Xeyr! Bug evdən işləmir. O, müdirdir!", "chunkIds": ["ch-she-doesnt-work-on-sunday"] },
+      { "id": "dl-a1-06-1-l7", "speaker": "hannah", "en": "Very good! See you on Friday.", "az": "Çox yaxşı! Cümə günü görüşərik." },
+      { "id": "dl-a1-06-1-l8", "speaker": "kamran", "en": "See you, Hannah!", "az": "Görüşərik, Hannah!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-06-2", "level": "A1", "unitId": "u-a1-06",
+    "scenarioAz": "Telefonda. Hannah Leylaya zəng edir və Kamranın həftəsi haqqında soruşur.",
+    "scenarioEn": "On the phone. Hannah calls Leyla and asks about Kamran's week.",
+    "setting": "phone call",
+    "lines": [
+      { "id": "dl-a1-06-2-l1", "speaker": "hannah", "en": "Hi, Leyla! Is Kamran at home on Monday?", "az": "Salam, Leyla! Kamran bazar ertəsi evdədir?" },
+      { "id": "dl-a1-06-2-l2", "speaker": "leyla", "en": "No, he isn't. He works in the office on Monday.", "az": "Xeyr, deyil. Bazar ertəsi o ofisdə işləyir.", "chunkIds": ["ch-he-works-in-an-office"] },
+      { "id": "dl-a1-06-2-l3", "speaker": "hannah", "en": "And on Friday?", "az": "Bəs cümə günü?" },
+      { "id": "dl-a1-06-2-l4", "speaker": "leyla", "en": "On Friday he works from home.", "az": "Cümə günü o evdən işləyir.", "chunkIds": ["ch-she-works-from-home"] },
+      { "id": "dl-a1-06-2-l5", "speaker": "hannah", "en": "Is he busy on Friday?", "az": "Cümə günü məşğuldur?" },
+      { "id": "dl-a1-06-2-l6", "speaker": "leyla", "en": "Yes, he is. He has a meeting at ten.", "az": "Hə, məşğuldur. Saat onda iclası var.", "chunkIds": ["ch-she-has-a-meeting"] },
+      { "id": "dl-a1-06-2-l7", "speaker": "hannah", "en": "OK. Thank you, Leyla!", "az": "Yaxşı. Sağ ol, Leyla!" },
+      { "id": "dl-a1-06-2-l8", "speaker": "leyla", "en": "You're welcome, Hannah!", "az": "Dəyməz, Hannah!" }
+    ],
+    "roleplay": { "learnerSpeaker": "leyla" }
+  }
+]

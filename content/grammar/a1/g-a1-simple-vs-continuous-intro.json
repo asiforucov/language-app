@@ -1,0 +1,142 @@
+{
+  "id": "g-a1-simple-vs-continuous-intro",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Hər gün, yoxsa indi? Sadə və davam edən forma",
+  "titleEn": "Simple or continuous: habit and now",
+  "summaryAz": "Azərbaycanca «işləyirəm» iki mənanı daşıyır: hər gün və indi. İngiliscədə seçməlisən: hər gün üçün I work, indi üçün I'm working.",
+  "discovery": {
+    "examples": [
+      { "en": "I work every day.", "az": "Hər gün işləyirəm.", "highlight": ["work every day"] },
+      { "en": "I'm working now.", "az": "İndi işləyirəm.", "highlight": ["I'm working now"] },
+      { "en": "She usually works in the office.", "az": "O, adətən ofisdə işləyir.", "highlight": ["usually works"] },
+      { "en": "Today she's working from home.", "az": "Bu gün o, evdən işləyir.", "highlight": ["she's working"] }
+    ],
+    "questionAz": "Azərbaycanca hər cütdə eyni feil yazılır: «işləyirəm», «işləyir». İngiliscədə isə iki forma var. «every day», «usually» və «now», «today» sözləri feilin formasını necə dəyişir?",
+    "answerAz": "«every day», «usually», «always» kimi sözlər adət bildirir: feil sadə qalır (I work, she works). «now», «today», «right now» kimi sözlər indini bildirir: am / is / are + -ing (I'm working, she's working)."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca «işləyirəm» həm adəti, həm də indini deyir. İngiliscədə isə iki ayrı forma var, siqnal sözləri sənə seçməyə kömək edir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Adət, təkrar** → sadə forma: **I work** every day. **She works** in the office. Siqnal sözləri: every day, always, usually, often, sometimes, never.",
+        "**İndi, bu gün, bu anda** → am / is / are + -ing: **I'm working** now. **She's working** from home today. Siqnal sözləri: now, right now, today."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Bir yerdə ikisi də ola bilər: **I usually work in the office. Today I'm working from home.** Birinci cümlə adəti, ikinci cümlə bu günü deyir."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Suala da bax: **Do you work every day?** adəti soruşur. **Are you working now?** indini soruşur. Sualın əvvəli («Do» və ya «Are») də forma seçir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I work now.** deyilmir. «İndi» deyirsənsə, **I'm working now.** de."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I'm working every day.** deyilmir. «Hər gün» adətdir, ona görə **I work every day.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "«like», «love», «hate» hərəkət deyil, hissdir. Ona görə indi də sadə qalır: **I like this song.** (**I'm liking** deyilmir.)"
+    },
+    {
+      "kind": "example",
+      "en": "She usually works in the office. Today she's working from home.",
+      "az": "O, adətən ofisdə işləyir. Bu gün isə evdən işləyir.",
+      "highlight": "she's working"
+    }
+  ],
+  "forms": {
+    "caption": "Adət və indi",
+    "columns": ["", "Adət (hər gün)", "İndi (bu anda)"],
+    "rows": [
+      ["I", "I work every day.", "I'm working now."],
+      ["you / we / they", "They work in an office.", "They're working at home today."],
+      ["he / she / it", "She works in the office.", "She's working at home today."],
+      ["sual", "Do you work every day?", "Are you working now?"],
+      ["inkar", "I don't work on Sunday.", "I'm not working now."]
+    ]
+  },
+  "diagram": {
+    "kind": "tense-timeline",
+    "params": {
+      "marks": [
+        { "at": -2, "label": "I work" },
+        { "at": -1, "label": "I work" },
+        { "at": 0, "label": "I'm working" },
+        { "at": 1, "label": "I work" },
+        { "at": 2, "label": "I work" }
+      ]
+    }
+  },
+  "azContrast": [
+    {
+      "az": "Hər gün işləyirəm.",
+      "en": "I work every day.",
+      "noteAz": "Adət üçün sadə forma işlənir: feil əsas formada qalır, -ing yoxdur."
+    },
+    {
+      "az": "İndi işləyirəm.",
+      "en": "I'm working now.",
+      "noteAz": "Azərbaycanca feil eynidir, amma «indi» sözü ingiliscədə formanı dəyişir: «am» + «working»."
+    },
+    {
+      "az": "Adətən ofisdə işləyirəm, bu gün isə evdən işləyirəm.",
+      "en": "I usually work in the office. Today I'm working from home.",
+      "noteAz": "«Adətən» sadə formanı, «bu gün» davam edən formanı seçir. Azərbaycanca ikisində də eyni -ır / -ir şəkilçisi var."
+    },
+    {
+      "az": "Bu mahnını sevirəm.",
+      "en": "I like this song.",
+      "noteAz": "«Sevirəm» -ir şəkilçisi daşısa da, ingiliscədə «like» sadə qalır: I like (I'm liking yox)."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I work now.",
+      "right": "I'm working now.",
+      "whyAz": "«now» indini bildirir. İndi üçün «am / is / are» + -ing lazımdır.",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "I'm working every day.",
+      "right": "I work every day.",
+      "whyAz": "«every day» adət bildirir. Adət üçün sadə forma işlənir.",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "She works now.",
+      "right": "She is working now.",
+      "whyAz": "«now» ilə feil -ing alır: «is working».",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "I'm liking this song.",
+      "right": "I like this song.",
+      "whyAz": "«like» hiss bildirir, indi də sadə qalır.",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "Are you work every day?",
+      "right": "Do you work every day?",
+      "whyAz": "Adət sualını «Do» açır, «Are» yox.",
+      "tag": "question-form"
+    }
+  ],
+  "related": ["g-a1-present-continuous", "g-a1-present-simple", "g-a1-adverbs-frequency"],
+  "testYourselfIds": [
+    "ex-a1-12-014",
+    "ex-a1-12-015",
+    "ex-a1-12-016",
+    "ex-a1-12-017"
+  ],
+  "taughtIn": ["u-a1-12"]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ch-id-like-to-open-an-account", "kind": "chunk", "text": "I'd like to open an account.", "meaningAz": "Hesab açmaq istəyirəm.",
+    "function": "request-service", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-id-like-to-open-an-account-1", "en": "Good morning. I'd like to open an account.", "az": "Sabahınız xeyir. Hesab açmaq istəyirəm.", "highlight": "I'd like to open an account" },
+      { "id": "eg-id-like-to-open-an-account-2", "en": "I'd like to open an account, please.", "az": "Zəhmət olmasa, hesab açmaq istəyirəm.", "highlight": "I'd like to open an account" }
+    ],
+    "themes": ["money", "business"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-how-many-days-does-it-take", "kind": "chunk", "text": "How many days does it take?", "meaningAz": "Neçə gün çəkir?",
+    "function": "ask-duration", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-how-many-days-does-it-take-1", "en": "I'd like a new card. How many days does it take?", "az": "Yeni kart istəyirəm. Neçə gün çəkir?", "highlight": "How many days does it take" },
+      { "id": "eg-how-many-days-does-it-take-2", "en": "How many days does it take? Not many.", "az": "Neçə gün çəkir? Çox deyil.", "highlight": "How many days does it take" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-whats-your-account-number", "kind": "chunk", "text": "What's your account number?", "meaningAz": "Hesab nömrən nədir?",
+    "function": "ask-payment-details", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-whats-your-account-number-1", "en": "What's your account number and sort code?", "az": "Hesab nömrən və «sort code» nədir?", "highlight": "What's your account number" },
+      { "id": "eg-whats-your-account-number-2", "en": "What's your account number? I want to send you the money.", "az": "Hesab nömrən nədir? Pulu sənə göndərmək istəyirəm.", "highlight": "What's your account number" }
+    ],
+    "themes": ["money", "business"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-is-there-a-monthly-fee", "kind": "chunk", "text": "Is there a monthly fee?", "meaningAz": "Aylıq xidmət haqqı var?",
+    "function": "ask-cost", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-is-there-a-monthly-fee-1", "en": "Is there a monthly fee for this account?", "az": "Bu hesab üçün aylıq xidmət haqqı var?", "highlight": "Is there a monthly fee" },
+      { "id": "eg-is-there-a-monthly-fee-2", "en": "Is there a monthly fee? No, it's free.", "az": "Aylıq xidmət haqqı var? Yox, pulsuzdur.", "highlight": "Is there a monthly fee" }
+    ],
+    "themes": ["money", "business"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-can-i-have-a-receipt", "kind": "chunk", "text": "Can I have a receipt, please?", "meaningAz": "Zəhmət olmasa, qəbz ala bilərəm?",
+    "function": "request-item", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-can-i-have-a-receipt-1", "en": "Thank you. Can I have a receipt, please?", "az": "Təşəkkür edirəm. Zəhmət olmasa, qəbz ala bilərəm?", "highlight": "Can I have a receipt, please" },
+      { "id": "eg-can-i-have-a-receipt-2", "en": "Can I have a receipt for the coffee?", "az": "Qəhvə üçün qəbz ala bilərəm?", "highlight": "Can I have a receipt" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-keep-your-pin-safe", "kind": "chunk", "text": "Keep your PIN safe.", "meaningAz": "PİN kodunu qoru.",
+    "function": "give-advice", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-keep-your-pin-safe-1", "en": "Please keep your PIN safe.", "az": "PİN kodunuzu qoruyun.", "highlight": "keep your PIN safe" },
+      { "id": "eg-keep-your-pin-safe-2", "en": "Marcus, keep your PIN safe!", "az": "Marcus, PİN kodunu qoru!", "highlight": "keep your PIN safe" }
+    ],
+    "themes": ["money", "it"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-how-much-money-do-you-need", "kind": "chunk", "text": "How much money do you need?", "meaningAz": "Sənə nə qədər pul lazımdır?",
+    "function": "ask-amount", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-how-much-money-do-you-need-1", "en": "How much money do you need for lunch?", "az": "Nahar üçün sənə nə qədər pul lazımdır?", "highlight": "How much money do you need" },
+      { "id": "eg-how-much-money-do-you-need-2", "en": "How much money do you need? Ten pounds?", "az": "Sənə nə qədər pul lazımdır? On funt?", "highlight": "How much money do you need" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-how-many-accounts-do-you-have", "kind": "chunk", "text": "How many accounts do you have?", "meaningAz": "Neçə hesabın var?",
+    "function": "ask-number", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-how-many-accounts-do-you-have-1", "en": "How many accounts do you have? Only one.", "az": "Neçə hesabın var? Yalnız biri.", "highlight": "How many accounts do you have" },
+      { "id": "eg-how-many-accounts-do-you-have-2", "en": "How many bank cards do you have?", "az": "Neçə bank kartın var?", "highlight": "How many bank cards do you have" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-i-dont-have-much-money", "kind": "chunk", "text": "I don't have much money.", "meaningAz": "Çox pulum yoxdur.",
+    "function": "say-little", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-dont-have-much-money-1", "en": "I don't have much money this week.", "az": "Bu həftə çox pulum yoxdur.", "highlight": "I don't have much money" },
+      { "id": "eg-i-dont-have-much-money-2", "en": "Sorry, I don't have much money today.", "az": "Bağışla, bu gün çox pulum yoxdur.", "highlight": "I don't have much money" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-there-arent-many-people", "kind": "chunk", "text": "There aren't many people here.", "meaningAz": "Burada çox adam yoxdur.",
+    "function": "say-few", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-there-arent-many-people-1", "en": "It's early. There aren't many people here.", "az": "Hələ tezdir. Burada çox adam yoxdur.", "highlight": "There aren't many people here" },
+      { "id": "eg-there-arent-many-people-2", "en": "There aren't many people in the office on Friday.", "az": "Cümə günü ofisdə çox adam olmur.", "highlight": "There aren't many people" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-theres-a-lot-of-traffic", "kind": "chunk", "text": "There's a lot of traffic.", "meaningAz": "Çox tıxac var.",
+    "function": "describe-amount", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-theres-a-lot-of-traffic-1", "en": "I'm late because there's a lot of traffic.", "az": "Gecikirəm, çünki çox tıxac var.", "highlight": "there's a lot of traffic" },
+      { "id": "eg-theres-a-lot-of-traffic-2", "en": "There's a lot of traffic near the station.", "az": "Stansiyanın yanında çox tıxac var.", "highlight": "There's a lot of traffic" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-i-have-a-lot-of-work", "kind": "chunk", "text": "I have a lot of work.", "meaningAz": "Çox işim var.",
+    "function": "say-busy", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-have-a-lot-of-work-1", "en": "Sorry, I can't come. I have a lot of work.", "az": "Bağışla, gələ bilmirəm. Çox işim var.", "highlight": "I have a lot of work" },
+      { "id": "eg-i-have-a-lot-of-work-2", "en": "Emma has a lot of work, but she has a list.", "az": "Emmanın çox işi var, amma siyahısı var.", "highlight": "has a lot of work" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-not-much", "kind": "chunk", "text": "Not much.", "meaningAz": "Elə də çox yox.",
+    "function": "short-answer-amount", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-not-much-1", "en": "How much money do you have? Not much.", "az": "Nə qədər pulun var? Elə də çox yox.", "highlight": "Not much" },
+      { "id": "eg-not-much-2", "en": "Is there much traffic today? Not much.", "az": "Bu gün çox tıxac var? Elə də yox.", "highlight": "Not much" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-a-lot", "kind": "chunk", "text": "A lot!", "meaningAz": "Çox!",
+    "function": "short-answer-amount", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-a-lot-1", "en": "How many coffees do you drink? A lot!", "az": "Neçə qəhvə içirsən? Çox!", "highlight": "A lot" },
+      { "id": "eg-a-lot-2", "en": "Do you like this song? A lot!", "az": "Bu mahnı xoşuna gəlir? Çox!", "highlight": "A lot" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-i-cant-afford-it", "kind": "chunk", "text": "I can't afford it.", "meaningAz": "Buna pulum çatmır.",
+    "function": "say-too-costly", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-cant-afford-it-1", "en": "That phone is nice, but I can't afford it.", "az": "O telefon yaxşıdır, amma buna pulum çatmır.", "highlight": "I can't afford it" },
+      { "id": "eg-i-cant-afford-it-2", "en": "Sorry, I can't afford it this month.", "az": "Bağışla, bu ay buna pulum çatmır.", "highlight": "I can't afford it" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a2-13"
+  },
+  {
+    "id": "ch-thanks-a-lot", "kind": "chunk", "text": "Thanks a lot.", "meaningAz": "Çox sağ ol.",
+    "function": "thank", "register": "informal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-thanks-a-lot-1", "en": "You paid for lunch? Thanks a lot!", "az": "Naharı sən ödədin? Çox sağ ol!", "highlight": "Thanks a lot" },
+      { "id": "eg-thanks-a-lot-2", "en": "Thanks a lot for your help.", "az": "Köməyin üçün çox sağ ol.", "highlight": "Thanks a lot" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-13"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-12-1", "level": "A1", "unitId": "u-a1-12",
+    "scenarioAz": "Evdə, səhər saat səkkiz yarım. Böyük zəngdən əvvəl Leyla Kamrandan nə etdiyini soruşur.",
+    "scenarioEn": "At home, half past eight in the morning. Before the big call, Leyla asks Kamran what he is doing.",
+    "setting": "Kamran's room",
+    "lines": [
+      { "id": "dl-a1-12-1-l1", "speaker": "leyla", "en": "Kamran, what are you doing?", "az": "Kamran, nə edirsən?", "chunkIds": ["ch-what-are-you-doing"] },
+      { "id": "dl-a1-12-1-l2", "speaker": "kamran", "en": "I'm getting ready. I have a call at nine.", "az": "Hazırlaşıram. Saat doqquzda zəngim var." },
+      { "id": "dl-a1-12-1-l3", "speaker": "leyla", "en": "Are you nervous?", "az": "Həyəcanlısan?" },
+      { "id": "dl-a1-12-1-l4", "speaker": "kamran", "en": "Yes, I am! Please, no music now.", "az": "Hə, həyəcanlıyam! Zəhmət olmasa, indi musiqi olmasın." },
+      { "id": "dl-a1-12-1-l5", "speaker": "leyla", "en": "OK, OK. I'm not singing now.", "az": "Yaxşı, yaxşı. İndi mahnı oxumuram." },
+      { "id": "dl-a1-12-1-l6", "speaker": "kamran", "en": "But you always sing in the kitchen!", "az": "Amma sən həmişə mətbəxdə mahnı oxuyursan!" },
+      { "id": "dl-a1-12-1-l7", "speaker": "leyla", "en": "Today I'm working at home. No singing!", "az": "Bu gün evdə işləyirəm. Mahnı yoxdur!" },
+      { "id": "dl-a1-12-1-l8", "speaker": "kamran", "en": "Thanks, Leyla!", "az": "Sağ ol, Leyla!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-12-2", "level": "A1", "unitId": "u-a1-12",
+    "scenarioAz": "Video zəng. Hannah Kamrandan bu gün harada işlədiyini və indi nə etdiyini soruşur.",
+    "scenarioEn": "Video call. Hannah asks Kamran where he works today and what he is doing now.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-12-2-l1", "speaker": "hannah", "en": "Hi, Kamran! Are you joining from home today?", "az": "Salam, Kamran! Bu gün zəngə evdən qoşulursan?" },
+      { "id": "dl-a1-12-2-l2", "speaker": "kamran", "en": "Yes, I am. I usually work in the office.", "az": "Hə, evdən qoşuluram. Adətən ofisdə işləyirəm." },
+      { "id": "dl-a1-12-2-l3", "speaker": "hannah", "en": "Do you work there every day?", "az": "Orada hər gün işləyirsən?" },
+      { "id": "dl-a1-12-2-l4", "speaker": "kamran", "en": "Yes, I do. But today I'm working at home.", "az": "Hə, hər gün. Amma bu gün evdə işləyirəm." },
+      { "id": "dl-a1-12-2-l5", "speaker": "hannah", "en": "I see. What are you doing now?", "az": "Başa düşdüm. İndi nə edirsən?", "chunkIds": ["ch-what-are-you-doing"] },
+      { "id": "dl-a1-12-2-l6", "speaker": "kamran", "en": "I'm typing a message to a client.", "az": "Müştəriyə mesaj yazıram." },
+      { "id": "dl-a1-12-2-l7", "speaker": "hannah", "en": "Share your screen, please.", "az": "Ekranını paylaş, zəhmət olmasa." },
+      { "id": "dl-a1-12-2-l8", "speaker": "kamran", "en": "OK! I'm sharing my screen now.", "az": "Yaxşı! İndi ekranımı paylaşıram." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "ch-i-have-good-news", "kind": "chunk", "text": "I have good news!", "meaningAz": "Yaxşı xəbərim var!",
+    "function": "announce-news", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "news", "examples": ["good news", "bad news", "great news"] }],
+    "examples": [
+      { "id": "eg-i-have-good-news-1", "en": "I have good news and bad news.", "az": "Həm yaxşı, həm pis xəbərim var.", "highlight": "have good news" },
+      { "id": "eg-i-have-good-news-2", "en": "Leyla has good news for Nene.", "az": "Leylanın Nənə üçün yaxşı xəbəri var.", "highlight": "has good news" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-20", "ipaHint": "aɪ hæv ɡʊd nuːz"
+  },
+  {
+    "id": "ch-is-it-true", "kind": "chunk", "text": "Is it true?", "meaningAz": "Doğrudur?",
+    "function": "check-news", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-is-it-true-1", "en": "Kamran has a new job. Is it true?", "az": "Kamranın yeni işi var. Doğrudur?", "highlight": "Is it true" },
+      { "id": "eg-is-it-true-2", "en": "Is it true? Yes, it is!", "az": "Doğrudur? Hə, doğrudur!", "highlight": "Is it true" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-20", "ipaHint": "ɪz ɪt truː"
+  },
+  {
+    "id": "ch-congratulations", "kind": "chunk", "text": "Congratulations!", "meaningAz": "Təbrik edirəm!",
+    "function": "congratulate", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-congratulations-1", "en": "Congratulations, Kamran! You have an offer!", "az": "Təbrik edirəm, Kamran! Təklifin var!", "highlight": "Congratulations" },
+      { "id": "eg-congratulations-2", "en": "Congratulations on your new job!", "az": "Yeni işin mübarək!", "highlight": "Congratulations" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-20", "ipaHint": "kənˌɡrætʃəˈleɪʃənz"
+  },
+  {
+    "id": "ch-tell-me-about-yourself", "kind": "chunk", "text": "Tell me about yourself.", "meaningAz": "Mənə özün haqqında danış.",
+    "function": "invite-self-intro", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "topic", "examples": ["yourself", "your family", "your weekend"] }],
+    "examples": [
+      { "id": "eg-tell-me-about-yourself-1", "en": "Tell me about your family.", "az": "Mənə ailən haqqında danış.", "highlight": "Tell me about" },
+      { "id": "eg-tell-me-about-yourself-2", "en": "Tell me about your weekend.", "az": "Mənə həftə sonun haqqında danış.", "highlight": "Tell me about" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-20", "ipaHint": "tɛl mi əˈbaʊt jɔːrˈsɛlf"
+  },
+  {
+    "id": "ch-where-do-you-live", "kind": "chunk", "text": "Where do you live?", "meaningAz": "Harada yaşayırsan?",
+    "function": "ask-residence", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-where-do-you-live-1", "en": "Where does Hannah live?", "az": "Hannah harada yaşayır?", "highlight": "Where does Hannah live" },
+      { "id": "eg-where-do-you-live-2", "en": "Where do your parents live?", "az": "Valideynlərin harada yaşayır?", "highlight": "Where do your parents live" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-20", "ipaHint": "wɛr du ju lɪv"
+  },
+  {
+    "id": "ch-i-live-in-baku", "kind": "chunk", "text": "I live in Baku with my family.", "meaningAz": "Ailəmlə Bakıda yaşayıram.",
+    "function": "say-residence", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "place", "examples": ["Baku", "Ganja", "London"] },
+      { "name": "people", "examples": ["my family", "my sister", "my friend"] }
+    ],
+    "examples": [
+      { "id": "eg-i-live-in-baku-1", "en": "Leyla lives in a small flat in Baku.", "az": "Leyla Bakıda kiçik mənzildə yaşayır.", "highlight": "lives in" },
+      { "id": "eg-i-live-in-baku-2", "en": "We live in a big house in Ganja.", "az": "Biz Gəncədə böyük evdə yaşayırıq.", "highlight": "live in" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-20", "ipaHint": "aɪ lɪv ɪn bɑːˈkuː wɪð maɪ ˈfæməli"
+  },
+  {
+    "id": "ch-i-was-born-in", "kind": "chunk", "text": "I was born in Baku.", "meaningAz": "Bakıda doğulmuşam.",
+    "function": "say-birthplace", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["Baku", "Ganja", "Sumgait"] }],
+    "examples": [
+      { "id": "eg-i-was-born-in-1", "en": "Leyla was born in Baku too.", "az": "Leyla da Bakıda doğulub.", "highlight": "was born in" },
+      { "id": "eg-i-was-born-in-2", "en": "My mother was born in Ganja.", "az": "Anam Gəncədə doğulub.", "highlight": "was born in" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a1-20", "ipaHint": "aɪ wəz bɔːrn ɪn bɑːˈkuː"
+  },
+  {
+    "id": "ch-why-do-you-want-to-work-with-us", "kind": "chunk", "text": "Why do you want to work with us?", "meaningAz": "Niyə bizimlə işləmək istəyirsən?",
+    "function": "ask-reason-job", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-why-do-you-want-to-work-with-us-1", "en": "Why do you want to learn English?", "az": "Niyə ingiliscə öyrənmək istəyirsən?", "highlight": "Why do you want to" },
+      { "id": "eg-why-do-you-want-to-work-with-us-2", "en": "Why does Leyla want to sing?", "az": "Leyla niyə mahnı oxumaq istəyir?", "highlight": "Why does Leyla want to" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-20", "ipaHint": "waɪ du ju wɑːnt tə wɜːrk wɪð ʌs"
+  },
+  {
+    "id": "ch-when-can-you-start", "kind": "chunk", "text": "When can you start?", "meaningAz": "Nə vaxt başlaya bilərsən?",
+    "function": "ask-start-date", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-when-can-you-start-1", "en": "When can Kamran start?", "az": "Kamran nə vaxt başlaya bilər?", "highlight": "When can" },
+      { "id": "eg-when-can-you-start-2", "en": "When does the concert start?", "az": "Konsert nə vaxt başlayır?", "highlight": "When does" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-20", "ipaHint": "wɛn kæn ju stɑːrt"
+  },
+  {
+    "id": "ch-im-learning-english-because", "kind": "chunk", "text": "I'm learning English because I need it for work.", "meaningAz": "İngiliscə öyrənirəm, çünki iş üçün lazımdır.",
+    "function": "give-reason", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "reason", "examples": ["I need it for work", "I love music", "I want a new job"] }],
+    "examples": [
+      { "id": "eg-im-learning-english-because-1", "en": "I'm happy because I have an offer.", "az": "Sevinirəm, çünki təklifim var.", "highlight": "because" },
+      { "id": "eg-im-learning-english-because-2", "en": "Leyla sings because she loves music.", "az": "Leyla mahnı oxuyur, çünki musiqini sevir.", "highlight": "because" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-20", "ipaHint": "aɪm ˈlɜːrnɪŋ ˈɪŋɡlɪʃ bɪˈkɔːz aɪ niːd ɪt fɔːr wɜːrk"
+  },
+  {
+    "id": "ch-so-i-play-the-guitar", "kind": "chunk", "text": "I love music, so I play the guitar.", "meaningAz": "Musiqini sevirəm, ona görə də gitara çalıram.",
+    "function": "give-result", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "result", "examples": ["I play the guitar", "I practice every day", "I'm going to sleep"] }],
+    "examples": [
+      { "id": "eg-so-i-play-the-guitar-1", "en": "It's late, so I'm going to sleep.", "az": "Gecdir, ona görə də yatacağam.", "highlight": "so" },
+      { "id": "eg-so-i-play-the-guitar-2", "en": "Leyla is tired, so she sleeps.", "az": "Leyla yorğundur, ona görə də yatır.", "highlight": "so" }
+    ],
+    "themes": ["daily", "music"], "introducedIn": "u-a1-20", "ipaHint": "aɪ lʌv ˈmjuːzɪk soʊ aɪ pleɪ ðə ɡɪˈtɑːr"
+  },
+  {
+    "id": "ch-my-english-isnt-very-good", "kind": "chunk", "text": "My English isn't very good, but I learn fast.", "meaningAz": "İngiliscəm çox yaxşı deyil, amma tez öyrənirəm.",
+    "function": "contrast-self", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-my-english-isnt-very-good-1", "en": "I'm tired, but I'm happy.", "az": "Yorğunam, amma xoşbəxtəm.", "highlight": "but" },
+      { "id": "eg-my-english-isnt-very-good-2", "en": "I like London, but I live in Baku.", "az": "Londonu sevirəm, amma Bakıda yaşayıram.", "highlight": "but" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-20", "ipaHint": "maɪ ˈɪŋɡlɪʃ ˈɪzənt ˈvɛri ɡʊd bʌt aɪ lɜːrn fæst"
+  }
+]

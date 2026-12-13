@@ -1,0 +1,60 @@
+{
+  "id": "st-a2-07", "level": "A2", "unitId": "u-a2-07", "episode": 7,
+  "titleEn": "Marcus's Band Stories", "titleAz": "Marcusun qrup əhvalatları",
+  "characters": ["narrator", "marcus", "kamran", "emma", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Orbit Labs on a Friday afternoon; Marcus sticks a big band poster on the wall next to his desk; the poster shows a small red train and the words The Late Trains; Kamran holds a cup of tea and looks at it with interest", "characters": ["marcus", "kamran"], "mood": "curious", "altAz": "Cümə günü günortadan sonradır, Orbit Labs ofisidir. Marcus stolunun yanındakı divara iri qrup afişası vurur: afişada kiçik qırmızı qatar və «The Late Trains» (Gecikən qatarlar) yazısı var. Kamran əlində çay fincanı ilə maraqla baxır." },
+      "paragraphs": [
+        { "id": "st-a2-07-p1", "speaker": "narrator", "en": "It's Friday afternoon at Orbit Labs. Marcus has a new poster and a hundred stories.", "az": "Orbit Labs ofisində cümə günü günortadan sonradır. Marcusun yeni afişası və yüz əhvalatı var." },
+        { "id": "st-a2-07-p2", "speaker": "kamran", "en": "Is that your band, Marcus?", "az": "Bu sənin qrupundur, Marcus?" },
+        { "id": "st-a2-07-p3", "speaker": "marcus", "en": "Yes! We're The Late Trains. We're never on time, but we always arrive!", "az": "Hə! Biz «The Late Trains» qrupuyuq. Heç vaxt vaxtında gəlmirik, amma həmişə çatırıq!" },
+        { "id": "st-a2-07-p4", "speaker": "kamran", "en": "Have you ever performed on a big stage?", "az": "Heç böyük səhnədə çıxış etmisən?" },
+        { "id": "st-a2-07-p5", "speaker": "marcus", "en": "Yes, I have! I've played at a festival in Berlin. It was wonderful!", "az": "Hə, etmişəm! Berlində festivalda çalmışam. Əla idi!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Marcus's screen shows a small map with three red pins: Berlin, Paris and Rome; Marcus holds a drumstick in one hand and shows six fingers with the other; Kamran leans closer and smiles", "characters": ["marcus", "kamran"], "mood": "funny", "altAz": "Marcusun ekranında xəritə var, üstündə üç qırmızı nişan: Berlin, Paris və Roma. Marcus bir əlində baraban çubuğu tutub, o biri əli ilə altı barmağını göstərir. Kamran yaxına əyilib, gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a2-07-p6", "speaker": "marcus", "en": "We've played in Berlin, Paris and Rome. I've been to six countries with my drums!", "az": "Biz Berlində, Parisdə və Romada çalmışıq. Barabanlarımla altı ölkədə olmuşam!" },
+        { "id": "st-a2-07-p7", "speaker": "kamran", "en": "Have you ever lost your drums?", "az": "Heç barabanlarını itirmisən?" },
+        { "id": "st-a2-07-p8", "speaker": "marcus", "en": "Yes, I have! Once, my drums went to Rome, and I went to Paris.", "az": "Hə, itirmişəm! Bir dəfə barabanlarım Romaya getdi, mən isə Parisə." },
+        { "id": "st-a2-07-p9", "speaker": "marcus", "en": "That night, I played on chairs and boxes.", "az": "O gecə mən stullarda və qutularda çaldım." },
+        { "id": "st-a2-07-p10", "speaker": "kamran", "en": "What was it like?", "az": "Necə idi?" },
+        { "id": "st-a2-07-p11", "speaker": "marcus", "en": "The chairs were terrible, but the audience was wonderful!", "az": "Stullar dəhşətli idi, amma tamaşaçılar əla idi!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The Orbit Labs kitchen; Emma stands at a whiteboard with a list called Countries and three names with numbers; Marcus leans on the fridge with a mug; Kamran holds his tea and reads the list", "characters": ["emma", "marcus", "kamran"], "mood": "funny", "altAz": "Ofisin mətbəxidir. Emma ağ lövhənin yanında dayanıb, lövhədə «Countries» adlı siyahı və üç ad, yanlarında rəqəmlər var. Marcus soyuducuya söykənib, əlində fincan tutub. Kamran çayını içir və siyahıya baxır." },
+      "paragraphs": [
+        { "id": "st-a2-07-p12", "speaker": "emma", "en": "I'm making a list. How many countries have you been to, Kamran?", "az": "Mən siyahı hazırlayıram. Kamran, neçə ölkədə olmusan?" },
+        { "id": "st-a2-07-p13", "speaker": "kamran", "en": "Two: Turkey and England. I've been to Turkey twice.", "az": "İki: Türkiyə və İngiltərə. Türkiyədə iki dəfə olmuşam." },
+        { "id": "st-a2-07-p14", "speaker": "emma", "en": "I've been to nine countries. Marcus has been to six. I win.", "az": "Mən doqquz ölkədə olmuşam. Marcus altı ölkədə olub. Qalib mənəm." },
+        { "id": "st-a2-07-p15", "speaker": "marcus", "en": "But I've sung karaoke in all six!", "az": "Amma mən altısında da karaoke oxumuşam!" },
+        { "id": "st-a2-07-p16", "speaker": "emma", "en": "Karaoke is not on my list.", "az": "Karaoke mənim siyahımda yoxdur." }
+      ]
+    },
+    {
+      "scene": { "setting": "Marcus's desk at five o'clock; the band poster hangs behind him; Marcus points at the poster and Kamran holds a pair of headphones and smiles shyly", "characters": ["marcus", "kamran"], "mood": "warm", "altAz": "Saat beşdir, Marcusun masasıdır. Arxadakı divarda qrup afişası asılıb. Marcus afişanı göstərir, Kamran isə qulaqlıqları əlində tutub utancaq gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a2-07-p17", "speaker": "marcus", "en": "Kamran, have you ever been to a rock concert?", "az": "Kamran, heç rok konsertində olmusan?" },
+        { "id": "st-a2-07-p18", "speaker": "kamran", "en": "No, I haven't. Is it loud?", "az": "Yox, olmamışam. Səsi yüksək olur?" },
+        { "id": "st-a2-07-p19", "speaker": "marcus", "en": "Very loud! We're going to play in Camden tomorrow. Come and bring your headphones!", "az": "Çox yüksək! Sabah Camdendə çalacağıq. Gəl və qulaqlıqlarını da gətir!" },
+        { "id": "st-a2-07-p20", "speaker": "kamran", "en": "I'd love to! It's my first time at a rock concert.", "az": "Çox istərdim! Rok konsertinə ilk dəfə gedəcəyəm." }
+      ]
+    },
+    {
+      "scene": { "setting": "Evening in Kamran's small room; a video call: Leyla smiles on the phone screen and behind her Nene holds a big teapot; Kamran's cup on the table is empty", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Axşamdır, Kamranın kiçik otağıdır. Telefonun ekranında Leyla gülümsəyir, onun arxasında Nənə iri çaydan tutub. Kamranın masasındakı fincan boşdur." },
+      "paragraphs": [
+        { "id": "st-a2-07-p21", "speaker": "kamran", "en": "Marcus has been to six countries, but never to Baku.", "az": "Marcus altı ölkədə olub, amma Bakıda heç olmayıb." },
+        { "id": "st-a2-07-p22", "speaker": "leyla", "en": "Nene is asking: has he ever drunk Azerbaijani tea?", "az": "Nənə soruşur: o, heç Azərbaycan çayı içib?" },
+        { "id": "st-a2-07-p23", "speaker": "kamran", "en": "No, he hasn't.", "az": "Yox, içməyib." },
+        { "id": "st-a2-07-p24", "speaker": "leyla", "en": "Nene says: Then he has never had good tea!", "az": "Nənə deyir: onda o, heç vaxt yaxşı çay içməyib!" },
+        { "id": "st-a2-07-p25", "speaker": "narrator", "en": "Nene has never been on a plane, but she knows everything about London!", "az": "Nənə heç vaxt təyyarəyə minməyib, amma London haqqında hər şeyi bilir!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-07-001", "ex-a2-07-033", "ex-a2-07-034"],
+  "newWordIds": ["w-ever", "w-once", "w-twice", "w-perform", "w-festival", "w-audience", "w-wonderful", "w-terrible", "w-karaoke", "w-story", "w-win"],
+  "targetForms": ["Have you ever performed on a big stage?", "I've played at a festival in Berlin", "I've been to six countries with my drums", "Have you ever lost your drums?", "How many countries have you been to?", "I've been to Turkey twice", "Marcus has been to six", "have you ever been to a rock concert?", "No, I haven't", "Nene has never been on a plane"]
+}

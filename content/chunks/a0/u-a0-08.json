@@ -1,0 +1,147 @@
+[
+  {
+    "id": "ch-please", "kind": "chunk", "text": "Coffee, please.", "meaningAz": "Qəhvə, zəhmət olmasa.",
+    "function": "order-politely", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "şey", "examples": ["Coffee", "Water", "A taxi"] }],
+    "examples": [
+      { "id": "eg-ch-please-1", "en": "Water, please.", "az": "Su, zəhmət olmasa.", "highlight": "please" },
+      { "id": "eg-ch-please-2", "en": "A taxi, please.", "az": "Taksi, zəhmət olmasa.", "highlight": "please" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-thank-you", "kind": "chunk", "text": "Thank you.", "meaningAz": "Təşəkkür edirəm.",
+    "function": "thank", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-thank-you-1", "en": "Thank you, Leyla!", "az": "Sağ ol, Leyla!", "highlight": "Thank you" },
+      { "id": "eg-ch-thank-you-2", "en": "Thank you. Very good!", "az": "Təşəkkür edirəm. Çox yaxşı!", "highlight": "Thank you" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-youre-welcome", "kind": "chunk", "text": "You're welcome.", "meaningAz": "Dəyməz.",
+    "function": "reply-to-thanks", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-youre-welcome-1", "en": "Thank you! You're welcome.", "az": "Sağ ol! Dəyməz.", "highlight": "You're welcome" },
+      { "id": "eg-ch-youre-welcome-2", "en": "You're welcome, Kamran!", "az": "Dəyməz, Kamran!", "highlight": "You're welcome" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-no-problem", "kind": "chunk", "text": "No problem.", "meaningAz": "Eybi yox.",
+    "function": "reply-no-problem", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-no-problem-1", "en": "Sorry! No problem.", "az": "Bağışla! Eybi yox.", "highlight": "No problem" },
+      { "id": "eg-ch-no-problem-2", "en": "Thanks, Leyla! No problem.", "az": "Sağ ol, Leyla! Eybi yox.", "highlight": "No problem" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-sorry", "kind": "chunk", "text": "I'm sorry.", "meaningAz": "Bağışla.",
+    "function": "apologize", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-sorry-1", "en": "I'm sorry, Leyla.", "az": "Bağışla, Leyla.", "highlight": "I'm sorry" },
+      { "id": "eg-ch-sorry-2", "en": "Sorry, I don't understand.", "az": "Bağışla, başa düşmürəm.", "highlight": "Sorry" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-excuse-me", "kind": "chunk", "text": "Excuse me.", "meaningAz": "Bağışlayın.",
+    "function": "get-attention", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-excuse-me-1", "en": "Excuse me. Is this a bus?", "az": "Bağışlayın, bu avtobusdur?", "highlight": "Excuse me" },
+      { "id": "eg-ch-excuse-me-2", "en": "Excuse me. What is this?", "az": "Bağışlayın, bu nədir?", "highlight": "Excuse me" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-i-dont-understand", "kind": "chunk", "text": "I don't understand.", "meaningAz": "Başa düşmürəm.",
+    "function": "say-not-understand", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-i-dont-understand-1", "en": "Sorry, I don't understand.", "az": "Bağışla, başa düşmürəm.", "highlight": "I don't understand" },
+      { "id": "eg-ch-i-dont-understand-2", "en": "I don't understand this word.", "az": "Bu sözü başa düşmürəm.", "highlight": "I don't understand" }
+    ],
+    "themes": ["study", "daily"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-slowly-please", "kind": "chunk", "text": "Slowly, please.", "meaningAz": "Yavaş, zəhmət olmasa.",
+    "function": "ask-speak-slowly", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-slowly-please-1", "en": "Slowly, please, Leyla.", "az": "Yavaş, zəhmət olmasa, Leyla.", "highlight": "Slowly, please" },
+      { "id": "eg-ch-slowly-please-2", "en": "Speak slowly, please.", "az": "Yavaş danış, zəhmət olmasa.", "highlight": "slowly, please" }
+    ],
+    "themes": ["study", "daily"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-again-please", "kind": "chunk", "text": "Again, please.", "meaningAz": "Bir daha, zəhmət olmasa.",
+    "function": "ask-repeat", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-again-please-1", "en": "Again, please, Kamran.", "az": "Bir daha, zəhmət olmasa, Kamran.", "highlight": "Again, please" },
+      { "id": "eg-ch-again-please-2", "en": "Say it again, please.", "az": "Bir daha de, zəhmət olmasa.", "highlight": "again, please" }
+    ],
+    "themes": ["study", "daily"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-help-me", "kind": "chunk", "text": "Can you help me?", "meaningAz": "Mənə kömək edə bilərsən?",
+    "function": "ask-for-help", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-help-me-1", "en": "Leyla, can you help me?", "az": "Leyla, mənə kömək edə bilərsən?", "highlight": "can you help me" },
+      { "id": "eg-ch-help-me-2", "en": "Can you help me, please?", "az": "Mənə kömək edə bilərsən, zəhmət olmasa?", "highlight": "Can you help me" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-do-you-speak-english", "kind": "chunk", "text": "Do you speak English?", "meaningAz": "İngiliscə danışırsan?",
+    "function": "ask-language", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-do-you-speak-english-1", "en": "Do you speak English, Leyla?", "az": "İngiliscə danışırsan, Leyla?", "highlight": "Do you speak English" },
+      { "id": "eg-ch-do-you-speak-english-2", "en": "Hello! Do you speak English?", "az": "Salam! İngiliscə danışırsan?", "highlight": "Do you speak English" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-how-do-you-say-it", "kind": "chunk", "text": "How do you say it?", "meaningAz": "Bu necə deyilir?",
+    "function": "ask-how-to-say", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-how-do-you-say-it-1", "en": "How do you say it, Leyla?", "az": "Bu necə deyilir, Leyla?", "highlight": "How do you say it" },
+      { "id": "eg-ch-how-do-you-say-it-2", "en": "Look! How do you say it?", "az": "Bax! Bu necə deyilir?", "highlight": "How do you say it" }
+    ],
+    "themes": ["study", "daily"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-what-does-it-mean", "kind": "chunk", "text": "What does it mean?", "meaningAz": "Bu nə deməkdir?",
+    "function": "ask-meaning", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-what-does-it-mean-1", "en": "What does this word mean?", "az": "Bu söz nə deməkdir?", "highlight": "What does" },
+      { "id": "eg-ch-what-does-it-mean-2", "en": "Excuse me, what does it mean?", "az": "Bağışlayın, bu nə deməkdir?", "highlight": "what does it mean" }
+    ],
+    "themes": ["study", "daily"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-listen-and-repeat", "kind": "chunk", "text": "Listen and repeat.", "meaningAz": "Dinlə və təkrar et.",
+    "function": "give-command-repeat", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-listen-and-repeat-1", "en": "Listen and repeat: hello.", "az": "Dinlə və təkrar et: «hello».", "highlight": "Listen and repeat" },
+      { "id": "eg-ch-listen-and-repeat-2", "en": "Listen and repeat, please.", "az": "Dinlə və təkrar et, zəhmət olmasa.", "highlight": "Listen and repeat" }
+    ],
+    "themes": ["study"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-open-your-book", "kind": "chunk", "text": "Open your book.", "meaningAz": "Kitabını aç.",
+    "function": "give-command-open", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-open-your-book-1", "en": "Open your book, please.", "az": "Kitabını aç, zəhmət olmasa.", "highlight": "Open your book" },
+      { "id": "eg-ch-open-your-book-2", "en": "Open your book. Look, Kamran!", "az": "Kitabını aç. Bax, Kamran!", "highlight": "Open your book" }
+    ],
+    "themes": ["study"], "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "ch-dont-worry", "kind": "chunk", "text": "Don't worry.", "meaningAz": "Narahat olma.",
+    "function": "reassure", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-dont-worry-1", "en": "Don't worry, Kamran.", "az": "Narahat olma, Kamran.", "highlight": "Don't worry" },
+      { "id": "eg-ch-dont-worry-2", "en": "Don't worry. Say it again.", "az": "Narahat olma. Bir daha de.", "highlight": "Don't worry" }
+    ],
+    "themes": ["daily", "study"], "introducedIn": "u-a0-08"
+  }
+]

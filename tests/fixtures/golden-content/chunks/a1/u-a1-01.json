@@ -1,0 +1,94 @@
+[
+  {
+    "id": "ch-hi-im", "kind": "chunk", "text": "Hi, I'm Kamran.", "meaningAz": "Salam, mən Kamranam.",
+    "function": "introduce-self", "register": "informal", "cefr": "A1",
+    "slots": [{ "name": "name", "examples": ["Kamran", "Leyla", "Hannah"] }],
+    "examples": [
+      { "id": "eg-hi-im-1", "en": "Hi, I'm Leyla.", "az": "Salam, mən Leylayam.", "highlight": "Hi, I'm" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-01", "ipaHint": "haɪ aɪm"
+  },
+  {
+    "id": "ch-my-name-is", "kind": "chunk", "text": "My name is Kamran.", "meaningAz": "Mənim adım Kamrandır.",
+    "function": "introduce-self", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "name", "examples": ["Kamran", "Leyla"] }],
+    "examples": [
+      { "id": "eg-my-name-is-1", "en": "My name is Leyla Mammadova.", "az": "Mənim adım Leyla Məmmədovadır.", "highlight": "My name is" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-01"
+  },
+  {
+    "id": "ch-nice-to-meet-you", "kind": "chunk", "text": "Nice to meet you.", "meaningAz": "Tanış olmağıma şadam.",
+    "function": "greeting", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-nice-to-meet-you-1", "en": "Hi, Hannah. Nice to meet you.", "az": "Salam, Hannah. Tanış olmağıma şadam.", "highlight": "Nice to meet you" }
+    ],
+    "themes": ["people", "business"], "introducedIn": "u-a1-01", "ipaHint": "naɪs tə ˈmiːtʃu"
+  },
+  {
+    "id": "ch-nice-to-meet-you-too", "kind": "chunk", "text": "Nice to meet you too.", "meaningAz": "Mən də şadam.",
+    "function": "greeting-reply", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-nice-to-meet-you-too-1", "en": "Nice to meet you too, Kamran.", "az": "Mən də şadam, Kamran.", "highlight": "too" }
+    ],
+    "themes": ["people", "business"], "introducedIn": "u-a1-01"
+  },
+  {
+    "id": "ch-where-are-you-from", "kind": "chunk", "text": "Where are you from?", "meaningAz": "Haradansan?",
+    "function": "ask-origin", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-where-are-you-from-1", "en": "Nice to meet you. Where are you from?", "az": "Tanış olmağıma şadam. Haradansan?", "highlight": "Where are you from?" }
+    ],
+    "themes": ["people", "travel"], "introducedIn": "u-a1-01", "ipaHint": "wer ə ju frʌm"
+  },
+  {
+    "id": "ch-im-from", "kind": "chunk", "text": "I'm from Azerbaijan.", "meaningAz": "Mən Azərbaycandanam.",
+    "function": "say-origin", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["Azerbaijan", "Baku", "London"] }],
+    "examples": [
+      { "id": "eg-im-from-1", "en": "I'm from Baku. It's a city in Azerbaijan.", "az": "Bakıdanam. Bu, Azərbaycanda bir şəhərdir.", "highlight": "I'm from" }
+    ],
+    "themes": ["people", "travel"], "introducedIn": "u-a1-01"
+  },
+  {
+    "id": "ch-good-morning", "kind": "chunk", "text": "Good morning.", "meaningAz": "Sabahın xeyir.",
+    "function": "greeting", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-good-morning-1", "en": "Good morning, everyone!", "az": "Hamıya sabahın xeyir!", "highlight": "Good morning" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-01"
+  },
+  {
+    "id": "ch-welcome-to-the-team", "kind": "chunk", "text": "Welcome to the team!", "meaningAz": "Komandaya xoş gəlmisən!",
+    "function": "welcome", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-welcome-to-the-team-1", "en": "Welcome to the team, Kamran!", "az": "Komandaya xoş gəlmisən, Kamran!", "highlight": "Welcome to the team" }
+    ],
+    "themes": ["business"], "introducedIn": "u-a1-01"
+  },
+  {
+    "id": "ch-how-are-you", "kind": "chunk", "text": "How are you?", "meaningAz": "Necəsən?",
+    "function": "greeting", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-how-are-you-1", "en": "Hi, Leyla! How are you?", "az": "Salam, Leyla! Necəsən?", "highlight": "How are you?" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a1-01", "ipaHint": "haʊ ə ju"
+  },
+  {
+    "id": "ch-im-fine-thanks", "kind": "chunk", "text": "I'm fine, thanks. And you?", "meaningAz": "Yaxşıyam, sağ ol. Bəs sən?",
+    "function": "greeting-reply", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-im-fine-thanks-1", "en": "How are you? I'm fine, thanks. And you?", "az": "Necəsən? Yaxşıyam, sağ ol. Bəs sən?", "highlight": "I'm fine, thanks. And you?" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a1-01"
+  },
+  {
+    "id": "ch-this-is", "kind": "chunk", "text": "This is my friend, Ali.", "meaningAz": "Bu, mənim dostum Əlidir.",
+    "function": "introduce-other", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["my friend, Ali", "my sister, Leyla", "my colleague, Hannah"] }],
+    "examples": [
+      { "id": "eg-this-is-1", "en": "This is my sister, Leyla.", "az": "Bu, mənim bacım Leyladır.", "highlight": "This is" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-01"
+  }
+]

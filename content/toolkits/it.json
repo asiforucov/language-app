@@ -1,0 +1,255 @@
+{
+  "id": "tk-it",
+  "theme": "it",
+  "titleAz": "IT və proqramçı ingiliscəsi",
+  "titleEn": "IT and Software English",
+  "descriptionAz": "Proqramçı kimi beynəlxalq komandada işləyəndə lazım olan ifadələr: stand-up, tapşırıqlar, kod baxışı, pull request, texniki nasazlıqlar, sənədlər, terminlər, planlaşdırma və uzaqdan iş. Dinlə, məşq et və kartlarına əlavə et.",
+  "sections": [
+    {
+      "id": "tk-it-standup",
+      "titleAz": "Gündəlik stand-up",
+      "titleEn": "Daily stand-ups",
+      "descriptionAz": "Hər səhər komandaya qısa məlumat verəndə lazım olur: dünən nə etdin, bu gün nə edəcəksən və nə işinə mane olur.",
+      "unitIds": ["u-a1-12"],
+      "phrases": [
+        { "id": "tk-it-standup-01", "en": "Who wants to go first?", "az": "Kim birinci başlamaq istəyir?", "level": "A2" },
+        { "id": "tk-it-standup-02", "en": "Yesterday I worked on the login page.", "az": "Dünən giriş səhifəsi üzərində işlədim.", "level": "A2", "noteAz": "«Login» isimdir, feil isə iki sözdür: «log in»." },
+        { "id": "tk-it-standup-03", "en": "Today I'm fixing a bug in the sign-up form.", "az": "Bu gün qeydiyyat formasındakı xətanı düzəldirəm.", "level": "A2" },
+        { "id": "tk-it-standup-04", "en": "I have no blockers today.", "az": "Bu gün heç bir əngəlim yoxdur.", "level": "A2" },
+        { "id": "tk-it-standup-05", "en": "That's all from me.", "az": "Məndən bu qədər.", "level": "A2" },
+        { "id": "tk-it-standup-06", "en": "I finished the search feature and sent it for review.", "az": "Axtarış funksiyasını bitirib kod baxışına göndərdim.", "level": "B1" },
+        { "id": "tk-it-standup-07", "en": "This task is taking longer than I expected.", "az": "Bu tapşırıq gözlədiyimdən uzun çəkir.", "level": "B1" },
+        { "id": "tk-it-standup-08", "en": "I ran into a problem with the test environment.", "az": "Test mühitində problemlə qarşılaşdım.", "level": "B1", "noteAz": "«Run into» burada «qaçıb girmək» yox, «rast gəlmək, üzləşmək» deməkdir." },
+        { "id": "tk-it-standup-09", "en": "I'm blocked until the API is ready.", "az": "API hazır olana qədər işimi davam etdirə bilmirəm.", "level": "B1" },
+        { "id": "tk-it-standup-10", "en": "Could someone help me with a merge conflict?", "az": "Birləşdirmə konflikti ilə bağlı kimsə mənə kömək edə bilər?", "level": "B1" },
+        { "id": "tk-it-standup-11", "en": "Let's take this offline.", "az": "Bunu iclasdan sonra ayrıca müzakirə edək.", "level": "B1", "noteAz": "«Take this offline» «internetdən çıxarmaq» yox, mövzunu iclasdan sonra ayrıca müzakirə etmək deməkdir." },
+        { "id": "tk-it-standup-12", "en": "I should be able to wrap this up by tomorrow afternoon.", "az": "Yəqin ki, bunu sabah günortadan sonra bitirəcəyəm.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-it-tickets",
+      "titleAz": "Tapşırıqlar və xətalar",
+      "titleEn": "Tickets and bugs",
+      "descriptionAz": "Tapşırıq yazanda, xətanı təsvir edəndə və komanda ilə xəta barədə danışanda lazım olur.",
+      "unitIds": ["u-a1-11"],
+      "phrases": [
+        { "id": "tk-it-tickets-01", "en": "I found a bug in the login form.", "az": "Giriş formasında xəta tapdım.", "level": "A2" },
+        { "id": "tk-it-tickets-02", "en": "Which browser are you using?", "az": "Hansı brauzerdən istifadə edirsən?", "level": "A2" },
+        { "id": "tk-it-tickets-03", "en": "Does it happen every time?", "az": "Hər dəfə belə olur?", "level": "A2" },
+        { "id": "tk-it-tickets-04", "en": "Can you add a screenshot?", "az": "Ekran görüntüsü əlavə edə bilərsən?", "level": "A2" },
+        { "id": "tk-it-tickets-05", "en": "I'll create a ticket for this.", "az": "Bunun üçün tapşırıq yaradacağam.", "level": "A2", "noteAz": "«Ticket» və «issue» komandalarda çox vaxt eyni mənada işlənir: iş və ya xəta kartı." },
+        { "id": "tk-it-tickets-06", "en": "I can't reproduce the bug on my computer.", "az": "Xətanı öz kompüterimdə təkrarlaya bilmirəm.", "level": "B1", "noteAz": "«Reproduce» burada «çoxalmaq» yox, xətanı yenidən yaratmaq deməkdir." },
+        { "id": "tk-it-tickets-07", "en": "The app crashes when I open the settings.", "az": "Parametrləri açanda tətbiq çökür.", "level": "B1" },
+        { "id": "tk-it-tickets-08", "en": "Here are the steps to reproduce the problem.", "az": "Problemi təkrarlamaq üçün addımlar bunlardır.", "level": "B1" },
+        { "id": "tk-it-tickets-09", "en": "I expected the home page to open, but I got an error.", "az": "Ana səhifənin açılmasını gözləyirdim, amma xəta çıxdı.", "level": "B1" },
+        { "id": "tk-it-tickets-10", "en": "Could you add more details to the description?", "az": "Təsvirə daha çox detal əlavə edə bilərsən?", "level": "B1" },
+        { "id": "tk-it-tickets-11", "en": "The priority is high because customers are affected.", "az": "Prioritet yüksəkdir, çünki müştərilər bundan təsirlənir.", "level": "B2" },
+        { "id": "tk-it-tickets-12", "en": "This is not a bug; it works as designed.", "az": "Bu xəta deyil, belə düşünülüb.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-it-review-comments",
+      "titleAz": "Kod baxışında şərhlər",
+      "titleEn": "Code review comments",
+      "descriptionAz": "Kod baxışında sual verəndə, təklif yazanda, işi təsdiqləyəndə və nəzakətlə razılaşmayanda lazım olur.",
+      "phrases": [
+        { "id": "tk-it-review-comments-01", "en": "Looks good to me.", "az": "Məncə, hər şey qaydasındadır.", "level": "A2", "noteAz": "Kod baxışında bunu çox vaxt «LGTM» kimi qısaldırlar." },
+        { "id": "tk-it-review-comments-02", "en": "What does this function do?", "az": "Bu funksiya nə edir?", "level": "A2" },
+        { "id": "tk-it-review-comments-03", "en": "Could you add a test for this case?", "az": "Bu hal üçün test əlavə edə bilərsən?", "level": "A2" },
+        { "id": "tk-it-review-comments-04", "en": "Nice catch, thanks!", "az": "Yaxşı ki, gördün, sağ ol!", "level": "A2", "register": "informal" },
+        { "id": "tk-it-review-comments-05", "en": "Nit: there's a typo in this comment.", "az": "Xırda qeyd: bu şərhdə yazı səhvi var.", "level": "B1", "noteAz": "«Nit» «nitpick» sözündəndir və xırda, vacib olmayan qeyd deməkdir." },
+        { "id": "tk-it-review-comments-06", "en": "Could we use a clearer name for this variable?", "az": "Bu dəyişən üçün daha aydın ad seçə bilərik?", "level": "B1" },
+        { "id": "tk-it-review-comments-07", "en": "This might break if the list is empty.", "az": "Siyahı boş olarsa, bu xəta verə bilər.", "level": "B1" },
+        { "id": "tk-it-review-comments-08", "en": "Could you explain why you chose this approach?", "az": "Bu yanaşmanı niyə seçdiyini izah edə bilərsən?", "level": "B1" },
+        { "id": "tk-it-review-comments-09", "en": "I'd suggest moving this logic to a separate function.", "az": "Bu məntiqi ayrıca funksiyaya çıxarmağı təklif edirəm.", "level": "B1", "noteAz": "«Suggest» sözündən sonra «to» yox, -ing gəlir: «suggest moving»." },
+        { "id": "tk-it-review-comments-10", "en": "Approved. Just fix the small comments before you merge.", "az": "Təsdiqlədim. Birləşdirməzdən əvvəl kiçik şərhləri düzəlt.", "level": "B1" },
+        { "id": "tk-it-review-comments-11", "en": "I'm not sure this is the best approach. Can we talk about it?", "az": "Bunun ən yaxşı yanaşma olduğuna əmin deyiləm. Bu barədə danışa bilərik?", "level": "B2" },
+        { "id": "tk-it-review-comments-12", "en": "I see your point, but I'd rather keep it as it is.", "az": "Fikrini başa düşürəm, amma bunu olduğu kimi saxlamaq istərdim.", "level": "B2", "noteAz": "«I'd rather» sözündən sonra «to» işlənmir: «I'd rather keep»." }
+      ]
+    },
+    {
+      "id": "tk-it-pr-description",
+      "titleAz": "Pull request təsvirləri",
+      "titleEn": "Pull request descriptions",
+      "descriptionAz": "Pull request-in təsvirini yazanda, baxış istəyəndə və birləşdirmə barədə danışanda lazım olur.",
+      "phrases": [
+        { "id": "tk-it-pr-description-01", "en": "This pull request fixes a login bug.", "az": "Bu pull request giriş xətasını düzəldir.", "level": "A2" },
+        { "id": "tk-it-pr-description-02", "en": "I added tests for the new feature.", "az": "Yeni funksiya üçün testlər əlavə etdim.", "level": "A2" },
+        { "id": "tk-it-pr-description-03", "en": "Could someone take a look at my PR?", "az": "Kimsə pull request-imə baxa bilər?", "level": "B1", "noteAz": "«PR» «pull request» sözünün qısaltmasıdır; GitLab-da buna «merge request» deyirlər." },
+        { "id": "tk-it-pr-description-04", "en": "This pull request adds a search field to the home page.", "az": "Bu pull request ana səhifəyə axtarış sahəsi əlavə edir.", "level": "B1" },
+        { "id": "tk-it-pr-description-05", "en": "I've kept the changes small, so they're easy to review.", "az": "Dəyişiklikləri kiçik saxlamışam ki, baxmaq asan olsun.", "level": "B1" },
+        { "id": "tk-it-pr-description-06", "en": "To test it, open the settings page and change the language.", "az": "Yoxlamaq üçün parametrlər səhifəsini aç və dili dəyiş.", "level": "B1" },
+        { "id": "tk-it-pr-description-07", "en": "I've resolved the merge conflicts.", "az": "Birləşdirmə konfliktlərini həll etdim.", "level": "B1" },
+        { "id": "tk-it-pr-description-08", "en": "The tests pass on my computer, but they fail on the server.", "az": "Testlər mənim kompüterimdə keçir, amma serverdə uğursuz olur.", "level": "B1" },
+        { "id": "tk-it-pr-description-09", "en": "Can you merge this once the tests pass?", "az": "Testlər keçəndən sonra bunu birləşdirə bilərsən?", "level": "B1" },
+        { "id": "tk-it-pr-description-10", "en": "I'll merge it as soon as I get two approvals.", "az": "İki təsdiq alan kimi birləşdirəcəyəm.", "level": "B1" },
+        { "id": "tk-it-pr-description-11", "en": "This pull request is still a draft, so please don't merge it yet.", "az": "Bu pull request hələ qaralamadır, hələlik birləşdirmək olmaz.", "level": "B2" },
+        { "id": "tk-it-pr-description-12", "en": "If this breaks anything, we can easily revert it.", "az": "Bu nəyisə xarab etsə, asanlıqla geri qaytara bilərik.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-it-incidents",
+      "titleAz": "Texniki nasazlıqlar",
+      "titleEn": "Incidents",
+      "descriptionAz": "Sistem işləməyəndə komandaya və istifadəçilərə vəziyyət barədə yazanda və ya danışanda lazım olur.",
+      "unitIds": ["u-a0-05", "u-a1-12"],
+      "phrases": [
+        { "id": "tk-it-incidents-01", "en": "The website is down.", "az": "Sayt işləmir.", "level": "A2", "noteAz": "«Down» burada «aşağıda» yox, «işləmir» deməkdir." },
+        { "id": "tk-it-incidents-02", "en": "I'm on it.", "az": "Bununla məşğulam.", "level": "A2", "register": "informal", "noteAz": "«I'm on it» məsələni öz üzərinə götürdüyünü bildirən qısa cavabdır." },
+        { "id": "tk-it-incidents-03", "en": "Can you check the server logs?", "az": "Server loqlarına baxa bilərsən?", "level": "A2" },
+        { "id": "tk-it-incidents-04", "en": "Some users cannot log in.", "az": "Bəzi istifadəçilər sistemə daxil ola bilmir.", "level": "A2", "register": "formal" },
+        { "id": "tk-it-incidents-05", "en": "We are investigating the problem.", "az": "Problemi araşdırırıq.", "level": "B1", "register": "formal" },
+        { "id": "tk-it-incidents-06", "en": "We are aware of the issue and are working on a fix.", "az": "Problemdən xəbərimiz var və düzəliş üzərində işləyirik.", "level": "B1", "register": "formal" },
+        { "id": "tk-it-incidents-07", "en": "Let's roll back the release.", "az": "Buraxılışı əvvəlki versiyaya qaytaraq.", "level": "B1" },
+        { "id": "tk-it-incidents-08", "en": "We have found the cause of the problem.", "az": "Problemin səbəbini tapdıq.", "level": "B1", "register": "formal" },
+        { "id": "tk-it-incidents-09", "en": "We will post another update in thirty minutes.", "az": "Növbəti məlumatı otuz dəqiqədən sonra paylaşacağıq.", "level": "B1", "register": "formal", "noteAz": "«In thirty minutes» otuz dəqiqədən sonra deməkdir; «otuz dəqiqə ərzində» demək üçün «within thirty minutes» işlədilir." },
+        { "id": "tk-it-incidents-10", "en": "Everything is working normally again.", "az": "Hər şey yenidən normal işləyir.", "level": "B1", "register": "formal" },
+        { "id": "tk-it-incidents-11", "en": "Thank you for your patience. We apologize for the inconvenience.", "az": "Səbrinizə görə təşəkkür edirik. Yaranmış narahatlığa görə üzr istəyirik.", "level": "B1", "register": "formal", "noteAz": "Britaniyada «apologise» yazılır, ABŞ-da isə «apologize»." },
+        { "id": "tk-it-incidents-12", "en": "No customer data was lost, and we will share a full report after the investigation.", "az": "Heç bir müştəri məlumatı itməyib, araşdırmadan sonra isə tam hesabat paylaşacağıq.", "level": "B2", "register": "formal" }
+      ]
+    },
+    {
+      "id": "tk-it-docs",
+      "titleAz": "Texniki sənədlər",
+      "titleEn": "Documentation",
+      "descriptionAz": "README və texniki sənəd yazanda, quraşdırma addımlarını izah edəndə lazım olur.",
+      "phrases": [
+        { "id": "tk-it-docs-01", "en": "This guide is for new developers.", "az": "Bu təlimat yeni proqramçılar üçündür.", "level": "A2" },
+        { "id": "tk-it-docs-02", "en": "First, install the dependencies.", "az": "Əvvəlcə asılılıqları quraşdır.", "level": "A2" },
+        { "id": "tk-it-docs-03", "en": "You need an API key to use the service.", "az": "Xidmətdən istifadə etmək üçün API açarı lazımdır.", "level": "A2", "noteAz": "«An API» deyilir, çünki API «ey» səsi ilə başlayır." },
+        { "id": "tk-it-docs-04", "en": "This README explains how to install and run the project.", "az": "Bu README layihəni necə quraşdırıb işə salmağı izah edir.", "level": "B1" },
+        { "id": "tk-it-docs-05", "en": "This function returns a list of users.", "az": "Bu funksiya istifadəçilərin siyahısını qaytarır.", "level": "B1" },
+        { "id": "tk-it-docs-06", "en": "This parameter is optional.", "az": "Bu parametr ixtiyaridir.", "level": "B1" },
+        { "id": "tk-it-docs-07", "en": "Set the environment variables before you start the server.", "az": "Serveri işə salmazdan əvvəl mühit dəyişənlərini təyin et.", "level": "B1" },
+        { "id": "tk-it-docs-08", "en": "The project is released under the MIT license.", "az": "Layihə MIT lisenziyası ilə yayımlanıb.", "level": "B1", "noteAz": "ABŞ-da «license», Britaniyada isə isim kimi «licence» yazılır." },
+        { "id": "tk-it-docs-09", "en": "The documentation is out of date and needs updating.", "az": "Sənədlər köhnəlib və yenilənməlidir.", "level": "B1" },
+        { "id": "tk-it-docs-10", "en": "If you find a mistake in the docs, please open an issue.", "az": "Sənədlərdə səhv görsən, yeni tapşırıq yarat.", "level": "B1", "noteAz": "«Open an issue» GitHub-da yeni tapşırıq və ya xəta kartı yaratmaq deməkdir." },
+        { "id": "tk-it-docs-11", "en": "This method is deprecated and will be removed in the next version.", "az": "Bu metoddan istifadə məsləhət görülmür və növbəti versiyada silinəcək.", "level": "B2", "noteAz": "«Deprecated» hələ işləyən, amma artıq istifadə olunmamalı deməkdir." },
+        { "id": "tk-it-docs-12", "en": "Breaking changes are listed in the changelog.", "az": "Köhnə kodu pozan dəyişikliklər changelog-da yazılıb.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-it-vocab-frontend",
+      "titleAz": "Frontend terminləri",
+      "titleEn": "Frontend vocabulary",
+      "descriptionAz": "Səhifə, düymə, forma və brauzer barədə danışanda lazım olan sözləri cümlə içində öyrən.",
+      "phrases": [
+        { "id": "tk-it-vocab-frontend-01", "en": "The button is too small on mobile.", "az": "Düymə mobil cihazda çox kiçikdir.", "level": "A2", "noteAz": "ABŞ-da telefona «cell phone», Britaniyada «mobile» deyirlər; proqramçılar isə hər yerdə «mobile» işlədir." },
+        { "id": "tk-it-vocab-frontend-02", "en": "The page loads slowly.", "az": "Səhifə yavaş yüklənir.", "level": "A2" },
+        { "id": "tk-it-vocab-frontend-03", "en": "The text is too small to read.", "az": "Mətn oxumaq üçün çox kiçikdir.", "level": "A2" },
+        { "id": "tk-it-vocab-frontend-04", "en": "The menu doesn't open when I click it.", "az": "Klik edəndə menyu açılmır.", "level": "B1" },
+        { "id": "tk-it-vocab-frontend-05", "en": "The layout breaks on tablets.", "az": "Səhifənin düzülüşü planşetlərdə pozulur.", "level": "B1" },
+        { "id": "tk-it-vocab-frontend-06", "en": "This works in Chrome, but not in Safari.", "az": "Bu Chrome-da işləyir, Safari-də isə işləmir.", "level": "B1" },
+        { "id": "tk-it-vocab-frontend-07", "en": "We need to make the page responsive.", "az": "Səhifəni müxtəlif ekranlara uyğunlaşdırmalıyıq.", "level": "B1" },
+        { "id": "tk-it-vocab-frontend-08", "en": "The form should show a clear error message.", "az": "Forma aydın xəta mesajı göstərməlidir.", "level": "B1" },
+        { "id": "tk-it-vocab-frontend-09", "en": "Let's show a loading indicator while the page loads.", "az": "Səhifə yüklənərkən yüklənmə göstəricisini ekrana çıxaraq.", "level": "B1" },
+        { "id": "tk-it-vocab-frontend-10", "en": "The color contrast is too low to read comfortably.", "az": "Rəng kontrastı rahat oxumaq üçün çox zəifdir.", "level": "B2", "noteAz": "Britaniyada «colour» yazırlar, amma kodda və CSS-də həmişə «color» işlədilir." },
+        { "id": "tk-it-vocab-frontend-11", "en": "Please test the page using only the keyboard.", "az": "Zəhmət olmasa, səhifəni yalnız klaviatura ilə yoxla.", "level": "B2" },
+        { "id": "tk-it-vocab-frontend-12", "en": "Let's lazy-load the images to make the page faster.", "az": "Səhifə daha sürətli olsun deyə şəkilləri yalnız lazım olanda yükləyək.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-it-vocab-backend",
+      "titleAz": "Backend terminləri",
+      "titleEn": "Backend vocabulary",
+      "descriptionAz": "Server, API, autentifikasiya və sorğular barədə danışanda lazım olan sözləri cümlə içində öyrən.",
+      "unitIds": ["u-a0-03", "u-a0-05"],
+      "phrases": [
+        { "id": "tk-it-vocab-backend-01", "en": "The server is not responding.", "az": "Server cavab vermir.", "level": "A2" },
+        { "id": "tk-it-vocab-backend-02", "en": "The API returns an error.", "az": "API xəta qaytarır.", "level": "A2" },
+        { "id": "tk-it-vocab-backend-03", "en": "The request takes too long.", "az": "Sorğu çox uzun çəkir.", "level": "A2" },
+        { "id": "tk-it-vocab-backend-04", "en": "The endpoint returns data in JSON format.", "az": "Endpoint məlumatı JSON formatında qaytarır.", "level": "B1" },
+        { "id": "tk-it-vocab-backend-05", "en": "The request times out after thirty seconds.", "az": "Sorğunun gözləmə müddəti otuz saniyədən sonra bitir.", "level": "B1", "noteAz": "İsim «timeout» bir sözdür, feil isə iki sözdür: «time out»." },
+        { "id": "tk-it-vocab-backend-06", "en": "We need to add authentication to this endpoint.", "az": "Bu endpoint üçün autentifikasiya əlavə etməliyik.", "level": "B1" },
+        { "id": "tk-it-vocab-backend-07", "en": "Let's store the result in the cache.", "az": "Nəticəni keşdə saxlayaq.", "level": "B1", "noteAz": "«Cache» «cash» kimi oxunur, sonunda «e» səsi yoxdur." },
+        { "id": "tk-it-vocab-backend-08", "en": "The server ran out of memory.", "az": "Serverin yaddaşı bitdi.", "level": "B1" },
+        { "id": "tk-it-vocab-backend-09", "en": "Never store passwords in plain text.", "az": "Parolları heç vaxt açıq mətn şəklində saxlama.", "level": "B1" },
+        { "id": "tk-it-vocab-backend-10", "en": "The server checks the user's token with every request.", "az": "Server hər sorğuda istifadəçinin tokenini yoxlayır.", "level": "B2" },
+        { "id": "tk-it-vocab-backend-11", "en": "We limit each user to a hundred requests per minute.", "az": "Hər istifadəçi üçün dəqiqədə yüz sorğu limiti qoyuruq.", "level": "B2" },
+        { "id": "tk-it-vocab-backend-12", "en": "We moved the heavy work to a queue, so users don't have to wait.", "az": "Ağır işi növbəyə köçürdük ki, istifadəçilər gözləməsin.", "level": "B2", "noteAz": "«Queue» «kyu» kimi oxunur, yazıdakı artıq hərflər səslənmir." }
+      ]
+    },
+    {
+      "id": "tk-it-vocab-data",
+      "titleAz": "Verilənlər terminləri",
+      "titleEn": "Data vocabulary",
+      "descriptionAz": "Cədvəl, sorğu, idarəetmə paneli və verilənlər bazası barədə danışanda lazım olan sözləri cümlə içində öyrən.",
+      "phrases": [
+        { "id": "tk-it-vocab-data-01", "en": "The table has about two million rows.", "az": "Cədvəldə təxminən iki milyon sətir var.", "level": "A2" },
+        { "id": "tk-it-vocab-data-02", "en": "The data is missing for March.", "az": "Mart üçün məlumat yoxdur.", "level": "A2", "noteAz": "Gündəlik ingiliscədə «data» çox vaxt tək kimi işlənir: «the data is»." },
+        { "id": "tk-it-vocab-data-03", "en": "Can you run this query for me?", "az": "Bu sorğunu mənim üçün işlədə bilərsən?", "level": "A2" },
+        { "id": "tk-it-vocab-data-04", "en": "The query is too slow.", "az": "Sorğu çox yavaş işləyir.", "level": "A2" },
+        { "id": "tk-it-vocab-data-05", "en": "This column cannot be empty.", "az": "Bu sütun boş ola bilməz.", "level": "B1" },
+        { "id": "tk-it-vocab-data-06", "en": "Let's clean the data before we analyze it.", "az": "Təhlil etməzdən əvvəl məlumatları təmizləyək.", "level": "B1", "noteAz": "Britaniyada «analyse» yazılır, ABŞ-da isə «analyze»." },
+        { "id": "tk-it-vocab-data-07", "en": "We need to back up the database every day.", "az": "Verilənlər bazasının ehtiyat nüsxəsini hər gün çıxarmalıyıq.", "level": "B1", "noteAz": "Feil «back up» iki sözdür, isim «backup» isə bir söz." },
+        { "id": "tk-it-vocab-data-08", "en": "There are a lot of duplicate records in this table.", "az": "Bu cədvəldə çoxlu təkrar qeyd var.", "level": "B1" },
+        { "id": "tk-it-vocab-data-09", "en": "We store all dates in UTC.", "az": "Bütün tarixləri UTC vaxtı ilə saxlayırıq.", "level": "B1" },
+        { "id": "tk-it-vocab-data-10", "en": "The dashboard shows the number of active users each day.", "az": "İdarəetmə paneli hər gün aktiv istifadəçilərin sayını göstərir.", "level": "B1" },
+        { "id": "tk-it-vocab-data-11", "en": "An index can make this query much faster.", "az": "İndeks bu sorğunu xeyli sürətləndirə bilər.", "level": "B2" },
+        { "id": "tk-it-vocab-data-12", "en": "We need to migrate the data to the new schema without losing anything.", "az": "Heç nəyi itirmədən məlumatları yeni sxemə köçürməliyik.", "level": "B2", "noteAz": "«Schema» «ski-ma» kimi oxunur, «şema» kimi yox." }
+      ]
+    },
+    {
+      "id": "tk-it-vocab-product",
+      "titleAz": "Məhsul terminləri",
+      "titleEn": "Product vocabulary",
+      "descriptionAz": "İstifadəçi, funksiya, prioritet və yol xəritəsi barədə danışanda lazım olan sözləri cümlə içində öyrən.",
+      "phrases": [
+        { "id": "tk-it-vocab-product-01", "en": "Who will use this feature?", "az": "Bu funksiyadan kim istifadə edəcək?", "level": "A2" },
+        { "id": "tk-it-vocab-product-02", "en": "We need more feedback from users.", "az": "İstifadəçilərdən daha çox rəy lazımdır.", "level": "A2", "noteAz": "«Feedback» sayılmayan isimdir: «a feedback» və «feedbacks» deyilmir." },
+        { "id": "tk-it-vocab-product-03", "en": "Users don't understand this button.", "az": "İstifadəçilər bu düymənin nə etdiyini başa düşmür.", "level": "A2" },
+        { "id": "tk-it-vocab-product-04", "en": "What problem are we trying to solve?", "az": "Hansı problemi həll etməyə çalışırıq?", "level": "B1" },
+        { "id": "tk-it-vocab-product-05", "en": "This feature is not a priority right now.", "az": "Bu funksiya hazırda prioritet deyil.", "level": "B1" },
+        { "id": "tk-it-vocab-product-06", "en": "Let's add this to the backlog.", "az": "Bunu gözləyən tapşırıqlar siyahısına əlavə edək.", "level": "B1", "noteAz": "«Backlog» hələ icra olunmamış tapşırıqların siyahısıdır." },
+        { "id": "tk-it-vocab-product-07", "en": "How many people use this feature every week?", "az": "Bu funksiyadan həftədə neçə nəfər istifadə edir?", "level": "B1" },
+        { "id": "tk-it-vocab-product-08", "en": "Let's launch a small first version and learn from users.", "az": "Kiçik ilk versiya buraxıb istifadəçilərdən öyrənək.", "level": "B1" },
+        { "id": "tk-it-vocab-product-09", "en": "We should talk to real users before we decide.", "az": "Qərar verməzdən əvvəl real istifadəçilərlə danışmalıyıq.", "level": "B1" },
+        { "id": "tk-it-vocab-product-10", "en": "The new feature increased sign-ups by ten percent.", "az": "Yeni funksiya qeydiyyatların sayını on faiz artırdı.", "level": "B2" },
+        { "id": "tk-it-vocab-product-11", "en": "Let's run an A/B test to see which version works better.", "az": "Hansı versiyanın daha yaxşı işlədiyini görmək üçün A/B test keçirək.", "level": "B2" },
+        { "id": "tk-it-vocab-product-12", "en": "Our roadmap for the next quarter has three main goals.", "az": "Gələn rüb üçün yol xəritəmizdə üç əsas məqsəd var.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-it-planning",
+      "titleAz": "Planlaşdırma",
+      "titleEn": "Planning",
+      "descriptionAz": "Tapşırığın nə qədər çəkəcəyini deyəndə, son tarixi razılaşdıranda və prioritetləri müzakirə edəndə lazım olur.",
+      "unitIds": ["u-a0-05", "u-a0-07"],
+      "phrases": [
+        { "id": "tk-it-planning-01", "en": "How long will this take?", "az": "Bu nə qədər çəkəcək?", "level": "A2" },
+        { "id": "tk-it-planning-02", "en": "It will take about two days.", "az": "Təxminən iki gün çəkəcək.", "level": "A2" },
+        { "id": "tk-it-planning-03", "en": "What is the deadline?", "az": "Son tarix nə vaxtdır?", "level": "A2" },
+        { "id": "tk-it-planning-04", "en": "I need one more day to finish this.", "az": "Bunu bitirmək üçün mənə bir gün də lazımdır.", "level": "A2" },
+        { "id": "tk-it-planning-05", "en": "Our sprints last two weeks.", "az": "Sprintlərimiz iki həftə çəkir.", "level": "B1", "noteAz": "«Last» burada «sonuncu» yox, «davam etmək» deməkdir; Britaniyada iki həftəyə «a fortnight» də deyirlər." },
+        { "id": "tk-it-planning-06", "en": "The deadline is the fourteenth of March.", "az": "Son tarix martın on dördüdür.", "level": "B1", "noteAz": "ABŞ-da «March fourteenth», Britaniyada isə «the fourteenth of March» deyilir." },
+        { "id": "tk-it-planning-07", "en": "Let's finish the most important tasks first.", "az": "Əvvəlcə ən vacib tapşırıqları bitirək.", "level": "B1" },
+        { "id": "tk-it-planning-08", "en": "We are a bit behind schedule.", "az": "Planın bir az gerisində qalmışıq.", "level": "B1", "noteAz": "«Schedule» ABŞ-da «sked-jul», Britaniyada «shed-yul» kimi oxunur." },
+        { "id": "tk-it-planning-09", "en": "I'm not sure we can make that deadline.", "az": "Bu son tarixə çatacağımıza əmin deyiləm.", "level": "B1" },
+        { "id": "tk-it-planning-10", "en": "Can we move the deadline to next week?", "az": "Son tarixi gələn həftəyə təxirə sala bilərik?", "level": "B1" },
+        { "id": "tk-it-planning-11", "en": "Let's split this task into smaller pieces so it's easier to estimate.", "az": "Təxmin etmək asan olsun deyə bu tapşırığı kiçik hissələrə bölək.", "level": "B2" },
+        { "id": "tk-it-planning-12", "en": "If we add this feature, something else will have to wait.", "az": "Bu funksiyanı əlavə etsək, başqa nəsə gözləməli olacaq.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-it-remote",
+      "titleAz": "Uzaqdan iş",
+      "titleEn": "Remote work",
+      "descriptionAz": "Evdən işləyəndə, onlayn görüşə qoşulanda və komanda ilə yazışanda lazım olur.",
+      "unitIds": ["u-a0-07", "u-a1-06", "u-a1-12"],
+      "phrases": [
+        { "id": "tk-it-remote-01", "en": "Sorry, I'm a few minutes late.", "az": "Bağışla, bir neçə dəqiqə gecikmişəm.", "level": "A2" },
+        { "id": "tk-it-remote-02", "en": "I work from home on Fridays.", "az": "Cümə günləri evdən işləyirəm.", "level": "A2" },
+        { "id": "tk-it-remote-03", "en": "I'm online Monday to Friday, from nine to six.", "az": "Bazar ertəsindən cümə gününə qədər, doqquzdan altıya kimi onlaynam.", "level": "A2", "noteAz": "ABŞ-da çox vaxt «Monday through Friday» deyirlər." },
+        { "id": "tk-it-remote-04", "en": "Could you share your screen?", "az": "Ekranını paylaşa bilərsən?", "level": "A2" },
+        { "id": "tk-it-remote-05", "en": "Sorry, I was on mute.", "az": "Bağışla, mikrofonum bağlı idi.", "level": "A2" },
+        { "id": "tk-it-remote-06", "en": "I'm having trouble joining the meeting.", "az": "Görüşə qoşulmaqda çətinlik çəkirəm.", "level": "B1" },
+        { "id": "tk-it-remote-07", "en": "My internet is unstable, so I'll turn my camera off.", "az": "İnternetim stabil deyil, ona görə kameranı söndürəcəyəm.", "level": "B1" },
+        { "id": "tk-it-remote-08", "en": "Sorry to interrupt, but can I add something?", "az": "Sözünü kəsdiyim üçün üzr istəyirəm, amma bir şey əlavə edə bilərəm?", "level": "B1" },
+        { "id": "tk-it-remote-09", "en": "Do you mind if I record this meeting?", "az": "Bu görüşü qeydə alsam, eybi yoxdur?", "level": "B1", "noteAz": "«Do you mind...?» sualına razısansa «No, go ahead» deyirsən, «Yes» isə etiraz deməkdir." },
+        { "id": "tk-it-remote-10", "en": "Let's find a time that works for everyone.", "az": "Hamıya uyğun vaxt tapaq.", "level": "B1" },
+        { "id": "tk-it-remote-11", "en": "I'll send a summary after the call.", "az": "Zəngdən sonra qısa xülasə göndərəcəyəm.", "level": "B1" },
+        { "id": "tk-it-remote-12", "en": "I have a hard stop at five, so I can't stay longer.", "az": "Saat beşdə mütləq getməliyəm, ona görə daha çox qala bilmirəm.", "level": "B2", "noteAz": "«Hard stop» görüşün dəyişməz bitmə vaxtıdır." }
+      ]
+    }
+  ]
+}

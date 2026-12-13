@@ -1,0 +1,111 @@
+[
+  {
+    "id": "ch-how-much-is-this-shirt", "kind": "chunk", "text": "How much is this shirt?", "meaningAz": "Bu köynək neçəyədir?",
+    "function": "ask-price-singular", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "item", "examples": ["this shirt", "this tie", "that jacket"] }],
+    "examples": [
+      { "id": "eg-how-much-is-this-shirt-1", "en": "How much is this tie?", "az": "Bu qalstuk neçəyədir?", "highlight": "How much is this" },
+      { "id": "eg-how-much-is-this-shirt-2", "en": "How much is that jacket?", "az": "O gödəkçə neçəyədir?", "highlight": "How much is that" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10"
+  },
+  {
+    "id": "ch-how-much-are-these-shoes", "kind": "chunk", "text": "How much are these shoes?", "meaningAz": "Bu ayaqqabılar neçəyədir?",
+    "function": "ask-price-plural", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "items", "examples": ["these shoes", "these jeans", "those pants"] }],
+    "examples": [
+      { "id": "eg-how-much-are-these-shoes-1", "en": "How much are these jeans?", "az": "Bu cins şalvar neçəyədir?", "highlight": "How much are these" },
+      { "id": "eg-how-much-are-these-shoes-2", "en": "How much are those pants?", "az": "O şalvar neçəyədir?", "highlight": "How much are those" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "ipaHint": "haʊ mʌtʃ ɑːr ðiːz ʃuːz"
+  },
+  {
+    "id": "ch-i-like-this-one", "kind": "chunk", "text": "I like this one.", "meaningAz": "Bunu bəyənirəm.",
+    "function": "choose-item", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "pointer", "examples": ["this one", "that one", "these", "those"] }],
+    "examples": [
+      { "id": "eg-i-like-this-one-1", "en": "I like that one.", "az": "Onu bəyənirəm.", "highlight": "that one" },
+      { "id": "eg-i-like-this-one-2", "en": "I like these.", "az": "Bunları bəyənirəm.", "highlight": "these" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10"
+  },
+  {
+    "id": "ch-what-about-those-shoes", "kind": "chunk", "text": "What about those shoes?", "meaningAz": "Bəs o ayaqqabılar necədir?",
+    "function": "suggest-other", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "item", "examples": ["those shoes", "this one", "that tie"] }],
+    "examples": [
+      { "id": "eg-what-about-those-shoes-1", "en": "What about this one?", "az": "Bəs bu necədir?", "highlight": "What about" },
+      { "id": "eg-what-about-those-shoes-2", "en": "What about that tie?", "az": "Bəs o qalstuk necədir?", "highlight": "What about" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "ipaHint": "wʌt əˈbaʊt ðoʊz ʃuːz"
+  },
+  {
+    "id": "ch-can-i-try-it-on", "kind": "chunk", "text": "Can I try it on?", "meaningAz": "Bunu geyinib baxa bilərəm?",
+    "function": "ask-try-on", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "item", "examples": ["it", "this", "these"] }],
+    "examples": [
+      { "id": "eg-can-i-try-it-on-1", "en": "Can I try this shirt on?", "az": "Bu köynəyi geyinib baxa bilərəm?", "highlight": "Can I try" },
+      { "id": "eg-can-i-try-it-on-2", "en": "Can I try these on?", "az": "Bunları geyinib baxa bilərəm?", "highlight": "Can I try" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "ipaHint": "kæn aɪ traɪ ɪt ɑːn"
+  },
+  {
+    "id": "ch-its-too-small", "kind": "chunk", "text": "It's too small.", "meaningAz": "Mənə çox kiçikdir.",
+    "function": "say-too-small", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "adjective", "examples": ["small", "big", "long"] }],
+    "examples": [
+      { "id": "eg-its-too-small-1", "en": "It's too big.", "az": "Mənə çox böyükdür.", "highlight": "too" },
+      { "id": "eg-its-too-small-2", "en": "They're too long.", "az": "Mənə çox uzundur.", "highlight": "too" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10"
+  },
+  {
+    "id": "ch-do-you-have-this-in-blue", "kind": "chunk", "text": "Do you have this in blue?", "meaningAz": "Bunun mavisi var?",
+    "function": "ask-other-color-or-size", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "color", "examples": ["blue", "white", "black"] }],
+    "examples": [
+      { "id": "eg-do-you-have-this-in-blue-1", "en": "Do you have this in white?", "az": "Bunun ağı var?", "highlight": "Do you have" },
+      { "id": "eg-do-you-have-this-in-blue-2", "en": "Do you have this in a medium?", "az": "Bunun orta ölçüsü var?", "highlight": "Do you have" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10", "ipaHint": "du ju hæv ðɪs ɪn bluː"
+  },
+  {
+    "id": "ch-what-size-do-you-wear", "kind": "chunk", "text": "What size do you wear?", "meaningAz": "Hansı ölçü geyinirsən?",
+    "function": "ask-size", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-what-size-do-you-wear-1", "en": "What size do you wear, Leyla?", "az": "Leyla, hansı ölçü geyinirsən?", "highlight": "What size" },
+      { "id": "eg-what-size-do-you-wear-2", "en": "I wear a medium.", "az": "Mən orta ölçü geyinirəm.", "highlight": "wear" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10"
+  },
+  {
+    "id": "ch-can-i-pay-by-card", "kind": "chunk", "text": "Can I pay by card?", "meaningAz": "Kartla ödəyə bilərəm?",
+    "function": "ask-pay-card", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "how", "examples": ["by card", "in cash"] }],
+    "examples": [
+      { "id": "eg-can-i-pay-by-card-1", "en": "Can I pay in cash?", "az": "Nağd ödəyə bilərəm?", "highlight": "pay in cash" },
+      { "id": "eg-can-i-pay-by-card-2", "en": "Cash or card?", "az": "Nağd, yoxsa kartla?", "highlight": "Cash or card" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10"
+  },
+  {
+    "id": "ch-it-looks-good-on-you", "kind": "chunk", "text": "It looks good on you.", "meaningAz": "Sənə yaraşır.",
+    "function": "compliment-clothes", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "item", "examples": ["It", "That dress", "This tie"] }],
+    "examples": [
+      { "id": "eg-it-looks-good-on-you-1", "en": "That dress looks good on you.", "az": "O don sənə yaraşır.", "highlight": "looks good on you" },
+      { "id": "eg-it-looks-good-on-you-2", "en": "This tie looks nice on Kamran.", "az": "Bu qalstuk Kamrana yaraşır.", "highlight": "looks nice on" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10"
+  },
+  {
+    "id": "ch-i-need-a-new-shirt", "kind": "chunk", "text": "I need a new shirt.", "meaningAz": "Mənə yeni köynək lazımdır.",
+    "function": "say-need", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "item", "examples": ["a new shirt", "a pair of jeans", "new shoes"] }],
+    "examples": [
+      { "id": "eg-i-need-a-new-shirt-1", "en": "I need a pair of shoes.", "az": "Mənə bir cüt ayaqqabı lazımdır.", "highlight": "I need" },
+      { "id": "eg-i-need-a-new-shirt-2", "en": "Leyla needs a new dress.", "az": "Leylaya yeni don lazımdır.", "highlight": "needs" }
+    ],
+    "themes": ["money", "daily"], "introducedIn": "u-a1-10"
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "A0",
+    "titleAz": "Başlanğıc",
+    "titleEn": "Start",
+    "stamp": {
+      "cityAz": "İçərişəhər",
+      "cityEn": "Icherisheher, Baku",
+      "svg": "a0-icherisheher.svg"
+    },
+    "hoursCumulative": 28,
+    "canDoAz": [
+      "Əlifbanı və ingilis səslərini deyə bilirəm.",
+      "Salamlaşa və özümü təqdim edə bilirəm.",
+      "0-dan 100-ə qədər saya və qiymət deyə bilirəm.",
+      "Nəzakətli ifadələrlə kömək istəyə bilirəm."
+    ],
+    "canDoEn": [
+      "I can say the alphabet and the English sounds.",
+      "I can greet people and introduce myself.",
+      "I can use numbers from 0 to 100 and say prices.",
+      "I can ask for help with polite phrases."
+    ],
+    "unitIds": [
+      "u-a0-01",
+      "u-a0-02",
+      "u-a0-03",
+      "u-a0-04",
+      "u-a0-05",
+      "u-a0-06",
+      "u-a0-07",
+      "u-a0-08"
+    ]
+  },
+  {
+    "id": "A1",
+    "titleAz": "Əsaslar",
+    "titleEn": "Basics",
+    "stamp": {
+      "cityAz": "Dənizkənarı Bulvar",
+      "cityEn": "Baku Boulevard",
+      "svg": "a1-boulevard.svg"
+    },
+    "hoursCumulative": 100,
+    "canDoAz": [
+      "Özümü, ailəmi və gündəlik həyatımı sadə cümlələrlə təsvir edə bilirəm.",
+      "Kafedə və mağazada sifariş verib qiymət soruşa bilirəm.",
+      "Yol soruşa və yol göstərə bilirəm.",
+      "Keçmişdə nə etdiyimi qısa danışa və sadə e-poçt yaza bilirəm."
+    ],
+    "canDoEn": [
+      "I can describe myself, my family and my daily life in simple sentences.",
+      "I can order in a café and a shop and ask prices.",
+      "I can ask for and give directions.",
+      "I can say briefly what I did in the past and write a simple email."
+    ],
+    "unitIds": [
+      "u-a1-01",
+      "u-a1-02",
+      "u-a1-03",
+      "u-a1-04",
+      "u-a1-05",
+      "u-a1-06",
+      "u-a1-07",
+      "u-a1-08",
+      "u-a1-09",
+      "u-a1-10",
+      "u-a1-11",
+      "u-a1-12",
+      "u-a1-13",
+      "u-a1-14",
+      "u-a1-15",
+      "u-a1-16",
+      "u-a1-17",
+      "u-a1-18",
+      "u-a1-19",
+      "u-a1-20"
+    ]
+  },
+  {
+    "id": "A2",
+    "titleAz": "Gündəlik ingilis dili",
+    "titleEn": "Everyday English",
+    "stamp": {
+      "cityAz": "London",
+      "cityEn": "London",
+      "svg": "a2-london.svg"
+    },
+    "hoursCumulative": 200,
+    "canDoAz": [
+      "Hava limanında, otelde və nəqliyyatda işlərimi həll edə bilirəm.",
+      "Təcrübələrimdən və planlarımdan danışa bilirəm.",
+      "Şeyləri müqayisə edib məsləhət verə bilirəm.",
+      "İş yerində özümü təqdim edib qısa təqdimat edə bilirəm."
+    ],
+    "canDoEn": [
+      "I can handle things at the airport, in a hotel and on public transport.",
+      "I can talk about my experiences and plans.",
+      "I can compare things and give advice.",
+      "I can introduce myself at work and give a short presentation."
+    ],
+    "unitIds": [
+      "u-a2-01",
+      "u-a2-02",
+      "u-a2-03",
+      "u-a2-04",
+      "u-a2-05",
+      "u-a2-06",
+      "u-a2-07",
+      "u-a2-08",
+      "u-a2-09",
+      "u-a2-10",
+      "u-a2-11",
+      "u-a2-12",
+      "u-a2-13",
+      "u-a2-14",
+      "u-a2-15",
+      "u-a2-16",
+      "u-a2-17",
+      "u-a2-18",
+      "u-a2-19",
+      "u-a2-20"
+    ]
+  },
+  {
+    "id": "B1",
+    "titleAz": "İş və ünsiyyət",
+    "titleEn": "Work and Communication",
+    "stamp": {
+      "cityAz": "Edinburq",
+      "cityEn": "Edinburgh",
+      "svg": "b1-edinburgh.svg"
+    },
+    "hoursCumulative": 400,
+    "canDoAz": [
+      "İclasda fikrimi deyib razılaşa və ya etiraz edə bilirəm.",
+      "İş e-poçtları və qısa hesabatlar yaza bilirəm.",
+      "Keçmiş hadisələri və işdəki problemləri izah edə bilirəm.",
+      "Subtitrlə filmə və seriala izləyə bilirəm."
+    ],
+    "canDoEn": [
+      "I can give my opinion in a meeting and agree or disagree.",
+      "I can write work emails and short reports.",
+      "I can explain past events and problems at work.",
+      "I can follow films and series with subtitles."
+    ],
+    "unitIds": [
+      "u-b1-01",
+      "u-b1-02",
+      "u-b1-03",
+      "u-b1-04",
+      "u-b1-05",
+      "u-b1-06",
+      "u-b1-07",
+      "u-b1-08",
+      "u-b1-09",
+      "u-b1-10",
+      "u-b1-11",
+      "u-b1-12",
+      "u-b1-13",
+      "u-b1-14",
+      "u-b1-15",
+      "u-b1-16",
+      "u-b1-17",
+      "u-b1-18",
+      "u-b1-19",
+      "u-b1-20",
+      "u-b1-21",
+      "u-b1-22",
+      "u-b1-23",
+      "u-b1-24",
+      "u-b1-25",
+      "u-b1-26",
+      "u-b1-27",
+      "u-b1-28",
+      "u-b1-29",
+      "u-b1-30",
+      "u-b1-31",
+      "u-b1-32"
+    ]
+  },
+  {
+    "id": "B2",
+    "titleAz": "Biznes ingiliscəsi",
+    "titleEn": "Business English",
+    "stamp": {
+      "cityAz": "Nyu-York",
+      "cityEn": "New York",
+      "svg": "b2-new-york.svg"
+    },
+    "hoursCumulative": 600,
+    "canDoAz": [
+      "Təklif təqdim edə və danışıqlar apara bilirəm.",
+      "İş müsahibəsində davranış suallarına cavab verə bilirəm.",
+      "Rəsmi hesabat və təklif yaza bilirəm.",
+      "Altyazısız seriallardakı danışığın çoxunu başa düşürəm."
+    ],
+    "canDoEn": [
+      "I can present proposals and negotiate.",
+      "I can answer behavioural questions in a job interview.",
+      "I can write formal reports and proposals.",
+      "I can understand most of the speech in series without subtitles."
+    ],
+    "unitIds": [
+      "u-b2-01",
+      "u-b2-02",
+      "u-b2-03",
+      "u-b2-04",
+      "u-b2-05",
+      "u-b2-06",
+      "u-b2-07",
+      "u-b2-08",
+      "u-b2-09",
+      "u-b2-10",
+      "u-b2-11",
+      "u-b2-12",
+      "u-b2-13",
+      "u-b2-14",
+      "u-b2-15",
+      "u-b2-16",
+      "u-b2-17",
+      "u-b2-18",
+      "u-b2-19",
+      "u-b2-20",
+      "u-b2-21",
+      "u-b2-22",
+      "u-b2-23",
+      "u-b2-24",
+      "u-b2-25",
+      "u-b2-26",
+      "u-b2-27",
+      "u-b2-28",
+      "u-b2-29",
+      "u-b2-30",
+      "u-b2-31",
+      "u-b2-32"
+    ]
+  },
+  {
+    "id": "C1",
+    "titleAz": "Peşəkar səviyyə",
+    "titleEn": "Professional Level",
+    "stamp": {
+      "cityAz": "San-Fransisko",
+      "cityEn": "San Francisco",
+      "svg": "c1-san-francisco.svg"
+    },
+    "hoursCumulative": 800,
+    "canDoAz": [
+      "İnvestorlara və konfransda geniş auditoriyaya çıxış edə bilirəm.",
+      "Mürəkkəb mövzularda dəqiq və təbii danışıb yaza bilirəm.",
+      "Fərqli aksentləri və incə mənaları başa düşürəm.",
+      "Danışıqlarda və müzakirələrdə fikrimi təsirli şəkildə müdafiə edirəm."
+    ],
+    "canDoEn": [
+      "I can speak to investors and to a large audience at a conference.",
+      "I can speak and write about complex topics precisely and naturally.",
+      "I can understand different accents and subtle meanings.",
+      "I can defend my view effectively in negotiations and debates."
+    ],
+    "unitIds": [
+      "u-c1-01",
+      "u-c1-02",
+      "u-c1-03",
+      "u-c1-04",
+      "u-c1-05",
+      "u-c1-06",
+      "u-c1-07",
+      "u-c1-08",
+      "u-c1-09",
+      "u-c1-10",
+      "u-c1-11",
+      "u-c1-12",
+      "u-c1-13",
+      "u-c1-14",
+      "u-c1-15",
+      "u-c1-16",
+      "u-c1-17",
+      "u-c1-18",
+      "u-c1-19",
+      "u-c1-20",
+      "u-c1-21",
+      "u-c1-22",
+      "u-c1-23",
+      "u-c1-24",
+      "u-c1-25",
+      "u-c1-26",
+      "u-c1-27",
+      "u-c1-28",
+      "u-c1-29",
+      "u-c1-30",
+      "u-c1-31",
+      "u-c1-32"
+    ]
+  }
+]

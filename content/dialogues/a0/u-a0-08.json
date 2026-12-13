@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a0-08-1", "level": "A0", "unitId": "u-a0-08",
+    "scenarioAz": "Axşam, evdə oyun. Leyla ofisiant olur, Kamran isə qəhvə sifariş edir.",
+    "scenarioEn": "Evening at home. A game: Leyla is the waiter. Kamran orders coffee.",
+    "setting": "living room, evening",
+    "lines": [
+      { "id": "dl-a0-08-1-l1", "speaker": "kamran", "en": "Excuse me!", "az": "Bağışlayın!", "chunkIds": ["ch-excuse-me"] },
+      { "id": "dl-a0-08-1-l2", "speaker": "leyla", "en": "Good evening! Coffee or water?", "az": "Axşamın xeyir! Qəhvə, yoxsa su?", "chunkIds": ["ch-good-evening"] },
+      { "id": "dl-a0-08-1-l3", "speaker": "kamran", "en": "Coffee, please.", "az": "Qəhvə, zəhmət olmasa.", "chunkIds": ["ch-please"] },
+      { "id": "dl-a0-08-1-l4", "speaker": "leyla", "en": "Coffee. And a sandwich?", "az": "Qəhvə. Sendviç də?" },
+      { "id": "dl-a0-08-1-l5", "speaker": "kamran", "en": "Yes, please.", "az": "Bəli, zəhmət olmasa." },
+      { "id": "dl-a0-08-1-l6", "speaker": "leyla", "en": "Coffee and a sandwich!", "az": "Qəhvə və sendviç!" },
+      { "id": "dl-a0-08-1-l7", "speaker": "kamran", "en": "Thank you!", "az": "Təşəkkür edirəm!", "chunkIds": ["ch-thank-you"] },
+      { "id": "dl-a0-08-1-l8", "speaker": "leyla", "en": "You're welcome!", "az": "Dəyməz!", "chunkIds": ["ch-youre-welcome"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a0-08-2", "level": "A0", "unitId": "u-a0-08",
+    "scenarioAz": "Axşam, evdə. Kamran bir sözü bilmir və Leyladan kömək istəyir.",
+    "scenarioEn": "Evening at home. Kamran does not know a word. He asks Leyla for help.",
+    "setting": "Kamran's room, evening",
+    "lines": [
+      { "id": "dl-a0-08-2-l1", "speaker": "kamran", "en": "Leyla, can you help me?", "az": "Leyla, mənə kömək edə bilərsən?", "chunkIds": ["ch-help-me"] },
+      { "id": "dl-a0-08-2-l2", "speaker": "leyla", "en": "Yes. What is it?", "az": "Bəli. Nədir?" },
+      { "id": "dl-a0-08-2-l3", "speaker": "kamran", "en": "Look! How do you say it?", "az": "Bax! Bu necə deyilir?", "chunkIds": ["ch-how-do-you-say-it"] },
+      { "id": "dl-a0-08-2-l4", "speaker": "leyla", "en": "It's a camera.", "az": "Bu kameradır." },
+      { "id": "dl-a0-08-2-l5", "speaker": "kamran", "en": "Again, please.", "az": "Bir daha, zəhmət olmasa.", "chunkIds": ["ch-again-please"] },
+      { "id": "dl-a0-08-2-l6", "speaker": "leyla", "en": "A camera. Listen: camera.", "az": "Kamera. Dinlə: kamera." },
+      { "id": "dl-a0-08-2-l7", "speaker": "kamran", "en": "Camera! Thank you, Leyla!", "az": "Kamera! Sağ ol, Leyla!", "chunkIds": ["ch-thank-you"] },
+      { "id": "dl-a0-08-2-l8", "speaker": "leyla", "en": "No problem!", "az": "Eybi yox!", "chunkIds": ["ch-no-problem"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

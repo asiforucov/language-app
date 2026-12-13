@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ch-excuse-me-could-you-tell-me-where", "kind": "chunk", "text": "Excuse me, could you tell me where gate twelve is?", "meaningAz": "Bağışlayın, 12 nömrəli qapının harada olduğunu deyə bilərsiniz?",
+    "function": "ask-polite-where", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["gate twelve", "the check-in desk", "passport control"] }],
+    "examples": [
+      { "id": "eg-excuse-me-could-you-tell-me-where-1", "en": "Could you tell me where the check-in desk is?", "az": "Qeydiyyat masasının harada olduğunu deyə bilərsiniz?", "highlight": "where the check-in desk is" },
+      { "id": "eg-excuse-me-could-you-tell-me-where-2", "en": "Could you tell me where passport control is?", "az": "Pasport nəzarətinin harada olduğunu deyə bilərsiniz?", "highlight": "where passport control is" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-could-i-have-a-window-seat", "kind": "chunk", "text": "Could I have a window seat, please?", "meaningAz": "Zəhmət olmasa, pəncərənin yanında yer ala bilərəm?",
+    "function": "ask-polite-request", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["a window seat", "an aisle seat", "a glass of water"] }],
+    "examples": [
+      { "id": "eg-could-i-have-a-window-seat-1", "en": "Could I have an aisle seat, please?", "az": "Zəhmət olmasa, keçidin yanında yer ala bilərəm?", "highlight": "Could I have" },
+      { "id": "eg-could-i-have-a-window-seat-2", "en": "Could I have a glass of water, please?", "az": "Zəhmət olmasa, bir stəkan su ala bilərəm?", "highlight": "Could I have" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-could-you-help-me", "kind": "chunk", "text": "Could you help me, please?", "meaningAz": "Zəhmət olmasa, mənə kömək edə bilərsiniz?",
+    "function": "ask-polite-help", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "help", "examples": ["help me", "help me with my suitcase", "help me, please"] }],
+    "examples": [
+      { "id": "eg-could-you-help-me-1", "en": "Excuse me, could you help me, please?", "az": "Bağışlayın, mənə kömək edə bilərsiniz?", "highlight": "could you help me" },
+      { "id": "eg-could-you-help-me-2", "en": "Could you help me with my suitcase?", "az": "Çamadanla mənə kömək edə bilərsiniz?", "highlight": "Could you help me" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-can-i-take-this-bag-on-the-plane", "kind": "chunk", "text": "Can I take this bag on the plane?", "meaningAz": "Bu çantanı təyyarəyə apara bilərəm?",
+    "function": "ask-permission", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-can-i-take-this-bag-on-the-plane-1", "en": "Can I take my laptop on the plane?", "az": "Noutbukumu təyyarəyə apara bilərəm?", "highlight": "Can I take" },
+      { "id": "eg-can-i-take-this-bag-on-the-plane-2", "en": "Can I sit here, please?", "az": "Zəhmət olmasa, burada otura bilərəm?", "highlight": "Can I sit" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-do-you-know-what-time", "kind": "chunk", "text": "Do you know what time boarding starts?", "meaningAz": "Təyyarəyə minmənin saat neçədə başladığını bilirsiniz?",
+    "function": "ask-polite-time", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "event", "examples": ["boarding starts", "the flight leaves", "the shop opens"] }],
+    "examples": [
+      { "id": "eg-do-you-know-what-time-1", "en": "Do you know what time the flight leaves?", "az": "Reysin saat neçədə qalxdığını bilirsiniz?", "highlight": "what time the flight leaves" },
+      { "id": "eg-do-you-know-what-time-2", "en": "Do you know what time the shop opens?", "az": "Mağazanın saat neçədə açıldığını bilirsiniz?", "highlight": "what time the shop opens" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-could-you-tell-me-how-many-kilos", "kind": "chunk", "text": "Could you tell me how many kilos I can take?", "meaningAz": "Neçə kiloqram apara biləcəyimi deyə bilərsiniz?",
+    "function": "ask-polite-how-many", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-could-you-tell-me-how-many-kilos-1", "en": "Could you tell me how much this bag weighs?", "az": "Bu çantanın nə qədər çəkdiyini deyə bilərsiniz?", "highlight": "how much this bag weighs" },
+      { "id": "eg-could-you-tell-me-how-many-kilos-2", "en": "Could you tell me how many bags I can take?", "az": "Neçə çanta apara biləcəyimi deyə bilərsiniz?", "highlight": "how many bags I can take" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-could-you-tell-me-if", "kind": "chunk", "text": "Could you tell me if this is the right queue?", "meaningAz": "Bunun düzgün növbə olub-olmadığını deyə bilərsiniz?",
+    "function": "ask-polite-yes-no", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-could-you-tell-me-if-1", "en": "Could you tell me if the flight is on time?", "az": "Reysin vaxtında olub-olmadığını deyə bilərsiniz?", "highlight": "if the flight is on time" },
+      { "id": "eg-could-you-tell-me-if-2", "en": "Could you tell me if this seat is free?", "az": "Bu yerin boş olub-olmadığını deyə bilərsiniz?", "highlight": "if this seat is free" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-window-or-aisle", "kind": "chunk", "text": "Would you like a window seat or an aisle seat?", "meaningAz": "Pəncərənin yanında, yoxsa keçidin yanında yer istərdiniz?",
+    "function": "offer-choice-seat", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-window-or-aisle-1", "en": "Window or aisle? I'd like a window seat.", "az": "Pəncərənin yanında, yoxsa keçidin yanında? Mən pəncərənin yanında yer istərdim.", "highlight": "Window or aisle" },
+      { "id": "eg-window-or-aisle-2", "en": "Would you like a seat by the window?", "az": "Pəncərənin yanında yer istərdiniz?", "highlight": "Would you like" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-do-you-have-any-bags-to-check", "kind": "chunk", "text": "Do you have any bags to check?", "meaningAz": "Təhvil verəcəyiniz baqaj varmı?",
+    "function": "check-in-question", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-do-you-have-any-bags-to-check-1", "en": "Yes, I have one suitcase to check.", "az": "Hə, təhvil verəcəyim bir çamadan var.", "highlight": "to check" },
+      { "id": "eg-do-you-have-any-bags-to-check-2", "en": "No, I only have a carry-on.", "az": "Yox, yalnız əl yükü çantam var.", "highlight": "carry-on" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-your-bag-is-too-heavy", "kind": "chunk", "text": "Your bag is too heavy.", "meaningAz": "Çantanız həddindən artıq ağırdır.",
+    "function": "say-too-heavy", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-your-bag-is-too-heavy-1", "en": "Your suitcase is two kilos too heavy.", "az": "Çamadanınız iki kiloqram artıqdır.", "highlight": "too heavy" },
+      { "id": "eg-your-bag-is-too-heavy-2", "en": "My bag is not too heavy.", "az": "Çantam o qədər də ağır deyil.", "highlight": "not too heavy" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-take-off-your-shoes", "kind": "chunk", "text": "Please take off your shoes and jacket.", "meaningAz": "Zəhmət olmasa, ayaqqabılarınızı və gödəkçənizi çıxarın.",
+    "function": "security-instruction", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-take-off-your-shoes-1", "en": "Please take off your jacket.", "az": "Zəhmət olmasa, gödəkçənizi çıxarın.", "highlight": "take off" },
+      { "id": "eg-take-off-your-shoes-2", "en": "Take off your shoes, please.", "az": "Ayaqqabılarınızı çıxarın, zəhmət olmasa.", "highlight": "Take off" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-may-i-see-your-passport", "kind": "chunk", "text": "May I see your passport, please?", "meaningAz": "Zəhmət olmasa, pasportunuza baxa bilərəm?",
+    "function": "passport-check", "register": "formal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-may-i-see-your-passport-1", "en": "May I see your boarding pass, please?", "az": "Zəhmət olmasa, minik talonunuza baxa bilərəm?", "highlight": "May I see" },
+      { "id": "eg-may-i-see-your-passport-2", "en": "Yes, here is my passport.", "az": "Hə, buyurun, pasportum.", "highlight": "here is" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-why-are-you-visiting-london", "kind": "chunk", "text": "Why are you visiting London?", "meaningAz": "Londona niyə gəlmisiniz?",
+    "function": "passport-check-reason", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-why-are-you-visiting-london-1", "en": "Why are you visiting Baku?", "az": "Bakıya niyə gəlmisiniz?", "highlight": "Why are you visiting" },
+      { "id": "eg-why-are-you-visiting-london-2", "en": "I'm visiting for work.", "az": "İş üçün gəlmişəm.", "highlight": "visiting" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-how-long-are-you-staying", "kind": "chunk", "text": "How long are you staying?", "meaningAz": "Nə qədər qalacaqsınız?",
+    "function": "passport-check-length", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-how-long-are-you-staying-1", "en": "How long are you staying in London?", "az": "Londonda nə qədər qalacaqsınız?", "highlight": "How long are you staying" },
+      { "id": "eg-how-long-are-you-staying-2", "en": "I'm staying for three months.", "az": "Üç ay qalacağam.", "highlight": "staying" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-01"
+  },
+  {
+    "id": "ch-im-here-for-work", "kind": "chunk", "text": "I'm here for work.", "meaningAz": "İş üçün gəlmişəm.",
+    "function": "say-reason-visit", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "reason", "examples": ["work", "a concert", "a meeting"] }],
+    "examples": [
+      { "id": "eg-im-here-for-work-1", "en": "I'm here for a concert.", "az": "Konsert üçün gəlmişəm.", "highlight": "here for" },
+      { "id": "eg-im-here-for-work-2", "en": "I'm here for a meeting.", "az": "İclas üçün gəlmişəm.", "highlight": "here for" }
+    ],
+    "themes": ["travel", "business"], "introducedIn": "u-a2-01"
+  }
+]

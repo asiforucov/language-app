@@ -1,0 +1,180 @@
+{
+  "id": "g-a1-object-pronouns",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Kimi? Kimə? me, you, him, her, it, us, them",
+  "titleEn": "Object pronouns",
+  "summaryAz": "Azərbaycanca əvəzlik hallanır: «mən» → «mənə», «o» → «ona», «onlar» → «onlara». İngiliscədə də belədir: I → me, he → him, she → her, we → us, they → them. Bu formalar feildən və ya ön sözdən sonra gəlir: Help me. Send it to them.",
+  "discovery": {
+    "examples": [
+      { "en": "Leyla helps me.", "az": "Leyla mənə kömək edir.", "highlight": ["me"] },
+      { "en": "I know him.", "az": "Mən onu tanıyıram.", "highlight": ["him"] },
+      { "en": "I know her.", "az": "Mən onu tanıyıram.", "highlight": ["her"] },
+      { "en": "Send it to them.", "az": "Onu onlara göndər.", "highlight": ["it", "them"] },
+      { "en": "Nene looks at us.", "az": "Nənə bizə baxır.", "highlight": ["us"] }
+    ],
+    "questionAz": "İkinci və üçüncü cümləyə bax: Azərbaycanca ikisində də «onu» yazılıb. İngiliscədə nə dəyişib? Birinci cümlədə niyə I yox, me yazılıb?",
+    "answerAz": "Kişi üçün him, qadın üçün her yazılıb. Feildən sonra əvəzliyin forması dəyişir: I → me, we → us, they → them. you və it isə dəyişmir."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca əvəzlik cümlədəki işinə görə dəyişir: «mən» → «mənə, məni», «biz» → «bizə, bizi», «onlar» → «onlara, onları». İngiliscədə də belədir: əvəzliklərin çoxunun iki forması var. Biri feildən əvvəl işlənir (**I**, **he**), o biri feildən və ya ön sözdən sonra (**me**, **him**)."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**I → me**: Leyla helps **me**.",
+        "**you → you**: I help **you**. (dəyişmir)",
+        "**he → him**: I know **him**.",
+        "**she → her**: I know **her**.",
+        "**it → it**: I like **it**. (dəyişmir)",
+        "**we → us**: Nene looks at **us**.",
+        "**they → them**: Send it to **them**."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Bu formalar iki yerdə işlənir: feildən sonra (**Help me.**) və ön sözdən sonra (**to me**, **for him**, **with us**, **about them**). Cümlənin əvvəlində, feildən əvvəl isə I, he, she, we, they gəlir: **They** help **me.** **I** help **them.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Azərbaycanca «onu» kişiyə də, qadına da, şeyə də aiddir. İngiliscədə seçməlisən: kişi üçün **him**, qadın üçün **her**, şey üçün **it**. Bir neçə nəfər və ya şey üçün **them** deyilir."
+    },
+    {
+      "kind": "p",
+      "textAz": "**send** feilindən sonra «kimə?» əvvəl gələ bilər: **Send me the file.** Eyni fikri belə də demək olar: **Send the file to me.** İki söz də əvəzlikdirsə, **Send it to me.** de, «Send me it» yox."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «Xoşuma gəlir» deyəndə «onu» demirik. İngiliscədə isə «onu» yerinə it yazılır: **I like it.** **I need it.** «I like.» yarımçıq cümlədir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**her** iki iş görür. İsimdən əvvəl gələndə «onun» deməkdir: **her name**. Ardınca isim gəlməyəndə «onu, ona» deməkdir: **I know her.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Ön sözsüz: **thank her**, **help him**, **call me**, **ask them**, **meet us**.",
+        "Ön sözlə: **talk to** him, **listen to** her, **look at** them, **wait for** us, **reply to** me."
+      ]
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «ona təşəkkür edirəm» deyirik, ona görə «thank to her» demək istəyə bilərsən. İngiliscədə **thank her** yazılır, **to** lazım deyil."
+    },
+    {
+      "kind": "example",
+      "en": "Kamran helps me. I help him.",
+      "az": "Kamran mənə kömək edir. Mən ona kömək edirəm.",
+      "highlight": "me"
+    },
+    {
+      "kind": "example",
+      "en": "Please send it to me.",
+      "az": "Zəhmət olmasa, onu mənə göndər.",
+      "highlight": "it to me"
+    }
+  ],
+  "forms": {
+    "caption": "Əvəzliklər: feildən əvvəl və feildən sonra",
+    "columns": ["Kim?", "Feildən əvvəl", "Feildən və ya ön sözdən sonra", "Nümunə"],
+    "rows": [
+      ["mən", "I", "me", "Help me."],
+      ["sən, siz", "you", "you", "I help you."],
+      ["o (kişi)", "he", "him", "I know him."],
+      ["o (qadın)", "she", "her", "I know her."],
+      ["o (şey, heyvan)", "it", "it", "I like it."],
+      ["biz", "we", "us", "Call us."],
+      ["onlar", "they", "them", "Send it to them."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Mənə kömək et.",
+      "en": "Help me.",
+      "noteAz": "«mənə» tək sözdür: «mən» + hal şəkilçisi. İngiliscədə ayrıca əvəzlik var: me."
+    },
+    {
+      "az": "Onu tanıyıram.",
+      "en": "I know him. / I know her.",
+      "noteAz": "«Onu» kişiyə də, qadına da aiddir. İngiliscədə him və ya her seçirsən."
+    },
+    {
+      "az": "Onu onlara göndər.",
+      "en": "Send it to them.",
+      "noteAz": "«onlara» sözündəki «-a» şəkilçisi «to» deməkdir. İngiliscədə to ayrıca yazılır, əvəzlik isə them olur."
+    },
+    {
+      "az": "Xoşuma gəlir.",
+      "en": "I like it.",
+      "noteAz": "Azərbaycanca «onu» sözü düşür. İngiliscədə isə it lazımdır."
+    },
+    {
+      "az": "Ona təşəkkür edirəm.",
+      "en": "I thank her.",
+      "noteAz": "«ona» sözündəki «-a» «kimə?» deməkdir. İngiliscədə thank feilindən sonra to yazılmır: thank her."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Please send it to I.",
+      "right": "Please send it to me.",
+      "whyAz": "Ön sözdən sonra I yox, me yazılır.",
+      "tag": "pronoun-gender"
+    },
+    {
+      "wrong": "I know he.",
+      "right": "I know him.",
+      "whyAz": "Feildən sonra he yox, him yazılır.",
+      "tag": "pronoun-gender"
+    },
+    {
+      "wrong": "Kamran is my brother. I help her.",
+      "right": "Kamran is my brother. I help him.",
+      "whyAz": "Kamran kişidir, ona görə him. Azərbaycanca «ona» cinsə baxmır, ingiliscədə isə baxır.",
+      "tag": "pronoun-gender"
+    },
+    {
+      "wrong": "I like.",
+      "right": "I like it.",
+      "whyAz": "Azərbaycanca «onu» düşür, ingiliscədə düşmür. it yazmağı unutma.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "Thank to her.",
+      "right": "Thank her.",
+      "whyAz": "thank feilindən sonra to yazılmır.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "Reply me, please.",
+      "right": "Reply to me, please.",
+      "whyAz": "reply feilindən sonra to lazımdır.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "Call my on Friday.",
+      "right": "Call me on Friday.",
+      "whyAz": "my «mənim» deməkdir və isimdən əvvəl gəlir. Feildən sonra me lazımdır.",
+      "tag": "possessive"
+    },
+    {
+      "wrong": "Send to me the file.",
+      "right": "Send me the file.",
+      "whyAz": "Sıra pozulub. Ya Send me the file, ya da Send the file to me yaz.",
+      "tag": "word-order"
+    }
+  ],
+  "related": ["g-a1-subject-pronouns", "g-a1-possessive-adjectives", "g-a1-present-simple"],
+  "testYourselfIds": [
+    "ex-a1-18-007",
+    "ex-a1-18-008",
+    "ex-a1-18-011",
+    "ex-a1-18-012",
+    "ex-a1-18-013",
+    "ex-a1-18-015"
+  ],
+  "taughtIn": ["u-a1-18"]
+}

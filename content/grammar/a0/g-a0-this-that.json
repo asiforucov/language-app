@@ -1,0 +1,139 @@
+{
+  "id": "g-a0-this-that",
+  "kind": "grammar",
+  "cefr": "A0",
+  "titleAz": "This is … / That is …",
+  "titleEn": "This is… / That is… (with a and an)",
+  "summaryAz": "Azərbaycanca «Bu taksidir» iki sözdür. İngiliscədə isə dörd söz lazımdır: This is a taxi. Yaxındakı şey üçün this, uzaqdakı şey üçün that işlənir.",
+  "discovery": {
+    "examples": [
+      { "en": "This is a taxi.", "az": "Bu taksidir.", "highlight": ["This", "is", "a"] },
+      { "en": "That is a hotel.", "az": "O, oteldir.", "highlight": ["That", "is", "a"] },
+      { "en": "This is an airport.", "az": "Bu aeroportdur.", "highlight": ["This", "is", "an"] },
+      { "en": "That is an album.", "az": "O, albomdur.", "highlight": ["That", "is", "an"] }
+    ],
+    "questionAz": "Azərbaycanca «taksidir» və «oteldir» sözlərinin sonunda «-dir» var. İngiliscədə onun yerini hansı söz tutur? Bəs a və an nə vaxt işlənir?",
+    "answerAz": "«-dir» → is. İngiliscədə bu, ayrıca sözdür. taxi və hotel samit səsi ilə başlayır, ona görə a. airport və album sait səsi ilə başlayır, ona görə an."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "**This** yaxındakı şeyi göstərir (bu), **that** isə uzaqdakı şeyi (o). Hər ikisindən sonra **is** gəlir: **This is** a taxi. **That is** a hotel."
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca «Bu taksidir» deyirik: «-dir» sözün sonuna yapışır. İngiliscədə isə **is** ayrıca sözdür və cümlədən düşməməlidir."
+    },
+    {
+      "kind": "p",
+      "textAz": "Tək sayda şeydən əvvəl **a** və ya **an** lazımdır: a taxi, an airport. Azərbaycanca belə söz demirik, ona görə tez-tez yadından çıxır."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**a**: samit səsi ilə başlayan sözdən əvvəl: a taxi, a bank, a hotel",
+        "**an**: sait səsi ilə başlayan sözdən əvvəl: an airport, an album"
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Hərfə yox, **səsə** bax. hotel h səsi ilə başlayır, bu samitdir: a hotel. Azərbaycanca «otel» deyirik, amma ingiliscədə h deyilir."
+    },
+    {
+      "kind": "p",
+      "textAz": "Sual: **What is this?** Cavab: **It's a taxi.** Cavabda əşya üçün **it** işlənir (it's = it is)."
+    },
+    {
+      "kind": "p",
+      "textAz": "Bəli-xeyr sualında **is** cümlənin əvvəlinə keçir: **Is it a bank?** Cavab: **Yes, it is.** və ya **No, it isn't.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "Bəzi sözlər sayıla bilmir, ona görə qarşısında a işlənmir: music, football, tennis, internet. **This is music.** («This is a music» yanlışdır.)"
+    },
+    {
+      "kind": "example",
+      "en": "Is it a bank? No, it isn't. It's an airport!",
+      "az": "Bu bankdır? Xeyr, deyil. Bu aeroportdur!",
+      "highlight": "isn't"
+    }
+  ],
+  "forms": {
+    "caption": "this / that + a / an",
+    "columns": ["", "Təsdiq", "Sual", "İnkar"],
+    "rows": [
+      ["yaxında (bu)", "This is a taxi.", "Is this a taxi?", "This isn't a taxi."],
+      ["uzaqda (o)", "That is an airport.", "Is that an airport?", "That isn't an airport."],
+      ["cavabda (it)", "It's a bank.", "Is it a bank?", "It isn't a bank."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Bu taksidir.",
+      "en": "This is a taxi.",
+      "noteAz": "«-dir» → is. İngiliscədə is ayrıca sözdür və buraxıla bilməz. taxi-dən əvvəl a da lazımdır."
+    },
+    {
+      "az": "O, aeroportdur.",
+      "en": "That is an airport.",
+      "noteAz": "Samitlə başlayan sözdən əvvəl a, saitlə başlayandan əvvəl an: an airport."
+    },
+    {
+      "az": "Bu nədir?",
+      "en": "What is this?",
+      "noteAz": "Söz sırası tərsinədir: azərbaycanca «Bu nədir?», ingiliscə What is this?"
+    },
+    {
+      "az": "Bu bankdır?",
+      "en": "Is it a bank?",
+      "noteAz": "Azərbaycanca sual intonasiya ilə verilir. İngiliscədə is cümlənin əvvəlinə keçir: Is it a bank?"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "This a taxi.",
+      "right": "This is a taxi.",
+      "whyAz": "is buraxılıb. Azərbaycan dilindəki «-dir» ingiliscədə ayrıca sözdür.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "This is taxi.",
+      "right": "This is a taxi.",
+      "whyAz": "Tək sayda sözdən əvvəl a lazımdır. Azərbaycanca belə söz işlənmir, ona görə unudulur.",
+      "tag": "article"
+    },
+    {
+      "wrong": "That is a airport.",
+      "right": "That is an airport.",
+      "whyAz": "airport sait səsi ilə başlayır, ona görə an.",
+      "tag": "article"
+    },
+    {
+      "wrong": "That is an hotel.",
+      "right": "That is a hotel.",
+      "whyAz": "hotel h səsi ilə başlayır. h samitdir, ona görə a.",
+      "tag": "article"
+    },
+    {
+      "wrong": "This is a music.",
+      "right": "This is music.",
+      "whyAz": "music sayıla bilməyən sözdür (bir music, iki music deyilmir), qarşısında a işlənmir.",
+      "tag": "countability"
+    },
+    {
+      "wrong": "What this is?",
+      "right": "What is this?",
+      "whyAz": "İngiliscədə is sual sözündən dərhal sonra gəlir.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "Yes, it's.",
+      "right": "Yes, it is.",
+      "whyAz": "Qısa cavabın sonunda qısa forma işlənmir.",
+      "tag": "other"
+    }
+  ],
+  "related": ["g-a0-a-an-intro"],
+  "testYourselfIds": ["ex-a0-03-017", "ex-a0-03-019", "ex-a0-03-020", "ex-a0-03-023", "ex-a0-03-028"],
+  "taughtIn": ["u-a0-03"]
+}

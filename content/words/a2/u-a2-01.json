@@ -1,0 +1,611 @@
+[
+  {
+    "id": "w-luggage", "kind": "word", "lemma": "luggage", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈlʌɡɪdʒ/", "uk": "/ˈlʌɡɪdʒ/" },
+    "respellAz": { "us": "ˈlagic" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baqaj"],
+        "examples": [
+          { "id": "eg-luggage-1", "en": "My luggage is very heavy.", "az": "Baqajım çox ağırdır.", "highlight": "luggage", "cefr": "A2" },
+          { "id": "eg-luggage-2", "en": "Is this your luggage?", "az": "Bu sənin baqajındır?", "highlight": "luggage", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["heavy luggage", "hand luggage", "lost luggage"],
+    "image": { "kind": "emoji", "value": "1f9f3", "altAz": "çamadan" },
+    "cognate": "false",
+    "noteAz": "«luggage» sayılmır: «two luggages» deyilmir, «two bags» de. Amerikada çox vaxt «baggage» deyirlər.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-check-in", "kind": "word", "lemma": "check-in", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtʃek ɪn/", "uk": "/ˈtʃek ɪn/" },
+    "respellAz": { "us": "ˈçek in" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qeydiyyat", "qeydiyyat masası"],
+        "examples": [
+          { "id": "eg-check-in-1", "en": "The check-in desk is on the left.", "az": "Qeydiyyat masası soldadır.", "highlight": "check-in", "cefr": "A2" },
+          { "id": "eg-check-in-2", "en": "Check-in starts at five o'clock.", "az": "Qeydiyyat saat beşdə başlayır.", "highlight": "Check-in", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["check-in desk", "online check-in", "check-in time"],
+    "cognate": "false",
+    "noteAz": "«check-in» isimdir, feili isə iki sözlə yazırıq: «We check in at ten.»",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-boarding-pass", "kind": "word", "lemma": "boarding pass", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈbɔːrdɪŋ pæs/", "uk": "/ˈbɔːdɪŋ pɑːs/" },
+    "respellAz": { "us": "ˈboordiŋ pəs", "uk": "ˈboodiŋ paas" },
+    "senses": [
+      { "n": 1, "meaningAz": ["minik talonu"],
+        "examples": [
+          { "id": "eg-boarding-pass-1", "en": "I have my boarding pass on my phone.", "az": "Minik talonum telefondadır.", "highlight": "boarding pass", "cefr": "A2" },
+          { "id": "eg-boarding-pass-2", "en": "Here is my boarding pass.", "az": "Buyurun, minik talonum.", "highlight": "boarding pass", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["show your boarding pass", "boarding pass on the phone"],
+    "cognate": "false",
+    "noteAz": "«boarding pass» kağızda və ya telefonda ola bilər. Qapıda və təhlükəsizlik yoxlamasında onu göstərirsən.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-seat", "kind": "word", "lemma": "seat", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/siːt/", "uk": "/siːt/" },
+    "respellAz": { "us": "siit" },
+    "forms": { "plural": "seats" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oturacaq", "yer"],
+        "examples": [
+          { "id": "eg-seat-1", "en": "I have a window seat.", "az": "Pəncərənin yanında yerim var.", "highlight": "seat", "cefr": "A2" },
+          { "id": "eg-seat-2", "en": "Is this seat free?", "az": "Bu yer boşdur?", "highlight": "seat", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["window seat", "aisle seat", "seat number"],
+    "image": { "kind": "emoji", "value": "1f4ba", "altAz": "təyyarə oturacağı" },
+    "cognate": "false",
+    "noteAz": "«seat» sözü «siit» kimi oxunur. Qısa «sit» (oturmaq) sözü ilə qarışdırma.",
+    "themes": ["travel"],
+    "confusableWith": ["w-sit"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-aisle", "kind": "word", "lemma": "aisle", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/aɪl/", "uk": "/aɪl/" },
+    "respellAz": { "us": "ayl" },
+    "forms": { "plural": "aisles" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oturacaqlar arasındakı keçid"],
+        "examples": [
+          { "id": "eg-aisle-1", "en": "I'd like an aisle seat, please.", "az": "Keçidin yanında yer istərdim, zəhmət olmasa.", "highlight": "aisle", "cefr": "A2" },
+          { "id": "eg-aisle-2", "en": "My seat is next to the aisle.", "az": "Yerim keçidin yanındadır.", "highlight": "aisle", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["aisle seat", "window or aisle"],
+    "cognate": "false",
+    "noteAz": "«aisle» sözündə «s» oxunmur: «ayl». Yazılışa görə «ayzl» demə.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-heavy", "kind": "word", "lemma": "heavy", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈhevi/", "uk": "/ˈhevi/" },
+    "respellAz": { "us": "ˈhevi" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ağır"],
+        "examples": [
+          { "id": "eg-heavy-1", "en": "This bag is very heavy.", "az": "Bu çanta çox ağırdır.", "highlight": "heavy", "cefr": "A2" },
+          { "id": "eg-heavy-2", "en": "My suitcase is too heavy.", "az": "Çamadanım həddindən artıq ağırdır.", "highlight": "heavy", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["light"],
+    "collocations": ["heavy bag", "too heavy"],
+    "cognate": "false",
+    "noteAz": "«Too heavy» lazım olandan ağır deməkdir. «Very heavy» isə sadəcə çox ağırdır.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-kilo", "kind": "word", "lemma": "kilo", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkiːloʊ/", "uk": "/ˈkiːləʊ/" },
+    "respellAz": { "us": "ˈkiilou" },
+    "forms": { "plural": "kilos" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kiloqram", "kilo"],
+        "examples": [
+          { "id": "eg-kilo-1", "en": "My suitcase is twenty kilos.", "az": "Çamadanım iyirmi kiloqramdır.", "highlight": "kilos", "cefr": "A2" },
+          { "id": "eg-kilo-2", "en": "How many kilos can I take?", "az": "Neçə kiloqram apara bilərəm?", "highlight": "kilos", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["twenty kilos", "three kilos too heavy"],
+    "cognate": "true",
+    "noteAz": "Rəqəmdən sonra isim cəmdə olur: «three kilos». Azərbaycanca «üç kilo» tək qalır.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-weigh", "kind": "word", "lemma": "weigh", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/weɪ/", "uk": "/weɪ/" },
+    "respellAz": { "us": "wey" },
+    "forms": { "third": "weighs", "ing": "weighing", "past": "weighed", "pp": "weighed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çəkmək", "çəkisi olmaq"],
+        "examples": [
+          { "id": "eg-weigh-1", "en": "They weigh my suitcase at check-in.", "az": "Qeydiyyatda çamadanımı çəkirlər.", "highlight": "weigh", "cefr": "A2" },
+          { "id": "eg-weigh-2", "en": "My bag weighs twenty kilos.", "az": "Çantam iyirmi kiloqram çəkir.", "highlight": "weighs", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["weigh a bag", "weigh twenty kilos"],
+    "cognate": "false",
+    "noteAz": "«weigh» sözü «wey» kimi oxunur, «gh» səssizdir. Üçüncü şəxsdə -s unutma: «It weighs ten kilos.»",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-carry-on", "kind": "word", "lemma": "carry-on", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkæri ɑːn/", "uk": "/ˈkæri ɒn/" },
+    "respellAz": { "us": "ˈkəri aan", "uk": "ˈkəri on" },
+    "forms": { "plural": "carry-ons" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əl yükü"],
+        "examples": [
+          { "id": "eg-carry-on-1", "en": "I have one carry-on and one suitcase.", "az": "Bir əl yükü çantam və bir çamadanım var.", "highlight": "carry-on", "cefr": "A2" },
+          { "id": "eg-carry-on-2", "en": "My carry-on is small.", "az": "Əl yükü çantam kiçikdir.", "highlight": "carry-on", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["carry-on bag", "one carry-on"],
+    "cognate": "false",
+    "noteAz": "Amerikada «carry-on», Britaniyada «hand luggage» deyirlər. Hannah Londondandır, ona görə o «hand luggage» deyir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-queue", "kind": "word", "lemma": "queue", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/kjuː/", "uk": "/kjuː/" },
+    "respellAz": { "us": "kyuu" },
+    "forms": { "plural": "queues" },
+    "senses": [
+      { "n": 1, "meaningAz": ["növbə", "sıra"],
+        "examples": [
+          { "id": "eg-queue-1", "en": "The queue at security is long.", "az": "Təhlükəsizlik yoxlamasında növbə uzundur.", "highlight": "queue", "cefr": "A2" },
+          { "id": "eg-queue-2", "en": "Is this the queue for London?", "az": "Bu, London reysi üçün növbədir?", "highlight": "queue", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a long queue", "the queue for"],
+    "cognate": "false",
+    "noteAz": "«queue» beş hərfdir, amma yalnız «kyu» deyilir. Britaniyada «queue», Amerikada isə «line» deyirlər.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-information", "kind": "word", "lemma": "information", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˌɪnfərˈmeɪʃn/", "uk": "/ˌɪnfəˈmeɪʃn/" },
+    "respellAz": { "us": "infırˈmeyşn", "uk": "infıˈmeyşn" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məlumat", "informasiya"],
+        "examples": [
+          { "id": "eg-information-1", "en": "Where is the information desk?", "az": "Məlumat masası haradadır?", "highlight": "information", "cefr": "A2" },
+          { "id": "eg-information-2", "en": "I need some information about my flight.", "az": "Reysim haqqında məlumat lazımdır.", "highlight": "information", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["information desk", "some information", "flight information"],
+    "image": { "kind": "emoji", "value": "2139", "altAz": "məlumat işarəsi" },
+    "cognate": "true",
+    "noteAz": "«information» sayılmır: «two informations» deyilmir, «some information» de. Vurğu «ma» hecadadır.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-gate", "kind": "word", "lemma": "gate", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ɡeɪt/", "uk": "/ɡeɪt/" },
+    "respellAz": { "us": "geyt" },
+    "forms": { "plural": "gates" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təyyarəyə çıxış qapısı", "qapı"],
+        "examples": [
+          { "id": "eg-gate-1", "en": "Our flight leaves from gate twelve.", "az": "Reysimiz 12 nömrəli qapıdan qalxır.", "highlight": "gate", "cefr": "A2" },
+          { "id": "eg-gate-2", "en": "The gate is far from here.", "az": "Qapı buradan uzaqdır.", "highlight": "gate", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["gate twelve", "boarding gate", "at the gate"],
+    "cognate": "false",
+    "noteAz": "«gate» hava limanında təyyarəyə çıxış qapısıdır, həm də bağ qapısıdır. Ev qapısı isə «door» olur.",
+    "themes": ["travel"],
+    "confusableWith": ["w-door"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-departure", "kind": "word", "lemma": "departure", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/dɪˈpɑːrtʃər/", "uk": "/dɪˈpɑːtʃə/" },
+    "respellAz": { "us": "diˈpaarçır", "uk": "diˈpaaçı" },
+    "forms": { "plural": "departures" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gediş", "yola düşmə"],
+        "examples": [
+          { "id": "eg-departure-1", "en": "The departure time is nine o'clock.", "az": "Yola düşmə vaxtı saat doqquzdur.", "highlight": "departure", "cefr": "A2" },
+          { "id": "eg-departure-2", "en": "Departures is on the second floor.", "az": "Gediş zalı ikinci mərtəbədədir.", "highlight": "Departures", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["arrival"],
+    "collocations": ["departure time", "departures screen", "departure gate"],
+    "family": ["depart", "departure"],
+    "image": { "kind": "emoji", "value": "1f6eb", "altAz": "qalxan təyyarə" },
+    "cognate": "false",
+    "noteAz": "«Departures» lövhəsi «gediş» deməkdir. Vurğu ikinci hecadadır: de-PAR-ture.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-arrival", "kind": "word", "lemma": "arrival", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/əˈraɪvl/", "uk": "/əˈraɪvl/" },
+    "respellAz": { "us": "ıˈrayvl" },
+    "forms": { "plural": "arrivals" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gəliş"],
+        "examples": [
+          { "id": "eg-arrival-1", "en": "Arrivals is on the first floor.", "az": "Gəliş zalı birinci mərtəbədədir.", "highlight": "Arrivals", "cefr": "A2" },
+          { "id": "eg-arrival-2", "en": "The arrival time is eleven o'clock.", "az": "Gəliş vaxtı saat on birdir.", "highlight": "arrival", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["departure"],
+    "collocations": ["arrival time", "the arrivals screen"],
+    "family": ["arrive", "arrival"],
+    "image": { "kind": "emoji", "value": "1f6ec", "altAz": "enən təyyarə" },
+    "cognate": "false",
+    "noteAz": "«arrive» feildir, «arrival» isimdir: «I arrive at ten. The arrival is at ten.»",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-announcement", "kind": "word", "lemma": "announcement", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/əˈnaʊnsmənt/", "uk": "/əˈnaʊnsmənt/" },
+    "respellAz": { "us": "ıˈnaunsmınt" },
+    "forms": { "plural": "announcements" },
+    "senses": [
+      { "n": 1, "meaningAz": ["elan", "anons"],
+        "examples": [
+          { "id": "eg-announcement-1", "en": "Listen to the announcement.", "az": "Elana qulaq as.", "highlight": "announcement", "cefr": "A2" },
+          { "id": "eg-announcement-2", "en": "The announcement says gate twelve.", "az": "Elanda 12 nömrəli qapı deyilir.", "highlight": "announcement", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["listen to the announcement", "an announcement says"],
+    "image": { "kind": "emoji", "value": "1f4e2", "altAz": "elan verən dinamik" },
+    "cognate": "false",
+    "noteAz": "Elanlar tez və yüksək səslə deyilir. Rəqəmlərə diqqət et: «thirteen» (13) və «thirty» (30) fərqlidir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-passenger", "kind": "word", "lemma": "passenger", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpæsɪndʒər/", "uk": "/ˈpæsɪndʒə/" },
+    "respellAz": { "us": "ˈpəsincır", "uk": "ˈpəsincı" },
+    "forms": { "plural": "passengers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sərnişin"],
+        "examples": [
+          { "id": "eg-passenger-1", "en": "Every passenger needs a boarding pass.", "az": "Hər sərnişinin minik talonu lazımdır.", "highlight": "passenger", "cefr": "A2" },
+          { "id": "eg-passenger-2", "en": "There are two hundred passengers on the plane.", "az": "Təyyarədə iki yüz sərnişin var.", "highlight": "passengers", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a passenger", "passengers for London"],
+    "cognate": "false",
+    "noteAz": "Elanlarda tez-tez eşidəcəksən: «Passengers for London…». Vurğu birinci hecadadır.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-security", "kind": "word", "lemma": "security", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/sɪˈkjʊrəti/", "uk": "/sɪˈkjʊərəti/" },
+    "respellAz": { "us": "siˈkyurıti", "uk": "siˈkyuırıti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təhlükəsizlik yoxlaması", "təhlükəsizlik"],
+        "examples": [
+          { "id": "eg-security-1", "en": "Security is next to the shops.", "az": "Təhlükəsizlik yoxlaması mağazaların yanındadır.", "highlight": "Security", "cefr": "A2" },
+          { "id": "eg-security-2", "en": "There is a long queue at security.", "az": "Təhlükəsizlik yoxlamasında uzun növbə var.", "highlight": "security", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["airport security", "at security"],
+    "cognate": "false",
+    "noteAz": "Vurğu ikinci hecadadır: se-CU-ri-ty. Sonuncu heca «ti» kimi oxunur.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-liquid", "kind": "word", "lemma": "liquid", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈlɪkwɪd/", "uk": "/ˈlɪkwɪd/" },
+    "respellAz": { "us": "ˈlikwid" },
+    "forms": { "plural": "liquids" },
+    "senses": [
+      { "n": 1, "meaningAz": ["maye"],
+        "examples": [
+          { "id": "eg-liquid-1", "en": "Water is a liquid.", "az": "Su mayedir.", "highlight": "liquid", "cefr": "A2" },
+          { "id": "eg-liquid-2", "en": "Is honey a liquid?", "az": "Bal mayedir?", "highlight": "liquid", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["hot liquid", "liquids at security"],
+    "image": { "kind": "emoji", "value": "1f4a7", "altAz": "su damcısı" },
+    "cognate": "false",
+    "noteAz": "Təhlükəsizlik yoxlamasında mayelərə çox vaxt xüsusi qayda olur. Əvvəlcədən hava limanının saytına bax.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tray", "kind": "word", "lemma": "tray", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/treɪ/", "uk": "/treɪ/" },
+    "respellAz": { "us": "trey" },
+    "forms": { "plural": "trays" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məcməyi"],
+        "examples": [
+          { "id": "eg-tray-1", "en": "Your bag goes in the tray.", "az": "Çantanı məcməyiyə qoyursan.", "highlight": "tray", "cefr": "A2" },
+          { "id": "eg-tray-2", "en": "I need a tray for my laptop.", "az": "Noutbukum üçün məcməyi lazımdır.", "highlight": "tray", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["in the tray", "a tray for your bag"],
+    "cognate": "false",
+    "noteAz": "Təhlükəsizlik yoxlamasında çanta, noutbuk və gödəkçə «tray» adlanan qaba qoyulur. Oxunuşu: «trey».",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-scanner", "kind": "word", "lemma": "scanner", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈskænər/", "uk": "/ˈskænə/" },
+    "respellAz": { "us": "ˈskənır", "uk": "ˈskənı" },
+    "forms": { "plural": "scanners" },
+    "senses": [
+      { "n": 1, "meaningAz": ["skaner"],
+        "examples": [
+          { "id": "eg-scanner-1", "en": "The scanner is very fast.", "az": "Skaner çox sürətlidir.", "highlight": "scanner", "cefr": "A2" },
+          { "id": "eg-scanner-2", "en": "My bag is in the scanner.", "az": "Çantam skanerdədir.", "highlight": "scanner", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["bag scanner", "in the scanner"],
+    "cognate": "true",
+    "noteAz": "«scanner» sözündə iki «n» var, sonda isə «ır» səsi eşidilir: «ˈskənır».",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pocket", "kind": "word", "lemma": "pocket", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpɑːkɪt/", "uk": "/ˈpɒkɪt/" },
+    "respellAz": { "us": "ˈpaakit", "uk": "ˈpokit" },
+    "forms": { "plural": "pockets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cib"],
+        "examples": [
+          { "id": "eg-pocket-1", "en": "My phone is in my pocket.", "az": "Telefonum cibimdədir.", "highlight": "pocket", "cefr": "A2" },
+          { "id": "eg-pocket-2", "en": "Is there anything in your pocket?", "az": "Cibində nəsə var?", "highlight": "pocket", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["in my pocket", "jacket pocket"],
+    "cognate": "false",
+    "noteAz": "Hava limanında «Empty your pockets» eşidə bilərsən: cibini boşalt.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-take-off", "kind": "word", "lemma": "take off", "pos": "phrasal-verb", "cefr": "A2",
+    "ipa": { "us": "/teɪk ˈɔːf/", "uk": "/teɪk ˈɒf/" },
+    "respellAz": { "us": "teyk ˈoof", "uk": "teyk ˈof" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çıxarmaq"],
+        "examples": [
+          { "id": "eg-take-off-1", "en": "Please take off your shoes.", "az": "Zəhmət olmasa, ayaqqabılarını çıxar.", "highlight": "take off", "cefr": "A2" },
+          { "id": "eg-take-off-2", "en": "He took off his jacket.", "az": "O, gödəkçəsini çıxardı.", "highlight": "took off", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["qalxmaq (təyyarə)"],
+        "examples": [
+          { "id": "eg-take-off-3", "en": "The plane takes off at eight.", "az": "Təyyarə saat səkkizdə qalxır.", "highlight": "takes off", "cefr": "A2" },
+          { "id": "eg-take-off-4", "en": "Our plane took off on time.", "az": "Təyyarəmiz vaxtında qalxdı.", "highlight": "took off", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["land"],
+    "collocations": ["take off your shoes", "the plane takes off"],
+    "cognate": "false",
+    "noteAz": "«take off» iki mənalıdır: geyimi çıxarmaq və təyyarənin qalxması. Keçmişi: «took off».",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-passport-control", "kind": "word", "lemma": "passport control", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpæspɔːrt kənˌtroʊl/", "uk": "/ˈpɑːspɔːt kənˌtrəʊl/" },
+    "respellAz": { "us": "ˈpəspoort kıntroul", "uk": "ˈpaaspoot kıntroul" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pasport nəzarəti"],
+        "examples": [
+          { "id": "eg-passport-control-1", "en": "Passport control is on the left.", "az": "Pasport nəzarəti soldadır.", "highlight": "Passport control", "cefr": "A2" },
+          { "id": "eg-passport-control-2", "en": "The queue at passport control is long.", "az": "Pasport nəzarətində növbə uzundur.", "highlight": "passport control", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["at passport control", "passport control officer"],
+    "image": { "kind": "emoji", "value": "1f6c2", "altAz": "pasport nəzarəti işarəsi" },
+    "cognate": "false",
+    "noteAz": "Amerikada çox vaxt «immigration» deyirlər, Britaniyada isə «passport control».",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-visa", "kind": "word", "lemma": "visa", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈviːzə/", "uk": "/ˈviːzə/" },
+    "respellAz": { "us": "ˈviizı" },
+    "forms": { "plural": "visas" },
+    "senses": [
+      { "n": 1, "meaningAz": ["viza"],
+        "examples": [
+          { "id": "eg-visa-1", "en": "I have a work visa.", "az": "İş vizam var.", "highlight": "visa", "cefr": "A2" },
+          { "id": "eg-visa-2", "en": "Do you need a visa for this country?", "az": "Bu ölkə üçün viza lazımdır?", "highlight": "visa", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["work visa", "a visa for London"],
+    "cognate": "true",
+    "noteAz": "Oxunuşu: «ˈviizı». Vurğu birinci hecadadır, sondakı «a» isə qısa «ı» kimi deyilir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-officer", "kind": "word", "lemma": "officer", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈɔːfɪsər/", "uk": "/ˈɒfɪsə/" },
+    "respellAz": { "us": "ˈoofisır", "uk": "ˈofisı" },
+    "forms": { "plural": "officers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pasport nəzarəti əməkdaşı", "polis əməkdaşı"],
+        "examples": [
+          { "id": "eg-officer-1", "en": "The officer looks at my passport.", "az": "Əməkdaş pasportuma baxır.", "highlight": "officer", "cefr": "A2" },
+          { "id": "eg-officer-2", "en": "The officer asks two questions.", "az": "Əməkdaş iki sual verir.", "highlight": "officer", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["passport officer", "police officer"],
+    "cognate": "false",
+    "noteAz": "Pasport nəzarətində «officer» sənin sənədlərinə baxan əməkdaşdır. Vurğu birinci hecadadır: OF-fi-cer.",
+    "themes": ["travel", "people"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-board", "kind": "word", "lemma": "board", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/bɔːrd/", "uk": "/bɔːd/" },
+    "respellAz": { "us": "boord", "uk": "bood" },
+    "forms": { "third": "boards", "ing": "boarding", "past": "boarded", "pp": "boarded" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təyyarəyə minmək"],
+        "examples": [
+          { "id": "eg-board-1", "en": "We board at half past seven.", "az": "Saat yeddi yarımda təyyarəyə minirik.", "highlight": "board", "cefr": "A2" },
+          { "id": "eg-board-2", "en": "Passengers board at gate twelve.", "az": "Sərnişinlər 12 nömrəli qapıdan təyyarəyə minir.", "highlight": "board", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["board the plane", "boarding time", "start boarding"],
+    "cognate": "false",
+    "noteAz": "«board» feildir: təyyarəyə minmək. «Boarding» isə minmə vaxtıdır: «Boarding starts at ten.»",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-land", "kind": "word", "lemma": "land", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/lænd/", "uk": "/lænd/" },
+    "respellAz": { "us": "lənd" },
+    "forms": { "third": "lands", "ing": "landing", "past": "landed", "pp": "landed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["enmək"],
+        "examples": [
+          { "id": "eg-land-1", "en": "The plane lands at eleven.", "az": "Təyyarə saat on birdə enir.", "highlight": "lands", "cefr": "A2" },
+          { "id": "eg-land-2", "en": "We landed in London.", "az": "Londona endik.", "highlight": "landed", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["take off"],
+    "collocations": ["land in London", "the plane lands"],
+    "cognate": "false",
+    "noteAz": "«land» həm «enmək», həm də «torpaq» deməkdir. Burada feildir: «The plane lands.»",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-delay", "kind": "word", "lemma": "delay", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/dɪˈleɪ/", "uk": "/dɪˈleɪ/" },
+    "respellAz": { "us": "diˈley" },
+    "forms": { "plural": "delays", "third": "delays", "ing": "delaying", "past": "delayed", "pp": "delayed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gecikmə"],
+        "examples": [
+          { "id": "eg-delay-1", "en": "There is a long delay at security.", "az": "Təhlükəsizlik yoxlamasında uzun gecikmə var.", "highlight": "delay", "cefr": "A2" },
+          { "id": "eg-delay-2", "en": "The flight is delayed.", "az": "Reys gecikir.", "highlight": "delayed", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a long delay", "a delayed flight"],
+    "cognate": "false",
+    "noteAz": "«delay» isimdir, «delayed» isə «gecikmiş» deməkdir: «The flight is delayed.» Vurğu ikinci hecadadır.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-miss", "kind": "word", "lemma": "miss", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/mɪs/", "uk": "/mɪs/" },
+    "respellAz": { "us": "mis" },
+    "forms": { "third": "misses", "ing": "missing", "past": "missed", "pp": "missed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qaçırmaq", "gecikmək (reysə)"],
+        "examples": [
+          { "id": "eg-miss-1", "en": "Don't miss your flight!", "az": "Reysi qaçırma!", "highlight": "miss", "cefr": "A2" },
+          { "id": "eg-miss-2", "en": "We missed the bus.", "az": "Avtobusu qaçırdıq.", "highlight": "missed", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["darıxmaq"],
+        "examples": [
+          { "id": "eg-miss-3", "en": "I miss my family.", "az": "Ailəm üçün darıxıram.", "highlight": "miss", "cefr": "A2" },
+          { "id": "eg-miss-4", "en": "Nene misses Kamran.", "az": "Nənə Kamran üçün darıxır.", "highlight": "misses", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["miss the flight", "miss the bus", "miss you"],
+    "cognate": "false",
+    "noteAz": "«miss» iki mənalıdır: reysi qaçırmaq və kimsə üçün darıxmaq. «I miss you» sənin üçün darıxıram deməkdir.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sign", "kind": "word", "lemma": "sign", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/saɪn/", "uk": "/saɪn/" },
+    "respellAz": { "us": "sayn" },
+    "forms": { "plural": "signs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["lövhə", "işarə"],
+        "examples": [
+          { "id": "eg-sign-1", "en": "Look for the sign for gate twelve.", "az": "12 nömrəli qapının lövhəsini axtar.", "highlight": "sign", "cefr": "A2" },
+          { "id": "eg-sign-2", "en": "The sign says Arrivals.", "az": "Lövhədə «Arrivals» yazılıb.", "highlight": "sign", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a big sign", "the sign says"],
+    "image": { "kind": "emoji", "value": "1faa7", "altAz": "lövhə" },
+    "cognate": "false",
+    "noteAz": "«sign» sözü «sayn» kimi oxunur, «g» səssizdir. Hava limanında lövhələr yolu göstərir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-exit", "kind": "word", "lemma": "exit", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈeksɪt/", "uk": "/ˈeksɪt/" },
+    "respellAz": { "us": "ˈeksit" },
+    "forms": { "plural": "exits" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çıxış"],
+        "examples": [
+          { "id": "eg-exit-1", "en": "The exit is on the right.", "az": "Çıxış sağdadır.", "highlight": "exit", "cefr": "A2" },
+          { "id": "eg-exit-2", "en": "Where is the exit?", "az": "Çıxış haradadır?", "highlight": "exit", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the exit", "exit sign"],
+    "cognate": "partial",
+    "noteAz": "«exit» sözündə «x» «ks» kimi oxunur: «ˈeksit». Vurğu birinci hecadadır. Lövhədə «Exit» görsən, çıxış oradadır.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-01",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

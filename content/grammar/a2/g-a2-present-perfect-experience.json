@@ -1,0 +1,152 @@
+{
+  "id": "g-a2-present-perfect-experience",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Təcrübə: «Have you ever…?»",
+  "titleEn": "Present perfect for experiences (Have you ever been…?)",
+  "summaryAz": "Həyatda nəsə etmisən, ya yox? Bunu deyəndə vaxtı demirik, təcrübənin özü vacibdir. İngiliscədə bunun üçün **have/has** + feilin üçüncü forması (go → went → **gone**) işlənir: **I've been to Berlin.** **Have you ever been to Berlin?** Dəqiq vaxt deyəndə (**last year**, **in May**) isə keçmiş zamana qayıdırıq: **I went to Berlin last year.**",
+  "discovery": {
+    "examples": [
+      { "en": "Have you ever been to Berlin?", "az": "Heç Berlində olmusan?", "highlight": ["Have you ever been"] },
+      { "en": "I've been to Berlin twice.", "az": "Mən Berlində iki dəfə olmuşam.", "highlight": ["I've been"] },
+      { "en": "Kamran has never been to a rock concert.", "az": "Kamran heç vaxt rok konsertində olmayıb.", "highlight": ["has never been"] },
+      { "en": "We went to Berlin last year.", "az": "Biz keçən il Berlinə getdik.", "highlight": ["went", "last year"] }
+    ],
+    "questionAz": "Hansı cümlədə dəqiq vaxt deyilir? Həmin cümlədə feil necə fərqlənir?",
+    "answerAz": "İlk üç cümlədə vaxt yoxdur: **have/has** + üçüncü forma (**been**) işlədirik. Dördüncü cümlədə **last year** var, ona görə keçmiş zaman (**went**) lazımdır."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Həyatında nə vaxtsa nəsə olub-olmadığını deyəndə **have/has** + feilin üçüncü formasını işlədirik. Əsas olan təcrübənin özüdür, nə vaxt olduğu yox: **I've been to Berlin.** Azərbaycanca bu, «olmuşam» deməyə yaxındır."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Təsdiq:** **I/you/we/they have** + üçüncü forma, **he/she/it has** + üçüncü forma: **We've played in Rome. She has seen the band.**",
+        "**İnkar:** **haven't / hasn't** + üçüncü forma. Əgər heç olmayıbsa, **never** deyirik: **I've never been to Rome.** **never** özü inkardır.",
+        "**Sual:** **Have you ever…?** / **Has she ever…?** Sualda **ever** «heç» deməkdir: **Have you ever sung karaoke?**",
+        "**Qısa cavab:** **Yes, I have.** / **No, I haven't.** Üçüncü şəxsdə: **Yes, she has.** / **No, she hasn't.**",
+        "**Üçüncü forma** feilin üçüncü sütunudur: əsas forma, keçmiş forma, üçüncü forma. Qaydalı feillərdə keçmiş zamanla eynidir: **played**, **visited**, **climbed**. Qaydasız feillərdə ayrıca öyrənilir: **be → was/were → been**, **go → went → gone**, **see → saw → seen**, **fly → flew → flown**, **write → wrote → written**.",
+        "**Neçə dəfə:** **once** (bir dəfə), **twice** (iki dəfə), **three times** (üç dəfə). Cümlənin sonuna qoyulur: **I've been to Rome twice.** Sual: **How many times have you been there?**",
+        "**Qısaltma:** **I've**, **you've**, **we've**, **they've** burada **have** deməkdir. **He's**, **she's** isə **has** deməkdir: **She's been to Rome.**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Təcrübəni **have** ilə deyirik, təfərrüatı isə keçmiş zamanla: **Have you ever been to Rome? Yes, I have. I went there two years ago.**"
+    },
+    {
+      "kind": "example",
+      "en": "Have you ever been to Rome? Yes, I have. I went there two years ago.",
+      "az": "Heç Romada olmusan? Hə, olmuşam. Ora iki il əvvəl getdim.",
+      "highlight": "I went there two years ago"
+    },
+    {
+      "kind": "warning",
+      "textAz": "Dəqiq vaxt (**yesterday**, **last year**, **two years ago**, **in May**) olanda **have** işlənmir. **I have been to Rome last year** deyilmir, **I went to Rome last year** deyilir. Azərbaycanca «keçən il Romada olmuşam» deyə bilərsən, ingiliscədə isə bu olmur."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**ever** sualda işlənir. Cavabda «heç vaxt» demək üçün **never** deyirik. **never** ilə **haven't** birlikdə yazma: **I've never been** düzdür, **I haven't never been** yanlışdır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**been** ilə **gone** eyni deyil. **She has been to Paris** = orada olub və qayıdıb. **She has gone to Paris** = Parisə gedib, hələ orada ola bilər."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**I've got** formasını bilirsən: o da **have** + üçüncü formadır (**got**), amma mənası «məndə var» olur. **I've been** və **I've seen** eyni quruluşdur."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Qısa cavabda **have** tam deyilir: **Yes, I have.** (**Yes, I've** deyilmir). **been** sözünü Amerikada adətən «bin» kimi deyirlər."
+    }
+  ],
+  "forms": {
+    "caption": "Təcrübə: təsdiq, inkar və sual",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I've been to Berlin.", "I haven't been to Berlin.", "Have you ever been to Berlin?"],
+      ["She has seen the band.", "She hasn't seen the band.", "Has she ever seen the band?"],
+      ["We've flown to Rome.", "We haven't flown to Rome.", "Have you ever flown to Rome?"],
+      ["He has played in Paris.", "He hasn't played in Paris.", "Has he ever played in Paris?"],
+      ["They've won a game.", "They haven't won a game.", "Have they ever won a game?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Heç Londonda olmusan?",
+      "en": "Have you ever been to London?",
+      "noteAz": "Azərbaycanca «olmusan» bir sözdür. İngiliscədə iki hissə lazımdır: **have** + **been**. Sualda «heç» sözü **ever** olur."
+    },
+    {
+      "az": "Keçən il Berlində olmuşam.",
+      "en": "I was in Berlin last year.",
+      "noteAz": "Azərbaycanca «keçən il» ilə də «olmuşam» deyə bilərsən. İngiliscədə isə **last year** olanda **have been** işlənmir: **I was** və ya **I went** deyirik."
+    },
+    {
+      "az": "Mən heç vaxt Romada olmamışam.",
+      "en": "I've never been to Rome.",
+      "noteAz": "Azərbaycanca «heç vaxt … olmamışam» iki inkar kimi görünür. İngiliscədə **never** özü inkardır, **haven't** əlavə etmirik."
+    },
+    {
+      "az": "O, Parisə gedib.",
+      "en": "She has gone to Paris.",
+      "noteAz": "«Parisə gedib» = indi orada ola bilər. «Parisdə olub» = orada olub və qayıdıb: **She has been to Paris.**"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I have been to Berlin last year.",
+      "right": "I went to Berlin last year.",
+      "whyAz": "**last year** dəqiq vaxtdır. Dəqiq vaxt olanda keçmiş zaman işlənir.",
+      "tag": "tense-perfect"
+    },
+    {
+      "wrong": "I have saw that band twice.",
+      "right": "I have seen that band twice.",
+      "whyAz": "**have** ilə keçmiş forma (**saw**) yox, üçüncü forma (**seen**) işlənir.",
+      "tag": "tense-perfect"
+    },
+    {
+      "wrong": "She have seen the band.",
+      "right": "She has seen the band.",
+      "whyAz": "**he**, **she** və **it** ilə **has** deyirik.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "I haven't never played drums.",
+      "right": "I've never played drums.",
+      "whyAz": "**never** özü inkardır. İki inkar yan-yana işlənmir.",
+      "tag": "double-negative"
+    },
+    {
+      "wrong": "Did you ever be in Paris?",
+      "right": "Have you ever been to Paris?",
+      "whyAz": "Təcrübə sualı **Have you ever…?** ilə başlayır. **Did you ever be** deyilmir.",
+      "tag": "tense-perfect"
+    },
+    {
+      "wrong": "I am been to Berlin twice.",
+      "right": "I've been to Berlin twice.",
+      "whyAz": "**been** ilə **am** yox, **have** işlənir: **I've been**.",
+      "tag": "tense-perfect"
+    },
+    {
+      "wrong": "Yes, I've.",
+      "right": "Yes, I have.",
+      "whyAz": "Qısa cavabda **have** tam deyilir: **Yes, I have.**",
+      "tag": "tense-perfect"
+    }
+  ],
+  "related": ["g-a1-past-simple-regular", "g-a1-past-simple-irregular-30", "g-a2-have-got"],
+  "testYourselfIds": [
+    "ex-a2-07-009",
+    "ex-a2-07-013",
+    "ex-a2-07-015",
+    "ex-a2-07-016",
+    "ex-a2-07-019"
+  ],
+  "taughtIn": ["u-a2-07"]
+}

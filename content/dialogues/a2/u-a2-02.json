@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-02-1", "level": "A2", "unitId": "u-a2-02",
+    "scenarioAz": "Səfərdən bir gün əvvəl, Bakıda. Kamran otelə yerləşməyi məşq edir. Leyla qəbul masasındakı işçini oynayır.",
+    "scenarioEn": "The day before the trip, in Baku. Kamran practices checking in at a hotel. Leyla plays the person at reception.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a2-02-1-l1", "speaker": "leyla", "en": "Good evening! Welcome to Hotel Leyla. Have you got a reservation?", "az": "Axşamınız xeyir! Leyla otelinə xoş gəlmisiniz. Rezervasiyanız var?", "chunkIds": ["ch-have-you-got-a-reservation"] },
+      { "id": "dl-a2-02-1-l2", "speaker": "kamran", "en": "Yes, I have. My name is Kamran Mammadov.", "az": "Hə, var. Adım Kamran Məmmədovdur." },
+      { "id": "dl-a2-02-1-l3", "speaker": "leyla", "en": "Yes, I've got your name. Three nights, room 12. Here you are.", "az": "Hə, adınız burada var. Üç gecə, 12 nömrəli otaq. Buyurun.", "chunkIds": ["ch-here-you-are"] },
+      { "id": "dl-a2-02-1-l4", "speaker": "kamran", "en": "Thank you. Has the room got Wi-Fi?", "az": "Sağ olun. Otaqda Wi-Fi var?", "chunkIds": ["ch-has-the-room-got-wifi"] },
+      { "id": "dl-a2-02-1-l5", "speaker": "leyla", "en": "Yes, it has. The password is on the key card.", "az": "Hə, var. Parol açar kartının üstündədir.", "chunkIds": ["ch-yes-it-has"] },
+      { "id": "dl-a2-02-1-l6", "speaker": "kamran", "en": "Great! Has it got a view?", "az": "Əla! Otağın mənzərəsi var?" },
+      { "id": "dl-a2-02-1-l7", "speaker": "leyla", "en": "No, it hasn't, I'm afraid. But it's very quiet.", "az": "Təəssüf ki, yoxdur. Amma otaq çox sakitdir.", "chunkIds": ["ch-no-it-hasnt"] },
+      { "id": "dl-a2-02-1-l8", "speaker": "kamran", "en": "That's fine. What time is check-out?", "az": "Eybi yoxdur. Otaqdan çıxış saat neçədədir?", "chunkIds": ["ch-what-time-is-check-out"] },
+      { "id": "dl-a2-02-1-l9", "speaker": "leyla", "en": "At eleven. Breakfast is from seven to ten. Enjoy your stay!", "az": "Saat on birdə. Səhər yeməyi yeddidən ona qədərdir. Xoş istirahət!" },
+      { "id": "dl-a2-02-1-l10", "speaker": "kamran", "en": "Thank you! Good night!", "az": "Sağ olun! Gecəniz xeyrə qalsın!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-02-2", "level": "A2", "unitId": "u-a2-02",
+    "scenarioAz": "Onlayn English Club. Hannah otelin qəbul masasındakı işçini, Kamran isə qonağı oynayır. Kamranın otağında qızdırıcı işləmir.",
+    "scenarioEn": "Online English Club. Hannah plays the person at hotel reception, and Kamran plays a guest. The heater in his room is broken.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a2-02-2-l1", "speaker": "hannah", "en": "Good evening, reception. How can I help you?", "az": "Axşamınız xeyir, qəbul masasıdır. Sizə necə kömək edə bilərəm?" },
+      { "id": "dl-a2-02-2-l2", "speaker": "kamran", "en": "Good evening. Sorry to bother you, but I've got a problem.", "az": "Axşamınız xeyir. Sizi narahat etdiyim üçün üzr istəyirəm, amma bir problemim var.", "chunkIds": ["ch-sorry-to-bother-you"] },
+      { "id": "dl-a2-02-2-l3", "speaker": "hannah", "en": "Not at all. What's the problem?", "az": "Heç də narahat etmirsiniz. Problem nədir?" },
+      { "id": "dl-a2-02-2-l4", "speaker": "kamran", "en": "The heater in my room isn't working. It's freezing!", "az": "Otağımdakı qızdırıcı işləmir. Dondurucu soyuqdur!", "chunkIds": ["ch-the-heater-isnt-working"] },
+      { "id": "dl-a2-02-2-l5", "speaker": "hannah", "en": "Oh, I'm so sorry about that. Which room is it?", "az": "Bunun üçün çox üzr istəyirəm. Hansı otaqdır?" },
+      { "id": "dl-a2-02-2-l6", "speaker": "kamran", "en": "Room 12. Can I have another room, please?", "az": "12 nömrəli otaq. Başqa otaq ala bilərəm, zəhmət olmasa?", "chunkIds": ["ch-can-i-have-another-room"] },
+      { "id": "dl-a2-02-2-l7", "speaker": "hannah", "en": "Unfortunately, we haven't got another room tonight. But I can bring you an extra blanket.", "az": "Təəssüf ki, bu gecə başqa otağımız yoxdur. Amma sizə əlavə ədyal gətirə bilərəm." },
+      { "id": "dl-a2-02-2-l8", "speaker": "kamran", "en": "That's fine. Can you bring me a hot tea, too?", "az": "Eybi yoxdur. Mənə isti çay da gətirə bilərsiniz?", "chunkIds": ["ch-can-you-bring-me-an-extra-blanket"] },
+      { "id": "dl-a2-02-2-l9", "speaker": "hannah", "en": "OK. Anything else?", "az": "Yaxşı. Başqa nəsə?", "chunkIds": ["ch-anything-else"] },
+      { "id": "dl-a2-02-2-l10", "speaker": "kamran", "en": "No, thank you. You're very helpful!", "az": "Yox, sağ olun. Çox köməksevərsiniz!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

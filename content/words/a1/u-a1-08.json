@@ -1,0 +1,439 @@
+[
+  {
+    "id": "w-weekend", "kind": "word", "lemma": "weekend", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈwiːkend/", "uk": "/ˌwiːkˈend/" },
+    "respellAz": { "us": "ˈwiikend", "uk": "wiikˈend" },
+    "forms": { "plural": "weekends" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həftə sonu"],
+        "usukNote": "Britaniyada «at the weekend», Amerikada isə «on the weekend» deyirlər.",
+        "examples": [
+          { "id": "eg-weekend-1", "en": "Saturday and Sunday are the weekend.", "az": "Şənbə və bazar həftə sonudur.", "highlight": "weekend", "cefr": "A1" },
+          { "id": "eg-weekend-2", "en": "Have a good weekend!", "az": "Həftə sonun xoş keçsin!", "highlight": "weekend", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["good weekend", "this weekend", "weekend plans"],
+    "family": ["week", "day"],
+    "cognate": "partial",
+    "noteAz": "week + end: iki söz bitişik yazılır. Həftənin sonu deməkdir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hobby", "kind": "word", "lemma": "hobby", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈhɑːbi/", "uk": "/ˈhɒbi/" },
+    "respellAz": { "us": "ˈhaabi", "uk": "ˈhobi" },
+    "forms": { "plural": "hobbies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hobbi", "sevimli məşğuliyyət"],
+        "examples": [
+          { "id": "eg-hobby-1", "en": "My hobby is chess.", "az": "Hobbim şahmatdır.", "highlight": "hobby", "cefr": "A1" },
+          { "id": "eg-hobby-2", "en": "What is your hobby?", "az": "Hobbin nədir?", "highlight": "hobby", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my hobby", "a good hobby", "a new hobby"],
+    "cognate": "true",
+    "noteAz": "Azərbaycanca «hobbi» ilə eyni sözdür. Vurğu birinci hecadadır: HOB-bi.",
+    "themes": ["daily", "games"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-game", "kind": "word", "lemma": "game", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ɡeɪm/", "uk": "/ɡeɪm/" },
+    "respellAz": { "us": "geym" },
+    "forms": { "plural": "games" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oyun"],
+        "examples": [
+          { "id": "eg-game-1", "en": "This is a good game.", "az": "Bu, yaxşı oyundur.", "highlight": "game", "cefr": "A1" },
+          { "id": "eg-game-2", "en": "I play games on my computer.", "az": "Kompüterimdə oyun oynayıram.", "highlight": "games", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["play a game", "a good game", "computer game"],
+    "family": ["play", "player"],
+    "image": { "kind": "emoji", "value": "1f3ae", "altAz": "oyun pultu" },
+    "cognate": "false",
+    "noteAz": "ey səsi: geym. Sondakı e oxunmur.",
+    "themes": ["games"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-chess", "kind": "word", "lemma": "chess", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/tʃes/", "uk": "/tʃes/" },
+    "respellAz": { "us": "çes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şahmat"],
+        "examples": [
+          { "id": "eg-chess-1", "en": "I play chess with Nene.", "az": "Nənə ilə şahmat oynayıram.", "highlight": "chess", "cefr": "A1" },
+          { "id": "eg-chess-2", "en": "Chess is a good game.", "az": "Şahmat yaxşı oyundur.", "highlight": "Chess", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["play chess", "chess game", "chess player"],
+    "family": ["game", "player"],
+    "image": { "kind": "emoji", "value": "265f", "altAz": "şahmat piyadası" },
+    "cognate": "false",
+    "noteAz": "ch ç kimi oxunur: çes. Sonda iki s var, amma bir s kimi oxunur.",
+    "themes": ["games"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-movie", "kind": "word", "lemma": "movie", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmuːvi/", "uk": "/ˈmuːvi/" },
+    "respellAz": { "us": "ˈmuuvi" },
+    "forms": { "plural": "movies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["film"],
+        "usukNote": "Amerikada «movie», Britaniyada «film» deyirlər. İkisi də eyni mənadadır.",
+        "examples": [
+          { "id": "eg-movie-1", "en": "This is a very good movie.", "az": "Bu, çox yaxşı filmdir.", "highlight": "movie", "cefr": "A1" },
+          { "id": "eg-movie-2", "en": "We watch a movie on Sunday.", "az": "Bazar günü filmə baxırıq.", "highlight": "movie", "cefr": "A1" }
+        ] }
+    ],
+    "synonyms": ["film"],
+    "collocations": ["watch a movie", "a good movie", "movie night"],
+    "image": { "kind": "emoji", "value": "1f3a5", "altAz": "kino kamerası" },
+    "cognate": "false",
+    "noteAz": "Uzun uu səsi: ˈmuuvi. Britaniyada bu söz əvəzinə film deyirlər.",
+    "themes": ["film"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tv", "kind": "word", "lemma": "TV", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˌtiːˈviː/", "uk": "/ˌtiːˈviː/" },
+    "respellAz": { "us": "tiiˈvii" },
+    "forms": { "plural": "TVs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["televizor"],
+        "examples": [
+          { "id": "eg-tv-1", "en": "I often watch TV in the evening.", "az": "Axşamlar tez-tez televizora baxıram.", "highlight": "TV", "cefr": "A1" },
+          { "id": "eg-tv-2", "en": "The TV is in the living room.", "az": "Televizor qonaq otağındadır.", "highlight": "TV", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["watch TV", "TV in the room"],
+    "image": { "kind": "emoji", "value": "1f4fa", "altAz": "televizor" },
+    "cognate": "true",
+    "noteAz": "İki hərflə deyilir: ti-vi. watch TV ifadəsində the yazılmır.",
+    "themes": ["film", "daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-popcorn", "kind": "word", "lemma": "popcorn", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈpɑːpkɔːrn/", "uk": "/ˈpɒpkɔːn/" },
+    "respellAz": { "us": "ˈpaapkoorn", "uk": "ˈpopkoon" },
+    "senses": [
+      { "n": 1, "meaningAz": ["popkorn"],
+        "examples": [
+          { "id": "eg-popcorn-1", "en": "Is there popcorn in the bag?", "az": "Çantada popkorn varmı?", "highlight": "popcorn", "cefr": "A1" },
+          { "id": "eg-popcorn-2", "en": "There is popcorn on the table.", "az": "Masanın üstündə popkorn var.", "highlight": "popcorn", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["eat popcorn", "popcorn and a movie"],
+    "family": ["movie", "cinema"],
+    "image": { "kind": "emoji", "value": "1f37f", "altAz": "popkorn qutusu" },
+    "cognate": "true",
+    "noteAz": "pop + corn: iki söz bitişik yazılır. Vurğu birinci hissədədir: POP-korn.",
+    "themes": ["film", "food"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-swim", "kind": "word", "lemma": "swim", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/swɪm/", "uk": "/swɪm/" },
+    "respellAz": { "us": "swim" },
+    "forms": { "third": "swims", "ing": "swimming", "past": "swam", "pp": "swum" },
+    "senses": [
+      { "n": 1, "meaningAz": ["üzmək"],
+        "examples": [
+          { "id": "eg-swim-1", "en": "I swim in the sea on Sunday.", "az": "Bazar günü dənizdə üzürəm.", "highlight": "swim", "cefr": "A1" },
+          { "id": "eg-swim-2", "en": "Can you swim?", "az": "Üzə bilirsən?", "highlight": "swim", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["swim in the sea", "can swim"],
+    "image": { "kind": "emoji", "value": "1f3ca", "altAz": "üzən adam" },
+    "cognate": "false",
+    "noteAz": "s və w bir yerdədir: swim. Aralarına səs qoyma: «sıwim» yox.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-run", "kind": "word", "lemma": "run", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/rʌn/", "uk": "/rʌn/" },
+    "respellAz": { "us": "ran" },
+    "forms": { "third": "runs", "ing": "running", "past": "ran", "pp": "run" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qaçmaq"],
+        "examples": [
+          { "id": "eg-run-1", "en": "I run in the park on Saturday.", "az": "Şənbə günü parkda qaçıram.", "highlight": "run", "cefr": "A1" },
+          { "id": "eg-run-2", "en": "Run, Kamran!", "az": "Qaç, Kamran!", "highlight": "Run", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["run in the park", "run to the bus"],
+    "image": { "kind": "emoji", "value": "1f3c3", "altAz": "qaçan adam" },
+    "cognate": "false",
+    "noteAz": "u hərfi qısa «a» səsi verir: «ran» kimi oxunur. Uzun «ruun» demə.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-walk", "kind": "word", "lemma": "walk", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/wɔːk/", "uk": "/wɔːk/" },
+    "respellAz": { "us": "wook" },
+    "forms": { "third": "walks", "ing": "walking", "past": "walked", "pp": "walked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gəzmək", "yerimək"],
+        "examples": [
+          { "id": "eg-walk-1", "en": "We sometimes walk in the park.", "az": "Bəzən parkda gəzirik.", "highlight": "walk", "cefr": "A1" },
+          { "id": "eg-walk-2", "en": "I often walk with Nene.", "az": "Tez-tez Nənə ilə gəzirəm.", "highlight": "walk", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["walk in the park", "walk with a friend"],
+    "image": { "kind": "emoji", "value": "1f6b6", "altAz": "yeriyən adam" },
+    "cognate": "false",
+    "noteAz": "l oxunmur: wook. run sürətlə qaçmaq, walk isə addımla getmək deməkdir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-always", "kind": "word", "lemma": "always", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈɔːlweɪz/", "uk": "/ˈɔːlweɪz/" },
+    "respellAz": { "us": "ˈoolweyz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həmişə"],
+        "examples": [
+          { "id": "eg-always-1", "en": "I am always at home on Saturday.", "az": "Şənbə günləri həmişə evdəyəm.", "highlight": "always", "cefr": "A1" },
+          { "id": "eg-always-2", "en": "Nene is always the boss.", "az": "Nənə həmişə müdirdir.", "highlight": "always", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["never"],
+    "collocations": ["always at home", "I always play", "not always"],
+    "family": ["usually", "often", "sometimes", "never"],
+    "cognate": "false",
+    "noteAz": "Sonda s yazılır, amma z kimi oxunur: ˈoolweyz.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-usually", "kind": "word", "lemma": "usually", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈjuːʒuəli/", "uk": "/ˈjuːʒuəli/" },
+    "respellAz": { "us": "ˈyuujuıli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["adətən", "çox vaxt"],
+        "examples": [
+          { "id": "eg-usually-1", "en": "I usually watch a movie on Sunday.", "az": "Bazar günləri adətən filmə baxıram.", "highlight": "usually", "cefr": "A1" },
+          { "id": "eg-usually-2", "en": "Leyla and I usually run in the park.", "az": "Leyla ilə mən adətən parkda qaçırıq.", "highlight": "usually", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["usually at home", "we usually watch"],
+    "family": ["always", "often", "sometimes", "never"],
+    "cognate": "false",
+    "noteAz": "Dörd hecadır, vurğu birincidədir: ˈyuujuıli. «s» burada j kimi oxunur.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-often", "kind": "word", "lemma": "often", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈɔːfən/", "uk": "/ˈɒfən/" },
+    "respellAz": { "us": "ˈoofın", "uk": "ˈofın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tez-tez"],
+        "examples": [
+          { "id": "eg-often-1", "en": "We often play games with friends.", "az": "Biz tez-tez dostlarla oyun oynayırıq.", "highlight": "often", "cefr": "A1" },
+          { "id": "eg-often-2", "en": "I am often in the kitchen.", "az": "Mən tez-tez mətbəxdəyəm.", "highlight": "often", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["often at home", "not often", "I often play"],
+    "family": ["always", "usually", "sometimes", "never"],
+    "cognate": "false",
+    "noteAz": "Çox vaxt t eşidilmir: ˈoofın. Yazılışda t qalır: often.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sometimes", "kind": "word", "lemma": "sometimes", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈsʌmtaɪmz/", "uk": "/ˈsʌmtaɪmz/" },
+    "respellAz": { "us": "ˈsamtaymz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bəzən"],
+        "examples": [
+          { "id": "eg-sometimes-1", "en": "I sometimes swim in the sea.", "az": "Bəzən dənizdə üzürəm.", "highlight": "sometimes", "cefr": "A1" },
+          { "id": "eg-sometimes-2", "en": "Sometimes I read a book.", "az": "Bəzən kitab oxuyuram.", "highlight": "Sometimes", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["sometimes at home", "I sometimes play"],
+    "family": ["always", "usually", "often", "never"],
+    "cognate": "false",
+    "noteAz": "some + times: iki söz bitişik yazılır. Sondakı s-i unutma: sometimes.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-never", "kind": "word", "lemma": "never", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈnevər/", "uk": "/ˈnevə/" },
+    "respellAz": { "us": "ˈnevır", "uk": "ˈnevı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["heç vaxt"],
+        "examples": [
+          { "id": "eg-never-1", "en": "We never play games on Sunday.", "az": "Bazar günləri heç vaxt oyun oynamırıq.", "highlight": "never", "cefr": "A1" },
+          { "id": "eg-never-2", "en": "Kamran is never at the park.", "az": "Kamran heç vaxt parkda olmur.", "highlight": "never", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["always"],
+    "collocations": ["never at home", "I never run", "never again"],
+    "family": ["always", "usually", "often", "sometimes"],
+    "cognate": "false",
+    "noteAz": "never özü inkardır: I never run. «I don't never run» demə.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ride", "kind": "word", "lemma": "ride", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/raɪd/", "uk": "/raɪd/" },
+    "respellAz": { "us": "rayd" },
+    "forms": { "third": "rides", "ing": "riding", "past": "rode", "pp": "ridden" },
+    "senses": [
+      { "n": 1, "meaningAz": ["velosiped sürmək", "minmək"],
+        "examples": [
+          { "id": "eg-ride-1", "en": "I often ride my bike.", "az": "Tez-tez velosiped sürürəm.", "highlight": "ride", "cefr": "A1" },
+          { "id": "eg-ride-2", "en": "Can you ride a bike?", "az": "Velosiped sürə bilirsən?", "highlight": "ride", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["ride a bike", "ride my bike"],
+    "family": ["bike"],
+    "cognate": "false",
+    "noteAz": "Uzun ay səsi: rayd. Sondakı e oxunmur. ride a bike: velosiped sürmək.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bike", "kind": "word", "lemma": "bike", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/baɪk/", "uk": "/baɪk/" },
+    "respellAz": { "us": "bayk" },
+    "forms": { "plural": "bikes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["velosiped"],
+        "examples": [
+          { "id": "eg-bike-1", "en": "My bike is next to the door.", "az": "Velosipedim qapının yanındadır.", "highlight": "bike", "cefr": "A1" },
+          { "id": "eg-bike-2", "en": "Is this your bike?", "az": "Bu sənin velosipedindir?", "highlight": "bike", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my bike", "ride a bike"],
+    "family": ["ride"],
+    "image": { "kind": "emoji", "value": "1f6b2", "altAz": "velosiped" },
+    "cognate": "false",
+    "noteAz": "ay səsi: bayk. Sondakı e oxunmur.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sea", "kind": "word", "lemma": "sea", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/siː/", "uk": "/siː/" },
+    "respellAz": { "us": "sii" },
+    "forms": { "plural": "seas" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dəniz"],
+        "examples": [
+          { "id": "eg-sea-1", "en": "The sea is blue.", "az": "Dəniz mavidir.", "highlight": "sea", "cefr": "A1" },
+          { "id": "eg-sea-2", "en": "Baku is next to the sea.", "az": "Bakı dənizin kənarındadır.", "highlight": "sea", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the sea", "next to the sea"],
+    "image": { "kind": "emoji", "value": "1f30a", "altAz": "dəniz dalğası" },
+    "cognate": "false",
+    "noteAz": "sea və see eyni oxunur: sii. Yazılışı və mənası fərqlidir.",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-visit", "kind": "word", "lemma": "visit", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈvɪzɪt/", "uk": "/ˈvɪzɪt/" },
+    "respellAz": { "us": "ˈvizit" },
+    "forms": { "third": "visits", "ing": "visiting", "past": "visited", "pp": "visited" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baş çəkmək", "ziyarət etmək"],
+        "examples": [
+          { "id": "eg-visit-1", "en": "I often visit my friends.", "az": "Tez-tez dostlarıma baş çəkirəm.", "highlight": "visit", "cefr": "A1" },
+          { "id": "eg-visit-2", "en": "We sometimes visit a museum.", "az": "Bəzən muzeyi ziyarət edirik.", "highlight": "visit", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["visit friends", "visit a museum"],
+    "cognate": "partial",
+    "noteAz": "s burada z kimi oxunur: ˈvizit. Vurğu birinci hecadadır.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-player", "kind": "word", "lemma": "player", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈpleɪər/", "uk": "/ˈpleɪə/" },
+    "respellAz": { "us": "ˈpleyır", "uk": "ˈpleyı" },
+    "forms": { "plural": "players" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oyunçu"],
+        "examples": [
+          { "id": "eg-player-1", "en": "Nene is a very good chess player.", "az": "Nənə çox yaxşı şahmat oyunçusudur.", "highlight": "player", "cefr": "A1" },
+          { "id": "eg-player-2", "en": "My brother is a football player.", "az": "Qardaşım futbolçudur.", "highlight": "player", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["chess player", "football player", "tennis player"],
+    "family": ["play", "game"],
+    "cognate": "false",
+    "noteAz": "play + er: oynayan adam. Vurğu birinci hecadadır: PLEY-ır.",
+    "themes": ["games", "people"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-free-time", "kind": "word", "lemma": "free time", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˌfriː ˈtaɪm/", "uk": "/ˌfriː ˈtaɪm/" },
+    "respellAz": { "us": "frii ˈtaym" },
+    "senses": [
+      { "n": 1, "meaningAz": ["boş vaxt"],
+        "examples": [
+          { "id": "eg-free-time-1", "en": "I play chess in my free time.", "az": "Boş vaxtımda şahmat oynayıram.", "highlight": "free time", "cefr": "A1" },
+          { "id": "eg-free-time-2", "en": "I have free time on Sunday.", "az": "Bazar günü boş vaxtım var.", "highlight": "free time", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in my free time", "have free time"],
+    "family": ["time", "hobby"],
+    "cognate": "false",
+    "noteAz": "free tək işlənəndə «pulsuz» da deməkdir. free time isə «boş vaxt»-dır.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fun", "kind": "word", "lemma": "fun", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/fʌn/", "uk": "/fʌn/" },
+    "respellAz": { "us": "fan" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əyləncəli", "əyləncə"],
+        "examples": [
+          { "id": "eg-fun-1", "en": "Chess is fun!", "az": "Şahmat əyləncəlidir!", "highlight": "fun", "cefr": "A1" },
+          { "id": "eg-fun-2", "en": "The game is fun.", "az": "Oyun əyləncəlidir.", "highlight": "fun", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["have fun", "a fun game", "it's fun"],
+    "cognate": "false",
+    "noteAz": "u hərfi qısa a səsi verir: fan. Həm «əyləncəli», həm «əyləncə» deməkdir.",
+    "themes": ["daily", "games"],
+    "introducedIn": "u-a1-08",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

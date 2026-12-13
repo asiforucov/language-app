@@ -1,0 +1,120 @@
+[
+  {
+    "id": "ch-are-you-ready", "kind": "chunk", "text": "Are you ready?", "meaningAz": "Hazırsan?",
+    "function": "ask-ready", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["for the call", "for the meeting", "for class"] }],
+    "examples": [
+      { "id": "eg-are-you-ready-1", "en": "Are you ready for the call?", "az": "Zəngə hazırsan?", "highlight": "Are you ready" },
+      { "id": "eg-are-you-ready-2", "en": "Are you ready, Kamran?", "az": "Kamran, hazırsan?", "highlight": "Are you ready" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-12", "ipaHint": "ɑːr ju ˈredi"
+  },
+  {
+    "id": "ch-one-minute-please", "kind": "chunk", "text": "One minute, please.", "meaningAz": "Bir dəqiqə, zəhmət olmasa.",
+    "function": "ask-wait", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["one minute", "two minutes", "five minutes"] }],
+    "examples": [
+      { "id": "eg-one-minute-please-1", "en": "Two minutes, please.", "az": "İki dəqiqə, zəhmət olmasa.", "highlight": "minutes" },
+      { "id": "eg-one-minute-please-2", "en": "Sorry! One minute, please.", "az": "Bağışla! Bir dəqiqə, zəhmət olmasa.", "highlight": "One minute" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-12"
+  },
+  {
+    "id": "ch-youre-on-mute", "kind": "chunk", "text": "You're on mute!", "meaningAz": "Mikrofonun bağlıdır!",
+    "function": "tell-mute", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-youre-on-mute-1", "en": "Kamran, you're on mute!", "az": "Kamran, mikrofonun bağlıdır!", "highlight": "you're on mute" },
+      { "id": "eg-youre-on-mute-2", "en": "She's on mute, but she's singing!", "az": "Mikrofonu bağlıdır, amma o, mahnı oxuyur!", "highlight": "on mute" }
+    ],
+    "themes": ["it", "business"], "introducedIn": "u-a1-12", "ipaHint": "jɔːr ɑːn mjuːt"
+  },
+  {
+    "id": "ch-turn-on-your-camera", "kind": "chunk", "text": "Turn on your camera, please.", "meaningAz": "Kameranı aç, zəhmət olmasa.",
+    "function": "ask-turn-on", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["camera", "microphone", "TV"] }],
+    "examples": [
+      { "id": "eg-turn-on-your-camera-1", "en": "Turn on your microphone, please.", "az": "Mikrofonunu aç, zəhmət olmasa.", "highlight": "Turn on" },
+      { "id": "eg-turn-on-your-camera-2", "en": "Turn on the TV, please.", "az": "Televizoru aç, zəhmət olmasa.", "highlight": "Turn on" }
+    ],
+    "themes": ["it", "business"], "introducedIn": "u-a1-12"
+  },
+  {
+    "id": "ch-what-are-you-doing", "kind": "chunk", "text": "What are you doing?", "meaningAz": "Nə edirsən?",
+    "function": "ask-doing-now", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["now", "today", "right now"] }],
+    "examples": [
+      { "id": "eg-what-are-you-doing-1", "en": "What are you doing now?", "az": "İndi nə edirsən?", "highlight": "are you doing" },
+      { "id": "eg-what-are-you-doing-2", "en": "Hi, Leyla! What are you doing?", "az": "Salam, Leyla! Nə edirsən?", "highlight": "What are you doing" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-12", "ipaHint": "wʌt ɑːr ju ˈduːɪŋ"
+  },
+  {
+    "id": "ch-im-working-right-now", "kind": "chunk", "text": "I'm working right now.", "meaningAz": "Hazırda işləyirəm.",
+    "function": "say-doing-now", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["working", "waiting", "talking"] }],
+    "examples": [
+      { "id": "eg-im-working-right-now-1", "en": "I'm talking to Hannah right now.", "az": "Hazırda Hannah ilə danışıram.", "highlight": "right now" },
+      { "id": "eg-im-working-right-now-2", "en": "We're waiting right now.", "az": "Hazırda gözləyirik.", "highlight": "right now" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-12"
+  },
+  {
+    "id": "ch-shes-cooking-dinner", "kind": "chunk", "text": "She's cooking dinner.", "meaningAz": "O, şam yeməyi bişirir.",
+    "function": "say-doing-third", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["cooking dinner", "working", "sleeping"] }],
+    "examples": [
+      { "id": "eg-shes-cooking-dinner-1", "en": "She's cooking dinner now.", "az": "O, indi şam yeməyi bişirir.", "highlight": "cooking" },
+      { "id": "eg-shes-cooking-dinner-2", "en": "He's reading a book.", "az": "O, kitab oxuyur.", "highlight": "reading" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-12"
+  },
+  {
+    "id": "ch-what-is-she-doing", "kind": "chunk", "text": "What is she doing?", "meaningAz": "O, nə edir?",
+    "function": "ask-doing-third", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["she", "he", "Nene"] }],
+    "examples": [
+      { "id": "eg-what-is-she-doing-1", "en": "What is he doing?", "az": "O, nə edir?", "highlight": "is he doing" },
+      { "id": "eg-what-is-she-doing-2", "en": "What is Nene doing?", "az": "Nənə nə edir?", "highlight": "is Nene doing" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-12", "ipaHint": "wʌt ɪz ʃi ˈduːɪŋ"
+  },
+  {
+    "id": "ch-are-you-working-now", "kind": "chunk", "text": "Are you working now?", "meaningAz": "İndi işləyirsən?",
+    "function": "ask-yes-no-now", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["working", "waiting", "talking"] }],
+    "examples": [
+      { "id": "eg-are-you-working-now-1", "en": "Are you waiting for me?", "az": "Məni gözləyirsən?", "highlight": "Are you waiting" },
+      { "id": "eg-are-you-working-now-2", "en": "Is she working now? No, she isn't.", "az": "O, indi işləyir? Yox, işləmir.", "highlight": "Is she working" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-12"
+  },
+  {
+    "id": "ch-he-isnt-working", "kind": "chunk", "text": "He isn't working.", "meaningAz": "O, indi işləmir.",
+    "function": "say-not-doing", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["working", "sleeping", "singing"] }],
+    "examples": [
+      { "id": "eg-he-isnt-working-1", "en": "Leyla isn't singing now.", "az": "Leyla indi mahnı oxumur.", "highlight": "isn't singing" },
+      { "id": "eg-he-isnt-working-2", "en": "They aren't working today.", "az": "Onlar bu gün işləmirlər.", "highlight": "aren't working" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-12"
+  },
+  {
+    "id": "ch-i-work-every-day", "kind": "chunk", "text": "I work every day, but I'm not working now.", "meaningAz": "Hər gün işləyirəm, amma indi işləmirəm.",
+    "function": "contrast-habit-now", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-i-work-every-day-1", "en": "I run every day, but I'm not running now.", "az": "Hər gün qaçıram, amma indi qaçmıram.", "highlight": "run every day" },
+      { "id": "eg-i-work-every-day-2", "en": "She works every day, but she isn't working now.", "az": "O, hər gün işləyir, amma indi işləmir.", "highlight": "works every day" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-12"
+  },
+  {
+    "id": "ch-im-waiting-for-you", "kind": "chunk", "text": "I'm waiting for you.", "meaningAz": "Səni gözləyirəm.",
+    "function": "say-waiting", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["you", "Hannah", "my sister"] }],
+    "examples": [
+      { "id": "eg-im-waiting-for-you-1", "en": "I'm waiting for my sister.", "az": "Bacımı gözləyirəm.", "highlight": "waiting for" },
+      { "id": "eg-im-waiting-for-you-2", "en": "We're waiting for the client.", "az": "Müştərini gözləyirik.", "highlight": "waiting for" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-12"
+  }
+]

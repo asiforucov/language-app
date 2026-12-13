@@ -1,0 +1,441 @@
+[
+  {
+    "id": "w-family", "kind": "word", "lemma": "family", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈfæməli/", "uk": "/ˈfæməli/" },
+    "respellAz": { "us": "ˈfəmıli" },
+    "forms": { "plural": "families" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ailə"],
+        "examples": [
+          { "id": "eg-family-1", "en": "My family is from Baku.", "az": "Mənim ailəm Bakıdandır.", "highlight": "family", "cefr": "A1" },
+          { "id": "eg-family-2", "en": "We are a big family.", "az": "Biz böyük ailəyik.", "highlight": "family", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["big family", "small family", "my family"],
+    "image": { "kind": "emoji", "value": "1f468-200d-1f469-200d-1f467-200d-1f466", "altAz": "ata, ana, qız və oğlan: dörd nəfərlik ailə" },
+    "cognate": "partial",
+    "falseFriend": { "trapAz": "«familiya»", "noteAz": "Azərbaycanca «familiya» soyaddır. İngiliscə family ailə deməkdir. Soyad: surname və ya last name." },
+    "noteAz": "«family» bir bütöv kimi is ilə işlənir: My family is big.",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-mother", "kind": "word", "lemma": "mother", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmʌðər/", "uk": "/ˈmʌðə/" },
+    "respellAz": { "us": "ˈmaðır", "uk": "ˈmaðı" },
+    "forms": { "plural": "mothers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ana"],
+        "examples": [
+          { "id": "eg-mother-1", "en": "My mother is a doctor.", "az": "Anam həkimdir.", "highlight": "mother", "cefr": "A1" },
+          { "id": "eg-mother-2", "en": "Her mother is from Ganja.", "az": "Onun anası Gəncədəndir.", "highlight": "mother", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my mother", "a kind mother", "mother and father"],
+    "family": ["mom", "mum"],
+    "image": { "kind": "emoji", "value": "1f469", "altAz": "qadın" },
+    "noteAz": "Danışıqda: mom (ABŞ), mum (Britaniya). Rəsmi yazıda mother.",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-father", "kind": "word", "lemma": "father", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈfɑːðər/", "uk": "/ˈfɑːðə/" },
+    "respellAz": { "us": "ˈfaaðır", "uk": "ˈfaaðı" },
+    "forms": { "plural": "fathers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ata"],
+        "examples": [
+          { "id": "eg-father-1", "en": "My father is a pilot.", "az": "Atam pilotdur.", "highlight": "father", "cefr": "A1" },
+          { "id": "eg-father-2", "en": "His father is a teacher.", "az": "Onun atası müəllimdir.", "highlight": "father", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my father", "mother and father"],
+    "family": ["dad"],
+    "image": { "kind": "emoji", "value": "1f468", "altAz": "kişi" },
+    "noteAz": "Danışıqda: dad. Rəsmi yazıda father.",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sister", "kind": "word", "lemma": "sister", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈsɪstər/", "uk": "/ˈsɪstə/" },
+    "respellAz": { "us": "ˈsistır", "uk": "ˈsistı" },
+    "forms": { "plural": "sisters" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bacı"],
+        "examples": [
+          { "id": "eg-sister-1", "en": "I have a sister.", "az": "Mənim bir bacım var.", "highlight": "sister", "cefr": "A1" },
+          { "id": "eg-sister-2", "en": "Her sister is a singer.", "az": "Onun bacısı müğənnidir.", "highlight": "sister", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my sister", "big sister", "little sister"],
+    "image": { "kind": "emoji", "value": "1f467", "altAz": "qız uşağı" },
+    "noteAz": "Böyük və kiçik bacı eyni sözdür: sister. Fərq üçün: big sister, little sister.",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-brother", "kind": "word", "lemma": "brother", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈbrʌðər/", "uk": "/ˈbrʌðə/" },
+    "respellAz": { "us": "ˈbraðır", "uk": "ˈbraðı" },
+    "forms": { "plural": "brothers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qardaş"],
+        "examples": [
+          { "id": "eg-brother-1", "en": "My brother is funny.", "az": "Qardaşım məzəlidir.", "highlight": "brother", "cefr": "A1" },
+          { "id": "eg-brother-2", "en": "Kamran is Leyla's brother.", "az": "Kamran Leylanın qardaşıdır.", "highlight": "brother", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my brother", "big brother", "little brother"],
+    "image": { "kind": "emoji", "value": "1f466", "altAz": "oğlan uşağı" },
+    "noteAz": "Böyük və kiçik qardaş eyni sözdür: brother. Fərq üçün: big brother, little brother.",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-grandmother", "kind": "word", "lemma": "grandmother", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɡrænmʌðər/", "uk": "/ˈɡrænmʌðə/" },
+    "respellAz": { "us": "ˈqrənmaðır", "uk": "ˈqrənmaðı" },
+    "forms": { "plural": "grandmothers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nənə"],
+        "examples": [
+          { "id": "eg-grandmother-1", "en": "My grandmother is seventy.", "az": "Nənəm yetmiş yaşındadır.", "highlight": "grandmother", "cefr": "A1" },
+          { "id": "eg-grandmother-2", "en": "Our grandmother is very funny.", "az": "Bizim nənəmiz çox məzəlidir.", "highlight": "grandmother", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my grandmother", "our grandmother"],
+    "family": ["grandma"],
+    "image": { "kind": "emoji", "value": "1f475", "altAz": "yaşlı qadın" },
+    "noteAz": "Danışıqda: grandma. Vurğu əvvəldədir: GRAND-mother.",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-grandfather", "kind": "word", "lemma": "grandfather", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɡrænfɑːðər/", "uk": "/ˈɡrænfɑːðə/" },
+    "respellAz": { "us": "ˈqrənfaaðır", "uk": "ˈqrənfaaðı" },
+    "forms": { "plural": "grandfathers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baba"],
+        "examples": [
+          { "id": "eg-grandfather-1", "en": "His grandfather is seventy-five.", "az": "Onun babası yetmiş beş yaşındadır.", "highlight": "grandfather", "cefr": "A1" },
+          { "id": "eg-grandfather-2", "en": "Her grandfather is a musician.", "az": "Onun babası musiqiçidir.", "highlight": "grandfather", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my grandfather", "our grandfather"],
+    "family": ["grandpa"],
+    "image": { "kind": "emoji", "value": "1f474", "altAz": "yaşlı kişi" },
+    "noteAz": "Danışıqda: grandpa. Vurğu əvvəldədir: GRAND-father.",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-parents", "kind": "word", "lemma": "parents", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈperənts/", "uk": "/ˈpeərənts/" },
+    "respellAz": { "us": "ˈperınts", "uk": "ˈpeərınts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["valideynlər", "ata-ana"],
+        "examples": [
+          { "id": "eg-parents-1", "en": "My parents are doctors.", "az": "Valideynlərim həkimdir.", "highlight": "parents", "cefr": "A1" },
+          { "id": "eg-parents-2", "en": "Her parents are very kind.", "az": "Onun valideynləri çox mehribandır.", "highlight": "parents", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my parents", "your parents"],
+    "noteAz": "«parents» həmişə çoxluqdadır: my parents. Tək valideyn üçün mother və ya father işlənir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-son", "kind": "word", "lemma": "son", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/sʌn/", "uk": "/sʌn/" },
+    "respellAz": { "us": "san" },
+    "forms": { "plural": "sons" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oğul"],
+        "examples": [
+          { "id": "eg-son-1", "en": "They have a son.", "az": "Onların bir oğlu var.", "highlight": "son", "cefr": "A1" },
+          { "id": "eg-son-2", "en": "Her son is very funny.", "az": "Onun oğlu çox məzəlidir.", "highlight": "son", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my son", "a young son"],
+    "confusableWith": ["w-sun"],
+    "noteAz": "«son» və sun eyni səslənir: san. Oğul son, günəş sun yazılır.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-daughter", "kind": "word", "lemma": "daughter", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈdɔːtər/", "uk": "/ˈdɔːtə/" },
+    "respellAz": { "us": "ˈdootır", "uk": "ˈdootı" },
+    "forms": { "plural": "daughters" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qız", "qız övladı"],
+        "examples": [
+          { "id": "eg-daughter-1", "en": "They have a daughter.", "az": "Onların bir qızı var.", "highlight": "daughter", "cefr": "A1" },
+          { "id": "eg-daughter-2", "en": "My daughter is five.", "az": "Qızım beş yaşındadır.", "highlight": "daughter", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my daughter", "a young daughter"],
+    "noteAz": "«gh» oxunmur: ˈdootır. Yazılışı: d-a-u-g-h-t-e-r.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-husband", "kind": "word", "lemma": "husband", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈhʌzbənd/", "uk": "/ˈhʌzbənd/" },
+    "respellAz": { "us": "ˈhazbınd" },
+    "forms": { "plural": "husbands" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ər", "həyat yoldaşı"],
+        "examples": [
+          { "id": "eg-husband-1", "en": "Her husband is a drummer.", "az": "Onun əri barabançıdır.", "highlight": "husband", "cefr": "A1" },
+          { "id": "eg-husband-2", "en": "Is he her husband?", "az": "O, onun əridir?", "highlight": "husband", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my husband", "her husband"],
+    "family": ["wife"],
+    "noteAz": "Vurğu əvvəldədir: HUS-band (ˈhazbınd). Sonuncu hecanı zəif de.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wife", "kind": "word", "lemma": "wife", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/waɪf/", "uk": "/waɪf/" },
+    "respellAz": { "us": "wayf" },
+    "forms": { "plural": "wives" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həyat yoldaşı", "arvad"],
+        "examples": [
+          { "id": "eg-wife-1", "en": "His wife is a designer.", "az": "Onun həyat yoldaşı dizaynerdir.", "highlight": "wife", "cefr": "A1" },
+          { "id": "eg-wife-2", "en": "Is she your wife?", "az": "O, sənin həyat yoldaşındır?", "highlight": "wife", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my wife", "his wife"],
+    "family": ["husband"],
+    "noteAz": "Cəm forması: wives (wifes yox).",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-uncle", "kind": "word", "lemma": "uncle", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈʌŋkəl/", "uk": "/ˈʌŋkəl/" },
+    "respellAz": { "us": "ˈaŋkıl" },
+    "forms": { "plural": "uncles" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əmi", "dayı"],
+        "examples": [
+          { "id": "eg-uncle-1", "en": "My uncle is a pilot.", "az": "Dayım pilotdur.", "highlight": "uncle", "cefr": "A1" },
+          { "id": "eg-uncle-2", "en": "Her uncle is a cook.", "az": "Onun əmisi aşpazdır.", "highlight": "uncle", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my uncle", "her uncle"],
+    "family": ["aunt"],
+    "noteAz": "Əmi və dayı ingiliscə eyni sözdür: uncle.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-aunt", "kind": "word", "lemma": "aunt", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ænt/", "uk": "/ɑːnt/" },
+    "respellAz": { "us": "ənt", "uk": "aant" },
+    "forms": { "plural": "aunts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xala", "bibi"],
+        "examples": [
+          { "id": "eg-aunt-1", "en": "My aunt is a teacher.", "az": "Xalam müəllimdir.", "highlight": "aunt", "cefr": "A1" },
+          { "id": "eg-aunt-2", "en": "His aunt is from Ganja.", "az": "Onun bibisi Gəncədəndir.", "highlight": "aunt", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my aunt", "his aunt"],
+    "family": ["uncle"],
+    "noteAz": "Xala və bibi ingiliscə eyni sözdür: aunt. ABŞ-da ənt, Britaniyada aant deyilir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cousin", "kind": "word", "lemma": "cousin", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈkʌzən/", "uk": "/ˈkʌzən/" },
+    "respellAz": { "us": "ˈkazın" },
+    "forms": { "plural": "cousins" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əmioğlu, dayıqızı (əmi, dayı, xala, bibi uşağı)"],
+        "examples": [
+          { "id": "eg-cousin-1", "en": "My cousin is a musician.", "az": "Əmioğlum musiqiçidir.", "highlight": "cousin", "cefr": "A1" },
+          { "id": "eg-cousin-2", "en": "Her cousin is in London.", "az": "Onun dayıqızı Londondadır.", "highlight": "cousin", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my cousin", "her cousin"],
+    "noteAz": "«cousin» əmi, dayı, xala və bibi uşaqlarının hamısı üçün bir sözdür. Qız və oğlan fərqi yoxdur.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-baby", "kind": "word", "lemma": "baby", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈbeɪbi/", "uk": "/ˈbeɪbi/" },
+    "respellAz": { "us": "ˈbeybi" },
+    "forms": { "plural": "babies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["körpə"],
+        "examples": [
+          { "id": "eg-baby-1", "en": "The baby is very small.", "az": "Körpə çox balacadır.", "highlight": "baby", "cefr": "A1" },
+          { "id": "eg-baby-2", "en": "Look at the baby!", "az": "Körpəyə bax!", "highlight": "baby", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a small baby", "a happy baby"],
+    "image": { "kind": "emoji", "value": "1f476", "altAz": "körpə" },
+    "noteAz": "Cəm forması: babies (babys yox).",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-child", "kind": "word", "lemma": "child", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/tʃaɪld/", "uk": "/tʃaɪld/" },
+    "respellAz": { "us": "çayld" },
+    "forms": { "plural": "children" },
+    "senses": [
+      { "n": 1, "meaningAz": ["uşaq"],
+        "examples": [
+          { "id": "eg-child-1", "en": "The child is very happy.", "az": "Uşaq çox xoşbəxtdir.", "highlight": "child", "cefr": "A1" },
+          { "id": "eg-child-2", "en": "Their child is two.", "az": "Onların uşağı iki yaşındadır.", "highlight": "child", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a young child", "a happy child"],
+    "image": { "kind": "emoji", "value": "1f9d2", "altAz": "uşaq" },
+    "noteAz": "Cəm forması: children (childs yox). İki uşaq: two children.",
+    "themes": ["people", "home"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-big", "kind": "word", "lemma": "big", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/bɪɡ/", "uk": "/bɪɡ/" },
+    "respellAz": { "us": "biq" },
+    "forms": { "comp": "bigger", "sup": "biggest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["böyük"],
+        "examples": [
+          { "id": "eg-big-1", "en": "My family is big.", "az": "Mənim ailəm böyükdür.", "highlight": "big", "cefr": "A1" },
+          { "id": "eg-big-2", "en": "Baku is a big city.", "az": "Bakı böyük şəhərdir.", "highlight": "big", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["small"],
+    "collocations": ["big family", "big city", "big brother"],
+    "noteAz": "«big» ölçüyə və yaşa aiddir: big city, big brother.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-small", "kind": "word", "lemma": "small", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/smɔːl/", "uk": "/smɔːl/" },
+    "respellAz": { "us": "smool" },
+    "forms": { "comp": "smaller", "sup": "smallest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kiçik", "balaca"],
+        "examples": [
+          { "id": "eg-small-1", "en": "We are a small family.", "az": "Biz kiçik ailəyik.", "highlight": "small", "cefr": "A1" },
+          { "id": "eg-small-2", "en": "My phone is small.", "az": "Telefonum kiçikdir.", "highlight": "small", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["big"],
+    "collocations": ["small family", "small city", "small phone"],
+    "noteAz": "Qardaş və bacı üçün small işlənmir. Kiçik qardaş: little brother.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-young", "kind": "word", "lemma": "young", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/jʌŋ/", "uk": "/jʌŋ/" },
+    "respellAz": { "us": "yaŋ" },
+    "forms": { "comp": "younger", "sup": "youngest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cavan", "gənc"],
+        "examples": [
+          { "id": "eg-young-1", "en": "Her uncle is very young.", "az": "Onun əmisi çox cavandır.", "highlight": "young", "cefr": "A1" },
+          { "id": "eg-young-2", "en": "Kamran is a young developer.", "az": "Kamran cavan proqramçıdır.", "highlight": "young", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["old"],
+    "collocations": ["young developer", "young family", "very young"],
+    "noteAz": "«young» (yaŋ) və you (yu) fərqli səslənir: young-da «ou» a kimi oxunur.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-kind", "kind": "word", "lemma": "kind", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/kaɪnd/", "uk": "/kaɪnd/" },
+    "respellAz": { "us": "kaynd" },
+    "forms": { "comp": "kinder", "sup": "kindest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mehriban", "qayğıkeş"],
+        "examples": [
+          { "id": "eg-kind-1", "en": "My grandmother is very kind.", "az": "Nənəm çox mehribandır.", "highlight": "kind", "cefr": "A1" },
+          { "id": "eg-kind-2", "en": "Her parents are kind.", "az": "Onun valideynləri mehribandır.", "highlight": "kind", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["very kind", "a kind mother"],
+    "family": ["kindness"],
+    "noteAz": "«kind» başqasına yaxşılıq edən adam üçündür. nice daha ümumidir: xoş, mehriban.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-funny", "kind": "word", "lemma": "funny", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈfʌni/", "uk": "/ˈfʌni/" },
+    "respellAz": { "us": "ˈfani" },
+    "forms": { "comp": "funnier", "sup": "funniest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məzəli", "gülməli"],
+        "examples": [
+          { "id": "eg-funny-1", "en": "My brother is very funny.", "az": "Qardaşım çox məzəlidir.", "highlight": "funny", "cefr": "A1" },
+          { "id": "eg-funny-2", "en": "This film is funny.", "az": "Bu film gülməlidir.", "highlight": "funny", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a funny film", "very funny"],
+    "family": ["fun"],
+    "noteAz": "«funny» adamı güldürən şeyə deyilir: a funny film, a funny brother.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-happy", "kind": "word", "lemma": "happy", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈhæpi/", "uk": "/ˈhæpi/" },
+    "respellAz": { "us": "ˈhəpi" },
+    "forms": { "comp": "happier", "sup": "happiest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xoşbəxt", "sevincli"],
+        "examples": [
+          { "id": "eg-happy-1", "en": "Nene is very happy.", "az": "Nənə çox xoşbəxtdir.", "highlight": "happy", "cefr": "A1" },
+          { "id": "eg-happy-2", "en": "We are very happy today.", "az": "Biz bu gün çox xoşbəxtik.", "highlight": "happy", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["very happy", "a happy family"],
+    "family": ["happiness"],
+    "noteAz": "I'm happy = Mən xoşbəxtəm, sevinirəm.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  }
+]

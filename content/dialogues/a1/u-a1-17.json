@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-17-1", "level": "A1", "unitId": "u-a1-17",
+    "scenarioAz": "Bazar ertəsi, video zəng. Hannah Kamrandan şənbə axşamını soruşur.",
+    "scenarioEn": "Monday, video call. Hannah asks Kamran about Saturday night.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-17-1-l1", "speaker": "hannah", "en": "Good morning, Kamran! What did you do on Saturday?", "az": "Sabahın xeyir, Kamran! Şənbə günü nə etdin?" },
+      { "id": "dl-a1-17-1-l2", "speaker": "kamran", "en": "I went to a concert. Leyla had her first gig!", "az": "Konsertə getdim. Leylanın ilk konserti idi!", "chunkIds": ["ch-i-went-to-a-concert"] },
+      { "id": "dl-a1-17-1-l3", "speaker": "hannah", "en": "Great! Where did you go?", "az": "Əla! Hara getdin?", "chunkIds": ["ch-where-did-you-go"] },
+      { "id": "dl-a1-17-1-l4", "speaker": "kamran", "en": "To a small club in Baku. We sat in the front.", "az": "Bakıda kiçik bir kluba. Qabaqda oturduq." },
+      { "id": "dl-a1-17-1-l5", "speaker": "hannah", "en": "Did Leyla sing well?", "az": "Leyla yaxşı oxudu?" },
+      { "id": "dl-a1-17-1-l6", "speaker": "kamran", "en": "Yes, she did. But she forgot the words!", "az": "Hə, yaxşı oxudu. Amma sözləri unutdu!", "chunkIds": ["ch-yes-i-did"] },
+      { "id": "dl-a1-17-1-l7", "speaker": "hannah", "en": "Really? What did she do?", "az": "Doğrudan? O, nə etdi?" },
+      { "id": "dl-a1-17-1-l8", "speaker": "kamran", "en": "Nothing! Nene knew the song, and she sang!", "az": "Heç nə! Nənə mahnını bilirdi və oxudu!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-17-2", "level": "A1", "unitId": "u-a1-17",
+    "scenarioAz": "Konsertdən sonra, evdə. Leyla telefonunu tapa bilmir.",
+    "scenarioEn": "After the gig, at home. Leyla can't find her phone.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-17-2-l1", "speaker": "leyla", "en": "Kamran, I can't find my phone!", "az": "Kamran, telefonumu tapa bilmirəm!" },
+      { "id": "dl-a1-17-2-l2", "speaker": "kamran", "en": "Where did you see it last?", "az": "Axırıncı dəfə harada gördün?" },
+      { "id": "dl-a1-17-2-l3", "speaker": "leyla", "en": "I had it on the stage.", "az": "Səhnədə yanımda idi." },
+      { "id": "dl-a1-17-2-l4", "speaker": "kamran", "en": "Did you take it home?", "az": "Evə götürdün?" },
+      { "id": "dl-a1-17-2-l5", "speaker": "leyla", "en": "No, I didn't. I left it at the club!", "az": "Yox, götürmədim. Onu klubda qoyub gəldim!", "chunkIds": ["ch-no-i-didnt"] },
+      { "id": "dl-a1-17-2-l6", "speaker": "kamran", "en": "Don't worry! We can go there now.", "az": "Narahat olma! İndi oraya gedə bilərik." },
+      { "id": "dl-a1-17-2-l7", "speaker": "leyla", "en": "Thanks! You're the best.", "az": "Sağ ol! Sən ən yaxşısan!" },
+      { "id": "dl-a1-17-2-l8", "speaker": "kamran", "en": "I know! Next time, don't forget your phone.", "az": "Bilirəm! Növbəti dəfə telefonunu unutma." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

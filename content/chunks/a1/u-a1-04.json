@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ch-where-is-my-phone", "kind": "chunk", "text": "Where is my phone?", "meaningAz": "Telefonum haradadır?",
+    "function": "ask-location", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["phone", "key", "bag"] }],
+    "examples": [
+      { "id": "eg-where-is-my-phone-1", "en": "Where is my key?", "az": "Açarım haradadır?", "highlight": "Where is my" },
+      { "id": "eg-where-is-my-phone-2", "en": "Excuse me, where is my bag?", "az": "Bağışlayın, çantam haradadır?", "highlight": "where is my" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-04", "ipaHint": "wer ɪz maɪ foʊn"
+  },
+  {
+    "id": "ch-where-are-my-keys", "kind": "chunk", "text": "Where are my keys?", "meaningAz": "Açarlarım haradadır?",
+    "function": "ask-location-plural", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "things", "examples": ["keys", "books", "tickets"] }],
+    "examples": [
+      { "id": "eg-where-are-my-keys-1", "en": "Where are my books?", "az": "Kitablarım haradadır?", "highlight": "Where are my" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-04", "ipaHint": "wer ɑr maɪ kiz"
+  },
+  {
+    "id": "ch-its-on-the-table", "kind": "chunk", "text": "It's on the table.", "meaningAz": "Masanın üstündədir.",
+    "function": "say-location-on", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the table", "the desk", "the sofa"] }],
+    "examples": [
+      { "id": "eg-its-on-the-table-1", "en": "It's on the desk.", "az": "İş masasının üstündədir.", "highlight": "on" },
+      { "id": "eg-its-on-the-table-2", "en": "It's on the floor.", "az": "Döşəmədədir.", "highlight": "on" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-04"
+  },
+  {
+    "id": "ch-its-in-the-bag", "kind": "chunk", "text": "It's in the bag.", "meaningAz": "Çantadadır.",
+    "function": "say-location-in", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the bag", "the box", "the kitchen"] }],
+    "examples": [
+      { "id": "eg-its-in-the-bag-1", "en": "It's in the box.", "az": "Qutudadır.", "highlight": "in" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-04"
+  },
+  {
+    "id": "ch-its-under-the-bed", "kind": "chunk", "text": "It's under the bed.", "meaningAz": "Çarpayının altındadır.",
+    "function": "say-location-under", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the bed", "the desk", "the chair"] }],
+    "examples": [
+      { "id": "eg-its-under-the-bed-1", "en": "It's under the desk.", "az": "İş masasının altındadır.", "highlight": "under" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-04"
+  },
+  {
+    "id": "ch-its-next-to-the-lamp", "kind": "chunk", "text": "It's next to the lamp.", "meaningAz": "Lampanın yanındadır.",
+    "function": "say-location-next-to", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the lamp", "the sofa", "the door"] }],
+    "examples": [
+      { "id": "eg-its-next-to-the-lamp-1", "en": "It's next to the sofa.", "az": "Divanın yanındadır.", "highlight": "next to" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-04"
+  },
+  {
+    "id": "ch-there-is-a-phone", "kind": "chunk", "text": "There is a phone on the desk.", "meaningAz": "İş masasının üstündə telefon var.",
+    "function": "say-exists", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "thing", "examples": ["a phone", "a lamp", "a cup"] },
+      { "name": "place", "examples": ["on the desk", "in the bag", "next to the sofa"] }
+    ],
+    "examples": [
+      { "id": "eg-there-is-a-phone-1", "en": "There is a cup on the shelf.", "az": "Rəfdə fincan var.", "highlight": "There is" }
+    ],
+    "themes": ["home", "it"], "introducedIn": "u-a1-04"
+  },
+  {
+    "id": "ch-there-are-two-chairs", "kind": "chunk", "text": "There are two chairs in the room.", "meaningAz": "Otaqda iki stul var.",
+    "function": "say-exists-plural", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "number", "examples": ["two", "three", "five"] },
+      { "name": "things", "examples": ["chairs", "books", "keys"] }
+    ],
+    "examples": [
+      { "id": "eg-there-are-two-chairs-1", "en": "There are two cups on the shelf.", "az": "Rəfdə iki fincan var.", "highlight": "There are" }
+    ],
+    "themes": ["home", "daily"], "introducedIn": "u-a1-04"
+  },
+  {
+    "id": "ch-is-there-a-charger", "kind": "chunk", "text": "Is there a charger in the bag?", "meaningAz": "Çantada şarj cihazı varmı?",
+    "function": "ask-exists", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "thing", "examples": ["a charger", "a lamp", "a fridge"] },
+      { "name": "place", "examples": ["in the bag", "in the kitchen", "on the desk"] }
+    ],
+    "examples": [
+      { "id": "eg-is-there-a-charger-1", "en": "Is there a lamp in the kitchen?", "az": "Mətbəxdə lampa varmı?", "highlight": "Is there" }
+    ],
+    "themes": ["home", "it"], "introducedIn": "u-a1-04", "ipaHint": "ɪz ðer ə ˈtʃɑrdʒər"
+  },
+  {
+    "id": "ch-no-there-isnt", "kind": "chunk", "text": "No, there isn't.", "meaningAz": "Xeyr, yoxdur.",
+    "function": "short-answer-no", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-no-there-isnt-1", "en": "Is there a fridge in your room? No, there isn't.", "az": "Otağında soyuducu varmı? Xeyr, yoxdur.", "highlight": "No, there isn't." },
+      { "id": "eg-no-there-isnt-2", "en": "Is there a desk? Yes, there is.", "az": "İş masası varmı? Bəli, var.", "highlight": "Yes, there is." }
+    ],
+    "themes": ["home", "daily"], "introducedIn": "u-a1-04"
+  },
+  {
+    "id": "ch-i-think-its-in-the-kitchen", "kind": "chunk", "text": "I think it's in the kitchen.", "meaningAz": "Məncə, mətbəxdədir.",
+    "function": "guess-location", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["the kitchen", "the bag", "the drawer"] }],
+    "examples": [
+      { "id": "eg-i-think-its-in-the-kitchen-1", "en": "I think it's in the drawer.", "az": "Məncə, siyirmədədir.", "highlight": "I think" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-04"
+  },
+  {
+    "id": "ch-look-behind-the-sofa", "kind": "chunk", "text": "Look behind the sofa!", "meaningAz": "Divanın arxasına bax!",
+    "function": "suggest-look", "register": "informal", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["behind the sofa", "under the bed", "in the bag"] }],
+    "examples": [
+      { "id": "eg-look-behind-the-sofa-1", "en": "Look under the bed!", "az": "Çarpayının altına bax!", "highlight": "Look" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-04"
+  }
+]

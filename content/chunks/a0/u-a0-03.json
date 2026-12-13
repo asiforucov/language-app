@@ -1,0 +1,225 @@
+[
+  {
+    "id": "ch-this-is-a",
+    "kind": "chunk",
+    "text": "This is a taxi.",
+    "meaningAz": "Bu taksidir.",
+    "function": "name-near-thing",
+    "register": "neutral",
+    "cefr": "A0",
+    "slots": [{ "name": "thing", "examples": ["a taxi", "a hotel", "an airport"] }],
+    "examples": [
+      {
+        "id": "eg-this-is-a-1",
+        "en": "This is a hotel.",
+        "az": "Bu oteldir.",
+        "highlight": "This is a"
+      }
+    ],
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "ðɪs ɪz ə ˈtæksi"
+  },
+  {
+    "id": "ch-that-is-a",
+    "kind": "chunk",
+    "text": "That is a hotel.",
+    "meaningAz": "O, oteldir.",
+    "function": "name-far-thing",
+    "register": "neutral",
+    "cefr": "A0",
+    "slots": [{ "name": "thing", "examples": ["a hotel", "a taxi", "an airport"] }],
+    "examples": [
+      {
+        "id": "eg-that-is-a-1",
+        "en": "That is a taxi.",
+        "az": "O, taksidir.",
+        "highlight": "That is a"
+      }
+    ],
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "ðæt ɪz ə hoʊˈtel"
+  },
+  {
+    "id": "ch-this-is-an",
+    "kind": "chunk",
+    "text": "This is an airport.",
+    "meaningAz": "Bu aeroportdur.",
+    "function": "name-thing-vowel",
+    "register": "neutral",
+    "cefr": "A0",
+    "slots": [{ "name": "thing", "examples": ["an airport", "an album"] }],
+    "examples": [
+      {
+        "id": "eg-this-is-an-1",
+        "en": "This is an album.",
+        "az": "Bu albomdur.",
+        "highlight": "This is an"
+      }
+    ],
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "ðɪs ɪz ən ˈerpɔːrt"
+  },
+  {
+    "id": "ch-what-is-this",
+    "kind": "chunk",
+    "text": "What is this?",
+    "meaningAz": "Bu nədir?",
+    "function": "ask-near-thing",
+    "register": "neutral",
+    "cefr": "A0",
+    "examples": [
+      {
+        "id": "eg-what-is-this-1",
+        "en": "What is this? It is a camera.",
+        "az": "Bu nədir? Bu kameradır.",
+        "highlight": "What is this?"
+      }
+    ],
+    "themes": ["daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "wʌt ɪz ðɪs"
+  },
+  {
+    "id": "ch-what-is-that",
+    "kind": "chunk",
+    "text": "What is that?",
+    "meaningAz": "O nədir?",
+    "function": "ask-far-thing",
+    "register": "neutral",
+    "cefr": "A0",
+    "examples": [
+      {
+        "id": "eg-what-is-that-1",
+        "en": "What is that? It is a robot.",
+        "az": "O nədir? O, robotdur.",
+        "highlight": "What is that?"
+      }
+    ],
+    "themes": ["daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "wʌt ɪz ðæt"
+  },
+  {
+    "id": "ch-its-a",
+    "kind": "chunk",
+    "text": "It's a bank.",
+    "meaningAz": "Bu bankdır.",
+    "function": "answer-thing",
+    "register": "neutral",
+    "cefr": "A0",
+    "slots": [{ "name": "thing", "examples": ["a bank", "a taxi", "an album"] }],
+    "examples": [
+      {
+        "id": "eg-its-a-1",
+        "en": "What is this? It's a pizza.",
+        "az": "Bu nədir? Pitsadır.",
+        "highlight": "It's a"
+      }
+    ],
+    "themes": ["daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "ɪts ə bæŋk"
+  },
+  {
+    "id": "ch-is-it-a",
+    "kind": "chunk",
+    "text": "Is it a taxi?",
+    "meaningAz": "Bu taksidir?",
+    "function": "ask-yes-no",
+    "register": "neutral",
+    "cefr": "A0",
+    "slots": [{ "name": "thing", "examples": ["a taxi", "a bus", "an airport"] }],
+    "examples": [
+      {
+        "id": "eg-is-it-a-1",
+        "en": "Is it a hotel? Yes, it is.",
+        "az": "Bu oteldir? Bəli, elədir.",
+        "highlight": "Is it a"
+      }
+    ],
+    "themes": ["daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "ɪz ɪt ə ˈtæksi"
+  },
+  {
+    "id": "ch-yes-it-is",
+    "kind": "chunk",
+    "text": "Yes, it is.",
+    "meaningAz": "Bəli, elədir.",
+    "function": "answer-yes",
+    "register": "neutral",
+    "cefr": "A0",
+    "examples": [
+      {
+        "id": "eg-yes-it-is-1",
+        "en": "Is it a bus? Yes, it is.",
+        "az": "Bu avtobusdur? Bəli, elədir.",
+        "highlight": "Yes, it is."
+      }
+    ],
+    "themes": ["daily"],
+    "introducedIn": "u-a0-03"
+  },
+  {
+    "id": "ch-no-it-isnt",
+    "kind": "chunk",
+    "text": "No, it isn't.",
+    "meaningAz": "Xeyr, deyil.",
+    "function": "answer-no",
+    "register": "neutral",
+    "cefr": "A0",
+    "examples": [
+      {
+        "id": "eg-no-it-isnt-1",
+        "en": "Is it a bank? No, it isn't.",
+        "az": "Bu bankdır? Xeyr, deyil.",
+        "highlight": "No, it isn't."
+      }
+    ],
+    "themes": ["daily"],
+    "introducedIn": "u-a0-03"
+  },
+  {
+    "id": "ch-look-at-that",
+    "kind": "chunk",
+    "text": "Look at that!",
+    "meaningAz": "Bir ona bax!",
+    "function": "show-surprise",
+    "register": "informal",
+    "cefr": "A0",
+    "examples": [
+      {
+        "id": "eg-look-at-that-1",
+        "en": "Look at that taxi!",
+        "az": "Bir o taksiyə bax!",
+        "highlight": "Look at that"
+      }
+    ],
+    "themes": ["daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "lʊk æt ðæt"
+  },
+  {
+    "id": "ch-i-know-this",
+    "kind": "chunk",
+    "text": "I know this!",
+    "meaningAz": "Bunu bilirəm!",
+    "function": "show-recognition",
+    "register": "informal",
+    "cefr": "A0",
+    "examples": [
+      {
+        "id": "eg-i-know-this-1",
+        "en": "I know this! It's a hotel.",
+        "az": "Bunu bilirəm! Bu oteldir.",
+        "highlight": "I know this"
+      }
+    ],
+    "themes": ["daily"],
+    "introducedIn": "u-a0-03",
+    "ipaHint": "aɪ noʊ ðɪs"
+  }
+]

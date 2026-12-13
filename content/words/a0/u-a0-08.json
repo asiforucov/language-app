@@ -1,0 +1,280 @@
+[
+  {
+    "id": "w-please", "kind": "word", "lemma": "please", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/pliːz/", "uk": "/pliːz/" },
+    "respellAz": { "us": "pliiz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["zəhmət olmasa", "xahiş edirəm"],
+        "examples": [
+          { "id": "eg-please-1", "en": "Coffee, please.", "az": "Qəhvə, zəhmət olmasa.", "highlight": "please", "cefr": "A0" },
+          { "id": "eg-please-2", "en": "Please listen, Kamran.", "az": "Zəhmət olmasa, dinlə, Kamran.", "highlight": "Please", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["yes, please", "coffee, please", "please listen"],
+    "noteAz": "«please» əvvəldə də, sonda da işlənir. Sonda ondan əvvəl vergül qoyulur: Listen, please.",
+    "themes": ["daily", "travel"],
+    "sources": [{ "source": "NGSL-S" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-thanks", "kind": "word", "lemma": "thanks", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/θæŋks/", "uk": "/θæŋks/" },
+    "respellAz": { "us": "θəŋks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sağ ol", "təşəkkür"],
+        "examples": [
+          { "id": "eg-thanks-1", "en": "Thanks, Leyla!", "az": "Sağ ol, Leyla!", "highlight": "Thanks", "cefr": "A0" },
+          { "id": "eg-thanks-2", "en": "Thanks! That is very good.", "az": "Sağ ol! Bu çox yaxşıdır.", "highlight": "Thanks", "cefr": "A0" }
+        ] }
+    ],
+    "synonyms": ["thank you"],
+    "collocations": ["thanks a lot", "no, thanks"],
+    "family": ["thank", "thankful"],
+    "noteAz": "«th» dilin ucunu dişlərə toxundurmaqla deyilir: θəŋks. «s» və ya «t» kimi oxuma.",
+    "themes": ["daily", "travel"],
+    "sources": [{ "source": "NGSL-S" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-sorry", "kind": "word", "lemma": "sorry", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/ˈsɑːri/", "uk": "/ˈsɒri/" },
+    "respellAz": { "us": "ˈsaari", "uk": "ˈsori" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bağışla", "üzr istəyirəm"],
+        "examples": [
+          { "id": "eg-sorry-1", "en": "Sorry, Kamran!", "az": "Bağışla, Kamran!", "highlight": "Sorry", "cefr": "A0" },
+          { "id": "eg-sorry-2", "en": "I'm sorry, Leyla.", "az": "Bağışla, Leyla.", "highlight": "sorry", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["I'm sorry", "so sorry"],
+    "noteAz": "Sorry səhvdən və ya toxunuşdan sonra deyilir. Danışmazdan əvvəl isə Excuse me işlət.",
+    "themes": ["daily"],
+    "sources": [{ "source": "NGSL-S" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-excuse", "kind": "word", "lemma": "excuse", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/ɪkˈskjuːz/", "uk": "/ɪkˈskjuːz/" },
+    "respellAz": { "us": "ikˈskyuuz" },
+    "forms": { "third": "excuses", "ing": "excusing", "past": "excused", "pp": "excused" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bağışlamaq"],
+        "examples": [
+          { "id": "eg-excuse-1", "en": "Excuse me. Is this a bus?", "az": "Bağışlayın, bu avtobusdur?", "highlight": "Excuse me", "cefr": "A0" },
+          { "id": "eg-excuse-2", "en": "Excuse me. What is this?", "az": "Bağışlayın, bu nədir?", "highlight": "Excuse me", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["excuse me"],
+    "noteAz": "Feil kimi sondakı s «z» kimi oxunur: ikˈskyuuz. Vurğu ikinci hecadadır.",
+    "themes": ["daily", "travel"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-listen", "kind": "word", "lemma": "listen", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/ˈlɪsən/", "uk": "/ˈlɪsən/" },
+    "respellAz": { "us": "ˈlisın" },
+    "forms": { "third": "listens", "ing": "listening", "past": "listened", "pp": "listened" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dinləmək", "qulaq asmaq"],
+        "examples": [
+          { "id": "eg-listen-1", "en": "Listen, Kamran!", "az": "Dinlə, Kamran!", "highlight": "Listen", "cefr": "A0" },
+          { "id": "eg-listen-2", "en": "Listen and repeat.", "az": "Dinlə və təkrar et.", "highlight": "Listen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["listen and repeat", "listen to music"],
+    "family": ["listener"],
+    "noteAz": "«listen»: t hərfi yazılır, amma oxunmur: ˈlisın.",
+    "themes": ["study", "daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-repeat", "kind": "word", "lemma": "repeat", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/rɪˈpiːt/", "uk": "/rɪˈpiːt/" },
+    "respellAz": { "us": "riˈpiit" },
+    "forms": { "third": "repeats", "ing": "repeating", "past": "repeated", "pp": "repeated" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təkrar etmək"],
+        "examples": [
+          { "id": "eg-repeat-1", "en": "Repeat, please.", "az": "Təkrar et, zəhmət olmasa.", "highlight": "Repeat", "cefr": "A0" },
+          { "id": "eg-repeat-2", "en": "Listen and repeat.", "az": "Dinlə və təkrar et.", "highlight": "repeat", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["listen and repeat", "please repeat"],
+    "family": ["repetition"],
+    "noteAz": "Vurğu ikinci hecadadır: re-PEAT. ea burada uzun «ii» səsidir.",
+    "themes": ["study"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-read", "kind": "word", "lemma": "read", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/riːd/", "uk": "/riːd/" },
+    "respellAz": { "us": "riid" },
+    "forms": { "third": "reads", "ing": "reading", "past": "read", "pp": "read" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oxumaq"],
+        "examples": [
+          { "id": "eg-read-1", "en": "Read the word.", "az": "Sözü oxu.", "highlight": "Read", "cefr": "A0" },
+          { "id": "eg-read-2", "en": "Read and write.", "az": "Oxu və yaz.", "highlight": "Read", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["read a book", "read aloud"],
+    "family": ["reader", "reading"],
+    "noteAz": "«read» indi «riid» oxunur. Keçmiş zamanda eyni yazılır, amma «red» oxunur.",
+    "themes": ["study"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-write", "kind": "word", "lemma": "write", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/raɪt/", "uk": "/raɪt/" },
+    "respellAz": { "us": "rayt" },
+    "forms": { "third": "writes", "ing": "writing", "past": "wrote", "pp": "written" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yazmaq"],
+        "examples": [
+          { "id": "eg-write-1", "en": "Write your name.", "az": "Adını yaz.", "highlight": "Write", "cefr": "A0" },
+          { "id": "eg-write-2", "en": "Write the number.", "az": "Nömrəni yaz.", "highlight": "Write", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["write down", "write your name"],
+    "family": ["writer", "writing"],
+    "noteAz": "«w» hərfi yazılır, amma oxunmur: rayt.",
+    "themes": ["study"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-speak", "kind": "word", "lemma": "speak", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/spiːk/", "uk": "/spiːk/" },
+    "respellAz": { "us": "spiik" },
+    "forms": { "third": "speaks", "ing": "speaking", "past": "spoke", "pp": "spoken" },
+    "senses": [
+      { "n": 1, "meaningAz": ["danışmaq"],
+        "examples": [
+          { "id": "eg-speak-1", "en": "Do you speak English?", "az": "İngiliscə danışırsan?", "highlight": "speak", "cefr": "A0" },
+          { "id": "eg-speak-2", "en": "Speak slowly, please.", "az": "Yavaş danış, zəhmət olmasa.", "highlight": "Speak", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["speak English", "speak slowly"],
+    "family": ["speaker"],
+    "confusableWith": ["w-say"],
+    "noteAz": "Dil üçün speak deyirik: speak English. Söz və ya cümlə üçün isə say işlənir.",
+    "themes": ["study", "travel"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-look", "kind": "word", "lemma": "look", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/lʊk/", "uk": "/lʊk/" },
+    "respellAz": { "us": "luk" },
+    "forms": { "third": "looks", "ing": "looking", "past": "looked", "pp": "looked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baxmaq"],
+        "examples": [
+          { "id": "eg-look-1", "en": "Look, Kamran!", "az": "Bax, Kamran!", "highlight": "Look", "cefr": "A0" },
+          { "id": "eg-look-2", "en": "Look at the word.", "az": "Sözə bax.", "highlight": "Look at", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["look at", "look up"],
+    "noteAz": "«-ə bax» ingiliscədə look at olur: look at the word. at buraxılmır.",
+    "themes": ["daily", "study"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-understand", "kind": "word", "lemma": "understand", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/ˌʌndərˈstænd/", "uk": "/ˌʌndəˈstænd/" },
+    "respellAz": { "us": "andırˈstənd", "uk": "andıˈstənd" },
+    "forms": { "third": "understands", "ing": "understanding", "past": "understood", "pp": "understood" },
+    "senses": [
+      { "n": 1, "meaningAz": ["başa düşmək"],
+        "examples": [
+          { "id": "eg-understand-1", "en": "I don't understand.", "az": "Başa düşmürəm.", "highlight": "understand", "cefr": "A0" },
+          { "id": "eg-understand-2", "en": "Do you understand, Kamran?", "az": "Başa düşürsən, Kamran?", "highlight": "understand", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["don't understand", "understand English"],
+    "family": ["understanding"],
+    "noteAz": "Vurğu sondakı hecadadır: un-der-STAND. Başa düşmürəm = I don't understand.",
+    "themes": ["study", "daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-slowly", "kind": "word", "lemma": "slowly", "pos": "adv", "cefr": "A0",
+    "ipa": { "us": "/ˈsloʊli/", "uk": "/ˈsləʊli/" },
+    "respellAz": { "us": "ˈslouli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yavaş", "yavaşca"],
+        "examples": [
+          { "id": "eg-slowly-1", "en": "Slowly, please.", "az": "Yavaş, zəhmət olmasa.", "highlight": "Slowly", "cefr": "A0" },
+          { "id": "eg-slowly-2", "en": "Speak slowly, Kamran.", "az": "Yavaş danış, Kamran.", "highlight": "slowly", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["speak slowly", "slowly, please"],
+    "family": ["slow"],
+    "noteAz": "Azərbaycanca «yavaş» həm sifət, həm zərfdir. İngiliscədə slow sifətdir, slowly zərfdir: Speak slowly.",
+    "themes": ["study", "daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-again", "kind": "word", "lemma": "again", "pos": "adv", "cefr": "A0",
+    "ipa": { "us": "/əˈɡen/", "uk": "/əˈɡen/" },
+    "respellAz": { "us": "ıˈgen" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bir daha", "yenə"],
+        "examples": [
+          { "id": "eg-again-1", "en": "Again, please.", "az": "Bir daha, zəhmət olmasa.", "highlight": "Again", "cefr": "A0" },
+          { "id": "eg-again-2", "en": "Say it again, Leyla.", "az": "Bir daha de, Leyla.", "highlight": "again", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["say it again", "try again"],
+    "noteAz": "Vurğu ikinci hecadadır: ı-GEN. «Bir daha» və ya «yenə» deməkdir.",
+    "themes": ["study", "daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-help", "kind": "word", "lemma": "help", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/help/", "uk": "/help/" },
+    "respellAz": { "us": "help" },
+    "forms": { "third": "helps", "ing": "helping", "past": "helped", "pp": "helped" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kömək etmək", "kömək"],
+        "examples": [
+          { "id": "eg-help-1", "en": "Help me, please.", "az": "Mənə kömək et, zəhmət olmasa.", "highlight": "Help", "cefr": "A0" },
+          { "id": "eg-help-2", "en": "Can you help me?", "az": "Mənə kömək edə bilərsən?", "highlight": "help", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["help me", "ask for help", "need help"],
+    "family": ["helper", "helpful"],
+    "noteAz": "Help me: me «mənə» deməkdir. İngiliscədə «mənə» və «məni» üçün eyni söz var: me.",
+    "themes": ["daily", "travel"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  },
+  {
+    "id": "w-say", "kind": "word", "lemma": "say", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/seɪ/", "uk": "/seɪ/" },
+    "respellAz": { "us": "sey" },
+    "forms": { "third": "says", "ing": "saying", "past": "said", "pp": "said" },
+    "senses": [
+      { "n": 1, "meaningAz": ["demək"],
+        "examples": [
+          { "id": "eg-say-1", "en": "Say it again, please.", "az": "Bir daha de, zəhmət olmasa.", "highlight": "Say", "cefr": "A0" },
+          { "id": "eg-say-2", "en": "How do you say it?", "az": "Bu necə deyilir?", "highlight": "say", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["say hello", "say it again"],
+    "family": ["saying"],
+    "confusableWith": ["w-speak"],
+    "noteAz": "«say»: «sey» kimi oxunur. Söz və ya cümlə üçün say işlənir, dil üçün isə speak.",
+    "themes": ["daily", "study"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-08"
+  }
+]

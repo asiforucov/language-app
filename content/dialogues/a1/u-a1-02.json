@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-02-1", "level": "A1", "unitId": "u-a1-02",
+    "scenarioAz": "Orbit Labs-ın English Club-ı bitəndən sonra Kamran Hannah ilə peşələr haqqında danışır.",
+    "scenarioEn": "After English Club at Orbit Labs. Kamran asks Hannah about jobs.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-02-1-l1", "speaker": "kamran", "en": "Hannah, are you a manager?", "az": "Hannah, sən menecersən?", "chunkIds": ["ch-are-you-a-job"] },
+      { "id": "dl-a1-02-1-l2", "speaker": "hannah", "en": "No, I'm not. I'm a recruiter.", "az": "Xeyr, deyiləm. Mən rekruterəm.", "chunkIds": ["ch-no-im-not"] },
+      { "id": "dl-a1-02-1-l3", "speaker": "kamran", "en": "A recruiter? Is it a good job?", "az": "Rekruter? Yaxşı peşədir?" },
+      { "id": "dl-a1-02-1-l4", "speaker": "hannah", "en": "Yes, it is. It is a very nice job.", "az": "Bəli. Çox xoş peşədir.", "chunkIds": ["ch-yes-it-is"] },
+      { "id": "dl-a1-02-1-l5", "speaker": "kamran", "en": "Is Orbit Labs a new company?", "az": "Orbit Labs yeni şirkətdir?" },
+      { "id": "dl-a1-02-1-l6", "speaker": "hannah", "en": "Yes, it is. The office is in London.", "az": "Bəli. Ofis Londondadır.", "chunkIds": ["ch-yes-it-is"] },
+      { "id": "dl-a1-02-1-l7", "speaker": "kamran", "en": "Who is in your team?", "az": "Komandanda kimlər var?" },
+      { "id": "dl-a1-02-1-l8", "speaker": "hannah", "en": "I have a designer, an analyst and a tester.", "az": "Dizayner, analitik və tester var." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-02-2", "level": "A1", "unitId": "u-a1-02",
+    "scenarioAz": "Axşam, mətbəxdə. Leyla və Kamran müsahibə haqqında danışırlar.",
+    "scenarioEn": "Evening in the kitchen. Leyla and Kamran talk about an interview.",
+    "setting": "kitchen, evening",
+    "lines": [
+      { "id": "dl-a1-02-2-l1", "speaker": "leyla", "en": "Kamran, I have an interview on Monday!", "az": "Kamran, bazar ertəsi müsahibəm var!" },
+      { "id": "dl-a1-02-2-l2", "speaker": "kamran", "en": "Nice! Is it for a job?", "az": "Əla! İş üçündür?" },
+      { "id": "dl-a1-02-2-l3", "speaker": "leyla", "en": "Yes, it is. It's a job for an intern.", "az": "Bəli. Təcrübəçi üçün işdir.", "chunkIds": ["ch-yes-it-is"] },
+      { "id": "dl-a1-02-2-l4", "speaker": "kamran", "en": "Is the company in Baku?", "az": "Şirkət Bakıdadır?" },
+      { "id": "dl-a1-02-2-l5", "speaker": "leyla", "en": "Yes, it is. It is a music studio.", "az": "Bəli. Musiqi studiyasıdır.", "chunkIds": ["ch-yes-it-is"] },
+      { "id": "dl-a1-02-2-l6", "speaker": "kamran", "en": "Is the boss a producer?", "az": "Müdir prodüserdir?" },
+      { "id": "dl-a1-02-2-l7", "speaker": "leyla", "en": "No, she isn't. She is a drummer!", "az": "Xeyr, deyil. O, barabançıdır!", "chunkIds": ["ch-no-she-isnt"] },
+      { "id": "dl-a1-02-2-l8", "speaker": "kamran", "en": "Don't worry. You are a very good student.", "az": "Narahat olma. Sən çox yaxşı tələbəsən.", "chunkIds": ["ch-dont-worry"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

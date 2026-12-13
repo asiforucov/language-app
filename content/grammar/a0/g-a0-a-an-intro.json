@@ -1,0 +1,117 @@
+{
+  "id": "g-a0-a-an-intro",
+  "kind": "grammar",
+  "cefr": "A0",
+  "titleAz": "a və an: peşə və əşya adlarından əvvəl",
+  "titleEn": "a / an with jobs and things",
+  "summaryAz": "Azərbaycan dilində artikl yoxdur. İngiliscədə tək peşə və ya əşya adının qarşısında a və ya an lazımdır: a developer, an engineer.",
+  "discovery": {
+    "examples": [
+      { "en": "I'm a developer.", "az": "Mən proqramçıyam.", "highlight": ["a"] },
+      { "en": "I'm an engineer.", "az": "Mən mühəndisəm.", "highlight": ["an"] },
+      { "en": "You're a manager.", "az": "Sən menecersən.", "highlight": ["a"] },
+      { "en": "You're an analyst.", "az": "Sən analitiksən.", "highlight": ["an"] }
+    ],
+    "questionAz": "Azərbaycanca cümlələrdə «bir» sözü yoxdur. İngiliscədə isə developer və manager-dən əvvəl a, engineer və analyst-dən əvvəl an var. Fərq nədədir?",
+    "answerAz": "Sözün ilk səsinə bax: samit səsindən əvvəl a, sait səsindən əvvəl an."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca «Mən proqramçıyam» deyirik: «bir» sözü yoxdur. İngiliscədə isə tək peşə adından əvvəl **a** və ya **an** mütləq lazımdır: **I'm a developer.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Samit səsi ilə başlayan söz: **a** (a developer, a designer, a manager)",
+        "Sait səsi ilə başlayan söz: **an** (an engineer, an architect, an analyst)"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Qayda səsə baxır, hərfə yox. Sözü ucadan de: ilk səs sait kimi eşidilirsə, an işlət."
+    },
+    {
+      "kind": "p",
+      "textAz": "Eyni qayda əşya adlarında da işləyir: **a computer, an email.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Ad və yer adlarından əvvəl a / an işlənmir: **I'm Kamran. I'm from Baku.** («I'm a Kamran» olmaz.)"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sürətli danışıqda a «ı», an isə «ın» kimi eşidilir: I'm a developer → aym ı diˈvelıpır."
+    },
+    {
+      "kind": "example",
+      "en": "I'm not a tester. I'm an analyst.",
+      "az": "Mən tester deyiləm. Mən analitikəm.",
+      "highlight": "an"
+    }
+  ],
+  "forms": {
+    "caption": "a və an: ilk səsə bax",
+    "columns": ["İlk səs", "Artikl", "Nümunə"],
+    "rows": [
+      ["samit", "a", "a developer, a designer, a manager"],
+      ["sait", "an", "an engineer, an architect, an analyst"]
+    ]
+  },
+  "diagram": {
+    "kind": "custom",
+    "params": { "name": "a-an-by-first-sound" }
+  },
+  "azContrast": [
+    {
+      "az": "Mən proqramçıyam.",
+      "en": "I'm a developer.",
+      "noteAz": "Azərbaycanca «bir» yoxdur. İngiliscədə a lazımdır."
+    },
+    {
+      "az": "Mən mühəndisəm.",
+      "en": "I'm an engineer.",
+      "noteAz": "«engineer» sait səsi ilə başlayır, ona görə an."
+    },
+    {
+      "az": "Mən Bakıdanam.",
+      "en": "I'm from Baku.",
+      "noteAz": "Yer adından əvvəl artikl yoxdur."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I'm developer.",
+      "right": "I'm a developer.",
+      "whyAz": "Peşə adından əvvəl a lazımdır.",
+      "tag": "article"
+    },
+    {
+      "wrong": "I'm a engineer.",
+      "right": "I'm an engineer.",
+      "whyAz": "engineer sait səsi ilə başlayır: an.",
+      "tag": "article"
+    },
+    {
+      "wrong": "I'm an developer.",
+      "right": "I'm a developer.",
+      "whyAz": "developer samit səsi (d) ilə başlayır: a.",
+      "tag": "article"
+    },
+    {
+      "wrong": "I'm a Kamran.",
+      "right": "I'm Kamran.",
+      "whyAz": "Addan əvvəl a / an işlənmir.",
+      "tag": "article"
+    }
+  ],
+  "related": ["g-a0-be-i-you"],
+  "testYourselfIds": [
+    "ex-a0-04-014",
+    "ex-a0-04-015",
+    "ex-a0-04-016",
+    "ex-a0-04-034",
+    "ex-a0-04-038"
+  ],
+  "taughtIn": ["u-a0-04"]
+}

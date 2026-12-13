@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-10", "level": "A1", "unitId": "u-a1-10", "episode": 10,
+  "titleEn": "The Interview Shirt", "titleAz": "Müsahibə köynəyi",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's bedroom, Thursday evening; the wardrobe is open and old shirts lie on the bed; Leyla stands in the doorway with her phone", "characters": ["kamran", "leyla"], "mood": "worried", "altAz": "Cümə axşamı axşamıdır. Kamranın otağında paltar dolabı açıqdır, çarpayının üstündə köhnə köynəklər yığılıb. Leyla telefonu əlində qapıda dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-10-p1", "speaker": "narrator", "en": "Kamran has an interview on Friday.", "az": "Kamranın cümə günü müsahibəsi var." },
+        { "id": "st-a1-10-p2", "speaker": "kamran", "en": "My shirts are old. I need a new shirt!", "az": "Köynəklərim köhnədir. Mənə yeni köynək lazımdır!" },
+        { "id": "st-a1-10-p3", "speaker": "leyla", "en": "I know a good shop. It's next to the metro.", "az": "Yaxşı bir mağaza tanıyıram. Metronun yanındadır." }
+      ]
+    },
+    {
+      "scene": { "setting": "A clothes shop next to the metro; Kamran holds a white shirt and stares at the price tag; Leyla stands beside Kamran", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Metronun yanındakı geyim mağazasıdır. Kamran ağ köynəyi tutub qiymət etiketinə baxır, gözləri bərəlib. Leyla yanında dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-10-p4", "speaker": "kamran", "en": "How much is this shirt?", "az": "Bu köynək neçəyədir?" },
+        { "id": "st-a1-10-p5", "speaker": "leyla", "en": "It's one hundred manat.", "az": "Yüz manatdır." },
+        { "id": "st-a1-10-p6", "speaker": "kamran", "en": "That's too expensive!", "az": "Bu çox bahadır!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The same shop; a rack of blue shirts at the back; Kamran wears a huge blue shirt and the sleeves cover his hands; Leyla laughs", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Eyni mağazadır. Arxada mavi köynəklər düzülüb. Kamran böyük mavi köynək geyinib, qolları əllərini örtür. Leyla gülür." },
+      "paragraphs": [
+        { "id": "st-a1-10-p7", "speaker": "leyla", "en": "What about those? They're thirty manat.", "az": "Bəs onlar? Otuz manatdır." },
+        { "id": "st-a1-10-p8", "speaker": "kamran", "en": "Cheap! Can I try this one on?", "az": "Ucuzdur! Bunu geyinib baxa bilərəm?" },
+        { "id": "st-a1-10-p9", "speaker": "leyla", "en": "It's too big. It's a dress, not a shirt!", "az": "Çox böyükdür. Bu köynək deyil, don!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The living room at home, evening; Kamran wears a blue shirt that fits; Nene holds up two bright pink ties and smiles; Leyla hides a smile behind her hand", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Axşam, evdədir. Kamran özünə uyğun mavi köynək geyinib. Nənə iki parlaq çəhrayı qalstuku qaldırıb gülümsəyir. Leyla gülüşünü əli ilə gizlədir." },
+      "paragraphs": [
+        { "id": "st-a1-10-p10", "speaker": "narrator", "en": "Kamran buys a medium shirt. At home, Nene has two ties.", "az": "Kamran orta ölçülü köynək alır. Evdə Nənənin iki qalstuku var." },
+        { "id": "st-a1-10-p11", "speaker": "leyla", "en": "It looks good on you! But the ties are pink.", "az": "Sənə yaraşır! Amma qalstuklar çəhrayıdır." },
+        { "id": "st-a1-10-p12", "speaker": "kamran", "en": "Thank you, Nene! These are for Sunday!", "az": "Sağ ol, Nənə! Bunlar bazar günü üçündür!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-10-001", "ex-a1-10-025", "ex-a1-10-026"],
+  "newWordIds": ["w-shirt", "w-need", "w-shop", "w-try-on", "w-dress", "w-buy", "w-medium", "w-tie"],
+  "targetForms": ["How much is this", "What about those", "this one", "too big", "looks good on you", "These are"]
+}

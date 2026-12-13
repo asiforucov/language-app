@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-13-1", "level": "A1", "unitId": "u-a1-13",
+    "scenarioAz": "Telefon zəngi. Leyla şəhərdə yolunu itirib. Kamran ona kafeyə gedən yolu göstərir.",
+    "scenarioEn": "A phone call. Leyla is lost in the city. Kamran gives her directions to the cafe.",
+    "setting": "phone call",
+    "lines": [
+      { "id": "dl-a1-13-1-l1", "speaker": "leyla", "en": "Kamran, I'm lost! Can you help me?", "az": "Kamran, yolumu itirmişəm! Mənə kömək edə bilərsən?" },
+      { "id": "dl-a1-13-1-l2", "speaker": "kamran", "en": "Yes, I can. Where are you?", "az": "Hə, edə bilərəm. Haradasan?" },
+      { "id": "dl-a1-13-1-l3", "speaker": "leyla", "en": "I'm next to a school. There is a bridge on the right.", "az": "Məktəbin yanındayam. Sağ tərəfdə körpü var." },
+      { "id": "dl-a1-13-1-l4", "speaker": "kamran", "en": "OK. Go straight. Don't cross the bridge.", "az": "Yaxşı. Düz get. Körpüdən keçmə." },
+      { "id": "dl-a1-13-1-l5", "speaker": "leyla", "en": "OK. Now I'm at a traffic light.", "az": "Yaxşı. İndi işıqforun yanındayam." },
+      { "id": "dl-a1-13-1-l6", "speaker": "kamran", "en": "Turn left. The cafe is on the corner.", "az": "Sola dön. Kafe döngədədir." },
+      { "id": "dl-a1-13-1-l7", "speaker": "leyla", "en": "I see it! Thanks, Kamran!", "az": "Görürəm! Sağ ol, Kamran!" },
+      { "id": "dl-a1-13-1-l8", "speaker": "kamran", "en": "You're welcome! See you at the cafe!", "az": "Dəyməz! Kafedə görüşərik!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-13-2", "level": "A1", "unitId": "u-a1-13",
+    "scenarioAz": "Evdə. Kamranla Leyla xəritə ilə oyun oynayırlar. Bu gün Leyla bələdçidir, Kamran isə turistdir.",
+    "scenarioEn": "At home. Kamran and Leyla play a game with a map. Today Leyla is the guide and Kamran is the tourist.",
+    "setting": "at home, with a map",
+    "lines": [
+      { "id": "dl-a1-13-2-l1", "speaker": "kamran", "en": "Excuse me! How do I get to the museum?", "az": "Bağışla! Muzeyə necə gedim?", "chunkIds": ["ch-how-do-i-get-to"] },
+      { "id": "dl-a1-13-2-l2", "speaker": "leyla", "en": "Take the second street on the left.", "az": "Soldan ikinci küçəyə dön.", "chunkIds": ["ch-take-the-second-street"] },
+      { "id": "dl-a1-13-2-l3", "speaker": "kamran", "en": "Is it far from here?", "az": "Buradan uzaqdır?", "chunkIds": ["ch-is-it-far"] },
+      { "id": "dl-a1-13-2-l4", "speaker": "leyla", "en": "No, it's five minutes from here.", "az": "Yox, buradan beş dəqiqəlik yoldur.", "chunkIds": ["ch-five-minutes-from-here"] },
+      { "id": "dl-a1-13-2-l5", "speaker": "kamran", "en": "And then?", "az": "Bəs sonra?" },
+      { "id": "dl-a1-13-2-l6", "speaker": "leyla", "en": "Go past the bank. It's opposite the park.", "az": "Bankın yanından keç. Parkın qarşısındadır.", "chunkIds": ["ch-go-past-the-school", "ch-its-opposite-the-park"] },
+      { "id": "dl-a1-13-2-l7", "speaker": "kamran", "en": "Thank you very much!", "az": "Çox sağ ol!" },
+      { "id": "dl-a1-13-2-l8", "speaker": "leyla", "en": "You're welcome! Now you're the guide.", "az": "Dəyməz! İndi bələdçi sənsən." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

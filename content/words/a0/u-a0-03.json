@@ -1,0 +1,1566 @@
+[
+  {
+    "id": "w-taxi",
+    "kind": "word",
+    "lemma": "taxi",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈtæksi/", "uk": "/ˈtæksi/" },
+    "respellAz": { "us": "ˈtəksi" },
+    "forms": { "plural": "taxis" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["taksi"],
+        "examples": [
+          {
+            "id": "eg-taxi-1",
+            "en": "The taxi is here.",
+            "az": "Taksi gəldi.",
+            "highlight": "taxi",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-taxi-2",
+            "en": "Leyla takes a taxi.",
+            "az": "Leyla taksiyə minir.",
+            "highlight": "taxi",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["taxi driver", "call a taxi", "take a taxi"],
+    "image": { "kind": "emoji", "value": "1f695", "altAz": "sarı taksi" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: TƏK-si. Azərbaycanca vurğu çox vaxt sonda olur, burada isə əvvəldədir. a səsi «ə» kimidir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hotel",
+    "kind": "word",
+    "lemma": "hotel",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/hoʊˈtel/", "uk": "/həʊˈtel/" },
+    "respellAz": { "us": "houˈtel" },
+    "forms": { "plural": "hotels" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["otel", "mehmanxana"],
+        "examples": [
+          {
+            "id": "eg-hotel-1",
+            "en": "The hotel is in Baku.",
+            "az": "Otel Bakıdadır.",
+            "highlight": "hotel",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-hotel-2",
+            "en": "Where is the hotel?",
+            "az": "Otel haradadır?",
+            "highlight": "hotel",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["hotel room", "book a hotel"],
+    "image": { "kind": "emoji", "value": "1f3e8", "altAz": "otel binası" },
+    "cognate": "true",
+    "noteAz": "Söz tanışdır, amma h oxunur və vurğu sondadır: hou-TEL.",
+    "themes": ["travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-airport",
+    "kind": "word",
+    "lemma": "airport",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈerpɔːrt/", "uk": "/ˈeəpɔːt/" },
+    "respellAz": { "us": "ˈerpoort", "uk": "ˈeəpoot" },
+    "forms": { "plural": "airports" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["aeroport", "hava limanı"],
+        "examples": [
+          {
+            "id": "eg-airport-1",
+            "en": "The airport is far.",
+            "az": "Aeroport uzaqdadır.",
+            "highlight": "airport",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-airport-2",
+            "en": "Leyla is at the airport.",
+            "az": "Leyla aeroportdadır.",
+            "highlight": "airport",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["airport bus", "at the airport"],
+    "image": { "kind": "emoji", "value": "1f6eb", "altAz": "havalanan təyyarə" },
+    "cognate": "partial",
+    "noteAz": "Azərbaycanca «aeroport» deyirik. İngiliscədə air + port: vurğu əvvəldədir. Sait səsi ilə başlayır: an airport.",
+    "themes": ["travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-park",
+    "kind": "word",
+    "lemma": "park",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/pɑːrk/", "uk": "/pɑːk/" },
+    "respellAz": { "us": "paark", "uk": "paak" },
+    "forms": { "plural": "parks" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["park"],
+        "examples": [
+          {
+            "id": "eg-park-1",
+            "en": "The park is big.",
+            "az": "Park böyükdür.",
+            "highlight": "park",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-park-2",
+            "en": "We walk in the park.",
+            "az": "Biz parkda gəzirik.",
+            "highlight": "park",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["city park", "walk in the park"],
+    "image": { "kind": "emoji", "value": "1f3de", "altAz": "ağac və çay olan park" },
+    "cognate": "true",
+    "noteAz": "Uzun «aa» səsi: paark. Amerikada r aydın deyilir, Britaniyada r səsi düşür: paak.",
+    "themes": ["travel", "nature"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-passport",
+    "kind": "word",
+    "lemma": "passport",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈpæspɔːrt/", "uk": "/ˈpɑːspɔːt/" },
+    "respellAz": { "us": "ˈpəspoort", "uk": "ˈpaaspoot" },
+    "forms": { "plural": "passports" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["pasport"],
+        "examples": [
+          {
+            "id": "eg-passport-1",
+            "en": "Where is my passport?",
+            "az": "Pasportum haradadır?",
+            "highlight": "passport",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-passport-2",
+            "en": "Kamran has a new passport.",
+            "az": "Kamranın yeni pasportu var.",
+            "highlight": "passport",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["passport control", "a new passport"],
+    "image": { "kind": "emoji", "value": "1f6c2", "altAz": "pasport yoxlaması işarəsi" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: PƏS-poort, sonda yox. Sondakı «port» uzun «oo» səsi ilə deyilir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-metro",
+    "kind": "word",
+    "lemma": "metro",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈmetroʊ/", "uk": "/ˈmetrəʊ/" },
+    "respellAz": { "us": "ˈmetrou" },
+    "forms": { "plural": "metros" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["metro"],
+        "usukNote": "Londonda metroya Tube və ya Underground deyirlər, Nyu-Yorkda isə subway.",
+        "examples": [
+          {
+            "id": "eg-metro-1",
+            "en": "Baku has a metro.",
+            "az": "Bakıda metro var.",
+            "highlight": "metro",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-metro-2",
+            "en": "The metro is fast.",
+            "az": "Metro sürətlidir.",
+            "highlight": "metro",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["metro station", "take the metro"],
+    "image": { "kind": "emoji", "value": "1f687", "altAz": "metro qatarı" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: MET-rou, sonda yox. Son səs «o» yox, «ou» kimidir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bus",
+    "kind": "word",
+    "lemma": "bus",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/bʌs/", "uk": "/bʌs/" },
+    "respellAz": { "us": "bas" },
+    "forms": { "plural": "buses" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["avtobus"],
+        "examples": [
+          {
+            "id": "eg-bus-1",
+            "en": "The bus is late.",
+            "az": "Avtobus gecikir.",
+            "highlight": "bus",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-bus-2",
+            "en": "Leyla takes the bus.",
+            "az": "Leyla avtobusla gedir.",
+            "highlight": "bus",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["bus stop", "take the bus"],
+    "image": { "kind": "emoji", "value": "1f68c", "altAz": "avtobus" },
+    "cognate": "partial",
+    "noteAz": "Azərbaycanca «avtobus» deyirik. İngiliscədə qısa bus var, u səsi isə «a» kimidir: bas.",
+    "themes": ["travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-station",
+    "kind": "word",
+    "lemma": "station",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈsteɪʃən/", "uk": "/ˈsteɪʃən/" },
+    "respellAz": { "us": "ˈsteyşın" },
+    "forms": { "plural": "stations" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["stansiya", "vağzal"],
+        "examples": [
+          {
+            "id": "eg-station-1",
+            "en": "Where is the station?",
+            "az": "Stansiya haradadır?",
+            "highlight": "station",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-station-2",
+            "en": "The metro station is near.",
+            "az": "Metro stansiyası yaxındadır.",
+            "highlight": "station",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["metro station", "bus station", "train station"],
+    "image": { "kind": "emoji", "value": "1f689", "altAz": "stansiyada qatar" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: STEY-şın. Əvvələ i əlavə etmə: «istation» yox, st ilə başla.",
+    "themes": ["travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bank",
+    "kind": "word",
+    "lemma": "bank",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/bæŋk/", "uk": "/bæŋk/" },
+    "respellAz": { "us": "bəŋk" },
+    "forms": { "plural": "banks" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["bank"],
+        "examples": [
+          {
+            "id": "eg-bank-1",
+            "en": "The bank is near.",
+            "az": "Bank yaxındadır.",
+            "highlight": "bank",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-bank-2",
+            "en": "Kamran is at the bank.",
+            "az": "Kamran bankdadır.",
+            "highlight": "bank",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["bank card", "bank account"],
+    "image": { "kind": "emoji", "value": "1f3e6", "altAz": "bank binası" },
+    "cognate": "true",
+    "noteAz": "«a» səsi «ə» kimidir və n burunda deyilir: bəŋk. Azərbaycanca tələffüzdən fərqlənir.",
+    "themes": ["money", "travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-restaurant",
+    "kind": "word",
+    "lemma": "restaurant",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈrestərɑːnt/", "uk": "/ˈrestrɒnt/" },
+    "respellAz": { "us": "ˈrestıraant", "uk": "ˈrestront" },
+    "forms": { "plural": "restaurants" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["restoran"],
+        "examples": [
+          {
+            "id": "eg-restaurant-1",
+            "en": "The restaurant is in Baku.",
+            "az": "Restoran Bakıdadır.",
+            "highlight": "restaurant",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-restaurant-2",
+            "en": "We eat at a restaurant.",
+            "az": "Biz restoranda yemək yeyirik.",
+            "highlight": "restaurant",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["a good restaurant", "restaurant menu"],
+    "image": { "kind": "emoji", "value": "1f374", "altAz": "çəngəl və bıçaq" },
+    "cognate": "true",
+    "noteAz": "Yazılışa diqqət: restaurant (au var). Vurğu birinci hecadadır: RES-tı-raant.",
+    "themes": ["food", "travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-internet",
+    "kind": "word",
+    "lemma": "internet",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈɪntərnet/", "uk": "/ˈɪntənet/" },
+    "respellAz": { "us": "ˈintırnet", "uk": "ˈintınet" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["internet"],
+        "examples": [
+          {
+            "id": "eg-internet-1",
+            "en": "The internet is fast.",
+            "az": "İnternet sürətlidir.",
+            "highlight": "internet",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-internet-2",
+            "en": "I use the internet.",
+            "az": "Mən internetdən istifadə edirəm.",
+            "highlight": "internet",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["internet cafe", "fast internet"],
+    "image": { "kind": "emoji", "value": "1f310", "altAz": "yer kürəsi və xətlər" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: IN-tır-net, sonda yox. Sözün ortasındakı e zəif deyilir.",
+    "themes": ["it"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-computer",
+    "kind": "word",
+    "lemma": "computer",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/kəmˈpjuːtər/", "uk": "/kəmˈpjuːtə/" },
+    "respellAz": { "us": "kımˈpyuutır", "uk": "kımˈpyuutı" },
+    "forms": { "plural": "computers" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["kompüter"],
+        "examples": [
+          {
+            "id": "eg-computer-1",
+            "en": "My computer is new.",
+            "az": "Mənim kompüterim yenidir.",
+            "highlight": "computer",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-computer-2",
+            "en": "I work on a computer.",
+            "az": "Mən kompüterdə işləyirəm.",
+            "highlight": "computer",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["computer game", "work on a computer"],
+    "image": { "kind": "emoji", "value": "1f4bb", "altAz": "noutbuk" },
+    "cognate": "true",
+    "noteAz": "Vurğu ortadadır: kım-PYUU-tır. «kompüTER» demə.",
+    "themes": ["it"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-robot",
+    "kind": "word",
+    "lemma": "robot",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈroʊbɑːt/", "uk": "/ˈrəʊbɒt/" },
+    "respellAz": { "us": "ˈroubaat", "uk": "ˈroubot" },
+    "forms": { "plural": "robots" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["robot"],
+        "examples": [
+          {
+            "id": "eg-robot-1",
+            "en": "This robot is funny.",
+            "az": "Bu robot gülməlidir.",
+            "highlight": "robot",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-robot-2",
+            "en": "Kamran has a robot.",
+            "az": "Kamranın robotu var.",
+            "highlight": "robot",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["toy robot", "a small robot"],
+    "image": { "kind": "emoji", "value": "1f916", "altAz": "robot üzü" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: ROU-baat, sonda yox. İlk səs «o» yox, «ou» kimidir.",
+    "themes": ["it"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-radio",
+    "kind": "word",
+    "lemma": "radio",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈreɪdioʊ/", "uk": "/ˈreɪdiəʊ/" },
+    "respellAz": { "us": "ˈreydiou" },
+    "forms": { "plural": "radios" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["radio"],
+        "examples": [
+          {
+            "id": "eg-radio-1",
+            "en": "The radio is on.",
+            "az": "Radio açıqdır.",
+            "highlight": "radio",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-radio-2",
+            "en": "Kamran listens to the radio.",
+            "az": "Kamran radioya qulaq asır.",
+            "highlight": "radio",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["on the radio", "radio station"],
+    "image": { "kind": "emoji", "value": "1f4fb", "altAz": "radio" },
+    "cognate": "true",
+    "noteAz": "İlk hecada «ey» səsi var: REY-di-ou. «Ra-dio» kimi oxuma. Vurğu birinci hecadadır.",
+    "themes": ["music", "culture"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-camera",
+    "kind": "word",
+    "lemma": "camera",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈkæmərə/", "uk": "/ˈkæmərə/" },
+    "respellAz": { "us": "ˈkəmırı" },
+    "forms": { "plural": "cameras" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["kamera", "fotoaparat"],
+        "examples": [
+          {
+            "id": "eg-camera-1",
+            "en": "Leyla has a camera.",
+            "az": "Leylanın kamerası var.",
+            "highlight": "camera",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-camera-2",
+            "en": "This camera is small.",
+            "az": "Bu kamera kiçikdir.",
+            "highlight": "camera",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["digital camera", "a new camera"],
+    "image": { "kind": "emoji", "value": "1f4f7", "altAz": "fotoaparat" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: KƏM-ı-rı. a səsi «ə» kimidir, ortadakı e zəif deyilir.",
+    "themes": ["it", "culture"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-photo",
+    "kind": "word",
+    "lemma": "photo",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈfoʊtoʊ/", "uk": "/ˈfəʊtəʊ/" },
+    "respellAz": { "us": "ˈfoutou" },
+    "forms": { "plural": "photos" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["foto", "şəkil"],
+        "examples": [
+          {
+            "id": "eg-photo-1",
+            "en": "This photo is from Baku.",
+            "az": "Bu şəkil Bakıdandır.",
+            "highlight": "photo",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-photo-2",
+            "en": "Leyla takes a photo.",
+            "az": "Leyla şəkil çəkir.",
+            "highlight": "photo",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["take a photo", "photo album"],
+    "family": ["photograph", "photographer"],
+    "image": { "kind": "emoji", "value": "1f5bc", "altAz": "çərçivədə şəkil" },
+    "cognate": "true",
+    "noteAz": "«ph» səsi f kimidir: FOU-tou. Vurğu birinci hecadadır. Son səs «o» yox, «ou» kimidir.",
+    "themes": ["it", "culture"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-program",
+    "kind": "word",
+    "lemma": "program",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈproʊɡræm/", "uk": "/ˈprəʊɡræm/" },
+    "respellAz": { "us": "ˈprouqrəm" },
+    "forms": { "plural": "programs" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["proqram"],
+        "usukNote": "Britaniyada televiziya proqramı programme yazılır. Kompüter proqramı isə hər yerdə program-dır.",
+        "examples": [
+          {
+            "id": "eg-program-1",
+            "en": "Kamran writes a program.",
+            "az": "Kamran proqram yazır.",
+            "highlight": "program",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-program-2",
+            "en": "This program is new.",
+            "az": "Bu proqram yenidir.",
+            "highlight": "program",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["computer program", "TV program"],
+    "family": ["programmer", "programming"],
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: PROU-qrəm, sonda yox. İlk hecada «prou» deyilir.",
+    "themes": ["it"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-code",
+    "kind": "word",
+    "lemma": "code",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/koʊd/", "uk": "/kəʊd/" },
+    "respellAz": { "us": "koud" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["kod"],
+        "examples": [
+          {
+            "id": "eg-code-1",
+            "en": "Kamran writes code.",
+            "az": "Kamran kod yazır.",
+            "highlight": "code",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-code-2",
+            "en": "This code is fast.",
+            "az": "Bu kod sürətlidir.",
+            "highlight": "code",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["write code", "code review"],
+    "cognate": "true",
+    "noteAz": "«o» hərfi «ou» kimi oxunur: koud. Sondakı e səssizdir, d səsi aydın deyilir.",
+    "themes": ["it"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-file",
+    "kind": "word",
+    "lemma": "file",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/faɪl/", "uk": "/faɪl/" },
+    "respellAz": { "us": "fayl" },
+    "forms": { "plural": "files" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["fayl"],
+        "examples": [
+          {
+            "id": "eg-file-1",
+            "en": "This file is big.",
+            "az": "Bu fayl böyükdür.",
+            "highlight": "file",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-file-2",
+            "en": "Open the file.",
+            "az": "Faylı aç.",
+            "highlight": "file",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["open a file", "a big file"],
+    "image": { "kind": "emoji", "value": "1f4c4", "altAz": "sənəd vərəqi" },
+    "cognate": "true",
+    "noteAz": "Yazılış file, oxunuş fayl: i hərfi «ay» kimi oxunur. Sondakı e səssizdir.",
+    "themes": ["it"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-server",
+    "kind": "word",
+    "lemma": "server",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈsɜːrvər/", "uk": "/ˈsɜːvə/" },
+    "respellAz": { "us": "ˈsörvır", "uk": "ˈsövı" },
+    "forms": { "plural": "servers" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["server"],
+        "examples": [
+          {
+            "id": "eg-server-1",
+            "en": "The server is fast.",
+            "az": "Server sürətlidir.",
+            "highlight": "server",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-server-2",
+            "en": "Our server is in London.",
+            "az": "Serverimiz Londondadır.",
+            "highlight": "server",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["web server", "a fast server"],
+    "cognate": "true",
+    "noteAz": "«er» səsi «ö» kimidir: SÖR-vır. Vurğu birinci hecadadır.",
+    "themes": ["it"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-music",
+    "kind": "word",
+    "lemma": "music",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈmjuːzɪk/", "uk": "/ˈmjuːzɪk/" },
+    "respellAz": { "us": "ˈmyuuzik" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["musiqi"],
+        "examples": [
+          {
+            "id": "eg-music-1",
+            "en": "Leyla loves music.",
+            "az": "Leyla musiqini sevir.",
+            "highlight": "music",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-music-2",
+            "en": "This music is good.",
+            "az": "Bu musiqi yaxşıdır.",
+            "highlight": "music",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["listen to music", "pop music", "live music"],
+    "family": ["musician", "musical"],
+    "image": { "kind": "emoji", "value": "1f3b5", "altAz": "musiqi notu" },
+    "cognate": "true",
+    "noteAz": "«mu» hissəsi «myuu» deyilir: MYUU-zik. Sondakı c hərfi k kimi oxunur. Qarşısında a işlənmir.",
+    "themes": ["music"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-guitar",
+    "kind": "word",
+    "lemma": "guitar",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ɡɪˈtɑːr/", "uk": "/ɡɪˈtɑː/" },
+    "respellAz": { "us": "giˈtaar", "uk": "giˈtaa" },
+    "forms": { "plural": "guitars" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["gitara"],
+        "examples": [
+          {
+            "id": "eg-guitar-1",
+            "en": "Kamran plays the guitar.",
+            "az": "Kamran gitara çalır.",
+            "highlight": "guitar",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-guitar-2",
+            "en": "This is a new guitar.",
+            "az": "Bu yeni gitaradır.",
+            "highlight": "guitar",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["play the guitar", "electric guitar"],
+    "family": ["guitarist"],
+    "image": { "kind": "emoji", "value": "1f3b8", "altAz": "gitara" },
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: gi-TAAR. Azərbaycanca «gitara» üç hecalıdır, ingiliscə iki hecalıdır.",
+    "themes": ["music"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-piano",
+    "kind": "word",
+    "lemma": "piano",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/piˈænoʊ/", "uk": "/piˈænəʊ/" },
+    "respellAz": { "us": "piˈənou" },
+    "forms": { "plural": "pianos" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["piano"],
+        "examples": [
+          {
+            "id": "eg-piano-1",
+            "en": "Leyla plays the piano.",
+            "az": "Leyla pianoda çalır.",
+            "highlight": "piano",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-piano-2",
+            "en": "The piano is old.",
+            "az": "Piano köhnədir.",
+            "highlight": "piano",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["play the piano", "piano lesson"],
+    "family": ["pianist"],
+    "image": { "kind": "emoji", "value": "1f3b9", "altAz": "piano klavişləri" },
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: pi-Ə-nou. a səsi «ə» kimidir. Son səs «ou» kimidir.",
+    "themes": ["music"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-concert",
+    "kind": "word",
+    "lemma": "concert",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈkɑːnsərt/", "uk": "/ˈkɒnsət/" },
+    "respellAz": { "us": "ˈkaansırt", "uk": "ˈkonsıt" },
+    "forms": { "plural": "concerts" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["konsert"],
+        "examples": [
+          {
+            "id": "eg-concert-1",
+            "en": "The concert is tonight.",
+            "az": "Konsert bu axşamdır.",
+            "highlight": "concert",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-concert-2",
+            "en": "Leyla has a concert.",
+            "az": "Leylanın konserti var.",
+            "highlight": "concert",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["live concert", "go to a concert"],
+    "image": { "kind": "emoji", "value": "1f3a4", "altAz": "mikrofon və notlar" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: KAAN-sırt, sonda yox. Sondakı e zəif deyilir.",
+    "themes": ["music"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-album",
+    "kind": "word",
+    "lemma": "album",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈælbəm/", "uk": "/ˈælbəm/" },
+    "respellAz": { "us": "ˈəlbım" },
+    "forms": { "plural": "albums" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["albom"],
+        "examples": [
+          {
+            "id": "eg-album-1",
+            "en": "This album is new.",
+            "az": "Bu albom yenidir.",
+            "highlight": "album",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-album-2",
+            "en": "Leyla has an album.",
+            "az": "Leylanın albomu var.",
+            "highlight": "album",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["new album", "photo album"],
+    "image": { "kind": "emoji", "value": "1f4bf", "altAz": "disk" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: ƏL-bım. a səsi «ə» kimidir. Sait səsi ilə başlayır: an album.",
+    "themes": ["music"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-studio",
+    "kind": "word",
+    "lemma": "studio",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈstuːdioʊ/", "uk": "/ˈstjuːdiəʊ/" },
+    "respellAz": { "us": "ˈstuudiou", "uk": "ˈstyuudiou" },
+    "forms": { "plural": "studios" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["studiya"],
+        "examples": [
+          {
+            "id": "eg-studio-1",
+            "en": "Leyla is in the studio.",
+            "az": "Leyla studiyadadır.",
+            "highlight": "studio",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-studio-2",
+            "en": "The studio is small.",
+            "az": "Studiya kiçikdir.",
+            "highlight": "studio",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["music studio", "film studio"],
+    "image": { "kind": "emoji", "value": "1f3a7", "altAz": "qulaqlıq və notlar" },
+    "cognate": "true",
+    "noteAz": "«st» ilə başla, əvvələ i əlavə etmə: «istudio» yox. Vurğu birinci hecadadır: STUU-di-ou.",
+    "themes": ["music", "film"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-film",
+    "kind": "word",
+    "lemma": "film",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/fɪlm/", "uk": "/fɪlm/" },
+    "respellAz": { "us": "film" },
+    "forms": { "plural": "films" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["film"],
+        "usukNote": "Britaniyada çox vaxt film, Amerikada isə movie deyirlər. İkisi də düzgündür.",
+        "examples": [
+          {
+            "id": "eg-film-1",
+            "en": "This film is good.",
+            "az": "Bu film yaxşıdır.",
+            "highlight": "film",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-film-2",
+            "en": "We watch a film.",
+            "az": "Biz film izləyirik.",
+            "highlight": "film",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["watch a film", "film star"],
+    "image": { "kind": "emoji", "value": "1f3ac", "altAz": "klaket" },
+    "cognate": "true",
+    "noteAz": "Bir hecalıdır: film. l və m arasına sait qoyma: «filim» yox.",
+    "themes": ["film"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cinema",
+    "kind": "word",
+    "lemma": "cinema",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈsɪnəmə/", "uk": "/ˈsɪnəmə/" },
+    "respellAz": { "us": "ˈsinımı" },
+    "forms": { "plural": "cinemas" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["kino", "kinoteatr"],
+        "usukNote": "Amerikada cinema əvəzinə çox vaxt movie theater və ya the movies deyirlər.",
+        "examples": [
+          {
+            "id": "eg-cinema-1",
+            "en": "We go to the cinema.",
+            "az": "Biz kinoya gedirik.",
+            "highlight": "cinema",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-cinema-2",
+            "en": "The cinema is near.",
+            "az": "Kinoteatr yaxındadır.",
+            "highlight": "cinema",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["go to the cinema", "cinema ticket"],
+    "image": { "kind": "emoji", "value": "1f3a6", "altAz": "kino işarəsi" },
+    "cognate": "partial",
+    "noteAz": "«c» hərfi burada «s» kimi oxunur: SİN-ı-mı. Azərbaycanca «kino» deyirik.",
+    "themes": ["film"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-magazine",
+    "kind": "word",
+    "lemma": "magazine",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈmæɡəziːn/", "uk": "/ˌmæɡəˈziːn/" },
+    "respellAz": { "us": "ˈməqıziin", "uk": "məqıˈziin" },
+    "forms": { "plural": "magazines" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["jurnal"],
+        "usukNote": "Vurğu fərqlidir: Amerikada MƏ-qı-ziin, Britaniyada mə-qı-ZİİN.",
+        "examples": [
+          {
+            "id": "eg-magazine-1",
+            "en": "I read a music magazine.",
+            "az": "Mən musiqi jurnalı oxuyuram.",
+            "highlight": "magazine",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-magazine-2",
+            "en": "The magazine is on the table.",
+            "az": "Jurnal masanın üstündədir.",
+            "highlight": "magazine",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["music magazine", "fashion magazine"],
+    "image": { "kind": "emoji", "value": "1f4f0", "altAz": "çap olunmuş qəzet və ya jurnal" },
+    "falseFriend": {
+      "trapAz": "Mağaza",
+      "noteAz": "Magazine mağaza deyil, jurnaldır! Mağaza ingiliscə shop və ya store-dur."
+    },
+    "cognate": "false",
+    "themes": ["culture", "music"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-museum",
+    "kind": "word",
+    "lemma": "museum",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/mjuˈziːəm/", "uk": "/mjuˈziːəm/" },
+    "respellAz": { "us": "myuˈziiım" },
+    "forms": { "plural": "museums" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["muzey"],
+        "examples": [
+          {
+            "id": "eg-museum-1",
+            "en": "The museum is in Baku.",
+            "az": "Muzey Bakıdadır.",
+            "highlight": "museum",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-museum-2",
+            "en": "We go to a museum.",
+            "az": "Biz muzeyə gedirik.",
+            "highlight": "museum",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["art museum", "go to a museum"],
+    "image": { "kind": "emoji", "value": "1f3db", "altAz": "sütunlu bina" },
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: myu-ZII-ım. Üç hecalıdır, «muzey» isə iki hecalıdır.",
+    "themes": ["culture", "travel"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-football",
+    "kind": "word",
+    "lemma": "football",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈfʊtbɔːl/", "uk": "/ˈfʊtbɔːl/" },
+    "respellAz": { "us": "ˈfutbool" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["futbol"],
+        "usukNote": "Amerikada football Amerika futbolu deməkdir. Bizim bildiyimiz futbola orada soccer deyirlər.",
+        "examples": [
+          {
+            "id": "eg-football-1",
+            "en": "We play football.",
+            "az": "Biz futbol oynayırıq.",
+            "highlight": "football",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-football-2",
+            "en": "Football is fun.",
+            "az": "Futbol maraqlıdır.",
+            "highlight": "Football",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["play football", "football match"],
+    "image": { "kind": "emoji", "value": "26bd", "altAz": "futbol topu" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: FUT-bool. İki sözdən ibarətdir: foot (ayaq) + ball (top).",
+    "themes": ["culture"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tennis",
+    "kind": "word",
+    "lemma": "tennis",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈtenɪs/", "uk": "/ˈtenɪs/" },
+    "respellAz": { "us": "ˈtenis" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["tennis"],
+        "examples": [
+          {
+            "id": "eg-tennis-1",
+            "en": "Leyla plays tennis.",
+            "az": "Leyla tennis oynayır.",
+            "highlight": "tennis",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-tennis-2",
+            "en": "I like tennis.",
+            "az": "Mən tennisi sevirəm.",
+            "highlight": "tennis",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["play tennis", "tennis court"],
+    "image": { "kind": "emoji", "value": "1f3be", "altAz": "tennis topu" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: TE-nis. Yazılışda iki n var, amma n bir dəfə deyilir.",
+    "themes": ["culture"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pizza",
+    "kind": "word",
+    "lemma": "pizza",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈpiːtsə/", "uk": "/ˈpiːtsə/" },
+    "respellAz": { "us": "ˈpiitsı" },
+    "forms": { "plural": "pizzas" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["pitsa"],
+        "examples": [
+          {
+            "id": "eg-pizza-1",
+            "en": "I like pizza.",
+            "az": "Mən pitsanı sevirəm.",
+            "highlight": "pizza",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-pizza-2",
+            "en": "This pizza is hot.",
+            "az": "Bu pitsa istidir.",
+            "highlight": "pizza",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["pizza slice", "order a pizza"],
+    "image": { "kind": "emoji", "value": "1f355", "altAz": "pitsa dilimi" },
+    "cognate": "true",
+    "noteAz": "«zz» səsi «ts» kimidir: PİİT-sı. Yazılış pizza, oxunuş piitsı.",
+    "themes": ["food"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-coffee",
+    "kind": "word",
+    "lemma": "coffee",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈkɔːfi/", "uk": "/ˈkɒfi/" },
+    "respellAz": { "us": "ˈkoofi", "uk": "ˈkofi" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["qəhvə", "kofe"],
+        "examples": [
+          {
+            "id": "eg-coffee-1",
+            "en": "Kamran drinks coffee.",
+            "az": "Kamran qəhvə içir.",
+            "highlight": "coffee",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-coffee-2",
+            "en": "The coffee is good.",
+            "az": "Qəhvə yaxşıdır.",
+            "highlight": "coffee",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["a cup of coffee", "coffee shop"],
+    "image": { "kind": "emoji", "value": "2615", "altAz": "qəhvə fincanı" },
+    "cognate": "partial",
+    "noteAz": "Yazılışda iki f var, amma f bir dəfə deyilir: KOO-fi. Vurğu birinci hecadadır.",
+    "themes": ["food"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sandwich",
+    "kind": "word",
+    "lemma": "sandwich",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈsænwɪtʃ/", "uk": "/ˈsænwɪdʒ/" },
+    "respellAz": { "us": "ˈsənwiç", "uk": "ˈsənwic" },
+    "forms": { "plural": "sandwiches" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["sendviç"],
+        "examples": [
+          {
+            "id": "eg-sandwich-1",
+            "en": "This sandwich is big.",
+            "az": "Bu sendviç böyükdür.",
+            "highlight": "sandwich",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-sandwich-2",
+            "en": "I eat a sandwich.",
+            "az": "Mən sendviç yeyirəm.",
+            "highlight": "sandwich",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["cheese sandwich", "chicken sandwich"],
+    "image": { "kind": "emoji", "value": "1f96a", "altAz": "sendviç" },
+    "cognate": "true",
+    "noteAz": "«a» səsi «ə» kimidir: SƏN-wiç. Sondakı ch səsi «ç» kimidir. w-ni dodaqlarla de.",
+    "themes": ["food"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-burger",
+    "kind": "word",
+    "lemma": "burger",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈbɜːrɡər/", "uk": "/ˈbɜːɡə/" },
+    "respellAz": { "us": "ˈbörqır", "uk": "ˈböqı" },
+    "forms": { "plural": "burgers" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["burger", "hamburger"],
+        "examples": [
+          {
+            "id": "eg-burger-1",
+            "en": "I want a burger.",
+            "az": "Burger istəyirəm.",
+            "highlight": "burger",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-burger-2",
+            "en": "This burger is good.",
+            "az": "Bu burger dadlıdır.",
+            "highlight": "burger",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["chicken burger", "burger and fries"],
+    "image": { "kind": "emoji", "value": "1f354", "altAz": "burger" },
+    "cognate": "true",
+    "noteAz": "«ur» səsi «ö» kimidir: BÖR-qır. Vurğu birinci hecadadır.",
+    "themes": ["food"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-chocolate",
+    "kind": "word",
+    "lemma": "chocolate",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈtʃɔːklət/", "uk": "/ˈtʃɒklət/" },
+    "respellAz": { "us": "ˈçooklıt", "uk": "ˈçoklıt" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["şokolad"],
+        "examples": [
+          {
+            "id": "eg-chocolate-1",
+            "en": "I love chocolate.",
+            "az": "Şokoladı çox sevirəm.",
+            "highlight": "chocolate",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-chocolate-2",
+            "en": "This chocolate is sweet.",
+            "az": "Bu şokolad şirindir.",
+            "highlight": "chocolate",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["hot chocolate", "dark chocolate"],
+    "image": { "kind": "emoji", "value": "1f36b", "altAz": "şokolad plitəsi" },
+    "cognate": "true",
+    "noteAz": "«ch» səsi «ç» kimi deyilir, «ş» kimi yox: ÇOOK-lıt. Ortadakı o adətən deyilmir.",
+    "themes": ["food"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lemon",
+    "kind": "word",
+    "lemma": "lemon",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈlemən/", "uk": "/ˈlemən/" },
+    "respellAz": { "us": "ˈlemın" },
+    "forms": { "plural": "lemons" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["limon"],
+        "examples": [
+          {
+            "id": "eg-lemon-1",
+            "en": "Nene has a lemon.",
+            "az": "Nənənin limonu var.",
+            "highlight": "lemon",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-lemon-2",
+            "en": "The lemon is on the table.",
+            "az": "Limon masanın üstündədir.",
+            "highlight": "lemon",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["lemon tea", "lemon juice"],
+    "image": { "kind": "emoji", "value": "1f34b", "altAz": "limon" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: LE-mın. Sondakı «on» zəif deyilir, «limon» kimi yox.",
+    "themes": ["food"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-salad",
+    "kind": "word",
+    "lemma": "salad",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/ˈsæləd/", "uk": "/ˈsæləd/" },
+    "respellAz": { "us": "ˈsəlıd" },
+    "forms": { "plural": "salads" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["salat"],
+        "examples": [
+          {
+            "id": "eg-salad-1",
+            "en": "I eat salad.",
+            "az": "Mən salat yeyirəm.",
+            "highlight": "salad",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-salad-2",
+            "en": "This salad is fresh.",
+            "az": "Bu salat təzədir.",
+            "highlight": "salad",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["green salad", "fruit salad"],
+    "image": { "kind": "emoji", "value": "1f957", "altAz": "salat qabı" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: SƏ-lıd. a səsi «ə» kimidir. Sonda d səsi var, «salat» kimi t yox.",
+    "themes": ["food"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-banana",
+    "kind": "word",
+    "lemma": "banana",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/bəˈnænə/", "uk": "/bəˈnɑːnə/" },
+    "respellAz": { "us": "bıˈnənı", "uk": "bıˈnaanı" },
+    "forms": { "plural": "bananas" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["banan"],
+        "examples": [
+          {
+            "id": "eg-banana-1",
+            "en": "Kamran eats a banana.",
+            "az": "Kamran banan yeyir.",
+            "highlight": "banana",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-banana-2",
+            "en": "This banana is good.",
+            "az": "Bu banan dadlıdır.",
+            "highlight": "banana",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": ["banana shake", "a bunch of bananas"],
+    "image": { "kind": "emoji", "value": "1f34c", "altAz": "banan" },
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: bı-NƏ-nı. Üç hecalıdır, azərbaycanca «banan» isə iki hecalıdır.",
+    "themes": ["food"],
+    "introducedIn": "u-a0-03",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

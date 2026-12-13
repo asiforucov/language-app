@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-05-1", "level": "A2", "unitId": "u-a2-05",
+    "scenarioAz": "Leyla Bakıda yeni telefon seçir. Kamran Londondan video zəngdə ona kömək edir.",
+    "scenarioEn": "Leyla is choosing a new phone in Baku. Kamran helps her on a video call from London.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a2-05-1-l1", "speaker": "leyla", "en": "Kamran, I need a new phone. Can you help me?", "az": "Kamran, mənə yeni telefon lazımdır. Kömək edə bilərsən?" },
+      { "id": "dl-a2-05-1-l2", "speaker": "kamran", "en": "Sure. Which phones do you like?", "az": "Əlbəttə. Hansı telefonlar xoşuna gəlir?" },
+      { "id": "dl-a2-05-1-l3", "speaker": "leyla", "en": "Phone A and Phone B. Phone A is cheaper than Phone B.", "az": "A telefonu və B telefonu. A telefonu B telefonundan daha ucuzdur.", "chunkIds": ["ch-its-cheaper-than-the-other-one"] },
+      { "id": "dl-a2-05-1-l4", "speaker": "kamran", "en": "Is Phone B better?", "az": "B telefonu daha yaxşıdır?" },
+      { "id": "dl-a2-05-1-l5", "speaker": "leyla", "en": "Yes. The camera is better, and the screen is bigger.", "az": "Hə. Kamera daha yaxşıdır, ekran da daha böyükdür." },
+      { "id": "dl-a2-05-1-l6", "speaker": "kamran", "en": "What about the battery?", "az": "Bəs batareya?" },
+      { "id": "dl-a2-05-1-l7", "speaker": "leyla", "en": "The battery is better on Phone A.", "az": "Batareya A telefonunda daha yaxşıdır." },
+      { "id": "dl-a2-05-1-l8", "speaker": "kamran", "en": "OK. What's the most important thing for you?", "az": "Yaxşı. Sənin üçün ən vacib şey nədir?", "chunkIds": ["ch-whats-the-most-important-thing"] },
+      { "id": "dl-a2-05-1-l9", "speaker": "leyla", "en": "The battery! I work all day in the studio.", "az": "Batareya! Mən bütün gün studiyada işləyirəm." },
+      { "id": "dl-a2-05-1-l10", "speaker": "kamran", "en": "Then Phone A is a good choice. It's cheaper, and the battery is better.", "az": "Onda A telefonu yaxşı seçimdir. Həm ucuzdur, həm də batareyası daha yaxşıdır.", "chunkIds": ["ch-thats-a-good-choice"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-05-2", "level": "A2", "unitId": "u-a2-05",
+    "scenarioAz": "Onlayn English Club. Hannah suallar verir, Kamran isə Bakı ilə Londonu müqayisə edir.",
+    "scenarioEn": "Online English Club. Hannah asks questions, and Kamran compares Baku and London.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a2-05-2-l1", "speaker": "hannah", "en": "Good evening, Kamran. Today we compare cities.", "az": "Axşamın xeyir, Kamran. Bu gün şəhərləri müqayisə edirik." },
+      { "id": "dl-a2-05-2-l2", "speaker": "hannah", "en": "Is London bigger than Baku?", "az": "London Bakıdan daha böyükdür?", "chunkIds": ["ch-is-it-bigger-than-the-old-one"] },
+      { "id": "dl-a2-05-2-l3", "speaker": "kamran", "en": "Yes, it is. London is the biggest city in England.", "az": "Hə, böyükdür. London İngiltərənin ən böyük şəhəridir." },
+      { "id": "dl-a2-05-2-l4", "speaker": "hannah", "en": "That's right! Baku is the capital of Azerbaijan. Which city is more expensive?", "az": "Düzdür! Bakı Azərbaycanın paytaxtıdır. Hansı şəhər daha bahalıdır?" },
+      { "id": "dl-a2-05-2-l5", "speaker": "kamran", "en": "London is more expensive. My room here is smaller, but the price is higher.", "az": "London daha bahalıdır. Burada otağım daha kiçikdir, amma qiyməti daha yüksəkdir.", "chunkIds": ["ch-this-one-is-more-expensive-than-that-one"] },
+      { "id": "dl-a2-05-2-l6", "speaker": "hannah", "en": "Is Baku warmer than London?", "az": "Bakı Londondan daha istidir?" },
+      { "id": "dl-a2-05-2-l7", "speaker": "kamran", "en": "In summer, yes. Baku is hotter than London.", "az": "Yayda hə. Bakı Londondan daha isti olur." },
+      { "id": "dl-a2-05-2-l8", "speaker": "hannah", "en": "And which city is more exciting?", "az": "Bəs hansı şəhər daha maraqlıdır?" },
+      { "id": "dl-a2-05-2-l9", "speaker": "kamran", "en": "London is more exciting, but Baku is my home.", "az": "London daha maraqlıdır, amma Bakı mənim evimdir." },
+      { "id": "dl-a2-05-2-l10", "speaker": "hannah", "en": "Great answers, Kamran! See you next week.", "az": "Əla cavablar, Kamran! Gələn həftə görüşərik." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

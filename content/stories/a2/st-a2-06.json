@@ -1,0 +1,64 @@
+{
+  "id": "st-a2-06", "level": "A2", "unitId": "u-a2-06", "episode": 6,
+  "titleEn": "Team Lunch", "titleAz": "Komanda naharı",
+  "characters": ["narrator", "kamran", "hannah", "emma", "marcus", "olivia", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "The Orbit Labs office at lunchtime on Friday; Emma stands by the door in her coat with her notebook open; Hannah and Marcus put on their coats; Kamran holds his phone and looks curious", "characters": ["emma", "kamran", "hannah", "marcus"], "mood": "curious", "altAz": "Cümə günü nahar vaxtı Orbit Labs ofisidir. Emma paltosunu geyinib, açıq dəftəri ilə qapının yanında dayanıb. Hannah və Marcus paltolarını geyinirlər. Kamran telefonunu tutub, maraqla baxır." },
+      "paragraphs": [
+        { "id": "st-a2-06-p1", "speaker": "narrator", "en": "It's Friday, and the team has lunch at a British pub.", "az": "Cümə günüdür, komanda Britaniya pabında nahar edir." },
+        { "id": "st-a2-06-p2", "speaker": "emma", "en": "I booked a table for five. One: we walk. Two: we order. Three: we eat.", "az": "Beş nəfərlik masa sifariş etdim. Bir: piyada getmək. İki: sifariş vermək. Üç: nahar etmək." },
+        { "id": "st-a2-06-p3", "speaker": "kamran", "en": "Is a pub the same as a restaurant, Hannah?", "az": "Hannah, pab restoranla eyni şeydir?" },
+        { "id": "st-a2-06-p4", "speaker": "hannah", "en": "Not really. Come and see.", "az": "Elə də yox. Gəl, özün gör." }
+      ]
+    },
+    {
+      "scene": { "setting": "Inside a warm British pub: dark wooden tables, a long bar and a chalkboard menu on the wall; Kamran sits alone at a small table with a menu in his hands while Emma, Hannah and Marcus stand at the bar behind him", "characters": ["kamran", "marcus", "emma", "hannah"], "mood": "funny", "altAz": "İçəridə isti bir Britaniya pabıdır: tünd taxta masalar, uzun bar piştaxtası və divarda təbaşir lövhəsində menyu var. Kamran əlində menyu ilə kiçik masada tək oturub. Emma, Hannah və Marcus onun arxasında bar piştaxtasının yanında dayanıblar." },
+      "paragraphs": [
+        { "id": "st-a2-06-p5", "speaker": "narrator", "en": "Kamran sits at a table and waits. No waiter comes.", "az": "Kamran masa arxasında oturub gözləyir. Heç bir ofisiant gəlmir." },
+        { "id": "st-a2-06-p6", "speaker": "marcus", "en": "Kamran! This is a pub. You order at the bar.", "az": "Kamran! Bura pabdır. Sifarişi bar piştaxtasında verirsən." },
+        { "id": "st-a2-06-p7", "speaker": "kamran", "en": "Oh! Should I pay now?", "az": "Aha! Pulu indi ödəməliyəm?" },
+        { "id": "st-a2-06-p8", "speaker": "emma", "en": "Yes, you should. You order, then you pay.", "az": "Hə, ödəməlisən. Əvvəl sifariş verirsən, sonra ödəyirsən." }
+      ]
+    },
+    {
+      "scene": { "setting": "At the bar: the chalkboard menu lists fish and chips, chicken pie, vegetable pie, soup and cake; Kamran looks up at it with Marcus beside him while Hannah and Emma wait; Olivia, in a dark coat, comes through the door as the clock above the bar shows one o'clock", "characters": ["kamran", "marcus", "hannah", "emma", "olivia"], "mood": "lively", "altAz": "Bar piştaxtasının yanıdır. Divardakı lövhədə balıq və kartof fri, toyuqlu piroq, tərəvəzli piroq, şorba və tort yazılıb. Kamran lövhəyə baxır, Marcus onun yanındadır. Hannah və Emma növbə gözləyirlər. Bardakı saat birdir və tünd paltolu Olivia qapıdan içəri girir." },
+      "paragraphs": [
+        { "id": "st-a2-06-p9", "speaker": "kamran", "en": "Marcus, what should I order?", "az": "Marcus, nə sifariş verim?" },
+        { "id": "st-a2-06-p10", "speaker": "marcus", "en": "You should try the fish and chips. In America, we say fries.", "az": "Balıq və kartof fri yeməyini sınamalısan. Amerikada isə «fries» deyirik." },
+        { "id": "st-a2-06-p11", "speaker": "hannah", "en": "I'm vegetarian, so I'm having the vegetable pie.", "az": "Mən vegetarianam, ona görə tərəvəzli piroq götürürəm." },
+        { "id": "st-a2-06-p12", "speaker": "marcus", "en": "I'm allergic to nuts, so I always ask about the dessert.", "az": "Qoz-fındığa allergiyam var, ona görə desert barədə həmişə soruşuram." },
+        { "id": "st-a2-06-p13", "speaker": "narrator", "en": "At one o'clock, Olivia comes in. She is never late.", "az": "Saat birdə Olivia içəri girir. O, heç vaxt gecikmir." },
+        { "id": "st-a2-06-p14", "speaker": "olivia", "en": "Good afternoon. Lunch is on me today.", "az": "Gününüz xeyir. Bu gün nahar məndən." },
+        { "id": "st-a2-06-p15", "speaker": "marcus", "en": "Then I'm having two desserts!", "az": "Onda mən iki desert götürürəm!" },
+        { "id": "st-a2-06-p16", "speaker": "olivia", "en": "I can hear you, Marcus.", "az": "Eşidirəm, Marcus." }
+      ]
+    },
+    {
+      "scene": { "setting": "The team at one big table: plates of fish and chips and a vegetable pie, and a black coffee for Olivia; Kamran holds a fork over his chips, Marcus holds a dessert menu with a big grin, Emma writes in her notebook and Hannah smiles", "characters": ["kamran", "marcus", "emma", "olivia", "hannah"], "mood": "warm", "altAz": "Komanda böyük bir masa arxasındadır. Masada balıq və kartof fri, tərəvəzli piroq və Olivia üçün qara qəhvə var. Kamran çəngəli kartof frinin üstündə tutub. Marcus geniş təbəssümlə desert menyusuna baxır, Emma dəftərinə yazır, Hannah gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a2-06-p17", "speaker": "narrator", "en": "Then the food comes. Kamran tastes his fish and chips.", "az": "Sonra yemək gəlir. Kamran balıq və kartof frinin dadına baxır." },
+        { "id": "st-a2-06-p18", "speaker": "kamran", "en": "It tastes great! You were right, Marcus.", "az": "Dadı əladır! Haqlı idin, Marcus." },
+        { "id": "st-a2-06-p19", "speaker": "marcus", "en": "I know. You should always listen to me.", "az": "Bilirəm. Mənə həmişə qulaq asmalısan." },
+        { "id": "st-a2-06-p20", "speaker": "emma", "en": "Four: say thank you to Olivia.", "az": "Dörd: Oliviaya təşəkkür etmək." },
+        { "id": "st-a2-06-p21", "speaker": "narrator", "en": "Everyone says thank you. Olivia smiles. It's a very small smile.", "az": "Hamı təşəkkür edir. Olivia gülümsəyir. Çox kiçik bir təbəssümdür." },
+        { "id": "st-a2-06-p22", "speaker": "olivia", "en": "You are welcome. Enjoy your meal.", "az": "Dəyməz. Nuş olsun." }
+      ]
+    },
+    {
+      "scene": { "setting": "Evening in Kamran's small room: a big green salad next to his laptop; Leyla smiles on the screen, and behind her Nene holds up a wooden spoon in the kitchen in Baku", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Axşamdır, Kamranın kiçik otağıdır. Noutbukun yanında böyük yaşıl salat var. Ekranda Leyla gülümsəyir, onun arxasında Bakıdakı mətbəxdə Nənə taxta qaşıq yellədir." },
+      "paragraphs": [
+        { "id": "st-a2-06-p23", "speaker": "narrator", "en": "In the evening, Kamran calls Baku.", "az": "Axşam Kamran Bakıya zəng edir." },
+        { "id": "st-a2-06-p24", "speaker": "leyla", "en": "So, did you like British food?", "az": "Bəs Britaniya yeməkləri xoşuna gəldi?" },
+        { "id": "st-a2-06-p25", "speaker": "kamran", "en": "Yes! I had fish and chips. It was delicious.", "az": "Hə! Balıq və kartof fri yedim. Çox dadlı idi." },
+        { "id": "st-a2-06-p26", "speaker": "leyla", "en": "Nene is asking: did you eat any vegetables?", "az": "Nənə soruşur: tərəvəz yedin?" },
+        { "id": "st-a2-06-p27", "speaker": "kamran", "en": "Chips are potatoes, Nene!", "az": "Kartof fri də kartofdur, Nənə!" },
+        { "id": "st-a2-06-p28", "speaker": "leyla", "en": "Nene says: You should eat vegetables every day.", "az": "Nənə deyir: Hər gün tərəvəz yeməlisən." },
+        { "id": "st-a2-06-p29", "speaker": "kamran", "en": "OK, OK. Look, I'm eating a salad right now.", "az": "Yaxşı, yaxşı. Bax, elə indi salat yeyirəm." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-06-001", "ex-a2-06-031"],
+  "newWordIds": ["w-british", "w-food", "w-pub", "w-bar", "w-vegetarian", "w-vegetable", "w-allergic", "w-nut", "w-dessert", "w-taste", "w-fish", "w-chips", "w-potato", "w-meal"],
+  "targetForms": ["Should I pay now?", "Yes, you should", "What should I order?", "You should try the fish and chips", "You should always listen to me", "You should eat vegetables every day", "Lunch is on me today", "I'm vegetarian, so I'm having the vegetable pie"]
+}

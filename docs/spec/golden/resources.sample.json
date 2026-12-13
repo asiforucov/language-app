@@ -1,0 +1,78 @@
+[
+  {
+    "id": "r-yt-bbc-learning-english", "type": "youtube-channel", "title": "BBC Learning English", "creator": "BBC",
+    "searchUrl": "https://www.youtube.com/results?search_query=BBC+Learning+English",
+    "levels": ["A1", "A2", "B1", "B2", "C1"], "themes": ["daily", "culture", "study"], "accent": "uk",
+    "descriptionAz": "Britaniyanın BBC kanalının ingilis dili kanalı. Qısa dərslər, 6 Minute English, qrammatika və gündəlik ifadələr.",
+    "howToUseAz": {
+      "A1": "Yalnız «English in a Minute» və başlanğıc səviyyəli videoları seç. Hər videonu iki dəfə izlə: əvvəl subtitrsiz, sonra ingilis subtitri ilə.",
+      "A2": "«6 Minute English» epizodlarına başla. Transkripti açıb 3 yeni ifadəni kartlarına əlavə et.",
+      "B1": "Həftədə 3 epizod. Hər epizoddan sonra 1 dəqiqə mövzu haqqında ucadan danış."
+    },
+    "minutes": 6
+  },
+  {
+    "id": "r-yt-voa-lets-learn-english", "type": "youtube-search", "title": "Let's Learn English (VOA)", "creator": "VOA Learning English",
+    "searchUrl": "https://www.youtube.com/results?search_query=Let%27s+Learn+English+VOA+lesson+1",
+    "levels": ["A1", "A2"], "themes": ["daily", "people"], "accent": "us",
+    "descriptionAz": "Amerikanın VOA kanalının başlanğıc kursu: Anna adlı qızın Vaşinqtonda həyatı haqqında qısa seriyalar. Yavaş və aydın danışılır.",
+    "howToUseAz": {
+      "A1": "Hər gün bir dərs. Əvvəl dinlə, sonra ingilis subtitri ilə izlə, sonda dialoqun 3 cümləsini kölgə kimi təkrarla.",
+      "A2": "Subtitrsiz izlə və anlamadığın yerləri yalnız ikinci dəfə subtitrlə yoxla."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-film-paddington", "type": "film", "title": "Paddington", "year": 2014,
+    "searchUrl": "https://www.youtube.com/results?search_query=Paddington+2014+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["travel", "people", "culture"], "accent": "uk",
+    "descriptionAz": "Perudan Londona gələn nəzakətli ayı haqqında ailə filmi. Aydın, nəzakətli Britaniya ingiliscəsi və London həyatı.",
+    "howToUseAz": {
+      "A2": "20 dəqiqəlik hissələrlə ingilis subtitri ilə izlə. Hər hissədən 5 söz kartlarına əlavə et.",
+      "B1": "Subtitrsiz izlə, sonra sevdiyin bir səhnəni tap və kölgə kimi təkrarla."
+    },
+    "minutes": 95
+  },
+  {
+    "id": "r-pod-6-minute-english", "type": "podcast", "title": "6 Minute English", "creator": "BBC Learning English",
+    "searchUrl": "https://open.spotify.com/search/6%20Minute%20English",
+    "levels": ["A2", "B1"], "themes": ["daily", "culture"], "accent": "uk",
+    "descriptionAz": "İki aparıcı 6 dəqiqə ərzində maraqlı bir mövzunu müzakirə edir və 6 yeni söz öyrədir.",
+    "howToUseAz": {
+      "A2": "Transkriptlə birlikdə dinlə. Sonda 6 sözü kartlarına əlavə et.",
+      "B1": "Əvvəl transkriptsiz dinlə, sonra yoxla. Yolda və ya idmanda dinləmək üçün idealdır."
+    },
+    "minutes": 6
+  },
+  {
+    "id": "r-song-happy", "type": "song", "title": "Happy", "creator": "Pharrell Williams",
+    "searchUrl": "https://www.youtube.com/results?search_query=Pharrell+Williams+Happy+official",
+    "levels": ["A1", "A2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Sadə, təkrarlanan sözlərlə şən mahnı. Hisslər və be feili üçün yaxşıdır.",
+    "howToUseAz": {
+      "A1": "Əvvəl sadəcə dinlə. Sonra LyricsTraining saytında «Beginner» rejimində boşluqları doldur.",
+      "A2": "LyricsTraining-də «Intermediate» rejimini sına, sonra nəqarəti yaddan oxu."
+    },
+    "minutes": 4
+  },
+  {
+    "id": "r-tool-youglish", "type": "tool", "title": "YouGlish", "url": "https://youglish.com", "verifiedAt": "2026-11-30",
+    "searchUrl": "https://youglish.com/pronounce/hello/english/us",
+    "levels": ["A1", "A2", "B1", "B2", "C1"], "themes": ["study"], "accent": "mixed",
+    "descriptionAz": "İstənilən sözü real YouTube videolarında necə deyildiyini eşit. Amerika (US) və Britaniya (UK) aksentini ayrıca seçə bilərsən.",
+    "howToUseAz": {
+      "A1": "Çətin sözləri burada 3 fərqli insanın səsindən dinlə və təkrarla.",
+      "B2": "Eyni ifadəni US və UK filtrində müqayisə et."
+    }
+  },
+  {
+    "id": "r-site-write-and-improve", "type": "website", "title": "Write & Improve (Cambridge)", "url": "https://writeandimprove.com", "verifiedAt": "2026-11-30",
+    "searchUrl": "https://writeandimprove.com",
+    "levels": ["A2", "B1", "B2", "C1"], "themes": ["study"], "accent": "other",
+    "descriptionAz": "Kembric Universitetinin pulsuz aləti: ingiliscə yazını yükləyirsən, səviyyəni və səhvləri göstərir.",
+    "howToUseAz": {
+      "A2": "Tətbiqdəki yazı tapşırığını bura da yapışdır və rəyi oxu.",
+      "B2": "Esse və e-məktublarını burada yoxla, düzəlt və yenidən göndər."
+    }
+  }
+]

@@ -1,0 +1,535 @@
+[
+  {
+    "id": "pl-a0-001",
+    "level": "A0",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a0-001",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-water#1"
+      ],
+      "difficulty": 1,
+      "explainAz": "water sözü «su» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "water",
+      "answer": true,
+      "refId": "w-water"
+    }
+  },
+  {
+    "id": "pl-a0-002",
+    "level": "A0",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a0-002",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-house#1"
+      ],
+      "difficulty": 1,
+      "explainAz": "house sözü «ev» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "house",
+      "answer": true,
+      "refId": "w-house"
+    }
+  },
+  {
+    "id": "pl-a0-003",
+    "level": "A0",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a0-003",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-book#1"
+      ],
+      "difficulty": 1,
+      "explainAz": "book sözü «kitab» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "book",
+      "answer": true,
+      "refId": "w-book"
+    }
+  },
+  {
+    "id": "pl-a0-004",
+    "level": "A0",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a0-004",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-friend#1"
+      ],
+      "difficulty": 1,
+      "explainAz": "friend sözü «dost» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "friend",
+      "answer": true,
+      "refId": "w-friend"
+    }
+  },
+  {
+    "id": "pl-a0-005",
+    "level": "A0",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a0-005",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-apple#1"
+      ],
+      "difficulty": 1,
+      "explainAz": "apple sözü «alma» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "apple",
+      "answer": true,
+      "refId": "w-apple"
+    }
+  },
+  {
+    "id": "pl-a0-006",
+    "level": "A0",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a0-006",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-school#1"
+      ],
+      "difficulty": 1,
+      "explainAz": "school sözü «məktəb» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "school",
+      "answer": true,
+      "refId": "w-school"
+    }
+  },
+  {
+    "id": "pl-a0-007",
+    "level": "A0",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a0-007",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-red#1"
+      ],
+      "difficulty": 1,
+      "explainAz": "red sözü «qırmızı» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "red",
+      "answer": true,
+      "refId": "w-red"
+    }
+  },
+  {
+    "id": "pl-a0-008",
+    "level": "A0",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a0-008",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-frimble"
+      ],
+      "difficulty": 1,
+      "explainAz": "frimble ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "frimble",
+      "answer": false,
+      "refId": "pseudo-frimble"
+    }
+  },
+  {
+    "id": "pl-a0-009",
+    "level": "A0",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a0-009",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-glorbet"
+      ],
+      "difficulty": 1,
+      "explainAz": "glorbet ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "glorbet",
+      "answer": false,
+      "refId": "pseudo-glorbet"
+    }
+  },
+  {
+    "id": "pl-a0-010",
+    "level": "A0",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a0-010",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-quarble"
+      ],
+      "difficulty": 1,
+      "explainAz": "quarble ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "quarble",
+      "answer": false,
+      "refId": "pseudo-quarble"
+    }
+  },
+  {
+    "id": "pl-a0-011",
+    "level": "A0",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a0-011",
+      "cefr": "A0",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-plosken"
+      ],
+      "difficulty": 1,
+      "explainAz": "plosken ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "plosken",
+      "answer": false,
+      "refId": "pseudo-plosken"
+    }
+  },
+  {
+    "id": "pl-a0-012",
+    "level": "A0",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a0-012",
+      "cefr": "A0",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a0-placement-1"
+      ],
+      "difficulty": 1,
+      "explainAz": "«I» ilə «am» işlənir.",
+      "type": "cloze-choice",
+      "before": "I ",
+      "after": " a student.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a0-013",
+    "level": "A0",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a0-013",
+      "cefr": "A0",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a0-placement-2"
+      ],
+      "difficulty": 1,
+      "explainAz": "«She» ilə «is» işlənir.",
+      "type": "cloze-choice",
+      "before": "She ",
+      "after": " my friend.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a0-014",
+    "level": "A0",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a0-014",
+      "cefr": "A0",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a0-placement-3"
+      ],
+      "difficulty": 1,
+      "explainAz": "«We» ilə «are» işlənir.",
+      "type": "cloze-choice",
+      "before": "We ",
+      "after": " from Azerbaijan.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a0-015",
+    "level": "A0",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a0-015",
+      "cefr": "A0",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a0-placement-4"
+      ],
+      "difficulty": 1,
+      "explainAz": "«These books» cəmdir, ona görə «are» işlənir.",
+      "type": "cloze-choice",
+      "before": "These ",
+      "after": " books.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a0-016",
+    "level": "A0",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a0-016",
+      "cefr": "A0",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a0-placement-5"
+      ],
+      "difficulty": 1,
+      "explainAz": "«You» ilə «are» işlənir.",
+      "type": "cloze-choice",
+      "before": "Where ",
+      "after": " you from?",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a0-017",
+    "level": "A0",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a0-017",
+      "cefr": "A0",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a0-1"
+      ],
+      "difficulty": 1,
+      "explainAz": "Mətnə görə Aysel Bakıdandır.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "Aysel is a teacher. She is from Baku. Where is Aysel from?"
+      },
+      "options": [
+        "Londondan",
+        "Tbilisidən",
+        "Bakıdan"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a0-018",
+    "level": "A0",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a0-018",
+      "cefr": "A0",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a0-2"
+      ],
+      "difficulty": 1,
+      "explainAz": "Otaqda çarpayı və yazı masası var.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "My room is small. It has a bed. It has a desk. What is in the room?"
+      },
+      "options": [
+        "Stol və stul",
+        "Çarpayı və yazı masası",
+        "Divan və televizor"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a0-019",
+    "level": "A0",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a0-019",
+      "cefr": "A0",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a0-3"
+      ],
+      "difficulty": 1,
+      "explainAz": "İngilis dili bazar ertəsi saat onda başlayır.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "Today is Monday. I have English at ten. When is the English class?"
+      },
+      "options": [
+        "Bazar ertəsi saat onda",
+        "Bazar günü saat onda",
+        "Bazar ertəsi saat ikidə"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a0-020",
+    "level": "A0",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a0-020",
+      "cefr": "A0",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a0-1"
+      ],
+      "difficulty": 1,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "Good morning!",
+      "options": [
+        "Good morning!",
+        "Good night!",
+        "Good evening!"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a0-021",
+    "level": "A0",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a0-021",
+      "cefr": "A0",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a0-2"
+      ],
+      "difficulty": 1,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "I am from Baku.",
+      "options": [
+        "I am from Baku.",
+        "I am from Paris.",
+        "I am from Rome."
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a0-022",
+    "level": "A0",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a0-022",
+      "cefr": "A0",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a0-3"
+      ],
+      "difficulty": 1,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "seven",
+      "options": [
+        "eleven",
+        "seven",
+        "seventeen"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a0-023",
+    "level": "A0",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a0-023",
+      "cefr": "A0",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a0-4"
+      ],
+      "difficulty": 1,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "Where is the station?",
+      "options": [
+        "Where is the school?",
+        "Where is the hotel?",
+        "Where is the station?"
+      ],
+      "answer": 2
+    }
+  }
+]

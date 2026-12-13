@@ -1,0 +1,432 @@
+[
+  {
+    "id": "w-jazz", "kind": "word", "lemma": "jazz", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/dʒæz/", "uk": "/dʒæz/" },
+    "respellAz": { "us": "cəz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["caz"],
+        "examples": [
+          { "id": "eg-jazz-1", "en": "I like jazz.", "az": "Mən cazı sevirəm.", "highlight": "jazz", "cefr": "A1" },
+          { "id": "eg-jazz-2", "en": "Jazz is Kamran's favorite music.", "az": "Kamranın ən sevdiyi musiqi cazdır.", "highlight": "Jazz", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["jazz music", "jazz band", "love jazz"],
+    "cognate": "true",
+    "noteAz": "Cəz kimi oxunur: a səsi ə-yə yaxındır, sondakı zz isə bir z səsidir.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-rock", "kind": "word", "lemma": "rock", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/rɑːk/", "uk": "/rɒk/" },
+    "respellAz": { "us": "raak", "uk": "rok" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rok", "rok musiqisi"],
+        "examples": [
+          { "id": "eg-rock-1", "en": "Is this rock or jazz?", "az": "Bu rokdur, yoxsa caz?", "highlight": "rock", "cefr": "A1" },
+          { "id": "eg-rock-2", "en": "I like rock and pop.", "az": "Mən rok və pop musiqisini sevirəm.", "highlight": "rock", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["rock music", "rock band", "love rock"],
+    "cognate": "true",
+    "noteAz": "Amerikada «raak», Britaniyada «rok» kimi deyilir. İkisi də düzdür.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pop", "kind": "word", "lemma": "pop", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/pɑːp/", "uk": "/pɒp/" },
+    "respellAz": { "us": "paap", "uk": "pop" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pop", "pop musiqisi"],
+        "examples": [
+          { "id": "eg-pop-1", "en": "Do you like pop?", "az": "Pop musiqisini sevirsən?", "highlight": "pop", "cefr": "A1" },
+          { "id": "eg-pop-2", "en": "We like pop.", "az": "Biz pop musiqisini sevirik.", "highlight": "pop", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["pop music", "pop song", "love pop"],
+    "cognate": "true",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-classical", "kind": "word", "lemma": "classical", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈklæsɪkəl/", "uk": "/ˈklæsɪkəl/" },
+    "respellAz": { "us": "ˈkləsikıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["klassik"],
+        "examples": [
+          { "id": "eg-classical-1", "en": "I like classical music.", "az": "Mən klassik musiqini sevirəm.", "highlight": "classical", "cefr": "A1" },
+          { "id": "eg-classical-2", "en": "Is this classical music?", "az": "Bu klassik musiqidir?", "highlight": "classical", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["classical music", "love classical music"],
+    "cognate": "true",
+    "noteAz": "Musiqidə classical deyirik, classic yox: classical music.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-rap", "kind": "word", "lemma": "rap", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ræp/", "uk": "/ræp/" },
+    "respellAz": { "us": "rəp" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rep"],
+        "examples": [
+          { "id": "eg-rap-1", "en": "Do you like rap?", "az": "Repi sevirsən?", "highlight": "rap", "cefr": "A1" },
+          { "id": "eg-rap-2", "en": "I don't like rap.", "az": "Mən repi sevmirəm.", "highlight": "rap", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["rap music", "rap song", "love rap"],
+    "cognate": "true",
+    "noteAz": "rap ingiliscədə «rəp» kimi oxunur: a səsi ə-yə yaxındır.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-like", "kind": "word", "lemma": "like", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/laɪk/", "uk": "/laɪk/" },
+    "respellAz": { "us": "layk" },
+    "forms": { "third": "likes", "ing": "liking", "past": "liked", "pp": "liked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sevmək", "xoşuna gəlmək"],
+        "examples": [
+          { "id": "eg-like-1", "en": "I like this song.", "az": "Bu mahnı xoşuma gəlir.", "highlight": "like", "cefr": "A1" },
+          { "id": "eg-like-2", "en": "Do you like my music?", "az": "Mənim musiqim xoşuna gəlir?", "highlight": "like", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["like music", "like singing", "I like it"],
+    "image": { "kind": "emoji", "value": "1f44d", "altAz": "baş barmağı yuxarı olan əl" },
+    "noteAz": "Azərbaycanca «sevirəm» də, «xoşuma gəlir» də like ilə deyilir.",
+    "themes": ["daily", "music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-love", "kind": "word", "lemma": "love", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/lʌv/", "uk": "/lʌv/" },
+    "respellAz": { "us": "lav" },
+    "forms": { "third": "loves", "ing": "loving", "past": "loved", "pp": "loved" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çox sevmək", "vurğun olmaq"],
+        "examples": [
+          { "id": "eg-love-1", "en": "I love this song!", "az": "Bu mahnını çox sevirəm!", "highlight": "love", "cefr": "A1" },
+          { "id": "eg-love-2", "en": "I love listening to jazz.", "az": "Caza qulaq asmağı çox sevirəm.", "highlight": "love", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["love music", "love listening to", "I love it"],
+    "image": { "kind": "emoji", "value": "2764", "altAz": "qırmızı ürək" },
+    "noteAz": "love like-dan güclüdür. Musiqi və yemək haqqında da deyilir: I love jazz.",
+    "themes": ["daily", "music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hate", "kind": "word", "lemma": "hate", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/heɪt/", "uk": "/heɪt/" },
+    "respellAz": { "us": "heyt" },
+    "forms": { "third": "hates", "ing": "hating", "past": "hated", "pp": "hated" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nifrət etmək", "dözə bilməmək"],
+        "examples": [
+          { "id": "eg-hate-1", "en": "I hate dancing!", "az": "Rəqs etməyi heç sevmirəm!", "highlight": "hate", "cefr": "A1" },
+          { "id": "eg-hate-2", "en": "I hate this song.", "az": "Bu mahnıya dözə bilmirəm.", "highlight": "hate", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["hate dancing", "hate loud music"],
+    "noteAz": "hate çox güclü sözdür. Adətən zarafatla deyilir. Ciddi söhbətdə yumşaq de: I don't like it.",
+    "themes": ["daily", "music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-play", "kind": "word", "lemma": "play", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/pleɪ/", "uk": "/pleɪ/" },
+    "respellAz": { "us": "pley" },
+    "forms": { "third": "plays", "ing": "playing", "past": "played", "pp": "played" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oynamaq"],
+        "examples": [
+          { "id": "eg-play-sport-1", "en": "I play tennis.", "az": "Mən tennis oynayıram.", "highlight": "play", "cefr": "A1" },
+          { "id": "eg-play-sport-2", "en": "Do you play football?", "az": "Futbol oynayırsan?", "highlight": "play", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["çalmaq"],
+        "examples": [
+          { "id": "eg-play-music-1", "en": "I play the piano.", "az": "Mən pianoda çalıram.", "highlight": "play", "cefr": "A1" },
+          { "id": "eg-play-music-2", "en": "Do you play the guitar?", "az": "Gitarada çalırsan?", "highlight": "play", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["play tennis", "play football", "play the piano", "play the guitar"],
+    "noteAz": "Azərbaycanca «çalmaq» və «oynamaq» iki sözdür, ingiliscədə ikisi də play-dir.",
+    "themes": ["music", "daily"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sing", "kind": "word", "lemma": "sing", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/sɪŋ/", "uk": "/sɪŋ/" },
+    "respellAz": { "us": "siŋ" },
+    "forms": { "third": "sings", "ing": "singing", "past": "sang", "pp": "sung" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mahnı oxumaq"],
+        "examples": [
+          { "id": "eg-sing-1", "en": "Do you sing?", "az": "Mahnı oxuyursan?", "highlight": "sing", "cefr": "A1" },
+          { "id": "eg-sing-2", "en": "I sing at home.", "az": "Mən evdə mahnı oxuyuram.", "highlight": "sing", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["sing a song", "sing at home"],
+    "family": ["singer", "song"],
+    "noteAz": "«Mahnı oxumaq» = sing, «kitab oxumaq» = read. Azərbaycanca hər ikisi oxumaqdır.",
+    "themes": ["music", "daily"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dance", "kind": "word", "lemma": "dance", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/dæns/", "uk": "/dɑːns/" },
+    "respellAz": { "us": "dəns", "uk": "daans" },
+    "forms": { "third": "dances", "ing": "dancing", "past": "danced", "pp": "danced" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rəqs etmək"],
+        "usukNote": "Amerikada «dəns», Britaniyada «daans» deyilir.",
+        "examples": [
+          { "id": "eg-dance-1", "en": "Do you dance?", "az": "Rəqs edirsən?", "highlight": "dance", "cefr": "A1" },
+          { "id": "eg-dance-2", "en": "I dance in the kitchen!", "az": "Mən mətbəxdə rəqs edirəm!", "highlight": "dance", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["dance at home", "love dancing"],
+    "family": ["dancer"],
+    "image": { "kind": "emoji", "value": "1f483", "altAz": "rəqs edən qadın" },
+    "noteAz": "dance e ilə bitir. -ing əlavə ediləndə e düşür: dancing.",
+    "themes": ["music", "daily"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-song", "kind": "word", "lemma": "song", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/sɔːŋ/", "uk": "/sɒŋ/" },
+    "respellAz": { "us": "sooŋ", "uk": "soŋ" },
+    "forms": { "plural": "songs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mahnı"],
+        "examples": [
+          { "id": "eg-song-1", "en": "This is my favorite song.", "az": "Bu, mənim ən sevdiyim mahnıdır.", "highlight": "song", "cefr": "A1" },
+          { "id": "eg-song-2", "en": "Is this a jazz song?", "az": "Bu caz mahnısıdır?", "highlight": "song", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["favorite song", "pop song", "sing a song"],
+    "family": ["sing", "singer"],
+    "image": { "kind": "emoji", "value": "1f3b6", "altAz": "musiqi notları" },
+    "noteAz": "Sondakı ng bir səsdir (ŋ): g ayrıca oxunmur.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-band", "kind": "word", "lemma": "band", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/bænd/", "uk": "/bænd/" },
+    "respellAz": { "us": "bənd" },
+    "forms": { "plural": "bands" },
+    "senses": [
+      { "n": 1, "meaningAz": ["musiqi qrupu", "qrup"],
+        "examples": [
+          { "id": "eg-band-1", "en": "I love this band!", "az": "Bu qrupu çox sevirəm!", "highlight": "band", "cefr": "A1" },
+          { "id": "eg-band-2", "en": "Is this a jazz band or a rock band?", "az": "Bu caz qrupudur, yoxsa rok qrupu?", "highlight": "band", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["rock band", "jazz band", "in a band"],
+    "themes": ["music", "people"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-violin", "kind": "word", "lemma": "violin", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˌvaɪəˈlɪn/", "uk": "/ˌvaɪəˈlɪn/" },
+    "respellAz": { "us": "vayıˈlin" },
+    "forms": { "plural": "violins" },
+    "senses": [
+      { "n": 1, "meaningAz": ["skripka"],
+        "examples": [
+          { "id": "eg-violin-1", "en": "I play the violin.", "az": "Mən skripkada çalıram.", "highlight": "violin", "cefr": "A1" },
+          { "id": "eg-violin-2", "en": "The violin is next to the piano.", "az": "Skripka pianonun yanındadır.", "highlight": "violin", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["play the violin", "violin music"],
+    "image": { "kind": "emoji", "value": "1f3bb", "altAz": "skripka" },
+    "cognate": "false",
+    "noteAz": "Vurğu sonuncu hecadadır: vi-o-LIN. Azərbaycanca «skripka» deyirik.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-drums", "kind": "word", "lemma": "drums", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/drʌmz/", "uk": "/drʌmz/" },
+    "respellAz": { "us": "dramz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baraban"],
+        "examples": [
+          { "id": "eg-drums-1", "en": "Do you play the drums?", "az": "Barabanda çalırsan?", "highlight": "drums", "cefr": "A1" },
+          { "id": "eg-drums-2", "en": "The drums are in the studio.", "az": "Barabanlar studiyadadır.", "highlight": "drums", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["play the drums", "drums and guitar"],
+    "family": ["drummer"],
+    "image": { "kind": "emoji", "value": "1f941", "altAz": "baraban" },
+    "cognate": "false",
+    "noteAz": "Baraban dəsti həmişə cəmdə deyilir: play the drums.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-saxophone", "kind": "word", "lemma": "saxophone", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈsæksəfoʊn/", "uk": "/ˈsæksəfəʊn/" },
+    "respellAz": { "us": "ˈsəksıfoun" },
+    "forms": { "plural": "saxophones" },
+    "senses": [
+      { "n": 1, "meaningAz": ["saksofon"],
+        "examples": [
+          { "id": "eg-saxophone-1", "en": "I love the saxophone.", "az": "Saksofonu çox sevirəm.", "highlight": "saxophone", "cefr": "A1" },
+          { "id": "eg-saxophone-2", "en": "Is that a saxophone?", "az": "O, saksofondur?", "highlight": "saxophone", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["play the saxophone", "jazz saxophone"],
+    "image": { "kind": "emoji", "value": "1f3b7", "altAz": "saksofon" },
+    "cognate": "true",
+    "noteAz": "ph səsi f kimi oxunur. Vurğu birinci hecadadır: SAX-o-phone.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-trumpet", "kind": "word", "lemma": "trumpet", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈtrʌmpɪt/", "uk": "/ˈtrʌmpɪt/" },
+    "respellAz": { "us": "ˈtrampit" },
+    "forms": { "plural": "trumpets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["truba"],
+        "examples": [
+          { "id": "eg-trumpet-1", "en": "Is this a trumpet or a saxophone?", "az": "Bu truba, yoxsa saksofondur?", "highlight": "trumpet", "cefr": "A1" },
+          { "id": "eg-trumpet-2", "en": "The trumpet is next to the drums.", "az": "Truba barabanların yanındadır.", "highlight": "trumpet", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["play the trumpet", "jazz trumpet"],
+    "image": { "kind": "emoji", "value": "1f3ba", "altAz": "truba" },
+    "noteAz": "Vurğu birinci hecadadır: TRUM-pet.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-instrument", "kind": "word", "lemma": "instrument", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɪnstrəmənt/", "uk": "/ˈɪnstrəmənt/" },
+    "respellAz": { "us": "ˈinstrımınt" },
+    "forms": { "plural": "instruments" },
+    "senses": [
+      { "n": 1, "meaningAz": ["musiqi aləti", "alət"],
+        "examples": [
+          { "id": "eg-instrument-1", "en": "The guitar is an instrument.", "az": "Gitara musiqi alətidir.", "highlight": "instrument", "cefr": "A1" },
+          { "id": "eg-instrument-2", "en": "I play an instrument.", "az": "Mən musiqi alətində çalıram.", "highlight": "instrument", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["play an instrument", "musical instrument"],
+    "noteAz": "instrument saitlə başlayır, ona görə an instrument deyirik.",
+    "themes": ["music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-favorite", "kind": "word", "lemma": "favorite", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈfeɪvərɪt/", "uk": "/ˈfeɪvərɪt/" },
+    "respellAz": { "us": "ˈfeyvırit" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ən sevdiyi", "sevimli"],
+        "usukNote": "Amerikada favorite, Britaniyada favourite yazılır.",
+        "examples": [
+          { "id": "eg-favorite-1", "en": "Jazz is my favorite music.", "az": "Caz mənim ən sevdiyim musiqidir.", "highlight": "favorite", "cefr": "A1" },
+          { "id": "eg-favorite-2", "en": "What's your favorite song?", "az": "Ən sevdiyin mahnı hansıdır?", "highlight": "favorite", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["favorite song", "favorite music", "my favorite"],
+    "noteAz": "Vurğu birinci hecadadır. Adətən my və ya your ilə işlənir: my favorite song.",
+    "themes": ["daily", "music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-loud", "kind": "word", "lemma": "loud", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/laʊd/", "uk": "/laʊd/" },
+    "respellAz": { "us": "laud" },
+    "forms": { "comp": "louder", "sup": "loudest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gurultulu", "yüksək səsli"],
+        "examples": [
+          { "id": "eg-loud-1", "en": "Rock is too loud for me.", "az": "Rok mənim üçün çox gurultuludur.", "highlight": "loud", "cefr": "A1" },
+          { "id": "eg-loud-2", "en": "The drums are very loud!", "az": "Barabanlar çox gurultuludur!", "highlight": "loud", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["loud music", "too loud"],
+    "noteAz": "loud musiqiyə və səsə deyilir. Əksi: quiet.",
+    "themes": ["music", "daily"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-quiet", "kind": "word", "lemma": "quiet", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈkwaɪət/", "uk": "/ˈkwaɪət/" },
+    "respellAz": { "us": "ˈkwayıt" },
+    "forms": { "comp": "quieter", "sup": "quietest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sakit", "səssiz"],
+        "examples": [
+          { "id": "eg-quiet-1", "en": "Classical music is quiet.", "az": "Klassik musiqi sakitdir.", "highlight": "quiet", "cefr": "A1" },
+          { "id": "eg-quiet-2", "en": "The kitchen is quiet.", "az": "Mətbəx sakitdir.", "highlight": "quiet", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["quiet music", "quiet room"],
+    "noteAz": "quiet kw səsi ilə başlayır: ˈkwayıt. Əksi: loud.",
+    "themes": ["music", "daily"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-boring", "kind": "word", "lemma": "boring", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈbɔːrɪŋ/", "uk": "/ˈbɔːrɪŋ/" },
+    "respellAz": { "us": "ˈbooriŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["darıxdırıcı", "maraqsız"],
+        "examples": [
+          { "id": "eg-boring-1", "en": "This song is boring.", "az": "Bu mahnı darıxdırıcıdır.", "highlight": "boring", "cefr": "A1" },
+          { "id": "eg-boring-2", "en": "Is the film boring?", "az": "Film darıxdırıcıdır?", "highlight": "boring", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["boring song", "boring film"],
+    "noteAz": "-ing ilə bitir, amma sifətdir: boring song = darıxdırıcı mahnı.",
+    "themes": ["daily", "music"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-really", "kind": "word", "lemma": "really", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈriːəli/", "uk": "/ˈrɪəli/" },
+    "respellAz": { "us": "ˈriiıli", "uk": "ˈriəli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çox", "həqiqətən", "doğrudan da"],
+        "examples": [
+          { "id": "eg-really-1", "en": "I really like jazz.", "az": "Mən cazı çox sevirəm.", "highlight": "really", "cefr": "A1" },
+          { "id": "eg-really-2", "en": "Do you really like rap?", "az": "Sən doğrudan da repi sevirsən?", "highlight": "really", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["really like", "really love", "really good"],
+    "noteAz": "«Çox sevirəm» = I really like. I very like deyilmir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

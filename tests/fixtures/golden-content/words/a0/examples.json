@@ -1,0 +1,735 @@
+[
+  {
+    "id": "w-door",
+    "kind": "word",
+    "lemma": "door",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/dɔːr/",
+      "uk": "/dɔː/"
+    },
+    "respellAz": {
+      "us": "door",
+      "uk": "doo"
+    },
+    "forms": {
+      "plural": "doors"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "qapı"
+        ],
+        "examples": [
+          {
+            "id": "eg-door-1",
+            "en": "Open the door, please.",
+            "az": "Qapını aç, zəhmət olmasa.",
+            "highlight": "door",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-door-2",
+            "en": "The door is red.",
+            "az": "Qapı qırmızıdır.",
+            "highlight": "door",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      "open the door",
+      "close the door",
+      "front door"
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f6aa",
+      "altAz": "qapı"
+    },
+    "mnemonic": {
+      "keywordAz": "dur",
+      "sceneAz": "Qapı döyüləndə qışqırırsan: «Dur, açıram!»",
+      "highlight": "Dur",
+      "score": 10
+    },
+    "themes": [
+      "home"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-cat",
+    "kind": "word",
+    "lemma": "cat",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/kæt/",
+      "uk": "/kæt/"
+    },
+    "respellAz": {
+      "us": "kət"
+    },
+    "forms": {
+      "plural": "cats"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "pişik"
+        ],
+        "examples": [
+          {
+            "id": "eg-cat-1",
+            "en": "I have a cat.",
+            "az": "Mənim pişiyim var.",
+            "highlight": "cat",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-cat-2",
+            "en": "The cat is black.",
+            "az": "Pişik qaradır.",
+            "highlight": "cat",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f408",
+      "altAz": "pişik"
+    },
+    "mnemonic": {
+      "keywordAz": "get",
+      "sceneAz": "Pişik stolun üstünə çıxdı: «Get aşağı!»",
+      "highlight": "Get",
+      "score": 10
+    },
+    "noteAz": "a hərfi burada Azərbaycan «ə» səsinə çox yaxındır: kət.",
+    "themes": [
+      "nature",
+      "home"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-eat",
+    "kind": "word",
+    "lemma": "eat",
+    "pos": "verb",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/iːt/",
+      "uk": "/iːt/"
+    },
+    "respellAz": {
+      "us": "iit"
+    },
+    "forms": {
+      "past": "ate",
+      "pp": "eaten",
+      "third": "eats",
+      "ing": "eating"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "yemək"
+        ],
+        "examples": [
+          {
+            "id": "eg-eat-1",
+            "en": "I eat bread.",
+            "az": "Mən çörək yeyirəm.",
+            "highlight": "eat",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-eat-2",
+            "en": "Let's eat!",
+            "az": "Gəl yeyək!",
+            "highlight": "eat",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f37d",
+      "altAz": "boşqab, çəngəl və bıçaq"
+    },
+    "mnemonic": {
+      "keywordAz": "it",
+      "sceneAz": "Ac it qabındakı hər şeyi yeyir.",
+      "highlight": "it",
+      "score": 9
+    },
+    "noteAz": "Uzun «ii» səsi: iit. Qısa «it» desən, ingilis dilində «o» (it) əvəzliyi kimi eşidilir.",
+    "themes": [
+      "food"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-key",
+    "kind": "word",
+    "lemma": "key",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/kiː/",
+      "uk": "/kiː/"
+    },
+    "respellAz": {
+      "us": "kii"
+    },
+    "forms": {
+      "plural": "keys"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "açar"
+        ],
+        "examples": [
+          {
+            "id": "eg-key-1",
+            "en": "Where is my key?",
+            "az": "Açarım haradadır?",
+            "highlight": "key",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-key-2",
+            "en": "This is the car key.",
+            "az": "Bu, maşının açarıdır.",
+            "highlight": "key",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      "car key",
+      "house key",
+      "key point"
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f511",
+      "altAz": "açar"
+    },
+    "mnemonic": {
+      "keywordAz": "ki",
+      "sceneAz": "Bilirəm ki, açar səndədir!",
+      "highlight": "ki",
+      "score": 9
+    },
+    "themes": [
+      "home"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-book",
+    "kind": "word",
+    "lemma": "book",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/bʊk/",
+      "uk": "/bʊk/"
+    },
+    "respellAz": {
+      "us": "buk"
+    },
+    "forms": {
+      "plural": "books"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "kitab"
+        ],
+        "examples": [
+          {
+            "id": "eg-book-1",
+            "en": "This is my book.",
+            "az": "Bu, mənim kitabımdır.",
+            "highlight": "book",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-book-2",
+            "en": "I read a book.",
+            "az": "Mən kitab oxuyuram.",
+            "highlight": "book",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f4d6",
+      "altAz": "açıq kitab"
+    },
+    "mnemonic": {
+      "keywordAz": "bük",
+      "sceneAz": "Kitabı bükmə, vərəqləri əzilər!",
+      "highlight": "bük",
+      "score": 10
+    },
+    "themes": [
+      "study"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-sun",
+    "kind": "word",
+    "lemma": "sun",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/sʌn/",
+      "uk": "/sʌn/"
+    },
+    "respellAz": {
+      "us": "san"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "günəş"
+        ],
+        "examples": [
+          {
+            "id": "eg-sun-1",
+            "en": "The sun is hot.",
+            "az": "Günəş istidir.",
+            "highlight": "sun",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-sun-2",
+            "en": "I love the sun.",
+            "az": "Günəşi sevirəm.",
+            "highlight": "sun",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "2600",
+      "altAz": "günəş"
+    },
+    "mnemonic": {
+      "keywordAz": "sən",
+      "sceneAz": "Sən mənim günəşimsən!",
+      "highlight": "Sən",
+      "score": 10
+    },
+    "noteAz": "sun (günəş) və son (oğul) eyni oxunur: san.",
+    "themes": [
+      "nature"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-hotel",
+    "kind": "word",
+    "lemma": "hotel",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/hoʊˈtel/",
+      "uk": "/həʊˈtel/"
+    },
+    "respellAz": {
+      "us": "houˈtel"
+    },
+    "forms": {
+      "plural": "hotels"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "otel",
+          "mehmanxana"
+        ],
+        "examples": [
+          {
+            "id": "eg-hotel-1",
+            "en": "The hotel is in Baku.",
+            "az": "Otel Bakıdadır.",
+            "highlight": "hotel",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-hotel-2",
+            "en": "Where is the hotel?",
+            "az": "Otel haradadır?",
+            "highlight": "hotel",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f3e8",
+      "altAz": "otel binası"
+    },
+    "cognate": "true",
+    "noteAz": "Söz tanışdır, amma h oxunur və vurğu sondadır: hou-TEL.",
+    "themes": [
+      "travel"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-computer",
+    "kind": "word",
+    "lemma": "computer",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/kəmˈpjuːtər/",
+      "uk": "/kəmˈpjuːtə/"
+    },
+    "respellAz": {
+      "us": "kımˈpyuutır",
+      "uk": "kımˈpyuutı"
+    },
+    "forms": {
+      "plural": "computers"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "kompüter"
+        ],
+        "examples": [
+          {
+            "id": "eg-computer-1",
+            "en": "My computer is new.",
+            "az": "Mənim kompüterim yenidir.",
+            "highlight": "computer",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-computer-2",
+            "en": "I work on a computer.",
+            "az": "Mən kompüterdə işləyirəm.",
+            "highlight": "computer",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f4bb",
+      "altAz": "noutbuk"
+    },
+    "cognate": "true",
+    "noteAz": "Vurğu ortadadır: kım-PYUU-tır. «kompüTER» demə.",
+    "themes": [
+      "it"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-developer",
+    "kind": "word",
+    "lemma": "developer",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/dɪˈveləpər/",
+      "uk": "/dɪˈveləpə/"
+    },
+    "respellAz": {
+      "us": "diˈvelıpır",
+      "uk": "diˈvelıpı"
+    },
+    "forms": {
+      "plural": "developers"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "proqramçı",
+          "tərtibatçı"
+        ],
+        "examples": [
+          {
+            "id": "eg-developer-1",
+            "en": "I'm a developer.",
+            "az": "Mən proqramçıyam.",
+            "highlight": "developer",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-developer-2",
+            "en": "Kamran is a web developer.",
+            "az": "Kamran veb proqramçıdır.",
+            "highlight": "developer",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "collocations": [
+      "web developer",
+      "software developer",
+      "front-end developer"
+    ],
+    "family": [
+      "develop",
+      "development"
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f9d1-200d-1f4bb",
+      "altAz": "noutbukda işləyən proqramçı"
+    },
+    "cognate": "partial",
+    "noteAz": "Vurğu ikinci hecadadır: di-VE-lı-pır.",
+    "themes": [
+      "it",
+      "business"
+    ],
+    "sources": [
+      {
+        "source": "BSL"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-magazine",
+    "kind": "word",
+    "lemma": "magazine",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/ˈmæɡəziːn/",
+      "uk": "/ˌmæɡəˈziːn/"
+    },
+    "respellAz": {
+      "us": "ˈməqıziin",
+      "uk": "məqıˈziin"
+    },
+    "forms": {
+      "plural": "magazines"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "jurnal"
+        ],
+        "examples": [
+          {
+            "id": "eg-magazine-1",
+            "en": "I read a music magazine.",
+            "az": "Mən musiqi jurnalı oxuyuram.",
+            "highlight": "magazine",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-magazine-2",
+            "en": "The magazine is on the table.",
+            "az": "Jurnal masanın üstündədir.",
+            "highlight": "magazine",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f4f0",
+      "altAz": "jurnal"
+    },
+    "falseFriend": {
+      "trapAz": "mağaza",
+      "noteAz": "Magazine mağaza deyil, jurnaldır! Mağaza ingiliscə shop və ya store-dur."
+    },
+    "cognate": "false",
+    "themes": [
+      "culture",
+      "music"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  },
+  {
+    "id": "w-three",
+    "kind": "word",
+    "lemma": "three",
+    "pos": "num",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/θriː/",
+      "uk": "/θriː/"
+    },
+    "respellAz": {
+      "us": "θrii"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "üç"
+        ],
+        "examples": [
+          {
+            "id": "eg-three-1",
+            "en": "I have three cats.",
+            "az": "Mənim üç pişiyim var.",
+            "highlight": "three cats",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-three-2",
+            "en": "Three coffees, please.",
+            "az": "Üç qəhvə, zəhmət olmasa.",
+            "highlight": "Three",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "33-20e3",
+      "altAz": "üç rəqəmi"
+    },
+    "noteAz": "θ: dilin ucunu dişlərin arasına qoy və üfür. «tri» yox, θrii. Saydan sonra isim cəmdə olur: three cats.",
+    "themes": [
+      "daily"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ]
+  }
+]

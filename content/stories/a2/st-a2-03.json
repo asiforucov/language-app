@@ -1,0 +1,52 @@
+{
+  "id": "st-a2-03", "level": "A2", "unitId": "u-a2-03", "episode": 3,
+  "titleEn": "Lost on the Tube", "titleAz": "Metroda azmaq",
+  "characters": ["narrator", "kamran", "hannah"],
+  "pages": [
+    {
+      "scene": { "setting": "Hotel room in London, Sunday morning; Kamran sits on the bed with his phone and a paper Tube map next to him; rain drops on the window", "characters": ["kamran"], "mood": "confident", "altAz": "Londonda bazar günü səhəridir. Kamran otel otağında çarpayıda oturub, əlində telefon var. Yanında kağız metro xəritəsi qoyulub, pəncərədə yağış damcıları görünür." },
+      "paragraphs": [
+        { "id": "st-a2-03-p1", "speaker": "narrator", "en": "It was Sunday morning in London. Kamran had a message from Hannah.", "az": "Londonda bazar günü səhər idi. Kamrana Hannahdan mesaj gəlmişdi." },
+        { "id": "st-a2-03-p2", "speaker": "hannah", "en": "Meet me outside Oxford Circus at ten. We can have coffee together.", "az": "Saat onda Oxford Circus stansiyasının qarşısında görüşək. Birlikdə qəhvə içərik." },
+        { "id": "st-a2-03-p3", "speaker": "kamran", "en": "Easy! Oxford Circus is two stops from Victoria.", "az": "Asandır! Victoria stansiyasından Oxford Circus stansiyasına iki dayanacaq var." }
+      ]
+    },
+    {
+      "scene": { "setting": "Victoria Tube station; Kamran taps his card, then rides a long escalator down to a tiled tunnel and a platform", "characters": ["kamran"], "mood": "excited", "altAz": "Victoria metro stansiyasıdır. Kamran kartını toxundurur, sonra uzun eskalatorla aşağı enir. Aşağıda kafel divarlı tunel və platforma görünür." },
+      "paragraphs": [
+        { "id": "st-a2-03-p4", "speaker": "narrator", "en": "Kamran walked out of the hotel and down the street to Victoria station.", "az": "Kamran oteldən çıxıb küçə ilə Victoria stansiyasına yeridi." },
+        { "id": "st-a2-03-p5", "speaker": "narrator", "en": "He tapped his contactless card and went down the escalator.", "az": "O, təmassız kartını toxundurdu və eskalatorla aşağı endi." },
+        { "id": "st-a2-03-p6", "speaker": "narrator", "en": "He walked through a long tunnel and along the platform.", "az": "Uzun tunelin içindən keçib platforma boyu getdi." },
+        { "id": "st-a2-03-p7", "speaker": "narrator", "en": "A voice said, \"Mind the gap!\" Kamran got on the first train.", "az": "Bir səs dedi: «Boşluğa diqqət et!» Kamran ilk gələn qatara mindi." }
+      ]
+    },
+    {
+      "scene": { "setting": "Inside an empty Tube train, Kamran sits alone and smiles; then a platform wall with a big station name, passengers leaving the train, Kamran looks puzzled", "characters": ["kamran"], "mood": "puzzled", "altAz": "Qatar boşdur, Kamran təkdir və gülümsəyir. Sonra platformanın divarında «Brixton» sözü görünür, Kamran təəccüblə ətrafa baxır." },
+      "paragraphs": [
+        { "id": "st-a2-03-p8", "speaker": "narrator", "en": "The train was empty and quiet. Kamran sat down and smiled. He didn't look at the screen.", "az": "Qatar boş və sakit idi. Kamran oturdu və gülümsədi. O, ekrana baxmadı." },
+        { "id": "st-a2-03-p9", "speaker": "narrator", "en": "Four stops later, the train stopped. Everybody got off. The name on the wall said Brixton.", "az": "Dörd dayanacaqdan sonra qatar dayandı. Hamı düşdü. Divardakı yazıda «Brixton» yazılmışdı." },
+        { "id": "st-a2-03-p10", "speaker": "kamran", "en": "Brixton? I'm on the wrong train!", "az": "Brixton? Yanlış qatara minmişəm!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Brixton platform; Kamran stands under a huge Tube map full of colored lines, phone in hand, looking nervous", "characters": ["kamran", "hannah"], "mood": "nervous", "altAz": "Brixton platformasıdır. Kamran rəngli xətlərlə dolu böyük metro xəritəsinin qarşısında dayanıb. Əlində telefon var və həyəcanlı görünür." },
+      "paragraphs": [
+        { "id": "st-a2-03-p11", "speaker": "narrator", "en": "Kamran looked at the big map on the wall. It had too many lines.", "az": "Kamran divardakı böyük xəritəyə baxdı. Orada həddindən çox xətt var idi." },
+        { "id": "st-a2-03-p12", "speaker": "narrator", "en": "He was nervous, so he didn't ask anyone. He called Hannah.", "az": "O, həyəcanlı idi və heç kimdən soruşmadı. Hannaha zəng etdi." },
+        { "id": "st-a2-03-p13", "speaker": "hannah", "en": "Brixton?! Don't worry. You're at the end of the line. Every train goes the right way!", "az": "Brixton?! Narahat olma. Sən xəttin sonundasan. Buradan hər qatar düzgün tərəfə gedir!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Outside Oxford Circus station; Hannah holds two paper coffee cups; a red double-decker bus passes behind her; Kamran arrives smiling", "characters": ["kamran", "hannah"], "mood": "funny", "altAz": "Oxford Circus stansiyasının qarşısıdır. Hannah əlində iki qəhvə stəkanı tutub. Arxada qırmızı ikimərtəbəli avtobus keçir, Kamran gülümsəyərək gəlir." },
+      "paragraphs": [
+        { "id": "st-a2-03-p14", "speaker": "narrator", "en": "The train stopped at Victoria again. Kamran waved at his old platform.", "az": "Qatar yenə Victoria stansiyasında dayandı. Kamran köhnə platformasına əl yellədi." },
+        { "id": "st-a2-03-p15", "speaker": "narrator", "en": "Then, Oxford Circus! He went up the escalator and out of the station.", "az": "Və budur, Oxford Circus! O, eskalatorla yuxarı qalxıb stansiyadan çıxdı." },
+        { "id": "st-a2-03-p16", "speaker": "hannah", "en": "There you are! Everybody gets lost on the Tube. Next time, look at the screen.", "az": "Nəhayət, gəldin! Metroda hamı azır. Növbəti dəfə ekrana bax." },
+        { "id": "st-a2-03-p17", "speaker": "kamran", "en": "It was a free trip to Brixton!", "az": "Brixton stansiyasına pulsuz gəzinti oldu!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-03-001", "ex-a2-03-028", "ex-a2-03-029"],
+  "newWordIds": ["w-tube", "w-platform", "w-escalator", "w-tunnel", "w-gap", "w-mind", "w-contactless", "w-tap", "w-empty", "w-wrong", "w-line", "w-end"],
+  "targetForms": ["tapped his contactless card", "went down the escalator", "through a long tunnel", "along the platform", "got on the first train", "Everybody got off", "on the wrong train", "the end of the line", "went up the escalator and out of the station", "look at the screen"]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "g-a2-much-many-a-lot",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Çox: much, many, a lot of",
+  "titleEn": "Much, many and a lot of",
+  "summaryAz": "Azərbaycanca «çox» sözü hər isimlə eynidir: «çox pul», «çox adam». İngiliscədə isə isimə baxırıq: sayılan cəm isimlə «many», sayılmayan isimlə «much» deyirik. «A lot of» hər ikisi ilə işləyir və təsdiq cümlədə ən təbii seçimdir: «I have a lot of money.» Sualda və inkarda «much» və «many» yaxşı işləyir: «How much money do you need?», «There aren't many banks here.»",
+  "discovery": {
+    "examples": [
+      { "en": "How much money do you need?", "az": "Sənə nə qədər pul lazımdır?", "highlight": ["How much money"] },
+      { "en": "How many accounts do you have?", "az": "Neçə hesabın var?", "highlight": ["How many accounts"] },
+      { "en": "I don't have much time.", "az": "Çox vaxtım yoxdur.", "highlight": ["much time"] },
+      { "en": "There are a lot of banks in London.", "az": "Londonda çox bank var.", "highlight": ["a lot of banks"] }
+    ],
+    "questionAz": "Dörd cümlədə də Azərbaycanca «çox», «nə qədər» və ya «neçə» deyirik. İngiliscədə isə üç fərqli yol var. Hansı isimlərlə «much», hansılarla «many» işlənib? «A lot of» harada gəlib?",
+    "answerAz": "«Money» və «time» sayılmayan isimlərdir, onlarla «much» işlənir. «Accounts» sayılan cəm isimdir, onunla «many» işlənir. «A lot of» isə hər iki növ isimlə işləyir: a lot of money, a lot of banks."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İngiliscədə «çox» sözünü isimə görə seçirik. Əvvəl özündən soruş: bu şeyi bir-bir saymaq olar? Sikkələri saymaq olar: **one coin**, **two coins**. Pulun özünü isə saymırıq: **money**."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**much + sayılmayan isim:** much money, much time, much traffic, much homework.",
+        "**many + sayılan cəm isim:** many coins, many banks, many friends, many questions.",
+        "**a lot of və ya lots of + hər ikisi:** a lot of money, a lot of coins, lots of time, lots of banks."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Cümlə növü də seçimə təsir edir. Sualda və inkarda «much» və «many» təbiidir. Təsdiq cümlədə isə adətən «a lot of» deyirik."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Sual:** How **much** money do you need? How **many** accounts do you have?",
+        "**İnkar:** I don't have **much** money. There aren't **many** banks here.",
+        "**Təsdiq:** I have **a lot of** money. There are **a lot of** banks in London."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Azərbaycanca da iki sual ifadəsi var: «nə qədər» sayılmayan şey üçündür, «neçə» isə sayılan şey üçün. İngiliscədə onlar «how much» və «how many» olur."
+    },
+    {
+      "kind": "p",
+      "textAz": "Təsdiq cümlədə «much» çox vaxt qəribə səslənir: **I have much money** yox, **I have a lot of money**. «Many» təsdiqdə də düzgündür, amma gündəlik danışıqda «a lot of» daha təbiidir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Sonda isim yoxdursa, «of» yazılmır: **I like it a lot.** **Thanks a lot.** «A lot of» yalnız isimdən əvvəl gəlir: a lot **of** coffee."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**There is** a lot of traffic. (traffic sayılmayan isimdir)",
+        "**There are** a lot of cars. (cars sayılan cəm isimdir)"
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Feil «a lot» sözünə yox, ondan sonrakı isimə uyğunlaşır. «A lot» iki ayrı sözdür: **alot** yazmaq səhvdir. Danışıqda «lots of» da deyirlər: lots of people."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Bunlar yanlışdır: **many money**, **much friends**, **How many money…?**, **How much accounts…?** Əvvəl isimə bax: sayılır, yoxsa sayılmır?"
+    },
+    {
+      "kind": "example",
+      "en": "I don't have much money, but I have a lot of friends.",
+      "az": "Çox pulum yoxdur, amma çox dostum var.",
+      "highlight": "much money"
+    },
+    {
+      "kind": "example",
+      "en": "How many accounts do you have? How much money is in them?",
+      "az": "Neçə hesabın var? Onlarda nə qədər pul var?",
+      "highlight": "How many accounts"
+    }
+  ],
+  "forms": {
+    "caption": "much, many və a lot of",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I have a lot of money.", "I don't have much money.", "How much money do you have?"],
+      ["There are a lot of banks.", "There aren't many banks.", "How many banks are there?"],
+      ["Kamran drinks a lot of coffee.", "He doesn't drink much coffee.", "How much coffee does he drink?"],
+      ["We have a lot of coins.", "We don't have many coins.", "How many coins do you have?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Nə qədər pulun var?",
+      "en": "How much money do you have?",
+      "noteAz": "Azərbaycanca sayılmayan şey üçün «nə qədər» deyirik. İngiliscədə eyni mənada «how much» işlənir."
+    },
+    {
+      "az": "Neçə hesabın var?",
+      "en": "How many accounts do you have?",
+      "noteAz": "«Neçə» sayılan şey üçündür. İngiliscədə ona «how many» uyğun gəlir, isim isə cəm olur: accounts."
+    },
+    {
+      "az": "Çox pulum var.",
+      "en": "I have a lot of money.",
+      "noteAz": "Azərbaycanca «çox» hər cür isimlə işlənir. İngiliscə təsdiqdə burada «a lot of» deyirik, «much money» yox."
+    },
+    {
+      "az": "Çox adam var.",
+      "en": "There are a lot of people.",
+      "noteAz": "«Adam» sayılan isimdir, ona görə «many people» də düzgündür. Gündəlik danışıqda «a lot of people» daha tez-tez eşidilir."
+    },
+    {
+      "az": "Çox pulum yoxdur.",
+      "en": "I don't have much money.",
+      "noteAz": "Azərbaycanca inkar «yoxdur» ilə deyilir. İngiliscədə inkarda «much» və «many» yaxşı işləyir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I have many money.",
+      "right": "I have a lot of money.",
+      "whyAz": "«Money» sayılmayan isimdir. «Many» yalnız sayılan cəm isimlə işlənir.",
+      "tag": "countability"
+    },
+    {
+      "wrong": "How many money do you need?",
+      "right": "How much money do you need?",
+      "whyAz": "Sayılmayan isimdən əvvəl «how much» deyirik.",
+      "tag": "countability"
+    },
+    {
+      "wrong": "There are much people here.",
+      "right": "There are many people here.",
+      "whyAz": "«People» sayılan cəm isimdir, ona «much» uyğun gəlmir.",
+      "tag": "plural"
+    },
+    {
+      "wrong": "How much accounts do you have?",
+      "right": "How many accounts do you have?",
+      "whyAz": "«Accounts» sayılır, ona görə «how many» deyirik.",
+      "tag": "countability"
+    },
+    {
+      "wrong": "I have much money in my account.",
+      "right": "I have a lot of money in my account.",
+      "whyAz": "Təsdiq cümlədə «much» təbii səslənmir. «A lot of» deyirik.",
+      "tag": "intensifier"
+    },
+    {
+      "wrong": "I like this song a lot of.",
+      "right": "I like this song a lot.",
+      "whyAz": "Sonda isim yoxdursa, «of» lazım deyil.",
+      "tag": "intensifier"
+    },
+    {
+      "wrong": "There is a lot of banks in London.",
+      "right": "There are a lot of banks in London.",
+      "whyAz": "Feil ondan sonrakı isimə uyğunlaşır: banks - are.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "I have alot of work.",
+      "right": "I have a lot of work.",
+      "whyAz": "«A lot» iki ayrı sözdür.",
+      "tag": "spelling"
+    }
+  ],
+  "related": ["g-a1-countable-some-any", "g-a1-there-is-are", "g-a1-question-words"],
+  "testYourselfIds": [
+    "ex-a2-13-009",
+    "ex-a2-13-010",
+    "ex-a2-13-011",
+    "ex-a2-13-015",
+    "ex-a2-13-017",
+    "ex-a2-13-018"
+  ],
+  "taughtIn": ["u-a2-13"]
+}

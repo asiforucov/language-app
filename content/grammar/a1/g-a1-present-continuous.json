@@ -1,0 +1,160 @@
+{
+  "id": "g-a1-present-continuous",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "İndi nə edirsən? am / is / are + -ing",
+  "titleEn": "Present continuous (am / is / are + -ing)",
+  "summaryAz": "Azərbaycanca «işləyirəm» həm hər gün, həm də indi üçün işlənir. İngiliscədə «indi işləyirəm» ayrıca formadır: I'm working. Onu am / is / are + feil + -ing ilə qururuq.",
+  "discovery": {
+    "examples": [
+      { "en": "I'm working now.", "az": "İndi işləyirəm.", "highlight": ["I'm working"] },
+      { "en": "She is talking to Hannah.", "az": "O, Hannah ilə danışır.", "highlight": ["is talking"] },
+      { "en": "Kamran isn't working now.", "az": "Kamran indi işləmir.", "highlight": ["isn't working"] },
+      { "en": "What are you doing?", "az": "Nə edirsən?", "highlight": ["are you doing"] }
+    ],
+    "questionAz": "Bu cümlələrdə feil nə ilə bitir? Feildən əvvəl hansı kiçik söz gəlir? Sualda və inkarda nə dəyişir?",
+    "answerAz": "Feil -ing ilə bitir, onun əvvəlində am / is / are dayanır: I am working, she is talking. Sualda am / is / are önə keçir: Are you working? İnkarda not əlavə olunur: Kamran isn't working."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İndi baş verən hərəkəti ingiliscədə **am / is / are + feil + -ing** ilə deyirik: **I'm working.** **She's talking.** **They're waiting.** Buna present continuous (davam edən indiki zaman) deyilir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**I am** working. Qısa forma: **I'm** working.",
+        "**he / she / it is** working. Ad da olur: **Kamran is** waiting. Qısa forma: **she's** talking.",
+        "**you / we / they are** sitting. Qısa forma: **they're** laughing."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca «işləyirəm» həm «hər gün işləyirəm», həm də «indi işləyirəm» deməkdir. İngiliscədə «indi» üçün ayrıca forma var: **I'm working now.** Hər gün üçün olan forma bu dərsin ikinci qaydasındadır."
+    },
+    {
+      "kind": "p",
+      "textAz": "Sualda am / is / are cümlənin əvvəlinə keçir: **Are you** working? **Is she** talking? Qısa cavabda feil təkrarlanmır: **Yes, I am.** / **No, I'm not.** **Yes, she is.** / **No, she isn't.**"
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkarda not əlavə edirik: **I'm not** working. **She isn't** working. **They aren't** working. Feil -ing ilə qalır."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Çox feilə -ing sadəcə əlavə olunur: work → **working**, talk → **talking**, wait → **waiting**.",
+        "e ilə bitən feildə e düşür: smile → **smiling**, share → **sharing**, write → **writing**.",
+        "Bir saitlə və bir samitlə bitən qısa feildə son samit ikilənir: sit → **sitting**, run → **running**, swim → **swimming**."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual sözü cümlənin əvvəlinə düşür: **What are you doing?** Cavabda «doing» demirik, əsl feili deyirik: **I'm waiting.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I working** və **She working** deyilmir. Azərbaycanca köməkçi söz yoxdur, ingiliscədə isə «am / is / are» lazımdır. Tək «working» kifayət etmir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Do you working?** və **Are you work?** deyilmir. Sualı «Are» açır, feil isə -ing alır: **Are you working?**"
+    },
+    {
+      "kind": "example",
+      "en": "She is talking to Hannah.",
+      "az": "O, Hannah ilə danışır.",
+      "highlight": "is talking"
+    }
+  ],
+  "forms": {
+    "caption": "am / is / are + -ing: təsdiq, inkar, sual",
+    "columns": ["", "Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I", "I'm talking.", "I'm not talking.", "Am I talking?"],
+      ["you / we / they", "You're talking.", "You aren't talking.", "Are you talking?"],
+      ["he / she / it", "She's talking.", "She isn't talking.", "Is she talking?"],
+      ["bir ad", "Kamran is talking.", "Kamran isn't talking.", "Is Kamran talking?"]
+    ]
+  },
+  "diagram": {
+    "kind": "tense-timeline",
+    "params": { "marks": [{ "at": 0, "label": "I'm working" }] }
+  },
+  "azContrast": [
+    {
+      "az": "İndi işləyirəm.",
+      "en": "I'm working now.",
+      "noteAz": "Azərbaycanca feilin şəkilçisi hər şeyi deyir. İngiliscədə «am» ayrıca sözdür və feil -ing alır."
+    },
+    {
+      "az": "O, indi danışır.",
+      "en": "She is talking now.",
+      "noteAz": "«O» ingiliscədə he, she və ya it ola bilər. Burada qadın haqqındadır, ona görə «she is»."
+    },
+    {
+      "az": "Nə edirsən?",
+      "en": "What are you doing?",
+      "noteAz": "Azərbaycanca «edirsən» tək sözdür. İngiliscədə «are» və «doing» ayrıdır, aralarında «you» dayanır."
+    },
+    {
+      "az": "Kamran indi işləmir.",
+      "en": "Kamran isn't working now.",
+      "noteAz": "Azərbaycanca inkar -mir şəkilçisidir. İngiliscədə «is» + «not» (isn't) əlavə olunur, feil isə -ing ilə qalır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I working now.",
+      "right": "I'm working now.",
+      "whyAz": "«am» buraxılıb. Azərbaycanca köməkçi söz yoxdur, ingiliscədə «am / is / are» lazımdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "She talking to Hannah.",
+      "right": "She is talking to Hannah.",
+      "whyAz": "«is» buraxılıb. -ing tək işləmir, əvvəlində «am / is / are» dayanmalıdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "Hannah are smiling.",
+      "right": "Hannah is smiling.",
+      "whyAz": "«Hannah» = «she», ona görə «is» lazımdır. «are» you, we, they üçündür.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "Do you working now?",
+      "right": "Are you working now?",
+      "whyAz": "Sualı «Are» açır, «Do» yox. «Do» yalnız sadə formanın sualıdır: Do you work?",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "She is work now.",
+      "right": "She is working now.",
+      "whyAz": "«is» sözündən sonra feil -ing alır.",
+      "tag": "tense-simple-continuous"
+    },
+    {
+      "wrong": "He is siting.",
+      "right": "He is sitting.",
+      "whyAz": "Qısa feildə son samit ikilənir: sit → sitting.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "She is smileing.",
+      "right": "She is smiling.",
+      "whyAz": "e ilə bitən feilə -ing əlavə olunanda e düşür: smile → smiling.",
+      "tag": "spelling"
+    }
+  ],
+  "related": ["g-a1-be-present", "g-a1-simple-vs-continuous-intro", "g-a1-present-simple"],
+  "testYourselfIds": [
+    "ex-a1-12-008",
+    "ex-a1-12-009",
+    "ex-a1-12-010",
+    "ex-a1-12-011",
+    "ex-a1-12-012",
+    "ex-a1-12-013"
+  ],
+  "taughtIn": ["u-a1-12"]
+}

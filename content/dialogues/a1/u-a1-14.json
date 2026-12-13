@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-14-1", "level": "A1", "unitId": "u-a1-14",
+    "scenarioAz": "Evdə, səhərdir. Leyla çölə çıxmazdan əvvəl Kamrandan havanı soruşur.",
+    "scenarioEn": "At home in the morning. Before going out, Leyla asks Kamran about the weather.",
+    "setting": "Living room",
+    "lines": [
+      { "id": "dl-a1-14-1-l1", "speaker": "leyla", "en": "Kamran, how's the weather?", "az": "Kamran, hava necədir?", "chunkIds": ["ch-hows-the-weather"] },
+      { "id": "dl-a1-14-1-l2", "speaker": "kamran", "en": "It's cloudy and windy. It's 12 degrees.", "az": "Hava buludlu və küləklidir. 12 dərəcədir." },
+      { "id": "dl-a1-14-1-l3", "speaker": "leyla", "en": "Is it cold outside?", "az": "Çöldə hava soyuqdur?", "chunkIds": ["ch-is-it-cold-outside"] },
+      { "id": "dl-a1-14-1-l4", "speaker": "kamran", "en": "Yes, it is. Wear a coat!", "az": "Hə, soyuqdur. Palto gey!", "chunkIds": ["ch-wear-a-coat"] },
+      { "id": "dl-a1-14-1-l5", "speaker": "leyla", "en": "OK. Where is my coat?", "az": "Yaxşı. Paltom haradadır?" },
+      { "id": "dl-a1-14-1-l6", "speaker": "kamran", "en": "It's on the sofa.", "az": "Divanın üstündədir." },
+      { "id": "dl-a1-14-1-l7", "speaker": "leyla", "en": "Do I need an umbrella?", "az": "Çətir lazımdır?" },
+      { "id": "dl-a1-14-1-l8", "speaker": "kamran", "en": "No, it isn't rainy. Have fun!", "az": "Yox, hava yağışlı deyil. Yaxşı əylən!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-14-2", "level": "A1", "unitId": "u-a1-14",
+    "scenarioAz": "Video zəng. Hannah və Kamran sevimli fəsillərindən danışır.",
+    "scenarioEn": "Video call. Hannah and Kamran talk about their favorite seasons.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-14-2-l1", "speaker": "hannah", "en": "What's your favorite season, Kamran?", "az": "Kamran, sevimli fəslin hansıdır?", "chunkIds": ["ch-whats-your-favorite-season"] },
+      { "id": "dl-a1-14-2-l2", "speaker": "kamran", "en": "My favorite season is summer. I love the sea!", "az": "Sevimli fəslim yaydır. Dənizi sevirəm!", "chunkIds": ["ch-my-favorite-season-is"] },
+      { "id": "dl-a1-14-2-l3", "speaker": "hannah", "en": "But it's very hot in Baku in summer!", "az": "Amma Bakıda yayda hava çox istidir!", "chunkIds": ["ch-its-very-hot-in-summer"] },
+      { "id": "dl-a1-14-2-l4", "speaker": "kamran", "en": "Yes, it is. But I like hot weather. What about you?", "az": "Hə, istidir. Amma isti havanı sevirəm. Bəs sən?" },
+      { "id": "dl-a1-14-2-l5", "speaker": "hannah", "en": "I like winter. It's cold, but I love snow!", "az": "Mən qışı sevirəm. Hava soyuqdur, amma qarı sevirəm!" },
+      { "id": "dl-a1-14-2-l6", "speaker": "kamran", "en": "Is it snowy in London?", "az": "Londonda hava qarlıdır?" },
+      { "id": "dl-a1-14-2-l7", "speaker": "hannah", "en": "Sometimes, but not often. It's often rainy!", "az": "Bəzən, amma tez-tez yox. Tez-tez yağış yağır!" },
+      { "id": "dl-a1-14-2-l8", "speaker": "kamran", "en": "Then wear boots, Hannah!", "az": "Onda çəkmə gey, Hannah!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

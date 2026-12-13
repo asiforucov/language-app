@@ -1,0 +1,149 @@
+[
+  {
+    "id": "ch-i-dont-feel-well", "kind": "chunk", "text": "I don't feel well.", "meaningAz": "Özümü yaxşı hiss etmirəm.",
+    "function": "describe-feeling", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-dont-feel-well-1", "en": "I don't feel well. I'm going home.", "az": "Özümü yaxşı hiss etmirəm. Evə gedirəm.", "highlight": "I don't feel well" },
+      { "id": "eg-i-dont-feel-well-2", "en": "Emma, I don't feel well today.", "az": "Emma, bu gün özümü yaxşı hiss etmirəm.", "highlight": "I don't feel well" }
+    ],
+    "themes": ["health", "daily"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-whats-the-matter", "kind": "chunk", "text": "What's the matter?", "meaningAz": "Nə olub?",
+    "function": "ask-problem", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-whats-the-matter-1", "en": "You don't look well. What's the matter?", "az": "Yaxşı görünmürsən. Nə olub?", "highlight": "What's the matter" },
+      { "id": "eg-whats-the-matter-2", "en": "What's the matter, Kamran? You look tired.", "az": "Nə olub, Kamran? Yorğun görünürsən.", "highlight": "What's the matter" }
+    ],
+    "themes": ["health", "people"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-ive-got-a-headache", "kind": "chunk", "text": "I've got a headache.", "meaningAz": "Başım ağrıyır.",
+    "function": "describe-symptom", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "symptom", "examples": ["headache", "sore throat", "cough", "fever"] }],
+    "examples": [
+      { "id": "eg-ive-got-a-headache-1", "en": "I've got a headache. Can I sit down?", "az": "Başım ağrıyır. Otura bilərəm?", "highlight": "I've got a headache" },
+      { "id": "eg-ive-got-a-headache-2", "en": "Marcus says: I've got a sore throat.", "az": "Marcus deyir: Boğazım ağrıyır.", "highlight": "I've got a sore throat" }
+    ],
+    "themes": ["health", "daily"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-my-stomach-hurts", "kind": "chunk", "text": "My stomach hurts.", "meaningAz": "Qarnım ağrıyır.",
+    "function": "describe-pain", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "body part", "examples": ["stomach", "head", "throat"] }],
+    "examples": [
+      { "id": "eg-my-stomach-hurts-1", "en": "My stomach hurts after lunch.", "az": "Nahardan sonra qarnım ağrıyır.", "highlight": "My stomach hurts" },
+      { "id": "eg-my-stomach-hurts-2", "en": "My head hurts. I need a rest.", "az": "Başım ağrıyır. Dincəlməliyəm.", "highlight": "My head hurts" }
+    ],
+    "themes": ["health", "daily"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-ive-got-a-cold", "kind": "chunk", "text": "I've got a cold.", "meaningAz": "Mənə soyuq dəyib.",
+    "function": "describe-illness", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ive-got-a-cold-1", "en": "Don't sit near me. I've got a cold.", "az": "Yanımda oturma. Mənə soyuq dəyib.", "highlight": "I've got a cold" },
+      { "id": "eg-ive-got-a-cold-2", "en": "Marcus has got a cold, too.", "az": "Marcusa da soyuq dəyib.", "highlight": "has got a cold" }
+    ],
+    "themes": ["health", "daily"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-where-does-it-hurt", "kind": "chunk", "text": "Where does it hurt?", "meaningAz": "Harada ağrıyır?",
+    "function": "ask-pain", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-where-does-it-hurt-1", "en": "Where does it hurt? Show me, please.", "az": "Harada ağrıyır? Mənə göstər, zəhmət olmasa.", "highlight": "Where does it hurt" },
+      { "id": "eg-where-does-it-hurt-2", "en": "Kamran, where does it hurt?", "az": "Kamran, harada ağrıyır?", "highlight": "where does it hurt" }
+    ],
+    "themes": ["health", "people"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-you-should-see-a-doctor", "kind": "chunk", "text": "You should see a doctor.", "meaningAz": "Həkimə getməlisən.",
+    "function": "give-advice", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-you-should-see-a-doctor-1", "en": "You look ill. You should see a doctor.", "az": "Xəstə görünürsən. Həkimə getməlisən.", "highlight": "You should see a doctor" },
+      { "id": "eg-you-should-see-a-doctor-2", "en": "I think you should see a doctor, Marcus.", "az": "Məncə, həkimə getməlisən, Marcus.", "highlight": "you should see a doctor" }
+    ],
+    "themes": ["health", "people"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-you-should-get-some-rest", "kind": "chunk", "text": "You should get some rest.", "meaningAz": "Bir az dincəlməlisən.",
+    "function": "give-advice", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-you-should-get-some-rest-1", "en": "You have a fever. You should get some rest.", "az": "Qızdırman var. Bir az dincəlməlisən.", "highlight": "You should get some rest" },
+      { "id": "eg-you-should-get-some-rest-2", "en": "Emma says: You should get some rest.", "az": "Emma deyir: Bir az dincəlməlisən.", "highlight": "You should get some rest" }
+    ],
+    "themes": ["health", "people"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-you-shouldnt-go-to-work", "kind": "chunk", "text": "You shouldn't go to work today.", "meaningAz": "Bu gün işə getməməlisən.",
+    "function": "advise-against", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-you-shouldnt-go-to-work-1", "en": "You've got a fever. You shouldn't go to work today.", "az": "Qızdırman var. Bu gün işə getməməlisən.", "highlight": "You shouldn't go to work today" },
+      { "id": "eg-you-shouldnt-go-to-work-2", "en": "Marcus shouldn't go to work with a cold.", "az": "Marcus soyuqdəymə ilə işə getməməlidir.", "highlight": "shouldn't go to work" }
+    ],
+    "themes": ["health", "business"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-i-cant-come-to-work-today", "kind": "chunk", "text": "I can't come to work today.", "meaningAz": "Bu gün işə gələ bilmirəm.",
+    "function": "report-absence", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-cant-come-to-work-today-1", "en": "Good morning, Olivia. I can't come to work today.", "az": "Sabahınız xeyir, Olivia. Bu gün işə gələ bilmirəm.", "highlight": "I can't come to work today" },
+      { "id": "eg-i-cant-come-to-work-today-2", "en": "I'm ill. I can't come to work today.", "az": "Xəstəyəm. Bu gün işə gələ bilmirəm.", "highlight": "I can't come to work today" }
+    ],
+    "themes": ["health", "business"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-do-you-have-anything-for-a-cough", "kind": "chunk", "text": "Do you have anything for a cough?", "meaningAz": "Öskürək üçün dərmanınız var?",
+    "function": "ask-pharmacy", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "symptom", "examples": ["a cough", "a cold", "a headache", "a sore throat"] }],
+    "examples": [
+      { "id": "eg-do-you-have-anything-for-a-cough-1", "en": "Excuse me, do you have anything for a cough?", "az": "Bağışlayın, öskürək üçün dərmanınız var?", "highlight": "do you have anything for a cough" },
+      { "id": "eg-do-you-have-anything-for-a-cough-2", "en": "Do you have anything for a headache?", "az": "Baş ağrısı üçün dərmanınız var?", "highlight": "anything for a headache" }
+    ],
+    "themes": ["health", "daily"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-how-many-times-a-day-should-i-take-it", "kind": "chunk", "text": "How many times a day should I take it?", "meaningAz": "Bunu gündə neçə dəfə içməliyəm?",
+    "function": "ask-dose", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-how-many-times-a-day-should-i-take-it-1", "en": "This is a new medicine. How many times a day should I take it?", "az": "Bu yeni dərmandır. Bunu gündə neçə dəfə içməliyəm?", "highlight": "How many times a day should I take it" },
+      { "id": "eg-how-many-times-a-day-should-i-take-it-2", "en": "How many times a day should I take it, please?", "az": "Bunu gündə neçə dəfə içməliyəm, zəhmət olmasa?", "highlight": "How many times a day should I take it" }
+    ],
+    "themes": ["health", "daily"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-take-one-tablet-three-times-a-day", "kind": "chunk", "text": "Take one tablet three times a day.", "meaningAz": "Gündə üç dəfə bir həb qəbul edin.",
+    "function": "give-dose", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-take-one-tablet-three-times-a-day-1", "en": "Take one tablet three times a day, after meals.", "az": "Gündə üç dəfə, yeməkdən sonra bir həb qəbul edin.", "highlight": "Take one tablet three times a day" },
+      { "id": "eg-take-one-tablet-three-times-a-day-2", "en": "Take one tablet twice a day.", "az": "Gündə iki dəfə bir həb qəbul edin.", "highlight": "Take one tablet twice a day" }
+    ],
+    "themes": ["health", "daily"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-id-like-to-make-an-appointment", "kind": "chunk", "text": "I'd like to make an appointment.", "meaningAz": "Qəbula yazılmaq istərdim.",
+    "function": "book-appointment", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-id-like-to-make-an-appointment-1", "en": "Good morning. I'd like to make an appointment, please.", "az": "Sabahınız xeyir. Qəbula yazılmaq istərdim, zəhmət olmasa.", "highlight": "I'd like to make an appointment" },
+      { "id": "eg-id-like-to-make-an-appointment-2", "en": "I'd like to make an appointment for Monday.", "az": "Bazar ertəsi üçün qəbula yazılmaq istərdim.", "highlight": "I'd like to make an appointment" }
+    ],
+    "themes": ["health", "daily"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-get-well-soon", "kind": "chunk", "text": "Get well soon!", "meaningAz": "Tez sağal!",
+    "function": "wish-well", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-get-well-soon-1", "en": "Emma writes: Get well soon, Kamran!", "az": "Emma yazır: Tez sağal, Kamran!", "highlight": "Get well soon" },
+      { "id": "eg-get-well-soon-2", "en": "I hope it's nothing serious. Get well soon!", "az": "Ümid edirəm, ciddi bir şey deyil. Tez sağal!", "highlight": "Get well soon" }
+    ],
+    "themes": ["health", "people"], "introducedIn": "u-a2-12"
+  },
+  {
+    "id": "ch-bless-you", "kind": "chunk", "text": "Bless you!", "meaningAz": "Sağlam ol!",
+    "function": "respond-sneeze", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-bless-you-1", "en": "Kamran sneezes. Marcus says: Bless you!", "az": "Kamran asqırır. Marcus deyir: Sağlam ol!", "highlight": "Bless you" },
+      { "id": "eg-bless-you-2", "en": "Bless you, Kamran! Are you OK?", "az": "Sağlam ol, Kamran! Yaxşısan?", "highlight": "Bless you" }
+    ],
+    "themes": ["health", "people"], "introducedIn": "u-a2-12"
+  }
+]

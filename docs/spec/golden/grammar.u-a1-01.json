@@ -1,0 +1,86 @@
+[
+  {
+    "id": "g-a1-be-present", "kind": "grammar", "cefr": "A1",
+    "titleAz": "to be feili: am / is / are",
+    "titleEn": "The verb to be (present)",
+    "summaryAz": "Azərbaycan dilindəki «-am, -san, -dır, -ıq» şəkilçilərinin yerinə ingiliscədə ayrıca sözlər işlənir: am, is, are.",
+    "discovery": {
+      "examples": [
+        { "en": "I am a developer.", "az": "Mən proqramçıyam.", "highlight": ["am"] },
+        { "en": "Leyla is a student.", "az": "Leyla tələbədir.", "highlight": ["is"] },
+        { "en": "We are a team.", "az": "Biz komandayıq.", "highlight": ["are"] },
+        { "en": "You are very nice.", "az": "Sən çox mehribansan.", "highlight": ["are"] }
+      ],
+      "questionAz": "Azərbaycanca cümlələrdə «-yam», «-dir», «-yıq», «-san» şəkilçiləri var. İngiliscə cümlələrdə onların yerində hansı sözlər dayanır?",
+      "answerAz": "«-yam» → am, «-dir» → is, «-yıq» və «-san» → are. İngiliscədə bu, ayrıca sözdür və cümlədə mütləq olmalıdır."
+    },
+    "rule": [
+      { "kind": "p", "textAz": "İngilis cümləsində feil **mütləq** olmalıdır. Azərbaycanca «Mən tələbəyəm» deyirik: feil yoxdur, yalnız şəkilçi var. İngiliscədə isə **to be** feili lazımdır: **I am a student.**" },
+      { "kind": "list", "itemsAz": ["I ilə: **am**", "he / she / it ilə: **is**", "you / we / they ilə: **are**"] },
+      { "kind": "p", "textAz": "Danışıqda qısa formalar işlənir: **I'm, he's, she's, it's, you're, we're, they're.**" },
+      { "kind": "p", "textAz": "İnkar: am / is / are + **not** → I'm not, he isn't, they aren't." },
+      { "kind": "p", "textAz": "Sual: am / is / are cümlənin **əvvəlinə** keçir → **Are you** a student? **Is she** from London?" },
+      { "kind": "tip", "textAz": "Qısa cavabın sonunda qısa forma işlənmir: Yes, I am. («Yes, I'm» olmaz.)" },
+      { "kind": "example", "en": "Is Kamran a student? No, he isn't. He's a developer.", "az": "Kamran tələbədir? Xeyr, deyil. O, proqramçıdır.", "highlight": "isn't" }
+    ],
+    "forms": {
+      "caption": "to be: indiki zaman",
+      "columns": ["", "Təsdiq", "İnkar", "Sual"],
+      "rows": [
+        ["I", "I am (I'm)", "I am not (I'm not)", "Am I …?"],
+        ["he / she / it", "he is (he's)", "he is not (he isn't)", "Is he …?"],
+        ["you / we / they", "you are (you're)", "you are not (you aren't)", "Are you …?"]
+      ]
+    },
+    "diagram": { "kind": "svo-rails", "params": { "subject": "I", "verb": "am", "rest": "a developer" } },
+    "azContrast": [
+      { "az": "Mən proqramçıyam.", "en": "I am a developer.", "noteAz": "«-yam» şəkilçisi ingiliscədə ayrıca söz olur: am." },
+      { "az": "O, çox mehribandır.", "en": "She is very nice.", "noteAz": "«-dır» → is. Sifətdən əvvəl də is lazımdır." },
+      { "az": "Sən tələbəsən?", "en": "Are you a student?", "noteAz": "Sualda şəkilçi yoxdur, feil cümlənin əvvəlinə keçir: Are you…?" }
+    ],
+    "commonErrors": [
+      { "wrong": "I developer.", "right": "I am a developer.", "whyAz": "to be feili buraxılıb. İngilis cümləsi feilsiz olmur.", "tag": "be-missing" },
+      { "wrong": "She very nice.", "right": "She is very nice.", "whyAz": "Sifətdən əvvəl də is lazımdır.", "tag": "be-missing" },
+      { "wrong": "He are a student.", "right": "He is a student.", "whyAz": "he / she / it ilə həmişə is işlənir.", "tag": "agreement" },
+      { "wrong": "You are a student?", "right": "Are you a student?", "whyAz": "Sual cümləsində are əvvələ keçir.", "tag": "question-form" },
+      { "wrong": "Yes, I'm.", "right": "Yes, I am.", "whyAz": "Qısa cavabın sonunda qısa forma işlənmir.", "tag": "other" }
+    ],
+    "related": ["g-a1-subject-pronouns"],
+    "testYourselfIds": ["ex-a1-01-007", "ex-a1-01-008", "ex-a1-01-009", "ex-a1-01-010", "ex-a1-01-011"],
+    "taughtIn": ["u-a1-01"]
+  },
+  {
+    "id": "g-a1-subject-pronouns", "kind": "grammar", "cefr": "A1",
+    "titleAz": "Şəxs əvəzlikləri: I, you, he, she, it, we, they",
+    "titleEn": "Subject pronouns",
+    "summaryAz": "Azərbaycan dilindəki «o» ingiliscədə üç sözdür: kişi üçün he, qadın üçün she, əşya, yer və heyvan üçün it.",
+    "discovery": {
+      "examples": [
+        { "en": "Kamran is a developer. He is from Baku.", "az": "Kamran proqramçıdır. O, Bakıdandır.", "highlight": ["He"] },
+        { "en": "Leyla is a student. She is from Baku.", "az": "Leyla tələbədir. O, Bakıdandır.", "highlight": ["She"] },
+        { "en": "Baku is a city. It is very big.", "az": "Bakı şəhərdir. O, çox böyükdür.", "highlight": ["It"] }
+      ],
+      "questionAz": "Azərbaycanca hər üç cümlədə «o» var. İngiliscədə niyə üç fərqli söz işlənir?",
+      "answerAz": "İngiliscədə «o» kimdən danışdığından asılıdır: kişi üçün he, qadın üçün she, əşya, yer və heyvan üçün it."
+    },
+    "rule": [
+      { "kind": "list", "itemsAz": ["I: mən", "you: sən, siz", "he: o (kişi)", "she: o (qadın)", "it: o (əşya, heyvan, yer)", "we: biz", "they: onlar"] },
+      { "kind": "p", "textAz": "**you** həm «sən», həm də «siz» deməkdir. İngiliscədə hörmət sözlə yox, nəzakətli ifadələrlə göstərilir: please, could you…" },
+      { "kind": "p", "textAz": "İngilis cümləsində əvəzlik **buraxılmır**. Azərbaycanca «Bakıdanam» deyə bilərik, ingiliscədə isə mütləq **I am from Baku.** deyirik." },
+      { "kind": "warning", "textAz": "Ən çox edilən səhv: qadın haqqında he demək. Danışmazdan əvvəl bir saniyə düşün: kişi, yoxsa qadın?" }
+    ],
+    "diagram": { "kind": "custom", "params": { "name": "o-splits-into-he-she-it" } },
+    "azContrast": [
+      { "az": "Leyla? O, müəllimdir.", "en": "Leyla? She is a teacher.", "noteAz": "Azərbaycan dilində qrammatik cins yoxdur, ingiliscədə he və ya she seçmək lazımdır." },
+      { "az": "Bakıdanam.", "en": "I am from Baku.", "noteAz": "Azərbaycanca «mən» buraxıla bilər, ingiliscədə I mütləqdir." }
+    ],
+    "commonErrors": [
+      { "wrong": "My sister is a student. He is nice.", "right": "My sister is a student. She is nice.", "whyAz": "Bacı qadındır, ona görə she.", "tag": "pronoun-gender" },
+      { "wrong": "Am from Baku.", "right": "I am from Baku.", "whyAz": "İngiliscədə əvəzlik buraxılmır.", "tag": "other" },
+      { "wrong": "Baku is a city. She is big.", "right": "Baku is a city. It is big.", "whyAz": "Şəhər, əşya və heyvan üçün it işlənir.", "tag": "pronoun-gender" }
+    ],
+    "related": ["g-a1-be-present"],
+    "testYourselfIds": ["ex-a1-01-012", "ex-a1-01-013", "ex-a1-01-031", "ex-a1-01-036", "ex-a1-01-037"],
+    "taughtIn": ["u-a1-01"]
+  }
+]

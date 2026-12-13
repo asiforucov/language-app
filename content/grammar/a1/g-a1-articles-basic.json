@@ -1,0 +1,135 @@
+{
+  "id": "g-a1-articles-basic",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "a, an və the: artikllər",
+  "titleEn": "Articles: a, an, the",
+  "summaryAz": "Azərbaycan dilində artikl yoxdur. İngiliscədə tək sayda adın qarşısında a, an və ya the lazımdır: ilk dəfə a / an, ikinci dəfə the.",
+  "discovery": {
+    "examples": [
+      { "en": "I have a bag. The bag is red.", "az": "Çantam var. Çanta qırmızıdır.", "highlight": ["a", "The"] },
+      { "en": "Aysel is an engineer.", "az": "Aysel mühəndisdir.", "highlight": ["an"] },
+      { "en": "Aysel and Rauf are colleagues.", "az": "Aysel və Rauf iş yoldaşlarıdır.", "highlight": ["colleagues"] },
+      { "en": "Hannah is from London.", "az": "Hannah Londondandır.", "highlight": ["Hannah"] }
+    ],
+    "questionAz": "Azərbaycanca cümlələrdə artikl yoxdur. İngilis cümlələrində a, an və the nə vaxt gəlir, nə vaxt heç nə gəlmir?",
+    "answerAz": "Bir şeyi ilk dəfə deyəndə a / an gəlir: a bag. Eyni şeyi ikinci dəfə deyəndə the gəlir: The bag. Cəm halda və adların qarşısında artikl yoxdur: colleagues, Hannah."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca «Mən proqramçıyam» deyirik. Burada «bir» yoxdur. İngiliscədə isə tək sayda adın qarşısında çox vaxt **a**, **an** və ya **the** lazımdır: **I'm a developer.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**a / an**: ilk dəfə deyirsən, hansı olduğu məlum deyil: **a** bag, **a** designer, **an** engineer.",
+        "**the**: eyni şeyi ikinci dəfə deyirsən, ya da yalnız bir dənə var: **The** bag is red. **The** boss is nice.",
+        "Artikl yoxdur: cəm halda (**engineers**, **colleagues**) və adların qarşısında (**Aysel**, **Baku**)."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Əvvəl **a**, sonra **the**: I have **a** bag. **The** bag is red. Azərbaycanca hər iki cümlədə sadəcə «çanta» deyirik."
+    },
+    {
+      "kind": "p",
+      "textAz": "a və an arasında seçimi səs edir: samit səsindən əvvəl **a** (a designer), sait səsindən əvvəl **an** (an engineer, an intern, an office)."
+    },
+    {
+      "kind": "p",
+      "textAz": "Artikl sual və inkarda da qalır: **Is she a designer? She isn't a designer.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "«Bir» sözü a deyil. «Bir kitab» sayı bildirir: 1 kitab. a isə sayı yox, «hansısa kitab» mənasını verir. Ona görə «Mən müəlliməm» ingiliscədə **I'm a teacher** olur."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Cəm halda a və an yoxdur: **We are developers.** («We are a developers» olmaz.)"
+    },
+    {
+      "kind": "example",
+      "en": "Is she a designer? No, she isn't. She is an engineer.",
+      "az": "O, dizaynerdir? Xeyr, deyil. O, mühəndisdir.",
+      "highlight": "an engineer"
+    }
+  ],
+  "forms": {
+    "caption": "Hansı artikl?",
+    "columns": ["Vəziyyət", "Artikl", "Nümunə"],
+    "rows": [
+      ["ilk dəfə, samit səsi", "a", "a designer, a bag"],
+      ["ilk dəfə, sait səsi", "an", "an engineer, an office"],
+      ["ikinci dəfə və ya yeganə", "the", "The bag is red. The boss is nice."],
+      ["cəm halda və adlarda", "artikl yoxdur", "engineers, Aysel, Baku"]
+    ]
+  },
+  "diagram": {
+    "kind": "article-tree",
+    "params": { "first": "a / an", "known": "the", "other": "none" }
+  },
+  "azContrast": [
+    {
+      "az": "Mən müəlliməm.",
+      "en": "I am a teacher.",
+      "noteAz": "Azərbaycanca artikl yoxdur. İngiliscədə peşə adından əvvəl a lazımdır."
+    },
+    {
+      "az": "Çantam var. Çanta qırmızıdır.",
+      "en": "I have a bag. The bag is red.",
+      "noteAz": "Azərbaycanca «çanta» hər iki dəfə eynidir. İngiliscədə ilk dəfə a, ikinci dəfə the."
+    },
+    {
+      "az": "Onlar mühəndisdirlər.",
+      "en": "They are engineers.",
+      "noteAz": "Cəm halda a və an işlənmir."
+    },
+    {
+      "az": "Mən Bakıdanam.",
+      "en": "I'm from Baku.",
+      "noteAz": "Yer və şəxs adlarından əvvəl artikl yoxdur."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "She is designer.",
+      "right": "She is a designer.",
+      "whyAz": "Peşə adından əvvəl a / an lazımdır.",
+      "tag": "article"
+    },
+    {
+      "wrong": "He is a engineer.",
+      "right": "He is an engineer.",
+      "whyAz": "engineer sait səsi ilə başlayır: an.",
+      "tag": "article"
+    },
+    {
+      "wrong": "I have a bag. A bag is red.",
+      "right": "I have a bag. The bag is red.",
+      "whyAz": "Eyni çantanı ikinci dəfə deyirsən: the.",
+      "tag": "article"
+    },
+    {
+      "wrong": "I have the bag. The bag is red.",
+      "right": "I have a bag. The bag is red.",
+      "whyAz": "İlk dəfə deyəndə a lazımdır, the yox.",
+      "tag": "article"
+    },
+    {
+      "wrong": "We are a developers.",
+      "right": "We are developers.",
+      "whyAz": "Cəm halda a / an işlənmir.",
+      "tag": "article"
+    }
+  ],
+  "related": ["g-a0-a-an-intro", "g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a1-02-015",
+    "ex-a1-02-016",
+    "ex-a1-02-017",
+    "ex-a1-02-018",
+    "ex-a1-02-019"
+  ],
+  "taughtIn": ["u-a1-02"]
+}

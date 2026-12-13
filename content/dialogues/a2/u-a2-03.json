@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-03-1", "level": "A2", "unitId": "u-a2-03",
+    "scenarioAz": "Bazar günü səhər. Kamran Brixton stansiyasında yolunu azıb və telefonla Hannah ilə danışır.",
+    "scenarioEn": "Sunday morning. Kamran is lost at Brixton station and talks to Hannah on the phone.",
+    "setting": "phone call",
+    "lines": [
+      { "id": "dl-a2-03-1-l1", "speaker": "kamran", "en": "Hannah, I'm lost! The wall says Brixton.", "az": "Hannah, yolumu azmışam! Divarda «Brixton» yazılıb." },
+      { "id": "dl-a2-03-1-l2", "speaker": "hannah", "en": "Brixton? You're going the wrong way! Don't worry.", "az": "Brixton? Yanlış tərəfə gedirsən! Narahat olma.", "chunkIds": ["ch-youre-going-the-wrong-way"] },
+      { "id": "dl-a2-03-1-l3", "speaker": "kamran", "en": "I didn't look at the screen. What do I do?", "az": "Ekrana baxmadım. İndi nə edim?" },
+      { "id": "dl-a2-03-1-l4", "speaker": "hannah", "en": "Easy! You're at the end of the line. Every train goes the right way.", "az": "Asandır! Sən xəttin sonundasan. Buradan hər qatar düzgün tərəfə gedir." },
+      { "id": "dl-a2-03-1-l5", "speaker": "kamran", "en": "How many stops is it to Oxford Circus?", "az": "Oxford Circus stansiyasına neçə dayanacaq var?", "chunkIds": ["ch-how-many-stops"] },
+      { "id": "dl-a2-03-1-l6", "speaker": "hannah", "en": "Six stops. It takes about fifteen minutes.", "az": "Altı dayanacaq. Təxminən on beş dəqiqə çəkir." },
+      { "id": "dl-a2-03-1-l7", "speaker": "kamran", "en": "Do I need to change?", "az": "Başqa qatara keçməliyəm?" },
+      { "id": "dl-a2-03-1-l8", "speaker": "hannah", "en": "No. Get on the next train and get off at Oxford Circus.", "az": "Yox. Növbəti qatara min və Oxford Circus stansiyasında düş." },
+      { "id": "dl-a2-03-1-l9", "speaker": "kamran", "en": "OK. And then?", "az": "Oldu. Bəs sonra?" },
+      { "id": "dl-a2-03-1-l10", "speaker": "hannah", "en": "Go up the escalator and out of the station. I'm outside!", "az": "Eskalatorla yuxarı qalx və stansiyadan çıx. Mən çöldəyəm!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-03-2", "level": "A2", "unitId": "u-a2-03",
+    "scenarioAz": "Bazar günü axşam, video zəng. Leyla Londonlu rolunu oynayır ki, Kamran yol soruşmağı məşq etsin.",
+    "scenarioEn": "Sunday evening, video call. Leyla plays a Londoner so Kamran can practice asking for directions.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a2-03-2-l1", "speaker": "leyla", "en": "Tomorrow is Monday! Let's practice. I'm from London. You're lost. Go!", "az": "Sabah bazar ertəsidir! Gəl məşq edək. Mən Londonluyam. Sən yolunu azmısan. Başla!" },
+      { "id": "dl-a2-03-2-l2", "speaker": "kamran", "en": "Excuse me, I'm lost. Can you help me?", "az": "Bağışla, yolumu azmışam. Mənə kömək edə bilərsən?", "chunkIds": ["ch-excuse-me-im-lost"] },
+      { "id": "dl-a2-03-2-l3", "speaker": "leyla", "en": "Sure! Where do you want to go?", "az": "Əlbəttə! Hara getmək istəyirsən?" },
+      { "id": "dl-a2-03-2-l4", "speaker": "kamran", "en": "Is there a Tube station nearby?", "az": "Yaxınlıqda metro stansiyası var?" },
+      { "id": "dl-a2-03-2-l5", "speaker": "leyla", "en": "Yes. It's just around the corner. Walk across the road and past the bank.", "az": "Hə. Elə döngənin o tərəfindədir. Yolu keç və bankın yanından get.", "chunkIds": ["ch-its-around-the-corner", "ch-walk-across-the-road"] },
+      { "id": "dl-a2-03-2-l6", "speaker": "kamran", "en": "Thank you! Do I need a ticket?", "az": "Sağ ol! Bilet lazımdır?" },
+      { "id": "dl-a2-03-2-l7", "speaker": "leyla", "en": "No. Tap your contactless card, then go down the stairs.", "az": "Yox. Təmassız kartını toxundur, sonra pilləkənlə aşağı düş." },
+      { "id": "dl-a2-03-2-l8", "speaker": "kamran", "en": "Which line do I take?", "az": "Hansı xəttə minim?", "chunkIds": ["ch-which-line-do-i-take"] },
+      { "id": "dl-a2-03-2-l9", "speaker": "leyla", "en": "I don't know! I'm from Baku, not London!", "az": "Bilmirəm! Mən Londonlu yox, Bakılıyam!" },
+      { "id": "dl-a2-03-2-l10", "speaker": "kamran", "en": "Leyla! Now I'm lost again.", "az": "Leyla! İndi yenə yolumu azdım." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

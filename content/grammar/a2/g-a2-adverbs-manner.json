@@ -1,0 +1,152 @@
+{
+  "id": "g-a2-adverbs-manner",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Hərəkət necə edilir: quickly, carefully, well",
+  "titleEn": "Adverbs of manner (quickly, carefully, well)",
+  "summaryAz": "«Tez yeriyir», «yaxşı danışır», «ehtiyatla sürür»: Azərbaycanca belə sözlər feildən əvvəl durur və çox vaxt sifətlə eyni olur. İngiliscədə sifət ismi təsvir edir (**a quick walk**), feilin necə edildiyini isə ayrı söz, zərf deyir (**walk quickly**). Çox zərf sifətin sonuna **-ly** əlavə etməklə düzəlir. Ən vacib istisna: **good → well**.",
+  "discovery": {
+    "examples": [
+      { "en": "Please drive carefully.", "az": "Zəhmət olmasa, ehtiyatla sür.", "highlight": ["carefully"] },
+      { "en": "She speaks English very well.", "az": "O, ingiliscə çox yaxşı danışır.", "highlight": ["well"] },
+      { "en": "The person on the phone spoke slowly and politely.", "az": "Telefondakı adam yavaş və nəzakətlə danışdı.", "highlight": ["slowly", "politely"] },
+      { "en": "Kamran is a careful driver.", "az": "Kamran ehtiyatlı sürücüdür.", "highlight": ["careful"] }
+    ],
+    "questionAz": "Azərbaycanca «yaxşı» həm «yaxşı kitab»da, həm də «yaxşı danışır»da işlənir. İngiliscədə bu iki yerdə eyni söz yazmaq olarmı? «careful» ilə «carefully» arasında nə fərq var?",
+    "answerAz": "Xeyr. İsmi sifət təsvir edir: **a good speaker**, **a careful driver**. Feili isə zərf təsvir edir: **speaks well**, **drives carefully**. Zərf çox vaxt sifət + **-ly** olur. **good** üçün zərf **well** sözüdür."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Sifət ismi təsvir edir: **a quick walk**, **a careful driver**. Zərf isə feilin necə edildiyini deyir: **walk quickly**, **drive carefully**. Azərbaycanca «yaxşı kitab» və «yaxşı danışır» eyni «yaxşı» sözü ilə deyilir. İngiliscədə isə iki ayrı söz lazımdır: **a good book**, **speaks well**."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Çox zərf:** sifət + **-ly**. **quick → quickly**, **slow → slowly**, **loud → loudly**, **quiet → quietly**, **polite → politely**, **calm → calmly**, **bad → badly**.",
+        "**-ful ilə bitən sifət:** **-ly** əlavə et, **l** ikiqat olur. **careful → carefully**.",
+        "**Sonu -y ilə bitən sifət:** **y** əvəzinə **-ily** yaz. **easy → easily**, **happy → happily**.",
+        "**Dəyişməyənlər:** forması eyni qalır: **fast → fast**, **hard → hard**, **late → late**, **early → early**. **He runs fast.** **She works hard.**",
+        "**Qaydasız:** **good → well**. **She sings well.**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Zərf adətən feildən sonra gəlir. Feildən sonra isim də varsa, zərf ondan sonra durur: **She speaks English well.** **He opened the door carefully.** Feillə ismin arasına zərf qoymuruq."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca zərf feildən əvvəl gəlir: «ingiliscə yaxşı danışır». İngiliscədə isə sonda deyirik: **She speaks English well.** **She well speaks English** deyilmir."
+    },
+    {
+      "kind": "p",
+      "textAz": "**be** feilindən sonra sifət gəlir: **Be careful!** **The street was quiet.** Feilin necə edildiyini isə zərf deyir: **Walk carefully!** **Talk quietly.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "**very** və **really** sözləri zərfi gücləndirir: **very well**, **really quickly**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Bəzi zərflər cümləni başladır və vergüllə ayrılır: **Suddenly, my phone rang.** Hekayədə belə söz yeni hadisənin başladığını göstərir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**hardly** başqa sözdür: demək olar ki, yox. **He hardly works** = o, demək olar ki, işləmir. «Çox çalışır» üçün **works hard** deyirik."
+    },
+    {
+      "kind": "example",
+      "en": "She spoke slowly and politely. She canceled the card quickly.",
+      "az": "O, yavaş və nəzakətlə danışdı. Kartı tez blokladı.",
+      "highlight": "slowly and politely"
+    }
+  ],
+  "forms": {
+    "caption": "Sifətdən zərf düzəltmək",
+    "columns": ["Qayda", "Sifət", "Zərf"],
+    "rows": [
+      ["Çox sifət: + -ly", "quick", "quickly"],
+      ["Çox sifət: + -ly", "polite", "politely"],
+      ["-ful ilə bitən: l ikiqat olur", "careful", "carefully"],
+      ["Sonu -y: -ily", "easy", "easily"],
+      ["Qaydasız", "good", "well"],
+      ["Eyni forma", "fast", "fast"],
+      ["Eyni forma", "hard", "hard"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "O, yaxşı danışır.",
+      "en": "She speaks well.",
+      "noteAz": "Azərbaycanca «yaxşı» həm sifət, həm zərf ola bilir. İngiliscədə **good** sifətdir, feili isə **well** təsvir edir: **a good speaker**, **speaks well**."
+    },
+    {
+      "az": "Ehtiyatla sür!",
+      "en": "Drive carefully!",
+      "noteAz": "«Ehtiyatla» sözündə «-la» şəkilçisi var. İngiliscədə bu işi **-ly** görür: **careful → carefully**. **Drive careful** deyilmir."
+    },
+    {
+      "az": "O, ingiliscə yaxşı danışır.",
+      "en": "She speaks English well.",
+      "noteAz": "Azərbaycanca zərf feildən əvvəl durur. İngiliscədə zərf feildən və ondan sonrakı sözdən sonra gəlir: **speaks English well**."
+    },
+    {
+      "az": "Mən çox çalışıram.",
+      "en": "I work hard.",
+      "noteAz": "«Çox çalışmaq» ingiliscədə **work hard** olur. **work hardly** yazma: **hardly** demək olar ki, yox deməkdir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "She speaks English good.",
+      "right": "She speaks English well.",
+      "whyAz": "Feili zərf təsvir edir. **good** sifətdir, zərf forması **well** sözüdür.",
+      "tag": "other"
+    },
+    {
+      "wrong": "Drive careful, please.",
+      "right": "Please drive carefully.",
+      "whyAz": "**drive** feilinin necə edildiyini **carefully** deyir. **careful** sifətdir.",
+      "tag": "other"
+    },
+    {
+      "wrong": "He walks very quick.",
+      "right": "He walks very quickly.",
+      "whyAz": "**quick** sifətdir. Feili zərf təsvir edir: **quickly**.",
+      "tag": "other"
+    },
+    {
+      "wrong": "She speaks well English.",
+      "right": "She speaks English well.",
+      "whyAz": "Zərf feillə ondan sonrakı sözün arasına girmir: **speaks English well**.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "He works hardly every day.",
+      "right": "He works hard every day.",
+      "whyAz": "**hardly** demək olar ki, yox deməkdir. «Çox çalışır» üçün **hard** lazımdır.",
+      "tag": "vocabulary"
+    },
+    {
+      "wrong": "He runs fastly.",
+      "right": "He runs fast.",
+      "whyAz": "**fast** zərf kimi də dəyişmir. **fastly** sözü yoxdur.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "Be carefully!",
+      "right": "Be careful!",
+      "whyAz": "**be** feilindən sonra sifət gəlir: **careful**.",
+      "tag": "other"
+    }
+  ],
+  "related": ["g-a1-adverbs-frequency", "g-a2-comparatives-superlatives"],
+  "testYourselfIds": [
+    "ex-a2-09-019",
+    "ex-a2-09-020",
+    "ex-a2-09-021",
+    "ex-a2-09-023",
+    "ex-a2-09-024"
+  ],
+  "taughtIn": ["u-a2-09"]
+}

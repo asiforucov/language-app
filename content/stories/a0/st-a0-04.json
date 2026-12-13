@@ -1,0 +1,42 @@
+{
+  "id": "st-a0-04", "level": "A0", "unitId": "u-a0-04", "episode": 4,
+  "titleEn": "I'm a developer", "titleAz": "Mən proqramçıyam",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening; Kamran at his laptop, Leyla in the doorway holding a phone like a microphone", "characters": ["kamran", "leyla"], "mood": "playful", "altAz": "Axşam, Kamranın otağı. Kamran noutbukda işləyir. Leyla qapıdan baxır, əlindəki telefon mikrofona oxşayır." },
+      "paragraphs": [
+        { "id": "st-a0-04-p1", "speaker": "narrator", "en": "Kamran. Baku. Azerbaijan.", "az": "Kamran. Bakı. Azərbaycan." },
+        { "id": "st-a0-04-p2", "speaker": "leyla", "en": "Are you a pilot?", "az": "Sən pilotsan?" },
+        { "id": "st-a0-04-p3", "speaker": "kamran", "en": "No, I'm not.", "az": "Xeyr, deyiləm." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Leyla leans closer and pretends to be serious; Kamran keeps his eyes on the laptop", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Leyla ciddi görünməyə çalışır. Kamran isə gözünü noutbukdan ayırmır." },
+      "paragraphs": [
+        { "id": "st-a0-04-p4", "speaker": "leyla", "en": "Are you an actor?", "az": "Sən aktyorsan?" },
+        { "id": "st-a0-04-p5", "speaker": "kamran", "en": "No!", "az": "Xeyr!" },
+        { "id": "st-a0-04-p6", "speaker": "leyla", "en": "Are you a doctor?", "az": "Sən həkimsən?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Nene stands at the door with a tea tray; Kamran laughs and shakes his head", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Nənə qapıda çay gətirib dayanıb. Heç nə başa düşmür, amma gülümsəyir. Kamran gülə-gülə başını bulayır." },
+      "paragraphs": [
+        { "id": "st-a0-04-p7", "speaker": "kamran", "en": "No, no, no!", "az": "Xeyr, xeyr, xeyr!" },
+        { "id": "st-a0-04-p8", "speaker": "leyla", "en": "Are you a developer?", "az": "Sən proqramçısan?" },
+        { "id": "st-a0-04-p9", "speaker": "kamran", "en": "Yes, I am!", "az": "Bəli!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran turns the laptop screen toward Leyla, code on the screen; Nene claps; all three smile", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Kamran noutbukun ekranını Leylaya göstərir: ekranda kod var. Nənə əl çalır, üçü də gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a0-04-p10", "speaker": "kamran", "en": "I'm a developer from Baku.", "az": "Mən Bakıdan olan proqramçıyam." },
+        { "id": "st-a0-04-p11", "speaker": "leyla", "en": "Yes! You're a developer.", "az": "Bəli! Sən proqramçısan." },
+        { "id": "st-a0-04-p12", "speaker": "narrator", "en": "Kamran. A developer from Baku.", "az": "Kamran. Bakıdan olan proqramçı." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a0-04-001", "ex-a0-04-030", "ex-a0-04-031"],
+  "newWordIds": ["w-pilot", "w-actor", "w-doctor", "w-developer"],
+  "targetForms": ["I'm", "You're", "Are you", "No, I'm not.", "Yes, I am."]
+}

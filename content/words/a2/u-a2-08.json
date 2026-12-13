@@ -1,0 +1,552 @@
+[
+  {
+    "id": "w-already", "kind": "word", "lemma": "already", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ɔːlˈrɛdi/", "uk": "/ɔːlˈrɛdi/" },
+    "respellAz": { "us": "oolˈredi" },
+    "senses": [
+      { "n": 1, "meaningAz": ["artıq"],
+        "examples": [
+          { "id": "eg-already-1", "en": "I've already finished the home page.", "az": "Ana səhifəni artıq bitirmişəm.", "highlight": "already", "cefr": "A2" },
+          { "id": "eg-already-2", "en": "Emma has already written the sprint report.", "az": "Emma sprint hesabatını artıq yazıb.", "highlight": "already", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["have already", "already done", "already finished"],
+    "confusableWith": ["w-yet"],
+    "cognate": "false",
+    "noteAz": "«already» təsdiq cümləsində işlənir: «I've already finished.» İnkarda və sualda «yet» deyirik.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-just", "kind": "word", "lemma": "just", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/dʒʌst/", "uk": "/dʒʌst/" },
+    "respellAz": { "us": "cast" },
+    "senses": [
+      { "n": 1, "meaningAz": ["indicə", "elə indi"],
+        "examples": [
+          { "id": "eg-just-1", "en": "I've just sent you the file.", "az": "Faylı sənə indicə göndərmişəm.", "highlight": "just", "cefr": "A2" },
+          { "id": "eg-just-2", "en": "Marcus has just left the office.", "az": "Marcus ofisdən indicə çıxıb.", "highlight": "just", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["have just", "just sent", "just left"],
+    "confusableWith": ["w-already"],
+    "cognate": "false",
+    "noteAz": "Burada «just» «indicə» deməkdir. «Just a minute» isə «bir dəqiqə» deməkdir, mənası başqadır.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-yet", "kind": "word", "lemma": "yet", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/jɛt/", "uk": "/jɛt/" },
+    "respellAz": { "us": "yet" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hələ", "artıq (sualda)"],
+        "examples": [
+          { "id": "eg-yet-1", "en": "I haven't finished the report yet.", "az": "Hesabatı hələ bitirməmişəm.", "highlight": "yet", "cefr": "A2" },
+          { "id": "eg-yet-2", "en": "Has Marcus fixed the bug yet?", "az": "Marcus xətanı artıq düzəldib?", "highlight": "yet", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["not yet", "haven't done it yet", "finished yet?"],
+    "confusableWith": ["w-already", "w-still"],
+    "cognate": "false",
+    "noteAz": "«yet» inkarda və sualda, adətən sonda işlənir: «Not yet.» Təsdiqdə «already» deyirik.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-still", "kind": "word", "lemma": "still", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/stɪl/", "uk": "/stɪl/" },
+    "respellAz": { "us": "stil" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hələ də"],
+        "examples": [
+          { "id": "eg-still-1", "en": "I'm still working on the play button.", "az": "«Play» düyməsi üzərində hələ də işləyirəm.", "highlight": "still", "cefr": "A2" },
+          { "id": "eg-still-2", "en": "Marcus is still testing the search page.", "az": "Marcus hələ də axtarış səhifəsini yoxlayır.", "highlight": "still", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["still working", "still waiting", "still here"],
+    "confusableWith": ["w-yet"],
+    "cognate": "false",
+    "noteAz": "«still» «hələ də» deməkdir və davam edən işi göstərir: «I'm still working.» «yet» ilə qarışdırma.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-almost", "kind": "word", "lemma": "almost", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈɔːlmoʊst/", "uk": "/ˈɔːlməʊst/" },
+    "respellAz": { "us": "ˈoolmoust" },
+    "senses": [
+      { "n": 1, "meaningAz": ["demək olar ki", "az qala"],
+        "examples": [
+          { "id": "eg-almost-1", "en": "The home page is almost ready.", "az": "Ana səhifə demək olar ki, hazırdır.", "highlight": "almost", "cefr": "A2" },
+          { "id": "eg-almost-2", "en": "It's almost five o'clock.", "az": "Saat az qala beşdir.", "highlight": "almost", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["almost done", "almost ready", "almost there"],
+    "cognate": "false",
+    "noteAz": "«almost done» = demək olar ki, hazırdır. «nearly» də eyni mənadadır.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-done", "kind": "word", "lemma": "done", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/dʌn/", "uk": "/dʌn/" },
+    "respellAz": { "us": "dan" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bitmiş", "hazır"],
+        "examples": [
+          { "id": "eg-done-1", "en": "My tasks are done.", "az": "Tapşırıqlarım bitib.", "highlight": "done", "cefr": "A2" },
+          { "id": "eg-done-2", "en": "Is the report done?", "az": "Hesabat hazırdır?", "highlight": "done", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["well done", "all done", "almost done"],
+    "synonyms": ["finished", "ready"],
+    "cognate": "false",
+    "noteAz": "«done» «do» feilinin üçüncü formasıdır: do, did, done. «Well done!» = Afərin!",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-stuck", "kind": "word", "lemma": "stuck", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/stʌk/", "uk": "/stʌk/" },
+    "respellAz": { "us": "stak" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ilişib qalmış"],
+        "examples": [
+          { "id": "eg-stuck-1", "en": "I'm stuck on the play button.", "az": "«Play» düyməsində ilişib qalmışam.", "highlight": "stuck", "cefr": "A2" },
+          { "id": "eg-stuck-2", "en": "Are you stuck? Ask Marcus.", "az": "İlişib qalmısan? Marcusdan soruş.", "highlight": "stuck", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["I'm stuck", "stuck on a bug", "get stuck"],
+    "cognate": "false",
+    "noteAz": "«I'm stuck» = irəli gedə bilmirəm. İşdə bunu açıq demək normaldır, ardınca kömək istə.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pleased", "kind": "word", "lemma": "pleased", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/pliːzd/", "uk": "/pliːzd/" },
+    "respellAz": { "us": "pliizd" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məmnun"],
+        "examples": [
+          { "id": "eg-pleased-1", "en": "Olivia is pleased with the demo.", "az": "Olivia demodan məmnundur.", "highlight": "pleased", "cefr": "A2" },
+          { "id": "eg-pleased-2", "en": "We are pleased with the progress.", "az": "Biz gedişatdan məmnunuq.", "highlight": "pleased", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["pleased with", "very pleased", "pleased to meet you"],
+    "cognate": "false",
+    "noteAz": "«pleased with» = nədənsə məmnun. Sonda «d» səsi var: «pliizd». «please» ilə qarışdırma.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sprint", "kind": "word", "lemma": "sprint", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/sprɪnt/", "uk": "/sprɪnt/" },
+    "respellAz": { "us": "sprint" },
+    "forms": { "plural": "sprints" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sprint (komandanın qısa iş dövrü)", "qısa məsafəyə sürətli qaçış"],
+        "examples": [
+          { "id": "eg-sprint-1", "en": "Our first sprint ends on Friday.", "az": "İlk sprintimiz cümə günü bitir.", "highlight": "sprint", "cefr": "A2" },
+          { "id": "eg-sprint-2", "en": "The team plans every sprint on Monday.", "az": "Komanda hər sprinti bazar ertəsi planlaşdırır.", "highlight": "sprint", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["first sprint", "sprint planning", "sprint report"],
+    "image": { "kind": "emoji", "value": "1f3c3", "altAz": "qaçan adam" },
+    "cognate": "true",
+    "noteAz": "İdmanda «sprint» qısa sürətli qaçışdır. Proqramçılar bu sözü komandanın çox vaxt iki həftəlik iş dövrü üçün də işlədir.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-stand-up", "kind": "word", "lemma": "stand-up", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈstændʌp/", "uk": "/ˈstændʌp/" },
+    "respellAz": { "us": "ˈstəndap" },
+    "forms": { "plural": "stand-ups" },
+    "senses": [
+      { "n": 1, "meaningAz": ["stand-up (gündəlik qısa komanda iclası)"],
+        "examples": [
+          { "id": "eg-stand-up-1", "en": "We have a stand-up every morning.", "az": "Hər səhər stand-up keçiririk.", "highlight": "stand-up", "cefr": "A2" },
+          { "id": "eg-stand-up-2", "en": "The stand-up is only fifteen minutes.", "az": "Stand-up cəmi on beş dəqiqə çəkir.", "highlight": "stand-up", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["daily stand-up", "stand-up meeting", "at the stand-up"],
+    "cognate": "false",
+    "noteAz": "Komanda ayaq üstə dayanıb qısa danışır, ona görə «stand-up» deyilir. Hamı işinin vəziyyətini deyir.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-daily", "kind": "word", "lemma": "daily", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈdeɪli/", "uk": "/ˈdeɪli/" },
+    "respellAz": { "us": "ˈdeyli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gündəlik", "hər gün"],
+        "examples": [
+          { "id": "eg-daily-1", "en": "Emma sends a daily update to the team.", "az": "Emma komandaya gündəlik məlumat göndərir.", "highlight": "daily", "cefr": "A2" },
+          { "id": "eg-daily-2", "en": "Marcus plays the drums daily.", "az": "Marcus hər gün baraban çalır.", "highlight": "daily", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["daily stand-up", "daily update", "daily task"],
+    "cognate": "false",
+    "noteAz": "«daily» həm sifətdir, həm zərf: «a daily meeting» = gündəlik iclas, «He works daily» = hər gün işləyir.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-progress", "kind": "word", "lemma": "progress", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈprɑːɡrɛs/", "uk": "/ˈprəʊɡrɛs/" },
+    "respellAz": { "us": "ˈpraaqres", "uk": "ˈprouqres" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gedişat", "irəliləyiş"],
+        "examples": [
+          { "id": "eg-progress-1", "en": "The team is making good progress.", "az": "Komanda yaxşı irəliləyir.", "highlight": "progress", "cefr": "A2" },
+          { "id": "eg-progress-2", "en": "Emma writes a progress report every Friday.", "az": "Emma hər cümə gedişat hesabatı yazır.", "highlight": "progress", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["make progress", "good progress", "progress report"],
+    "cognate": "partial",
+    "noteAz": "«a progress» deyilmir, «good progress» və «some progress» deyilir. İsim kimi vurğu birinci hecadadır.",
+    "themes": ["business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-report", "kind": "word", "lemma": "report", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/rɪˈpɔːrt/", "uk": "/rɪˈpɔːt/" },
+    "respellAz": { "us": "riˈpoort", "uk": "riˈpoot" },
+    "forms": { "plural": "reports", "third": "reports", "ing": "reporting", "past": "reported", "pp": "reported" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hesabat"],
+        "examples": [
+          { "id": "eg-report-1", "en": "Emma has written the sprint report.", "az": "Emma sprint hesabatını yazıb.", "highlight": "report", "cefr": "A2" },
+          { "id": "eg-report-2", "en": "Have you read the report yet?", "az": "Hesabatı oxumusan?", "highlight": "report", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["məlumat vermək", "bildirmək"],
+        "examples": [
+          { "id": "eg-report-3", "en": "Kamran reports his progress to Emma.", "az": "Kamran gedişatı barədə Emmaya məlumat verir.", "highlight": "reports", "cefr": "A2" },
+          { "id": "eg-report-4", "en": "Please report every bug to Marcus.", "az": "Hər xətanı Marcusa bildir.", "highlight": "report", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["progress report", "sprint report", "report a bug"],
+    "noteAz": "Vurğu ikinci hecadadır: «re-PORT». Həm hesabat (isim), həm bildirmək (feil) deməkdir.",
+    "themes": ["business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-deadline", "kind": "word", "lemma": "deadline", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdɛdlaɪn/", "uk": "/ˈdɛdlaɪn/" },
+    "respellAz": { "us": "ˈdedlayn" },
+    "forms": { "plural": "deadlines" },
+    "senses": [
+      { "n": 1, "meaningAz": ["son tarix"],
+        "examples": [
+          { "id": "eg-deadline-1", "en": "The deadline is on Friday.", "az": "Son tarix cümə günüdür.", "highlight": "deadline", "cefr": "A2" },
+          { "id": "eg-deadline-2", "en": "Emma never forgets a deadline.", "az": "Emma heç vaxt son tarixi unutmur.", "highlight": "deadline", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["meet a deadline", "miss a deadline", "the deadline is"],
+    "cognate": "false",
+    "noteAz": "«deadline» işi təhvil verməli olduğun son gün və ya saatdır. Vurğu birinci hecadadır: «DED-layn».",
+    "themes": ["business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-update", "kind": "word", "lemma": "update", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ʌpˈdeɪt/", "uk": "/ʌpˈdeɪt/" },
+    "respellAz": { "us": "apˈdeyt" },
+    "forms": { "plural": "updates", "third": "updates", "ing": "updating", "past": "updated", "pp": "updated" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yeniləmək"],
+        "examples": [
+          { "id": "eg-update-1", "en": "I've just updated the home page.", "az": "Ana səhifəni indicə yeniləmişəm.", "highlight": "updated", "cefr": "A2" },
+          { "id": "eg-update-2", "en": "Marcus's laptop is updating again.", "az": "Marcusun noutbuku yenə yenilənir.", "highlight": "updating", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["qısa məlumat", "yeni xəbər"],
+        "examples": [
+          { "id": "eg-update-3", "en": "Marcus gives the team a short update.", "az": "Marcus komandaya qısa məlumat verir.", "highlight": "update", "cefr": "A2" },
+          { "id": "eg-update-4", "en": "Do you have an update on the report?", "az": "Hesabatla bağlı yeni xəbər var?", "highlight": "update", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["update the app", "daily update", "give an update"],
+    "noteAz": "Feil kimi vurğu ikinci hecadadır: «up-DEYT». İsim kimi birinci hecaya düşür: «UP-deyt».",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-review", "kind": "word", "lemma": "review", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rɪˈvjuː/", "uk": "/rɪˈvjuː/" },
+    "respellAz": { "us": "riˈvyuu" },
+    "forms": { "plural": "reviews", "third": "reviews", "ing": "reviewing", "past": "reviewed", "pp": "reviewed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nəzərdən keçirmək", "yoxlamaq"],
+        "examples": [
+          { "id": "eg-review-1", "en": "Marcus has just reviewed my code.", "az": "Marcus kodumu indicə nəzərdən keçirib.", "highlight": "reviewed", "cefr": "A2" },
+          { "id": "eg-review-2", "en": "Can you review my page, Marcus?", "az": "Marcus, səhifəmə baxa bilərsən?", "highlight": "review", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["yoxlama (məsələn, kod yoxlaması)"],
+        "examples": [
+          { "id": "eg-review-3", "en": "I need a code review today.", "az": "Mənə bu gün kod yoxlaması lazımdır.", "highlight": "review", "cefr": "A2" },
+          { "id": "eg-review-4", "en": "Marcus does a code review every morning.", "az": "Marcus hər səhər kod yoxlaması edir.", "highlight": "review", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["review the code", "code review", "review a page"],
+    "noteAz": "«code review» kodun başqa proqramçı tərəfindən yoxlanmasıdır. Feil kimi vurğu ikinci hecadadır: «re-VYU».",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-demo", "kind": "word", "lemma": "demo", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdɛmoʊ/", "uk": "/ˈdɛməʊ/" },
+    "respellAz": { "us": "ˈdemou" },
+    "forms": { "plural": "demos" },
+    "senses": [
+      { "n": 1, "meaningAz": ["demo (hazır işin qısa nümayişi)"],
+        "examples": [
+          { "id": "eg-demo-1", "en": "The demo is on Friday afternoon.", "az": "Demo cümə günü günortadan sonradır.", "highlight": "demo", "cefr": "A2" },
+          { "id": "eg-demo-2", "en": "Kamran shows the home page in the demo.", "az": "Kamran demoda ana səhifəni göstərir.", "highlight": "demo", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["sprint demo", "give a demo", "see the demo"],
+    "cognate": "true",
+    "noteAz": "«demo» hazır işi komandaya və ya müdirə göstərməkdir. Sprintin sonunda çox vaxt demo olur.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-page", "kind": "word", "lemma": "page", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/peɪdʒ/", "uk": "/peɪdʒ/" },
+    "respellAz": { "us": "peyc" },
+    "forms": { "plural": "pages" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səhifə"],
+        "examples": [
+          { "id": "eg-page-1", "en": "The home page is ready.", "az": "Ana səhifə hazırdır.", "highlight": "page", "cefr": "A2" },
+          { "id": "eg-page-2", "en": "Open the search page, please.", "az": "Axtarış səhifəsini aç, xahiş edirəm.", "highlight": "page", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["home page", "search page", "next page"],
+    "image": { "kind": "emoji", "value": "1f4c4", "altAz": "səhifə" },
+    "cognate": "false",
+    "noteAz": "«page» həm kitab, həm sayt səhifəsidir: «home page» = ana səhifə.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-button", "kind": "word", "lemma": "button", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈbʌtən/", "uk": "/ˈbʌtən/" },
+    "respellAz": { "us": "ˈbatın" },
+    "forms": { "plural": "buttons" },
+    "senses": [
+      { "n": 1, "meaningAz": ["düymə"],
+        "examples": [
+          { "id": "eg-button-1", "en": "Click the green button.", "az": "Yaşıl düyməni kliklə.", "highlight": "button", "cefr": "A2" },
+          { "id": "eg-button-2", "en": "The play button is not ready yet.", "az": "«Play» düyməsi hələ hazır deyil.", "highlight": "button", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["play button", "click a button", "big button"],
+    "cognate": "false",
+    "noteAz": "«button» həm ekrandakı, həm də paltarın düyməsidir. Vurğu birinci hecadadır: «BA-tın».",
+    "themes": ["it"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-search", "kind": "word", "lemma": "search", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/sɜːrtʃ/", "uk": "/sɜːtʃ/" },
+    "respellAz": { "us": "sörç", "uk": "söç" },
+    "forms": { "plural": "searches", "third": "searches", "ing": "searching", "past": "searched", "pp": "searched" },
+    "senses": [
+      { "n": 1, "meaningAz": ["axtarmaq"],
+        "examples": [
+          { "id": "eg-search-1", "en": "I'm searching for the old file.", "az": "Köhnə faylı axtarıram.", "highlight": "searching", "cefr": "A2" },
+          { "id": "eg-search-2", "en": "Users search for songs on Tempo.", "az": "İstifadəçilər Tempo tətbiqində mahnı axtarır.", "highlight": "search", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["axtarış"],
+        "examples": [
+          { "id": "eg-search-3", "en": "The search page has a new button.", "az": "Axtarış səhifəsində yeni düymə var.", "highlight": "search", "cefr": "A2" },
+          { "id": "eg-search-4", "en": "Marcus has found a bug in the search.", "az": "Marcus axtarışda xəta tapıb.", "highlight": "search", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["search for", "search page", "search for a file"],
+    "image": { "kind": "emoji", "value": "1f50d", "altAz": "böyüdücü şüşə" },
+    "cognate": "false",
+    "noteAz": "Feil kimi «search for» deyirik: «I'm searching for a file». «for» sözünü unutma.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-version", "kind": "word", "lemma": "version", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈvɜːrʒən/", "uk": "/ˈvɜːʃən/" },
+    "respellAz": { "us": "ˈvörjın", "uk": "ˈvöşın" },
+    "forms": { "plural": "versions" },
+    "senses": [
+      { "n": 1, "meaningAz": ["versiya"],
+        "examples": [
+          { "id": "eg-version-1", "en": "This is the new version of the app.", "az": "Bu, tətbiqin yeni versiyasıdır.", "highlight": "version", "cefr": "A2" },
+          { "id": "eg-version-2", "en": "Have you tried the new version yet?", "az": "Yeni versiyanı artıq sınamısan?", "highlight": "version", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["new version", "old version", "latest version"],
+    "cognate": "true",
+    "noteAz": "«version» tətbiqin və ya sənədin nüsxəsidir. Yeni və köhnə nüsxəni belə ayırırlar.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-upload", "kind": "word", "lemma": "upload", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ʌpˈloʊd/", "uk": "/ʌpˈləʊd/" },
+    "respellAz": { "us": "apˈloud" },
+    "forms": { "third": "uploads", "ing": "uploading", "past": "uploaded", "pp": "uploaded" },
+    "senses": [
+      { "n": 1, "meaningAz": ["serverə yükləmək", "internetə yerləşdirmək"],
+        "examples": [
+          { "id": "eg-upload-1", "en": "I've just uploaded the file to the folder.", "az": "Faylı indicə qovluğa yükləmişəm.", "highlight": "uploaded", "cefr": "A2" },
+          { "id": "eg-upload-2", "en": "Have you uploaded the new page yet?", "az": "Yeni səhifəni serverə yükləmisən?", "highlight": "uploaded", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["upload a file", "upload a photo", "upload to the server"],
+    "antonyms": ["download"],
+    "cognate": "false",
+    "noteAz": "Azərbaycanca ikisi də «yükləmək» ola bilər. «upload» internetə göndərir, «download» isə kompüterə endirir.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-delete", "kind": "word", "lemma": "delete", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/dɪˈliːt/", "uk": "/dɪˈliːt/" },
+    "respellAz": { "us": "diˈliit" },
+    "forms": { "third": "deletes", "ing": "deleting", "past": "deleted", "pp": "deleted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["silmək"],
+        "examples": [
+          { "id": "eg-delete-1", "en": "Please don't delete the old folder.", "az": "Köhnə qovluğu silmə, xahiş edirəm.", "highlight": "delete", "cefr": "A2" },
+          { "id": "eg-delete-2", "en": "Marcus has deleted two old files.", "az": "Marcus iki köhnə faylı silib.", "highlight": "deleted", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["delete a file", "delete a message", "don't delete"],
+    "antonyms": ["add"],
+    "cognate": "false",
+    "noteAz": "«delete» faylı və ya mesajı silir. «Don't delete» = silmə.",
+    "themes": ["it"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-add", "kind": "word", "lemma": "add", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/æd/", "uk": "/æd/" },
+    "respellAz": { "us": "əd" },
+    "forms": { "third": "adds", "ing": "adding", "past": "added", "pp": "added" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əlavə etmək"],
+        "examples": [
+          { "id": "eg-add-1", "en": "I've added a new button to the page.", "az": "Səhifəyə yeni düymə əlavə etmişəm.", "highlight": "added", "cefr": "A2" },
+          { "id": "eg-add-2", "en": "Add your name to the list, please.", "az": "Adını siyahıya əlavə et, xahiş edirəm.", "highlight": "Add", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["add a button", "add to the list", "add a file"],
+    "antonyms": ["delete"],
+    "cognate": "false",
+    "noteAz": "«add something to something» = nəyisə nəyəsə əlavə etmək: «add a button to the page».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-receive", "kind": "word", "lemma": "receive", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rɪˈsiːv/", "uk": "/rɪˈsiːv/" },
+    "respellAz": { "us": "riˈsiiv" },
+    "forms": { "third": "receives", "ing": "receiving", "past": "received", "pp": "received" },
+    "senses": [
+      { "n": 1, "meaningAz": ["almaq (göndərilən şeyi)"],
+        "examples": [
+          { "id": "eg-receive-1", "en": "Have you received my email yet?", "az": "E-poçtumu artıq almısan?", "highlight": "received", "cefr": "A2" },
+          { "id": "eg-receive-2", "en": "Olivia has received the sprint report.", "az": "Olivia sprint hesabatını alıb.", "highlight": "received", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["receive an email", "receive a message", "receive a file"],
+    "cognate": "false",
+    "noteAz": "Yazılış: «re-ceive». «c»-dən sonra əvvəl «e», sonra «i» yazılır.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-approve", "kind": "word", "lemma": "approve", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/əˈpruːv/", "uk": "/əˈpruːv/" },
+    "respellAz": { "us": "ıˈpruuv" },
+    "forms": { "third": "approves", "ing": "approving", "past": "approved", "pp": "approved" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təsdiq etmək", "bəyənmək"],
+        "examples": [
+          { "id": "eg-approve-1", "en": "Olivia has approved the plan.", "az": "Olivia planı təsdiq edib.", "highlight": "approved", "cefr": "A2" },
+          { "id": "eg-approve-2", "en": "Has Emma approved the page yet?", "az": "Emma səhifəni artıq təsdiq edib?", "highlight": "approved", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["approve a plan", "approve a page", "approve the report"],
+    "cognate": "false",
+    "noteAz": "«approve» sözündə vurğu ikinci hecadadır: «ap-PROVE». Rəhbər işi və ya planı bəyənəndə işlədilir.",
+    "themes": ["business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-improve", "kind": "word", "lemma": "improve", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ɪmˈpruːv/", "uk": "/ɪmˈpruːv/" },
+    "respellAz": { "us": "imˈpruuv" },
+    "forms": { "third": "improves", "ing": "improving", "past": "improved", "pp": "improved" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaxşılaşdırmaq", "təkmilləşdirmək"],
+        "examples": [
+          { "id": "eg-improve-1", "en": "Marcus has improved the search page.", "az": "Marcus axtarış səhifəsini yaxşılaşdırıb.", "highlight": "improved", "cefr": "A2" },
+          { "id": "eg-improve-2", "en": "I want to improve my English.", "az": "İngilis dilimi yaxşılaşdırmaq istəyirəm.", "highlight": "improve", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["improve a page", "improve your English", "improve the app"],
+    "cognate": "false",
+    "noteAz": "«improve» sözündə vurğu ikinci hecadadır: «im-PROVE». Nəyisə daha yaxşı etmək deməkdir.",
+    "themes": ["business", "daily"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-put", "kind": "word", "lemma": "put", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/pʊt/", "uk": "/pʊt/" },
+    "respellAz": { "us": "put" },
+    "forms": { "third": "puts", "ing": "putting", "past": "put", "pp": "put" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qoymaq"],
+        "examples": [
+          { "id": "eg-put-1", "en": "I've put the files in the folder.", "az": "Faylları qovluğa qoymuşam.", "highlight": "put", "cefr": "A2" },
+          { "id": "eg-put-2", "en": "Emma puts every task on a list.", "az": "Emma hər tapşırığı siyahıya yazır.", "highlight": "puts", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["put in the folder", "put on the list", "put it here"],
+    "cognate": "false",
+    "noteAz": "«put» qaydasızdır: put, put, put. Üç forması eynidir: «I put» də, «I've put» da düzdür.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a2-08",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

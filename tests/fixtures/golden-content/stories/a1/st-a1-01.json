@@ -1,0 +1,39 @@
+{
+  "id": "st-a1-01", "level": "A1", "unitId": "u-a1-01", "episode": 1,
+  "titleEn": "Practice with Leyla", "titleAz": "Leyla ilə məşq",
+  "characters": ["narrator", "kamran", "leyla"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening, an open laptop on the desk", "characters": ["kamran", "leyla"], "mood": "nervous", "altAz": "Kamran axşam otağında noutbukun qarşısında oturub, Leyla qapıdan baxır." },
+      "paragraphs": [
+        { "id": "st-a1-01-p1", "speaker": "narrator", "en": "This is Kamran. He is from Baku, Azerbaijan.", "az": "Bu, Kamrandır. O, Bakıdandır, Azərbaycandan." },
+        { "id": "st-a1-01-p2", "speaker": "narrator", "en": "He is a developer. He is twenty-four.", "az": "O, proqramçıdır. İyirmi dörd yaşı var." },
+        { "id": "st-a1-01-p3", "speaker": "kamran", "en": "My English is not very good.", "az": "Mənim ingiliscəm çox yaxşı deyil." },
+        { "id": "st-a1-01-p4", "speaker": "leyla", "en": "No problem! I am a manager from London. Hello!", "az": "Problem deyil! Mən Londondan bir menecerəm. Salam!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Living room; Leyla holds a notebook like a laptop and plays a London manager", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Leyla dəftəri noutbuk kimi tutub özünü Londonlu menecer kimi göstərir." },
+      "paragraphs": [
+        { "id": "st-a1-01-p5", "speaker": "leyla", "en": "Good morning! I'm Emma. What's your name?", "az": "Sabahın xeyir! Mən Emmayam. Adın nədir?" },
+        { "id": "st-a1-01-p6", "speaker": "kamran", "en": "Good morning. My name is Kamran.", "az": "Sabahın xeyir. Mənim adım Kamrandır." },
+        { "id": "st-a1-01-p7", "speaker": "leyla", "en": "Nice to meet you, Kamran. Where are you from?", "az": "Tanış olmağıma şadam, Kamran. Haradansan?" },
+        { "id": "st-a1-01-p8", "speaker": "kamran", "en": "Nice to meet you too. I'm from Azerbaijan.", "az": "Mən də şadam. Azərbaycandanam." },
+        { "id": "st-a1-01-p9", "speaker": "leyla", "en": "Are you a student?", "az": "Sən tələbəsən?" },
+        { "id": "st-a1-01-p10", "speaker": "kamran", "en": "No, I'm not. I'm a developer.", "az": "Xeyr, deyiləm. Proqramçıyam." }
+      ]
+    },
+    {
+      "scene": { "setting": "Living room, both laughing", "characters": ["kamran", "leyla"], "mood": "happy", "altAz": "Kamran və Leyla gülürlər." },
+      "paragraphs": [
+        { "id": "st-a1-01-p11", "speaker": "leyla", "en": "Very good! Welcome to the team, Kamran!", "az": "Çox yaxşı! Komandaya xoş gəlmisən, Kamran!" },
+        { "id": "st-a1-01-p12", "speaker": "kamran", "en": "Thank you! Leyla, you are a very good teacher.", "az": "Təşəkkür edirəm! Leyla, sən çox yaxşı müəllimsən." },
+        { "id": "st-a1-01-p13", "speaker": "leyla", "en": "Thank you! And you are a very nice student.", "az": "Sağ ol! Sən də çox yaxşı tələbəsən." },
+        { "id": "st-a1-01-p14", "speaker": "narrator", "en": "London? Not now. But one day, yes!", "az": "London? İndi yox. Amma bir gün, bəli!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-01-035", "ex-a1-01-024"],
+  "newWordIds": ["w-name", "w-student", "w-teacher", "w-team", "w-morning", "w-nice", "w-meet", "w-welcome"],
+  "targetForms": ["am", "is", "are", "I'm", "He", "isn't"]
+}

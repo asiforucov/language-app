@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dl-a0-01-1", "level": "A0", "unitId": "u-a0-01",
+    "scenarioAz": "Ertəsi axşam. Kamran Leylanı yeni öyrəndiyi ingiliscə salamlarla qarşılayır.",
+    "scenarioEn": "The next evening. Kamran greets Leyla with his new English.",
+    "setting": "living room, evening",
+    "lines": [
+      { "id": "dl-a0-01-1-l1", "speaker": "kamran", "en": "Hello, Leyla!", "az": "Salam, Leyla!", "chunkIds": ["ch-hello"] },
+      { "id": "dl-a0-01-1-l2", "speaker": "leyla", "en": "Hi there, Kamran!", "az": "Salam, Kamran!", "chunkIds": ["ch-hi-there"] },
+      { "id": "dl-a0-01-1-l3", "speaker": "kamran", "en": "Good evening!", "az": "Axşamın xeyir!", "chunkIds": ["ch-good-evening"] },
+      { "id": "dl-a0-01-1-l4", "speaker": "leyla", "en": "Good evening! English?", "az": "Axşamın xeyir! İngiliscə?", "chunkIds": ["ch-good-evening"] },
+      { "id": "dl-a0-01-1-l5", "speaker": "kamran", "en": "Yes! English!", "az": "Bəli! İngiliscə!" },
+      { "id": "dl-a0-01-1-l6", "speaker": "leyla", "en": "Very good, Kamran!", "az": "Çox yaxşı, Kamran!", "chunkIds": ["ch-very-good"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a0-01-2", "level": "A0", "unitId": "u-a0-01",
+    "scenarioAz": "Gecədir. Leyla dostunda qalıb. Kamran ona zəng edib «gecən xeyrə» deyir.",
+    "scenarioEn": "It is night. Leyla is at a friend's house. Kamran calls her to say good night.",
+    "setting": "phone call, night",
+    "lines": [
+      { "id": "dl-a0-01-2-l1", "speaker": "kamran", "en": "Hello? Leyla?", "az": "Alo? Leyla?" },
+      { "id": "dl-a0-01-2-l2", "speaker": "leyla", "en": "Hi, Kamran!", "az": "Salam, Kamran!" },
+      { "id": "dl-a0-01-2-l3", "speaker": "kamran", "en": "Good night, Leyla.", "az": "Gecən xeyrə, Leyla.", "chunkIds": ["ch-good-night"] },
+      { "id": "dl-a0-01-2-l4", "speaker": "leyla", "en": "Good night! See you!", "az": "Gecən xeyrə! Görüşərik!", "chunkIds": ["ch-good-night", "ch-see-you"] },
+      { "id": "dl-a0-01-2-l5", "speaker": "kamran", "en": "Bye!", "az": "Hələlik!", "chunkIds": ["ch-bye"] },
+      { "id": "dl-a0-01-2-l6", "speaker": "leyla", "en": "Bye, Kamran!", "az": "Hələlik, Kamran!", "chunkIds": ["ch-bye"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

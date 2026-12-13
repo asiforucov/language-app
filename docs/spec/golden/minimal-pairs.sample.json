@@ -1,0 +1,50 @@
+[
+  {
+    "id": "mp-th-s", "contrast": "/θ/ vs /s/", "tag": "sound-th", "cefr": "A0",
+    "tipAz": "θ: dilin ucunu üst və alt dişlərin arasına qoy və yüngülcə üfür. s-də dil dişlərin arxasında qalır.",
+    "pairs": [
+      { "a": "think", "b": "sink", "ipaA": "/θɪŋk/", "ipaB": "/sɪŋk/" },
+      { "a": "thank", "b": "sank", "ipaA": "/θæŋk/", "ipaB": "/sæŋk/" },
+      { "a": "thick", "b": "sick", "ipaA": "/θɪk/", "ipaB": "/sɪk/" },
+      { "a": "thin", "b": "sin", "ipaA": "/θɪn/", "ipaB": "/sɪn/" },
+      { "a": "thing", "b": "sing", "ipaA": "/θɪŋ/", "ipaB": "/sɪŋ/" },
+      { "a": "theme", "b": "seem", "ipaA": "/θiːm/", "ipaB": "/siːm/" },
+      { "a": "path", "b": "pass", "ipaA": "/pæθ/", "ipaB": "/pæs/" },
+      { "a": "mouth", "b": "mouse", "ipaA": "/maʊθ/", "ipaB": "/maʊs/" },
+      { "a": "worth", "b": "worse", "ipaA": "/wɝːθ/", "ipaB": "/wɝːs/" },
+      { "a": "faith", "b": "face", "ipaA": "/feɪθ/", "ipaB": "/feɪs/" }
+    ]
+  },
+  {
+    "id": "mp-w-v", "contrast": "/w/ vs /v/", "tag": "sound-w-v", "cefr": "A0",
+    "tipAz": "w: dodaqları «u» kimi yumru et, dişlər dodağa toxunmur. v: üst dişlər alt dodağa toxunur.",
+    "pairs": [
+      { "a": "west", "b": "vest", "ipaA": "/west/", "ipaB": "/vest/" },
+      { "a": "wine", "b": "vine", "ipaA": "/waɪn/", "ipaB": "/vaɪn/" },
+      { "a": "wet", "b": "vet", "ipaA": "/wet/", "ipaB": "/vet/" },
+      { "a": "while", "b": "vile", "ipaA": "/waɪl/", "ipaB": "/vaɪl/" },
+      { "a": "wary", "b": "vary", "ipaA": "/ˈweri/", "ipaB": "/ˈveri/" },
+      { "a": "worse", "b": "verse", "ipaA": "/wɝːs/", "ipaB": "/vɝːs/" },
+      { "a": "wail", "b": "veil", "ipaA": "/weɪl/", "ipaB": "/veɪl/" },
+      { "a": "went", "b": "vent", "ipaA": "/went/", "ipaB": "/vent/" },
+      { "a": "wiper", "b": "viper", "ipaA": "/ˈwaɪpər/", "ipaB": "/ˈvaɪpər/" },
+      { "a": "we'll", "b": "veal", "ipaA": "/wiːl/", "ipaB": "/viːl/" }
+    ]
+  },
+  {
+    "id": "mp-ih-iy", "contrast": "/ɪ/ vs /iː/", "tag": "sound-vowel-length", "cefr": "A0",
+    "tipAz": "/iː/ uzun və gərgindir (gülümsəyən dodaqlar). /ɪ/ qısa və rahatdır, Azərbaycan «i»-sindən bir az açıq.",
+    "pairs": [
+      { "a": "ship", "b": "sheep", "ipaA": "/ʃɪp/", "ipaB": "/ʃiːp/" },
+      { "a": "live", "b": "leave", "ipaA": "/lɪv/", "ipaB": "/liːv/" },
+      { "a": "sit", "b": "seat", "ipaA": "/sɪt/", "ipaB": "/siːt/" },
+      { "a": "fill", "b": "feel", "ipaA": "/fɪl/", "ipaB": "/fiːl/" },
+      { "a": "hit", "b": "heat", "ipaA": "/hɪt/", "ipaB": "/hiːt/" },
+      { "a": "bit", "b": "beat", "ipaA": "/bɪt/", "ipaB": "/biːt/" },
+      { "a": "chip", "b": "cheap", "ipaA": "/tʃɪp/", "ipaB": "/tʃiːp/" },
+      { "a": "slip", "b": "sleep", "ipaA": "/slɪp/", "ipaB": "/sliːp/" },
+      { "a": "fit", "b": "feet", "ipaA": "/fɪt/", "ipaB": "/fiːt/" },
+      { "a": "still", "b": "steal", "ipaA": "/stɪl/", "ipaB": "/stiːl/" }
+    ]
+  }
+]

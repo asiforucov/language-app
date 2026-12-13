@@ -1,0 +1,152 @@
+{
+  "id": "g-a2-should-advice",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Məsləhət: should və shouldn't",
+  "titleEn": "Advice with should",
+  "summaryAz": "Restoranda dostun «Balıq və kartof fri yeməyini sınamalısan» deyir. İngiliscədə məsləhət «should» ilə verilir: «You should try the fish and chips.» «Should» feildən əvvəl durur, feil isə əsas formada qalır və «to» almır. İnkar «shouldn't», sual isə «Should I …?» olur.",
+  "discovery": {
+    "examples": [
+      { "en": "You should try the fish and chips.", "az": "Balıq və kartof fri yeməyini sınamalısan.", "highlight": ["should try"] },
+      { "en": "You shouldn't order a starter.", "az": "İlk yemək sifariş verməməlisən.", "highlight": ["shouldn't order"] },
+      { "en": "Should I leave a tip? Yes, you should.", "az": "Çay pulu qoymalıyam? Hə, qoymalısan.", "highlight": ["Should I leave", "you should"] },
+      { "en": "What should I order?", "az": "Nə sifariş verim?", "highlight": ["What should I order"] }
+    ],
+    "questionAz": "Azərbaycanca məsləhət feilin sonuna «-malısan» artırmaqla deyilir. İngiliscədə isə «should» ayrıca sözdür. «Should» sözündən sonra feil dəyişirmi? «To» lazımdır? Sual necə qurulur?",
+    "answerAz": "«Should» feildən əvvəl durur, feil isə əsas formada qalır: «should try», «should order». «To» yoxdur. İnkar «shouldn't» olur. Sualda «should» önə çıxır, «do» lazım deyil: «Should I leave a tip?»"
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "«Can» və «could» sözlərindən sonra feil əsas formada gəlirdi. «Should» da eyni qaydaya uyğundur. O, məsləhət verir: nəyi etmək yaxşıdır. Restoranda məsləhət soruşanda da, verəndə də lazım olacaq."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Təsdiq: **I / you / he / she / we / they + should + feil**. You **should** try the pie. She **should** order the soup.",
+        "**Should** bütün şəxslərdə eynidir: he **should**, she **should**. «Shoulds» deyilmir, sonra gələn feil də -s almır.",
+        "İnkar: **shouldn't** (should + not): You **shouldn't** eat all the chips. Yazıda bəzən **should not** da yazılır.",
+        "Sual: **Should** + şəxs + feil: **Should** I order a starter? «Do» lazım deyil.",
+        "Sual sözü ilə: sual sözü + **should** + şəxs + feil: **What should I order? Where should we sit?**",
+        "Qısa cavab: **Yes, you should.** / **No, you shouldn't.**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Məsləhəti yumşaltmaq üçün **I think you should …** və **Maybe you should …** deyirik: **I think you should try the soup.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «-malısan» həm məsləhət, həm məcburiyyət bildirir: «Sən ödəməlisən» iki cür başa düşülür. İngiliscədə **should** yalnız məsləhətdir: istəsən, başqa cür də edə bilərsən. Məcburiyyət üçün ayrı sözlər var, onları sonra öyrənəcəksən."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Bunlar yanlışdır: **You should to try**, **He shoulds order**, **Do I should pay?**, **You don't should leave a tip**, **You should ordering**. **Should** sözündən sonra **to**, **-s**, **do** və **-ing** yoxdur: **should + əsas feil**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "«Advice» (məsləhət) sayılmayan isimdir: **some advice**, **good advice**. **An advice** və **advices** deyilmir."
+    },
+    {
+      "kind": "tip",
+      "textAz": "«Should» «şud» kimi oxunur: «l» səsi eşidilmir. «Shouldn't» isə «şudnt» səslənir."
+    },
+    {
+      "kind": "example",
+      "en": "You should try the soup, but you shouldn't eat all the chips.",
+      "az": "Şorbanı sınamalısan, amma kartof frinin hamısını yeməməlisən.",
+      "highlight": "shouldn't eat"
+    }
+  ],
+  "forms": {
+    "caption": "should və shouldn't hər şəxs üçün eynidir",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["You should try the pie.", "You shouldn't order a starter.", "Should I order a starter?"],
+      ["She should ask the waiter.", "She shouldn't pay now.", "Should she ask the waiter?"],
+      ["We should book a table.", "We shouldn't be late.", "Should we book a table?"],
+      ["Marcus should check the bill.", "Marcus shouldn't order two desserts.", "What should Marcus order?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Balıq və kartof fri yeməyini sınamalısan.",
+      "en": "You should try the fish and chips.",
+      "noteAz": "Azərbaycanca «-malısan» feilin içindədir. İngiliscədə ayrıca söz var: «should», ondan sonra feil əsas formada gəlir."
+    },
+    {
+      "az": "Sən ödəməlisən.",
+      "en": "You should pay.",
+      "noteAz": "Azərbaycanca bu cümlə həm məsləhət, həm məcburiyyət ola bilər. «You should pay» yalnız məsləhətdir: ödəmək yaxşıdır."
+    },
+    {
+      "az": "İlk yemək sifariş verməməlisən.",
+      "en": "You shouldn't order a starter.",
+      "noteAz": "«-mamalısan» ingiliscədə «shouldn't» olur. İnkar elə «should» sözündədir, «don't» lazım deyil."
+    },
+    {
+      "az": "Nə sifariş verim?",
+      "en": "What should I order?",
+      "noteAz": "Azərbaycanca feil sonda dayanır. İngiliscədə «should» sual sözündən sonra gəlir, «do» lazım deyil."
+    },
+    {
+      "az": "Çay pulu qoymalıyam?",
+      "en": "Should I leave a tip?",
+      "noteAz": "Bəli-xeyr sualında «should» cümlənin əvvəlinə keçir. Qısa cavabda da təkrar olunur: «Yes, you should.»"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "You should to try the pie.",
+      "right": "You should try the pie.",
+      "whyAz": "«Should» sözündən sonra «to» işlənmir.",
+      "tag": "modal"
+    },
+    {
+      "wrong": "She shoulds order the soup.",
+      "right": "She should order the soup.",
+      "whyAz": "«Should» heç vaxt -s almır.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "Do I should pay now?",
+      "right": "Should I pay now?",
+      "whyAz": "«Should» özü sualı açır, «do» lazım deyil.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "You don't should leave a tip.",
+      "right": "You shouldn't leave a tip.",
+      "whyAz": "«Should» sözünün inkarı «shouldn't» olur.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "What I should order?",
+      "right": "What should I order?",
+      "whyAz": "«Should» şəxsdən əvvəl gəlir: sual sözü, sonra should, sonra şəxs.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "You should ordering the soup.",
+      "right": "You should order the soup.",
+      "whyAz": "«Should» sözündən sonra feil -ing almır.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "I need some advices.",
+      "right": "I need some advice.",
+      "whyAz": "«Advice» sayılmayan isimdir, cəm şəkilçisi almır.",
+      "tag": "countability"
+    }
+  ],
+  "related": ["g-a1-can-ability", "g-a2-wh-questions-polite", "g-a1-would-like"],
+  "testYourselfIds": [
+    "ex-a2-06-009",
+    "ex-a2-06-011",
+    "ex-a2-06-012",
+    "ex-a2-06-013",
+    "ex-a2-06-014",
+    "ex-a2-06-016"
+  ],
+  "taughtIn": ["u-a2-06"]
+}

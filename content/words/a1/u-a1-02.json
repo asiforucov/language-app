@@ -1,0 +1,445 @@
+[
+  {
+    "id": "w-office", "kind": "word", "lemma": "office", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɔːfɪs/", "uk": "/ˈɒfɪs/" },
+    "respellAz": { "us": "ˈoofis", "uk": "ˈofis" },
+    "forms": { "plural": "offices" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ofis"],
+        "examples": [
+          { "id": "eg-office-1", "en": "My office is in Baku.", "az": "Ofisim Bakıdadır.", "highlight": "office", "cefr": "A1" },
+          { "id": "eg-office-2", "en": "This is an office, not a hotel.", "az": "Bu otel deyil, ofisdir.", "highlight": "office", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the office", "office assistant", "office building"],
+    "image": { "kind": "emoji", "value": "1f3e2", "altAz": "ofis binası" },
+    "cognate": "true",
+    "themes": ["business"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-company", "kind": "word", "lemma": "company", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈkʌmpəni/", "uk": "/ˈkʌmpəni/" },
+    "respellAz": { "us": "ˈkampıni" },
+    "forms": { "plural": "companies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şirkət", "kompaniya"],
+        "examples": [
+          { "id": "eg-company-1", "en": "Orbit Labs is a company.", "az": "Orbit Labs şirkətdir.", "highlight": "company", "cefr": "A1" },
+          { "id": "eg-company-2", "en": "Is your company in Baku?", "az": "Şirkətin Bakıdadır?", "highlight": "company", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new company", "an IT company", "company name"],
+    "cognate": "partial",
+    "noteAz": "Cəmi: companies (y düşür, -ies gəlir).",
+    "themes": ["business"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-boss", "kind": "word", "lemma": "boss", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/bɔːs/", "uk": "/bɒs/" },
+    "respellAz": { "us": "boos", "uk": "bos" },
+    "forms": { "plural": "bosses" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müdir", "rəhbər"], "register": "informal",
+        "examples": [
+          { "id": "eg-boss-1", "en": "My boss is very nice.", "az": "Müdirim çox mehribandır.", "highlight": "boss", "cefr": "A1" },
+          { "id": "eg-boss-2", "en": "Is he your boss?", "az": "O, sənin müdirindir?", "highlight": "boss", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my boss", "the boss", "a new boss"],
+    "family": ["bossy"],
+    "synonyms": ["manager"],
+    "cognate": "false",
+    "noteAz": "boss danışıq sözüdür. Rəsmi yazıda çox vaxt manager yazılır.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-recruiter", "kind": "word", "lemma": "recruiter", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/rɪˈkruːtər/", "uk": "/rɪˈkruːtə/" },
+    "respellAz": { "us": "riˈkruutır", "uk": "riˈkruutı" },
+    "forms": { "plural": "recruiters" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rekruter", "işə qəbul mütəxəssisi"],
+        "examples": [
+          { "id": "eg-recruiter-1", "en": "Hannah is a recruiter at Orbit Labs.", "az": "Hannah Orbit Labs-da rekruterdir.", "highlight": "recruiter", "cefr": "A1" },
+          { "id": "eg-recruiter-2", "en": "She is not a designer. She is a recruiter.", "az": "O, dizayner deyil. O, rekruterdir.", "highlight": "recruiter", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good recruiter", "IT recruiter", "meet a recruiter"],
+    "family": ["recruit"],
+    "cognate": "partial",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-intern", "kind": "word", "lemma": "intern", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɪntɜːrn/", "uk": "/ˈɪntɜːn/" },
+    "respellAz": { "us": "ˈintörn", "uk": "ˈintön" },
+    "forms": { "plural": "interns" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təcrübəçi", "stajçı"],
+        "examples": [
+          { "id": "eg-intern-1", "en": "I am an intern at a bank.", "az": "Mən bankda təcrübəçiyəm.", "highlight": "intern", "cefr": "A1" },
+          { "id": "eg-intern-2", "en": "The new intern is very nice.", "az": "Yeni təcrübəçi çox mehribandır.", "highlight": "intern", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new intern", "summer intern", "intern at a company"],
+    "family": ["internship"],
+    "cognate": "partial",
+    "noteAz": "intern şirkətdə qısa müddətə təcrübə keçən adamdır. Tələbə (student) ilə qarışdırma.",
+    "themes": ["business", "people", "study"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-interview", "kind": "word", "lemma": "interview", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɪntərvjuː/", "uk": "/ˈɪntəvjuː/" },
+    "respellAz": { "us": "ˈintırvyuu", "uk": "ˈintıvyuu" },
+    "forms": { "plural": "interviews" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müsahibə"],
+        "examples": [
+          { "id": "eg-interview-1", "en": "The interview is on Monday.", "az": "Müsahibə bazar ertəsi günüdür.", "highlight": "interview", "cefr": "A1" },
+          { "id": "eg-interview-2", "en": "Is the interview at three o'clock?", "az": "Müsahibə saat üçdədir?", "highlight": "interview", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a job interview", "an interview on Monday", "the interview"],
+    "family": ["interviewer"],
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: IN-ter-view.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-client", "kind": "word", "lemma": "client", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈklaɪənt/", "uk": "/ˈklaɪənt/" },
+    "respellAz": { "us": "ˈklayınt" },
+    "forms": { "plural": "clients" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müştəri", "sifarişçi"],
+        "examples": [
+          { "id": "eg-client-1", "en": "We have a new client. The client is from Berlin.", "az": "Yeni müştərimiz var. Müştəri Berlindəndir.", "highlight": "client", "cefr": "A1" },
+          { "id": "eg-client-2", "en": "The client is not in the office.", "az": "Müştəri ofisdə deyil.", "highlight": "client", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new client", "an IT client", "client meeting"],
+    "confusableWith": ["w-customer"],
+    "cognate": "partial",
+    "noteAz": "client xidmət alan şirkət və ya adamdır. Mağazada alış-veriş edənə customer deyilir.",
+    "themes": ["business", "it", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-customer", "kind": "word", "lemma": "customer", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈkʌstəmər/", "uk": "/ˈkʌstəmə/" },
+    "respellAz": { "us": "ˈkastımır", "uk": "ˈkastımı" },
+    "forms": { "plural": "customers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müştəri", "alıcı"],
+        "examples": [
+          { "id": "eg-customer-1", "en": "A customer is in the restaurant.", "az": "Restoranda müştəri var.", "highlight": "customer", "cefr": "A1" },
+          { "id": "eg-customer-2", "en": "The customer is very nice.", "az": "Müştəri çox mehribandır.", "highlight": "customer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good customer", "customer card", "restaurant customer"],
+    "confusableWith": ["w-client"],
+    "cognate": "false",
+    "noteAz": "customer mağazada, kafedə və ya onlayn alış-veriş edən adamdır. Xidmət alan şirkət client olur.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-assistant", "kind": "word", "lemma": "assistant", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/əˈsɪstənt/", "uk": "/əˈsɪstənt/" },
+    "respellAz": { "us": "ıˈsistınt" },
+    "forms": { "plural": "assistants" },
+    "senses": [
+      { "n": 1, "meaningAz": ["köməkçi", "assistent"],
+        "examples": [
+          { "id": "eg-assistant-1", "en": "My assistant is very good.", "az": "Köməkçim çox yaxşıdır.", "highlight": "assistant", "cefr": "A1" },
+          { "id": "eg-assistant-2", "en": "Is he your assistant?", "az": "O, sənin köməkçindir?", "highlight": "assistant", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["office assistant", "personal assistant", "an assistant at a hotel"],
+    "family": ["assist"],
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: as-SIS-tant.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-programmer", "kind": "word", "lemma": "programmer", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈproʊɡræmər/", "uk": "/ˈprəʊɡræmə/" },
+    "respellAz": { "us": "ˈprouqrəmır", "uk": "ˈprouqrəmı" },
+    "forms": { "plural": "programmers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["proqramçı"],
+        "examples": [
+          { "id": "eg-programmer-1", "en": "Kamran is a programmer.", "az": "Kamran proqramçıdır.", "highlight": "programmer", "cefr": "A1" },
+          { "id": "eg-programmer-2", "en": "Is she a programmer or a tester?", "az": "O, proqramçıdır, yoxsa tester?", "highlight": "programmer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good programmer", "computer programmer", "programmer or developer"],
+    "family": ["program", "programming"],
+    "synonyms": ["developer"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f4bb", "altAz": "noutbukda işləyən proqramçı" },
+    "cognate": "partial",
+    "noteAz": "programmer və developer çox vaxt eyni peşəni bildirir. İş elanlarında ikisini də görəcəksən.",
+    "themes": ["it", "business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-accountant", "kind": "word", "lemma": "accountant", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/əˈkaʊntənt/", "uk": "/əˈkaʊntənt/" },
+    "respellAz": { "us": "ıˈkauntınt" },
+    "forms": { "plural": "accountants" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mühasib"],
+        "examples": [
+          { "id": "eg-accountant-1", "en": "My friend is an accountant.", "az": "Dostum mühasibdir.", "highlight": "accountant", "cefr": "A1" },
+          { "id": "eg-accountant-2", "en": "Is she an accountant at a bank?", "az": "O, bankda mühasibdir?", "highlight": "accountant", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good accountant", "accountant at a bank", "company accountant"],
+    "family": ["account", "accounting"],
+    "image": { "kind": "emoji", "value": "1f9ee", "altAz": "muncuqlu hesab taxtası (abak)" },
+    "cognate": "false",
+    "noteAz": "Yazılışa diqqət: ac-count-ant. İki c var, sonu -ant (-ent yox).",
+    "themes": ["business", "money", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-receptionist", "kind": "word", "lemma": "receptionist", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/rɪˈsepʃənɪst/", "uk": "/rɪˈsepʃənɪst/" },
+    "respellAz": { "us": "riˈsepşınist" },
+    "forms": { "plural": "receptionists" },
+    "senses": [
+      { "n": 1, "meaningAz": ["resepsionist", "resepşn işçisi"],
+        "examples": [
+          { "id": "eg-receptionist-1", "en": "He is a receptionist at a hotel.", "az": "O, oteldə resepsionistdir.", "highlight": "receptionist", "cefr": "A1" },
+          { "id": "eg-receptionist-2", "en": "Good morning! I'm the receptionist.", "az": "Sabahın xeyir! Mən resepsionistəm.", "highlight": "receptionist", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["hotel receptionist", "the receptionist", "at reception"],
+    "family": ["reception"],
+    "image": { "kind": "emoji", "value": "1f6ce", "altAz": "resepşn masasındakı zəng" },
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: re-CEP-tion-ist.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-consultant", "kind": "word", "lemma": "consultant", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/kənˈsʌltənt/", "uk": "/kənˈsʌltənt/" },
+    "respellAz": { "us": "kınˈsaltınt" },
+    "forms": { "plural": "consultants" },
+    "senses": [
+      { "n": 1, "meaningAz": ["konsultant", "məsləhətçi"],
+        "examples": [
+          { "id": "eg-consultant-1", "en": "She is a consultant at a company.", "az": "O, şirkətdə konsultantdır.", "highlight": "consultant", "cefr": "A1" },
+          { "id": "eg-consultant-2", "en": "Leyla is not a consultant. She is a student.", "az": "Leyla konsultant deyil. O, tələbədir.", "highlight": "consultant", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["business consultant", "IT consultant", "a good consultant"],
+    "family": ["consult"],
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: con-SUL-tant.",
+    "themes": ["business", "it", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-technician", "kind": "word", "lemma": "technician", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/tekˈnɪʃn/", "uk": "/tekˈnɪʃn/" },
+    "respellAz": { "us": "tekˈnişn" },
+    "forms": { "plural": "technicians" },
+    "senses": [
+      { "n": 1, "meaningAz": ["texnik"],
+        "examples": [
+          { "id": "eg-technician-1", "en": "He is a computer technician.", "az": "O, kompüter texnikidir.", "highlight": "technician", "cefr": "A1" },
+          { "id": "eg-technician-2", "en": "The technician is in the office.", "az": "Texnik ofisdədir.", "highlight": "technician", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["computer technician", "IT technician", "a good technician"],
+    "family": ["technical", "technology"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f527", "altAz": "əlində qayka açarı tutan texnik" },
+    "cognate": "partial",
+    "noteAz": "tech- hissəsi «tek» kimi oxunur, «teç» kimi yox: tekˈnişn.",
+    "themes": ["it", "business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-administrator", "kind": "word", "lemma": "administrator", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ədˈmɪnɪstreɪtər/", "uk": "/ədˈmɪnɪstreɪtə/" },
+    "respellAz": { "us": "ıdˈministreytır", "uk": "ıdˈministreytı" },
+    "forms": { "plural": "administrators" },
+    "senses": [
+      { "n": 1, "meaningAz": ["administrator", "idarəçi"],
+        "examples": [
+          { "id": "eg-administrator-1", "en": "He is a server administrator.", "az": "O, server administratorudur.", "highlight": "administrator", "cefr": "A1" },
+          { "id": "eg-administrator-2", "en": "My colleague is an administrator.", "az": "İş yoldaşım administratordur.", "highlight": "administrator", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["server administrator", "office administrator", "an administrator"],
+    "family": ["administer", "administration"],
+    "cognate": "true",
+    "noteAz": "Danışıqda çox vaxt qısaca admin deyilir.",
+    "themes": ["it", "business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-salesperson", "kind": "word", "lemma": "salesperson", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈseɪlzpɜːrsn/", "uk": "/ˈseɪlzpɜːsn/" },
+    "respellAz": { "us": "ˈseylzpörsn", "uk": "ˈseylzpösn" },
+    "forms": { "plural": "salespeople" },
+    "senses": [
+      { "n": 1, "meaningAz": ["satıcı", "satış təmsilçisi"],
+        "examples": [
+          { "id": "eg-salesperson-1", "en": "She is a very good salesperson.", "az": "O, çox yaxşı satıcıdır.", "highlight": "salesperson", "cefr": "A1" },
+          { "id": "eg-salesperson-2", "en": "He is not a salesperson. He is a tester.", "az": "O, satıcı deyil. O, testerdir.", "highlight": "salesperson", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good salesperson", "sales team", "sales manager"],
+    "family": ["sell", "sales"],
+    "cognate": "false",
+    "noteAz": "Cəmi salespeople olur: two salespeople.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lawyer", "kind": "word", "lemma": "lawyer", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈlɔɪjər/", "uk": "/ˈlɔɪə/" },
+    "respellAz": { "us": "ˈloyyır", "uk": "ˈloyı" },
+    "forms": { "plural": "lawyers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["vəkil", "hüquqşünas"],
+        "examples": [
+          { "id": "eg-lawyer-1", "en": "My friend is a lawyer.", "az": "Dostum vəkildir.", "highlight": "lawyer", "cefr": "A1" },
+          { "id": "eg-lawyer-2", "en": "Aysel is not a lawyer. She is an engineer.", "az": "Aysel vəkil deyil. O, mühəndisdir.", "highlight": "lawyer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good lawyer", "a company lawyer"],
+    "family": ["law"],
+    "image": { "kind": "emoji", "value": "2696", "altAz": "ədalət tərəzisi" },
+    "cognate": "false",
+    "noteAz": "lawyer «ˈloyyır» kimi oxunur, «lauyer» kimi yox.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-nurse", "kind": "word", "lemma": "nurse", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/nɜːrs/", "uk": "/nɜːs/" },
+    "respellAz": { "us": "nörs", "uk": "nös" },
+    "forms": { "plural": "nurses" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tibb bacısı"],
+        "examples": [
+          { "id": "eg-nurse-1", "en": "I am a nurse. I am not a doctor.", "az": "Mən tibb bacısıyam. Həkim deyiləm.", "highlight": "nurse", "cefr": "A1" },
+          { "id": "eg-nurse-2", "en": "Is your friend a nurse or a doctor?", "az": "Dostun tibb bacısıdır, yoxsa həkim?", "highlight": "nurse", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good nurse", "night nurse", "nurse or doctor"],
+    "cognate": "false",
+    "themes": ["people", "health"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-waiter", "kind": "word", "lemma": "waiter", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈweɪtər/", "uk": "/ˈweɪtə/" },
+    "respellAz": { "us": "ˈweytır", "uk": "ˈweytı" },
+    "forms": { "plural": "waiters" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ofisiant"],
+        "examples": [
+          { "id": "eg-waiter-1", "en": "The waiter is very nice.", "az": "Ofisiant çox mehribandır.", "highlight": "waiter", "cefr": "A1" },
+          { "id": "eg-waiter-2", "en": "Is he a waiter or a cook?", "az": "O, ofisiantdır, yoxsa aşpaz?", "highlight": "waiter", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good waiter", "the waiter", "waiter or cook"],
+    "family": ["wait"],
+    "cognate": "false",
+    "themes": ["people", "business"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-journalist", "kind": "word", "lemma": "journalist", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈdʒɜːrnəlɪst/", "uk": "/ˈdʒɜːnəlɪst/" },
+    "respellAz": { "us": "ˈcörnılist", "uk": "ˈcönılist" },
+    "forms": { "plural": "journalists" },
+    "senses": [
+      { "n": 1, "meaningAz": ["jurnalist"],
+        "examples": [
+          { "id": "eg-journalist-1", "en": "A journalist is at the concert.", "az": "Konsertdə jurnalist var.", "highlight": "journalist", "cefr": "A1" },
+          { "id": "eg-journalist-2", "en": "Is your friend a journalist?", "az": "Dostun jurnalistdir?", "highlight": "journalist", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good journalist", "music journalist", "TV journalist"],
+    "family": ["journal", "journalism"],
+    "image": { "kind": "emoji", "value": "1f4f0", "altAz": "qəzet" },
+    "cognate": "true",
+    "noteAz": "j hərfi burada «c» səsini verir: ˈcörnılist.",
+    "themes": ["people", "culture"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-photographer", "kind": "word", "lemma": "photographer", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/fəˈtɑːɡrəfər/", "uk": "/fəˈtɒɡrəfə/" },
+    "respellAz": { "us": "fıˈtaaqrıfır", "uk": "fıˈtoqrıfı" },
+    "forms": { "plural": "photographers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fotoqraf"],
+        "examples": [
+          { "id": "eg-photographer-1", "en": "He is a photographer at the concert.", "az": "O, konsertdə fotoqrafdır.", "highlight": "photographer", "cefr": "A1" },
+          { "id": "eg-photographer-2", "en": "Is she a photographer? Yes, she is.", "az": "O, fotoqrafdır? Bəli.", "highlight": "photographer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good photographer", "wedding photographer", "concert photographer"],
+    "family": ["photo", "photograph"],
+    "image": { "kind": "emoji", "value": "1f4f8", "altAz": "flaşlı fotoaparat" },
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: pho-TOG-ra-pher.",
+    "themes": ["people", "culture"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-farmer", "kind": "word", "lemma": "farmer", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈfɑːrmər/", "uk": "/ˈfɑːmə/" },
+    "respellAz": { "us": "ˈfaarmır", "uk": "ˈfaamı" },
+    "forms": { "plural": "farmers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fermer"],
+        "examples": [
+          { "id": "eg-farmer-1", "en": "Ali is a farmer. He is from Ganja.", "az": "Əli fermerdir. O, Gəncədəndir.", "highlight": "farmer", "cefr": "A1" },
+          { "id": "eg-farmer-2", "en": "I am not a farmer. I am a developer.", "az": "Mən fermer deyiləm. Mən proqramçıyam.", "highlight": "farmer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good farmer", "farmer from Ganja"],
+    "family": ["farm"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f33e", "altAz": "əlində yaba tutan fermer" },
+    "cognate": "true",
+    "themes": ["people", "nature"],
+    "introducedIn": "u-a1-02",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

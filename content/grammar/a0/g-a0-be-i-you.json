@@ -1,0 +1,137 @@
+{
+  "id": "g-a0-be-i-you",
+  "kind": "grammar",
+  "cefr": "A0",
+  "titleAz": "I'm və you're: mən və sən",
+  "titleEn": "I'm and you're",
+  "summaryAz": "Azərbaycanca «-yam» və «-sən» şəkilçiləri ingiliscədə ayrıca sözlərdir: I'm (I am) və you're (you are).",
+  "discovery": {
+    "examples": [
+      { "en": "I'm a developer.", "az": "Mən proqramçıyam.", "highlight": ["I'm"] },
+      { "en": "You're a designer.", "az": "Sən dizaynersən.", "highlight": ["You're"] },
+      { "en": "I'm from Baku.", "az": "Mən Bakıdanam.", "highlight": ["I'm"] },
+      { "en": "Are you a tester?", "az": "Sən testersən?", "highlight": ["Are you"] }
+    ],
+    "questionAz": "Azərbaycanca cümlələrin sonunda şəkilçi var: proqramçıyam, dizaynersən. İngiliscədə bu şəkilçilərin yerini nə tutur?",
+    "answerAz": "Ayrıca söz işlənir: «-yam» → I'm (I am), «-sən» → you're (you are). Bu söz cümlədən düşmür."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca «Proqramçıyam» deyirik: ayrıca feil yoxdur, yalnız şəkilçi var. İngiliscədə isə ayrıca söz lazımdır: **I am a developer.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "I ilə: **am** (qısa forma: **I'm**)",
+        "you ilə: **are** (qısa forma: **you're**)"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Danışıqda adətən qısa forma işlənir. Əvvəlcə bu üç cümləni əzbər öyrən: **I'm Kamran. I'm from Baku. I'm a developer.**"
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkar: **not** əlavə et. **I'm not** a manager. **You're not** a tester."
+    },
+    {
+      "kind": "p",
+      "textAz": "Sual: are cümlənin **əvvəlinə** keçir. **Are you** a designer? Qısa cavab: **Yes, I am.** və ya **No, I'm not.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Qısa cavabın sonunda qısa forma işlənmir: Yes, I am. («Yes, I'm» olmaz.)"
+    },
+    {
+      "kind": "warning",
+      "textAz": "İngiliscə cümlədə I və you buraxılmır. Azərbaycanca «Bakıdanam» deyə bilərik, ingiliscədə isə I'm from Baku lazımdır."
+    },
+    {
+      "kind": "example",
+      "en": "Are you a tester? No, I'm not. I'm a developer.",
+      "az": "Sən testersən? Xeyr, deyiləm. Mən proqramçıyam.",
+      "highlight": "I'm not"
+    },
+    {
+      "kind": "tip",
+      "textAz": "«he», she, it ilə başqa söz işlənir: is. Onu sonra öyrənəcəksən. İndi yalnız I və you."
+    }
+  ],
+  "forms": {
+    "caption": "to be: I və you",
+    "columns": ["", "Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I", "I am (I'm)", "I am not (I'm not)", "Am I …?"],
+      ["you", "you are (you're)", "you are not (you're not)", "Are you …?"]
+    ]
+  },
+  "diagram": {
+    "kind": "svo-rails",
+    "params": { "subject": "I", "verb": "am", "rest": "a developer" }
+  },
+  "azContrast": [
+    {
+      "az": "Mən proqramçıyam.",
+      "en": "I'm a developer.",
+      "noteAz": "«-yam» şəkilçisi ingiliscədə ayrıca söz olur: I'm."
+    },
+    {
+      "az": "Sən Bakıdansan.",
+      "en": "You're from Baku.",
+      "noteAz": "«-san» şəkilçisi you're olur. İngiliscədə bu söz mütləq yazılmalıdır."
+    },
+    {
+      "az": "Sən testersən?",
+      "en": "Are you a tester?",
+      "noteAz": "Azərbaycanca sual çox vaxt səslə verilir. İngiliscədə are cümlənin əvvəlinə keçir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I developer.",
+      "right": "I'm a developer.",
+      "whyAz": "Feil buraxılıb. İngilis cümləsi feilsiz olmur.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "I from Baku.",
+      "right": "I'm from Baku.",
+      "whyAz": "from-dan əvvəl də I'm lazımdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "I are a designer.",
+      "right": "I'm a designer.",
+      "whyAz": "I ilə am işlənir, are yox.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "You am a tester.",
+      "right": "You're a tester.",
+      "whyAz": "you ilə are işlənir, am yox.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "You a tester?",
+      "right": "Are you a tester?",
+      "whyAz": "Sualda are cümlənin əvvəlinə keçir.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "Yes, I'm.",
+      "right": "Yes, I am.",
+      "whyAz": "Qısa cavabın sonunda qısa forma işlənmir.",
+      "tag": "other"
+    }
+  ],
+  "related": ["g-a0-a-an-intro", "g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a0-04-009",
+    "ex-a0-04-010",
+    "ex-a0-04-011",
+    "ex-a0-04-012",
+    "ex-a0-04-013"
+  ],
+  "taughtIn": ["u-a0-04"]
+}

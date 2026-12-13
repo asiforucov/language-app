@@ -1,0 +1,54 @@
+{
+  "id": "st-a2-02", "level": "A2", "unitId": "u-a2-02", "episode": 2,
+  "titleEn": "The Cold Room", "titleAz": "Soyuq otaq",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Hotel lobby in London in the evening; rain on the glass doors; Kamran stands at the reception desk with a very big suitcase; a man behind the desk looks at a computer", "characters": ["kamran"], "mood": "tired but happy", "altAz": "Londonda otelin lobbisidir, axşamdır. Şüşə qapılarda yağış damcıları var. Kamran çox böyük çamadanla qəbul masasının qarşısında dayanıb. Masanın arxasındakı kişi kompüterə baxır." },
+      "paragraphs": [
+        { "id": "st-a2-02-p1", "speaker": "narrator", "en": "It is nine o'clock in the evening, and it is raining in London.", "az": "Axşam saat doqquzdur, Londonda yağış yağır." },
+        { "id": "st-a2-02-p2", "speaker": "narrator", "en": "Kamran is tired, but he is happy. He is in the hotel lobby.", "az": "Kamran yorğundur, amma sevinclidir. O, otelin lobbisindədir." },
+        { "id": "st-a2-02-p3", "speaker": "kamran", "en": "Good evening. I'd like to check in, please. I've got a reservation for three nights.", "az": "Axşamınız xeyir. Otelə yerləşmək istərdim, zəhmət olmasa. Üç gecəlik rezervasiyam var." },
+        { "id": "st-a2-02-p4", "speaker": "narrator", "en": "The receptionist finds his name and gives him a key card. Room 12 is next to the lift.", "az": "Resepsionist onun adını tapır və ona açar kartı verir. 12 nömrəli otaq liftin yanındadır." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same lobby; Kamran stands in front of the lift with the big suitcase; the lift door is shut and the stairs are on the right", "characters": ["kamran"], "mood": "funny", "altAz": "Eyni lobbidir. Kamran böyük çamadanla liftin qarşısında dayanıb. Liftin qapısı bağlıdır, sağda pilləkən görünür." },
+      "paragraphs": [
+        { "id": "st-a2-02-p5", "speaker": "narrator", "en": "Unfortunately, the lift is broken.", "az": "Təəssüf ki, lift xarabdır." },
+        { "id": "st-a2-02-p6", "speaker": "kamran", "en": "No lift! OK, I'm taking the stairs.", "az": "Lift yoxdur! Olsun, pilləkənlə qalxıram." },
+        { "id": "st-a2-02-p7", "speaker": "narrator", "en": "The suitcase is very big, and there are many stairs.", "az": "Çamadan çox böyükdür, pillələr isə çoxdur." }
+      ]
+    },
+    {
+      "scene": { "setting": "Room 12: a tiny room with a big bed, a desk and a window with rain on it; Kamran stands in his coat next to a small heater on the wall and his breath makes a little cloud", "characters": ["kamran"], "mood": "cold", "altAz": "12 nömrəli otaq çox kiçikdir: böyük çarpayı, masa və yağışlı pəncərə var. Kamran paltoda divardakı kiçik qızdırıcının yanında durub, nəfəsi bir az buxar kimi görünür." },
+      "paragraphs": [
+        { "id": "st-a2-02-p8", "speaker": "narrator", "en": "Room 12 is tiny, but it's lovely. It's got a big bed, a desk and a window.", "az": "12 nömrəli otaq çox kiçikdir, amma gözəldir. Otaqda böyük çarpayı, masa və pəncərə var." },
+        { "id": "st-a2-02-p9", "speaker": "narrator", "en": "The room has got a small heater. Kamran turns it on, but the room is not warm.", "az": "Otaqda kiçik bir qızdırıcı var. Kamran onu yandırır, amma otaq isinmir." },
+        { "id": "st-a2-02-p10", "speaker": "kamran", "en": "Oh no! It's freezing in here! The heater is broken.", "az": "Of, yox! Burada dondurucu soyuqdur! Qızdırıcı xarabdır." }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran sits on the bed in his coat with the laptop on his knees; Leyla smiles on the screen; behind her in the kitchen in Baku, Nene waves a big wooden spoon", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Kamran paltoda çarpayıda oturub, dizlərinin üstündə noutbuk var. Ekranda Leyla gülümsəyir. Onun arxasında, Bakıdakı mətbəxdə Nənə böyük taxta qaşıq yelləyir." },
+      "paragraphs": [
+        { "id": "st-a2-02-p11", "speaker": "leyla", "en": "Hi, Kamran! How is the hotel?", "az": "Salam, Kamran! Otel necədir?" },
+        { "id": "st-a2-02-p12", "speaker": "kamran", "en": "It's lovely, but the heater is broken, and it's freezing!", "az": "Gözəldir, amma qızdırıcı xarabdır və dondurucu soyuqdur!" },
+        { "id": "st-a2-02-p13", "speaker": "leyla", "en": "Call reception and be polite. Start with sorry!", "az": "Qəbul masasına zəng et və nəzakətli ol. Üzr istəməklə başla!" },
+        { "id": "st-a2-02-p14", "speaker": "leyla", "en": "Nene says: Ask for a blanket and a hot tea!", "az": "Nənə deyir: ədyal və isti çay istə!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The same tiny room, a little later; Kamran sits in bed under two blankets and holds a cup of tea; his open suitcase is on the floor and Nene's message is in his hand; Leyla laughs on the laptop screen", "characters": ["kamran", "leyla"], "mood": "warm", "altAz": "Eyni kiçik otaqdır, bir az sonra. Kamran iki ədyalın altında çarpayıda oturub, əlində isti çay var. Açıq çamadan yerdədir. Noutbukun ekranında Leyla gülür." },
+      "paragraphs": [
+        { "id": "st-a2-02-p15", "speaker": "narrator", "en": "Kamran calls reception. He is cold, but he is very polite.", "az": "Kamran qəbul masasına zəng edir. Üşüyür, amma çox nəzakətlidir." },
+        { "id": "st-a2-02-p16", "speaker": "kamran", "en": "Good evening. Sorry to bother you, but the heater in room 12 isn't working. Have you got another room, please?", "az": "Axşamınız xeyir. Sizi narahat etdiyim üçün üzr istəyirəm, amma 12 nömrəli otaqda qızdırıcı işləmir. Zəhmət olmasa, başqa otağınız var?" },
+        { "id": "st-a2-02-p17", "speaker": "narrator", "en": "The receptionist is very helpful. He hasn't got another room tonight. But he's got an extra blanket and a hot tea! He brings them in ten minutes.", "az": "Resepsionist çox köməksevərdir. Bu gecə başqa otağı yoxdur. Amma əlavə ədyalı və isti çayı var! On dəqiqəyə ikisini də gətirir." },
+        { "id": "st-a2-02-p18", "speaker": "narrator", "en": "Then Kamran opens his suitcase. There is a big blanket under his shirts, and a message from Nene.", "az": "Sonra Kamran çamadanını açır. Köynəklərinin altında böyük bir ədyal və Nənədən bir mesaj var." },
+        { "id": "st-a2-02-p19", "speaker": "leyla", "en": "Now you've got two blankets and a hot tea. Nene is always right!", "az": "İndi iki ədyalın və isti çayın var. Nənə həmişə haqlıdır!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-02-001", "ex-a2-02-030", "ex-a2-02-031"],
+  "newWordIds": ["w-reservation", "w-reception", "w-lobby", "w-lift", "w-broken", "w-tiny", "w-lovely", "w-heater", "w-freezing", "w-blanket", "w-extra", "w-bring", "w-bother", "w-helpful", "w-unfortunately"],
+  "targetForms": ["I've got a reservation", "It's got a big bed", "The room has got a small heater", "Sorry to bother you", "Have you got another room", "He hasn't got another room tonight", "he's got an extra blanket", "Now you've got two blankets"]
+}

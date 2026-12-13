@@ -1,0 +1,157 @@
+{
+  "id": "g-a0-consonant-sounds",
+  "kind": "grammar",
+  "cefr": "A0",
+  "titleAz": "th, w, v və hərf-hərf demək",
+  "titleEn": "Tricky consonants and spelling aloud",
+  "summaryAz": "th səsi Azərbaycan dilində yoxdur, w ilə v isə fərqli səslərdir. Adını da hərf-hərf deməyi öyrənirsən.",
+  "discovery": {
+    "examples": [
+      { "en": "I have three phones.", "az": "Mənim üç telefonum var.", "highlight": ["three"] },
+      { "en": "Tea with lemon.", "az": "Limonlu çay.", "highlight": ["with"] },
+      { "en": "One week in Baku.", "az": "Bakıda bir həftə.", "highlight": ["One", "week"] },
+      { "en": "The van is very big.", "az": "Furqon çox böyükdür.", "highlight": ["van", "very"] }
+    ],
+    "questionAz": "Rənglənmiş hərflərə bax: th, w, v. Azərbaycan dilində bu üç səsdən yalnız biri var. Hansı?",
+    "answerAz": "v var: o bizim əlifbamızda da var. th və w isə yeni səslərdir: th üçün dilin ucu dişlərin arasına çıxır, w üçün dodaqlar yumrulanır."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "**th** səsi Azərbaycan dilində yoxdur. Çoxumuz onu **s**, **t** və ya **z** kimi deyirik: three əvəzinə «sri» və ya «tri»."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**θ** (səssiz th): three, think. Dilin ucu üst və alt dişlərin arasında, yüngülcə üfür.",
+        "**ð** (səsli th): this, with. Eyni yerdə, amma boğazında titrəyiş hiss edirsən."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Güzgüyə bax: th deyəndə dilin ucu görünməlidir. Görünmürsə, s və ya t deyirsən."
+    },
+    {
+      "kind": "p",
+      "textAz": "**w** və **v** iki ayrı səsdir. Azərbaycan dilində yalnız v var. **v**: üst dişlər alt dodağa toxunur. **w**: dodaqlar «u» kimi yumru olur, dişlər dodağa toxunmur."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**w**: water, week, one, with",
+        "**v**: van, very, seven, five"
+      ]
+    },
+    {
+      "kind": "warning",
+      "textAz": "«one» sözü w ilə başlayır: wan. «van» və ya «von» demə. Yazılışı (o-n-e) səsə oxşamır."
+    },
+    {
+      "kind": "p",
+      "textAz": "Adını hərf-hərf deyəndə **hərflərin ingilis adlarını** işlət, bizim hərf adlarını yox. Ən çox çaşdıranlar bunlardır:"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "A = **ey**, E = **ii**, I = **ay**",
+        "Y = **way**",
+        "V = **vii**",
+        "W = **dabıl-yuu** (double U, yəni «iki U»)"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Eyni hərf yan-yana iki dəfə gələndə **double** + hərf deyirik. Bu, hərfi iki dəfə təkrar etməkdən daha qısadır."
+    },
+    {
+      "kind": "example",
+      "en": "Mammadov is M-A-double M-A-D-O-V.",
+      "az": "Mammadov: M, A, iki M, A, D, O, V.",
+      "highlight": "double M"
+    },
+    {
+      "kind": "tip",
+      "textAz": "İngilis əlifbasında ə, ş, ç yoxdur: Məmmədov → Mammadov. Adın pasportda necə yazılıbsa, elə hərf-hərf de."
+    }
+  ],
+  "forms": {
+    "caption": "th, w, v və double: səs necə düzəlir",
+    "columns": ["Hərflər", "Səs", "Necə düzəlir", "Nümunə"],
+    "rows": [
+      ["th (səssiz)", "θ", "dilin ucu dişlərin arasında, yüngül hava", "three, think"],
+      ["th (səsli)", "ð", "eyni yer, boğazda titrəyiş", "this, with"],
+      ["w", "w", "dodaqlar yumru, dişlər dodağa toxunmur", "water, week, one"],
+      ["v", "v", "üst dişlər alt dodağa toxunur", "van, very, seven"],
+      ["iki eyni hərf", "double", "«double» + hərfin adı", "A-double N-A"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Mənim üç telefonum var.",
+      "en": "I have three phones.",
+      "noteAz": "«üç» sözündə ç var, three-də isə th: dilin ucu dişlərin arasına çıxır. «tri» və ya «sri» demə."
+    },
+    {
+      "az": "Bakıda bir həftə.",
+      "en": "One week in Baku.",
+      "noteAz": "Azərbaycan dilində b və v var, w yoxdur. One və week sözlərini dodaqları yumrulayaraq de: wan, wiik."
+    },
+    {
+      "az": "Furqon çox böyükdür.",
+      "en": "The van is very big.",
+      "noteAz": "Burada van və very v ilə deyilir: üst dişlər alt dodağa toxunur, bizim v kimi."
+    },
+    {
+      "az": "Limonlu çay.",
+      "en": "Tea with lemon.",
+      "noteAz": "«with» sözündə th ən sondadır: dil dişlərin arasında qalır. «viz» və ya «vit» demə."
+    },
+    {
+      "az": "M, Ə, iki M, Ə, D, O, V.",
+      "en": "M-A-double M-A-D-O-V.",
+      "noteAz": "Azərbaycanca «iki M» deyirik, ingiliscə «double M». Ə hərfi ingilis yazılışında A olur."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "tree",
+      "right": "three",
+      "whyAz": "th əvəzinə t dedin: «tree» ağac deməkdir. Dilin ucunu dişlərin arasına qoy.",
+      "tag": "sound-th"
+    },
+    {
+      "wrong": "sree",
+      "right": "three",
+      "whyAz": "th əvəzinə s dedin. s-də dil dişlərin arxasında qalır, th-də isə dişlərin arasına çıxır.",
+      "tag": "sound-th"
+    },
+    {
+      "wrong": "vith",
+      "right": "with",
+      "whyAz": "w əvəzinə v dedin. w-də dodaqlar yumru olur, dişlər dodağa toxunmur.",
+      "tag": "sound-w-v"
+    },
+    {
+      "wrong": "wery",
+      "right": "very",
+      "whyAz": "Burada v lazımdır: üst dişlər alt dodağa toxunur. w yalnız water, week, one kimi sözlərdə olur.",
+      "tag": "sound-w-v"
+    },
+    {
+      "wrong": "W = vii",
+      "right": "W = double U",
+      "whyAz": "vii V hərfinin adıdır. W hərfinin adı «double U»-dur.",
+      "tag": "spelling"
+    }
+  ],
+  "testYourselfIds": [
+    "ex-a0-02-009",
+    "ex-a0-02-010",
+    "ex-a0-02-011",
+    "ex-a0-02-015",
+    "ex-a0-02-016"
+  ],
+  "taughtIn": [
+    "u-a0-02"
+  ]
+}

@@ -1,0 +1,525 @@
+[
+  {
+    "id": "ach-first-lesson",
+    "group": "journey",
+    "titleAz": "İlk addım",
+    "descriptionAz": "İlk dərsini bitirdin.",
+    "icon": "footprints",
+    "rule": {
+      "kind": "lessons",
+      "count": 1
+    }
+  },
+  {
+    "id": "ach-lessons-10",
+    "group": "journey",
+    "titleAz": "10 dərs",
+    "descriptionAz": "10 dərs bitirdin.",
+    "icon": "book-open",
+    "rule": {
+      "kind": "lessons",
+      "count": 10
+    }
+  },
+  {
+    "id": "ach-lessons-50",
+    "group": "journey",
+    "titleAz": "50 dərs",
+    "descriptionAz": "50 dərs bitirdin.",
+    "icon": "layers",
+    "rule": {
+      "kind": "lessons",
+      "count": 50
+    }
+  },
+  {
+    "id": "ach-lessons-100",
+    "group": "journey",
+    "titleAz": "100 dərs",
+    "descriptionAz": "100 dərs bitirdin.",
+    "icon": "award",
+    "rule": {
+      "kind": "lessons",
+      "count": 100
+    }
+  },
+  {
+    "id": "ach-lessons-250",
+    "group": "journey",
+    "titleAz": "250 dərs",
+    "descriptionAz": "250 dərs bitirdin.",
+    "icon": "trophy",
+    "rule": {
+      "kind": "lessons",
+      "count": 250
+    }
+  },
+  {
+    "id": "ach-lessons-500",
+    "group": "journey",
+    "titleAz": "500 dərs",
+    "descriptionAz": "500 dərs bitirdin.",
+    "icon": "graduation-cap",
+    "rule": {
+      "kind": "lessons",
+      "count": 500
+    }
+  },
+  {
+    "id": "ach-first-unit",
+    "group": "journey",
+    "titleAz": "İlk bölmə",
+    "descriptionAz": "İlk bölməni tamamladın.",
+    "icon": "flag",
+    "rule": {
+      "kind": "units",
+      "count": 1
+    }
+  },
+  {
+    "id": "ach-units-8",
+    "group": "journey",
+    "titleAz": "8 bölmə",
+    "descriptionAz": "8 bölmə tamamladın.",
+    "icon": "map",
+    "rule": {
+      "kind": "units",
+      "count": 8
+    }
+  },
+  {
+    "id": "ach-stamp-a0",
+    "group": "journey",
+    "titleAz": "Pasportum var",
+    "descriptionAz": "A0 yoxlamasından keçdin: pasportunda Bakı, İçərişəhər möhürü var.",
+    "icon": "stamp",
+    "rule": {
+      "kind": "stamp",
+      "level": "A0"
+    }
+  },
+  {
+    "id": "ach-stamp-a1",
+    "group": "journey",
+    "titleAz": "Dənizkənarı Bulvar",
+    "descriptionAz": "A1 yoxlamasından keçdin: pasportunda Bakı, Dənizkənarı Bulvar möhürü var.",
+    "icon": "stamp",
+    "rule": {
+      "kind": "stamp",
+      "level": "A1"
+    }
+  },
+  {
+    "id": "ach-stamp-a2",
+    "group": "journey",
+    "titleAz": "London",
+    "descriptionAz": "A2 yoxlamasından keçdin: pasportunda London möhürü var.",
+    "icon": "stamp",
+    "rule": {
+      "kind": "stamp",
+      "level": "A2"
+    }
+  },
+  {
+    "id": "ach-stamp-b1",
+    "group": "journey",
+    "titleAz": "Edinburq",
+    "descriptionAz": "B1 yoxlamasından keçdin: pasportunda Edinburq möhürü var.",
+    "icon": "stamp",
+    "rule": {
+      "kind": "stamp",
+      "level": "B1"
+    }
+  },
+  {
+    "id": "ach-stamp-b2",
+    "group": "journey",
+    "titleAz": "Nyu-York",
+    "descriptionAz": "B2 yoxlamasından keçdin: pasportunda Nyu-York möhürü var.",
+    "icon": "stamp",
+    "rule": {
+      "kind": "stamp",
+      "level": "B2"
+    }
+  },
+  {
+    "id": "ach-stamp-c1",
+    "group": "journey",
+    "titleAz": "Evə qayıdış",
+    "descriptionAz": "C1 yoxlamasından keçdin və Bakıya, evə qayıtdın!",
+    "icon": "compass",
+    "rule": {
+      "kind": "stamp",
+      "level": "C1"
+    }
+  },
+  {
+    "id": "ach-words-100",
+    "group": "words",
+    "titleAz": "İlk nar",
+    "descriptionAz": "100 söz möhkəm öyrəndin: ilk nar doldu.",
+    "icon": "sprout",
+    "rule": {
+      "kind": "words-known",
+      "count": 100
+    }
+  },
+  {
+    "id": "ach-words-500",
+    "group": "words",
+    "titleAz": "Beş nar",
+    "descriptionAz": "500 söz möhkəm öyrəndin: 5 nar doldu.",
+    "icon": "languages",
+    "rule": {
+      "kind": "words-known",
+      "count": 500
+    }
+  },
+  {
+    "id": "ach-words-1000",
+    "group": "words",
+    "titleAz": "On nar",
+    "descriptionAz": "1000 söz möhkəm öyrəndin: 10 nar doldu.",
+    "icon": "star",
+    "rule": {
+      "kind": "words-known",
+      "count": 1000
+    }
+  },
+  {
+    "id": "ach-words-2500",
+    "group": "words",
+    "titleAz": "Nar ağacı",
+    "descriptionAz": "2500 söz möhkəm öyrəndin: 25 nar doldu.",
+    "icon": "sparkles",
+    "rule": {
+      "kind": "words-known",
+      "count": 2500
+    }
+  },
+  {
+    "id": "ach-words-5000",
+    "group": "words",
+    "titleAz": "Nar bağı",
+    "descriptionAz": "5000 söz möhkəm öyrəndin: 50 nar doldu!",
+    "icon": "trophy",
+    "rule": {
+      "kind": "words-known",
+      "count": 5000
+    }
+  },
+  {
+    "id": "ach-streak-3",
+    "group": "consistency",
+    "titleAz": "Üç gün",
+    "descriptionAz": "3 gün ardıcıl öyrəndin.",
+    "icon": "sprout",
+    "rule": {
+      "kind": "streak",
+      "days": 3
+    }
+  },
+  {
+    "id": "ach-streak-7",
+    "group": "consistency",
+    "titleAz": "Bir həftə",
+    "descriptionAz": "7 gün ardıcıl öyrəndin.",
+    "icon": "calendar-check",
+    "rule": {
+      "kind": "streak",
+      "days": 7
+    }
+  },
+  {
+    "id": "ach-streak-30",
+    "group": "consistency",
+    "titleAz": "Bir ay",
+    "descriptionAz": "30 gün ardıcıl öyrəndin.",
+    "icon": "calendar-check",
+    "rule": {
+      "kind": "streak",
+      "days": 30
+    }
+  },
+  {
+    "id": "ach-streak-100",
+    "group": "consistency",
+    "titleAz": "Yüz gün",
+    "descriptionAz": "100 gün ardıcıl öyrəndin.",
+    "icon": "award",
+    "rule": {
+      "kind": "streak",
+      "days": 100
+    }
+  },
+  {
+    "id": "ach-streak-365",
+    "group": "consistency",
+    "titleAz": "Bir il",
+    "descriptionAz": "365 gün ardıcıl öyrəndin, tam bir il!",
+    "icon": "star",
+    "rule": {
+      "kind": "streak",
+      "days": 365
+    }
+  },
+  {
+    "id": "ach-missions-10",
+    "group": "consistency",
+    "titleAz": "Çalışqan ay",
+    "descriptionAz": "Bir ayda 10 dəfə günün missiyasını tam bitirdin.",
+    "icon": "target",
+    "rule": {
+      "kind": "full-missions-in-month",
+      "count": 10
+    }
+  },
+  {
+    "id": "ach-dictation-50",
+    "group": "skills",
+    "titleAz": "Qulaq və qələm",
+    "descriptionAz": "50 diktant yazdın.",
+    "icon": "headphones",
+    "rule": {
+      "kind": "answers",
+      "types": [
+        "dictation"
+      ],
+      "count": 50
+    }
+  },
+  {
+    "id": "ach-shadow-20",
+    "group": "skills",
+    "titleAz": "Əks-səda",
+    "descriptionAz": "20 dəfə dinləyib dərhal təkrarladın.",
+    "icon": "repeat",
+    "rule": {
+      "kind": "answers",
+      "types": [
+        "shadow"
+      ],
+      "count": 20
+    }
+  },
+  {
+    "id": "ach-timed-talk-20",
+    "group": "skills",
+    "titleAz": "Zamanla yarış",
+    "descriptionAz": "Taymerlə 20 dəfə danışdın.",
+    "icon": "clock",
+    "rule": {
+      "kind": "answers",
+      "types": [
+        "timed-talk"
+      ],
+      "count": 20
+    }
+  },
+  {
+    "id": "ach-writing-10",
+    "group": "skills",
+    "titleAz": "Müəllif",
+    "descriptionAz": "10 yazı tapşırığı bitirdin.",
+    "icon": "pen-line",
+    "rule": {
+      "kind": "writing-tasks",
+      "count": 10
+    }
+  },
+  {
+    "id": "ach-speak-aloud-100",
+    "group": "skills",
+    "titleAz": "Öz səsin",
+    "descriptionAz": "100 ifadə ucadan dedin.",
+    "icon": "mic",
+    "rule": {
+      "kind": "answers",
+      "types": [
+        "speak-aloud"
+      ],
+      "count": 100
+    }
+  },
+  {
+    "id": "ach-build-sentence-500",
+    "group": "skills",
+    "titleAz": "Cümlə memarı",
+    "descriptionAz": "500 cümlə qurdun.",
+    "icon": "message-square",
+    "rule": {
+      "kind": "answers",
+      "types": [
+        "build-sentence"
+      ],
+      "count": 500
+    }
+  },
+  {
+    "id": "ach-perfect-boss",
+    "group": "accuracy",
+    "titleAz": "Qüsursuz",
+    "descriptionAz": "Bossu heç səhv etmədən keçdin.",
+    "icon": "target",
+    "rule": {
+      "kind": "perfect-boss"
+    }
+  },
+  {
+    "id": "ach-review-accuracy-95",
+    "group": "accuracy",
+    "titleAz": "Möhkəm yaddaş",
+    "descriptionAz": "Bir həftədə ən azı 50 kart təkrar etdin, 95 faizi düzgün idi.",
+    "icon": "shield-check",
+    "rule": {
+      "kind": "review-accuracy",
+      "days": 7,
+      "min": 0.95,
+      "minAnswers": 50
+    }
+  },
+  {
+    "id": "ach-sound-theta",
+    "group": "sounds",
+    "titleAz": "θ ustası",
+    "descriptionAz": "100 dəfə θ səsini düzgün ayırd etdin.",
+    "icon": "ear",
+    "rule": {
+      "kind": "sound-pairs",
+      "sound": "theta",
+      "count": 100
+    }
+  },
+  {
+    "id": "ach-sound-w",
+    "group": "sounds",
+    "titleAz": "W ustası",
+    "descriptionAz": "100 dəfə W səsini düzgün ayırd etdin.",
+    "icon": "ear",
+    "rule": {
+      "kind": "sound-pairs",
+      "sound": "w",
+      "count": 100
+    }
+  },
+  {
+    "id": "ach-sound-short-long-i",
+    "group": "sounds",
+    "titleAz": "Ship və sheep",
+    "descriptionAz": "100 dəfə ɪ və iː səslərini düzgün ayırd etdin.",
+    "icon": "ear",
+    "rule": {
+      "kind": "sound-pairs",
+      "sound": "short-long-i",
+      "count": 100
+    }
+  },
+  {
+    "id": "ach-article-500",
+    "group": "grammar",
+    "titleAz": "Artikl ustası",
+    "descriptionAz": "Boşluğa a, an və ya the seçərkən 500 dəfə düzgün cavab verdin.",
+    "icon": "book-open",
+    "rule": {
+      "kind": "game-answers",
+      "game": "article",
+      "count": 500
+    }
+  },
+  {
+    "id": "ach-immersion-10",
+    "group": "immersion",
+    "titleAz": "10 saat ingiliscə",
+    "descriptionAz": "10 saat ingiliscə video və ya audio qeyd etdin.",
+    "icon": "headphones",
+    "rule": {
+      "kind": "immersion-hours",
+      "hours": 10
+    }
+  },
+  {
+    "id": "ach-immersion-50",
+    "group": "immersion",
+    "titleAz": "50 saat ingiliscə",
+    "descriptionAz": "50 saat ingiliscə video və ya audio qeyd etdin.",
+    "icon": "headphones",
+    "rule": {
+      "kind": "immersion-hours",
+      "hours": 50
+    }
+  },
+  {
+    "id": "ach-immersion-100",
+    "group": "immersion",
+    "titleAz": "100 saat ingiliscə",
+    "descriptionAz": "100 saat ingiliscə video və ya audio qeyd etdin.",
+    "icon": "headphones",
+    "rule": {
+      "kind": "immersion-hours",
+      "hours": 100
+    }
+  },
+  {
+    "id": "ach-night-lesson",
+    "group": "secret",
+    "titleAz": "Gecə növbəsi",
+    "descriptionAz": "Gecə saat 00:00 ilə 05:00 arasında dərs bitirdin.",
+    "icon": "moon",
+    "secret": true,
+    "rule": {
+      "kind": "night-lesson"
+    }
+  },
+  {
+    "id": "ach-speed-1000",
+    "group": "secret",
+    "titleAz": "Şimşək",
+    "descriptionAz": "Sürət raundunda 1000 düzgün cavab verdin.",
+    "icon": "zap",
+    "secret": true,
+    "rule": {
+      "kind": "game-answers",
+      "game": "speed",
+      "count": 1000
+    }
+  },
+  {
+    "id": "ach-falling-500",
+    "group": "secret",
+    "titleAz": "Söz yağışı",
+    "descriptionAz": "Düşən sözlər oyununda 500 söz yerə düşməmiş yazdın.",
+    "icon": "sparkles",
+    "secret": true,
+    "rule": {
+      "kind": "game-answers",
+      "game": "falling",
+      "count": 500
+    }
+  },
+  {
+    "id": "ach-hunt-100",
+    "group": "secret",
+    "titleAz": "Qulaq ovçusu",
+    "descriptionAz": "Qulaq ovu oyununda 100 düzgün cavab verdin.",
+    "icon": "ear",
+    "secret": true,
+    "rule": {
+      "kind": "game-answers",
+      "game": "hunt",
+      "count": 100
+    }
+  },
+  {
+    "id": "ach-trap-300",
+    "group": "secret",
+    "titleAz": "Ayıq-sayıq",
+    "descriptionAz": "Tələ sözlər oyununda 300 dəfə tələyə düşmədin.",
+    "icon": "shield-check",
+    "secret": true,
+    "rule": {
+      "kind": "game-answers",
+      "game": "trap",
+      "count": 300
+    }
+  }
+]

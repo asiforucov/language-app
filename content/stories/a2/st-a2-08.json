@@ -1,0 +1,63 @@
+{
+  "id": "st-a2-08", "level": "A2", "unitId": "u-a2-08", "episode": 8,
+  "titleEn": "Kamran's First Sprint", "titleAz": "Kamranın ilk sprinti",
+  "characters": ["narrator", "emma", "marcus", "kamran", "olivia", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Orbit Labs on Wednesday morning; a wall with three paper lists called To do, Doing and Done, covered with small cards; Emma holds a marker, Marcus holds a large coffee cup, Kamran holds his laptop; the team stands in a half circle", "characters": ["emma", "marcus", "kamran"], "mood": "funny", "altAz": "Çərşənbə səhəridir, Orbit Labs ofisidir. Divarda «To do», «Doing» və «Done» adlı üç siyahı asılıb, üstündə çoxlu kiçik kart var. Emmanın əlində marker, Marcusun əlində iri qəhvə fincanı, Kamranın əlində isə noutbuk var. Komanda divarın qarşısında yarımdairə şəklində dayanıb." },
+      "paragraphs": [
+        { "id": "st-a2-08-p1", "speaker": "narrator", "en": "It's Wednesday morning at Orbit Labs. The team has a daily stand-up.", "az": "Orbit Labs ofisində çərşənbə səhəridir. Komanda gündəlik stand-up keçirir." },
+        { "id": "st-a2-08-p2", "speaker": "emma", "en": "Our first sprint ends on Friday. Let's look at the lists.", "az": "İlk sprintimiz cümə günü bitir. Siyahılara baxaq." },
+        { "id": "st-a2-08-p3", "speaker": "emma", "en": "Done is my favorite list. Lists never complain.", "az": "«Done» mənim ən sevdiyim siyahıdır. Siyahılar heç vaxt şikayət etmir." },
+        { "id": "st-a2-08-p4", "speaker": "marcus", "en": "My favorite is Doing. It never gets shorter.", "az": "Mənim ən sevdiyim «Doing» siyahısıdır. O heç vaxt qısalmır." }
+      ]
+    },
+    {
+      "scene": { "setting": "The same wall; Emma points at the Done list; Kamran holds a card with the words home page; Marcus leans on a desk and looks at Kamran's laptop", "characters": ["emma", "kamran", "marcus"], "mood": "warm", "altAz": "Eyni divardır. Emma «Done» siyahısını göstərir. Kamranın əlində üstündə «home page» yazılmış kart var. Marcus stola söykənib, Kamranın noutbukuna baxır." },
+      "paragraphs": [
+        { "id": "st-a2-08-p5", "speaker": "emma", "en": "Kamran, have you finished the home page yet?", "az": "Kamran, ana səhifəni artıq bitirmisən?" },
+        { "id": "st-a2-08-p6", "speaker": "kamran", "en": "Yes, I've already finished it. I sent it to Marcus yesterday.", "az": "Hə, artıq bitirmişəm. Dünən Marcusa göndərdim." },
+        { "id": "st-a2-08-p7", "speaker": "emma", "en": "Good. What about the play button?", "az": "Yaxşı. Bəs «play» düyməsi?" },
+        { "id": "st-a2-08-p8", "speaker": "kamran", "en": "Not yet. I'm still working on it, but I'm stuck.", "az": "Hələ yox. Hələ də üstündə işləyirəm, amma ilişib qalmışam." },
+        { "id": "st-a2-08-p9", "speaker": "marcus", "en": "I've just reviewed your code. It's only one small bug.", "az": "Kodunu indicə nəzərdən keçirdim. Cəmi bir kiçik xəta var." },
+        { "id": "st-a2-08-p10", "speaker": "kamran", "en": "Thanks! Now it's almost done.", "az": "Sağ ol! İndi demək olar ki, hazırdır." },
+        { "id": "st-a2-08-p11", "speaker": "narrator", "en": "Emma moves the home page card to Done. She smiles.", "az": "Emma ana səhifə kartını «Done» siyahısına keçirir. O, gülümsəyir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Marcus's laptop screen shows a small window with a long bar and the words Almost done; Marcus points at it with a tired smile; Kamran leans closer", "characters": ["marcus", "kamran"], "mood": "funny", "altAz": "Marcusun noutbukunun ekranında kiçik pəncərə və uzun zolaq görünür, üstündə «Almost done» yazılıb. Marcus yorğun təbəssümlə ekranı göstərir. Kamran yaxına əyilib baxır." },
+      "paragraphs": [
+        { "id": "st-a2-08-p12", "speaker": "marcus", "en": "My turn! I've just fixed a bug on the search page.", "az": "Növbə məndədir! Axtarış səhifəsindəki xətanı indicə düzəltdim." },
+        { "id": "st-a2-08-p13", "speaker": "marcus", "en": "My laptop is updating. It says: almost done. It said that an hour ago.", "az": "Noutbukum yenilənir. Yazır: demək olar ki, hazırdır. Bir saat əvvəl də elə bunu yazırdı." },
+        { "id": "st-a2-08-p14", "speaker": "kamran", "en": "Is that a joke?", "az": "Bu zarafatdır?" },
+        { "id": "st-a2-08-p15", "speaker": "marcus", "en": "No. That's Windows.", "az": "Yox. Windows belədir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Ten o'clock; Olivia stands serious and straight in front of the lists with a notebook; Emma stands next to her; Kamran and Marcus stand very still; the Done list has five cards", "characters": ["olivia", "emma", "kamran", "marcus"], "mood": "serious", "altAz": "Saat ondur. Olivia ciddi görkəmlə siyahıların qarşısında dayanıb, əlində dəftər var. Emma onun yanındadır. Kamran və Marcus tərpənmədən dayanıblar. «Done» siyahısında beş kart var." },
+      "paragraphs": [
+        { "id": "st-a2-08-p16", "speaker": "narrator", "en": "At ten o'clock, Olivia comes in. Everyone stops talking.", "az": "Saat onda Olivia içəri girir. Hamı danışmağı dayandırır." },
+        { "id": "st-a2-08-p17", "speaker": "olivia", "en": "Good morning. Have you finished the sprint yet?", "az": "Sabahınız xeyir. Sprinti artıq bitirmisiniz?" },
+        { "id": "st-a2-08-p18", "speaker": "emma", "en": "It's only Wednesday, Olivia. The sprint ends on Friday.", "az": "Bu gün yalnız çərşənbədir, Olivia. Sprint cümə günü bitir." },
+        { "id": "st-a2-08-p19", "speaker": "olivia", "en": "I know. I ask every day.", "az": "Bilirəm. Hər gün soruşuram." },
+        { "id": "st-a2-08-p20", "speaker": "emma", "en": "Five tasks are done. Two are almost done.", "az": "Beş tapşırıq hazırdır. İkisinin hazır olmasına az qalıb." },
+        { "id": "st-a2-08-p21", "speaker": "olivia", "en": "I am pleased with the progress. I want to see the demo on Friday.", "az": "Gedişatdan məmnunam. Cümə günü demonu görmək istəyirəm." },
+        { "id": "st-a2-08-p22", "speaker": "narrator", "en": "Olivia smiles. It's a very small smile.", "az": "Olivia gülümsəyir. Çox kiçik bir təbəssümdür." }
+      ]
+    },
+    {
+      "scene": { "setting": "Evening in Kamran's small room; a video call: Leyla smiles on the phone screen and behind her Nene holds up a small tea box; a bag stands on Kamran's desk", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Axşamdır, Kamranın kiçik otağıdır. Telefonun ekranında Leyla gülümsəyir, onun arxasında Nənə kiçik çay qutusunu qaldırıb. Kamranın stolunun üstündə çanta var." },
+      "paragraphs": [
+        { "id": "st-a2-08-p23", "speaker": "narrator", "en": "In the evening, Kamran calls Baku.", "az": "Axşam Kamran Bakıya zəng edir." },
+        { "id": "st-a2-08-p24", "speaker": "leyla", "en": "So, have you finished your first sprint yet?", "az": "Bəs ilk sprintini bitirmisən?" },
+        { "id": "st-a2-08-p25", "speaker": "kamran", "en": "Not yet. It ends on Friday. But I've already finished two tasks.", "az": "Hələ yox. Cümə günü bitir. Amma iki tapşırığı artıq bitirmişəm." },
+        { "id": "st-a2-08-p26", "speaker": "leyla", "en": "Nene is asking: has Olivia tried the tea yet?", "az": "Nənə soruşur: Olivia çayı sınayıb?" },
+        { "id": "st-a2-08-p27", "speaker": "kamran", "en": "Not yet, Nene! The tea is still in my bag.", "az": "Hələ yox, Nənə! Çay hələ də çantamdadır." },
+        { "id": "st-a2-08-p28", "speaker": "narrator", "en": "Nene has never met Olivia, but she has already made a plan.", "az": "Nənə Olivia ilə heç tanış olmayıb, amma artıq plan qurub." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-08-001", "ex-a2-08-034", "ex-a2-08-035"],
+  "newWordIds": ["w-already", "w-just", "w-yet", "w-still", "w-almost", "w-done", "w-stuck", "w-pleased", "w-sprint", "w-stand-up", "w-daily", "w-progress", "w-review", "w-update", "w-demo", "w-page", "w-button", "w-search"],
+  "targetForms": ["Have you finished the home page yet?", "I've already finished it", "Not yet. I'm still working on it", "I've just reviewed your code", "I've just fixed a bug on the search page", "Five tasks are done. Two are almost done", "Have you finished the sprint yet?", "has Olivia tried the tea yet?", "Nene has never met Olivia, but she has already made a plan"]
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ch-do-you-like-jazz", "kind": "chunk", "text": "Do you like jazz?", "meaningAz": "Caz sevirsən?",
+    "function": "ask-like", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "music", "examples": ["jazz", "rock", "pop"] }],
+    "examples": [
+      { "id": "eg-do-you-like-jazz-1", "en": "Do you like pop?", "az": "Pop musiqisini sevirsən?", "highlight": "Do you like" },
+      { "id": "eg-do-you-like-jazz-2", "en": "Do you like rap?", "az": "Repi sevirsən?", "highlight": "Do you like" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07", "ipaHint": "du ju laɪk dʒæz"
+  },
+  {
+    "id": "ch-yes-i-do", "kind": "chunk", "text": "Yes, I do.", "meaningAz": "Bəli, sevirəm.",
+    "function": "short-answer-yes", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-yes-i-do-1", "en": "Do you like pop? Yes, I do.", "az": "Pop musiqisini sevirsən? Bəli, sevirəm.", "highlight": "Yes, I do." },
+      { "id": "eg-yes-i-do-2", "en": "Do you play the piano? Yes, I do.", "az": "Pianoda çalırsan? Bəli, çalıram.", "highlight": "Yes, I do." }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07"
+  },
+  {
+    "id": "ch-no-i-dont", "kind": "chunk", "text": "No, I don't.", "meaningAz": "Xeyr, sevmirəm.",
+    "function": "short-answer-no", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-no-i-dont-1", "en": "Do you like rap? No, I don't.", "az": "Repi sevirsən? Xeyr, sevmirəm.", "highlight": "No, I don't." },
+      { "id": "eg-no-i-dont-2", "en": "Do you sing? No, I don't.", "az": "Mahnı oxuyursan? Xeyr, oxumuram.", "highlight": "No, I don't." }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07"
+  },
+  {
+    "id": "ch-does-she-like-rock", "kind": "chunk", "text": "Does she like rock?", "meaningAz": "O, roku sevir?",
+    "function": "ask-like-third", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "person", "examples": ["she", "he", "Kamran"] },
+      { "name": "music", "examples": ["rock", "jazz", "pop"] }
+    ],
+    "examples": [
+      { "id": "eg-does-she-like-rock-1", "en": "Does he like jazz?", "az": "O, cazı sevir?", "highlight": "Does he like" },
+      { "id": "eg-does-she-like-rock-2", "en": "Does Kamran like pop?", "az": "Kamran pop musiqisini sevir?", "highlight": "Does Kamran like" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07", "ipaHint": "dʌz ʃi laɪk rɑːk"
+  },
+  {
+    "id": "ch-yes-she-does", "kind": "chunk", "text": "Yes, she does.", "meaningAz": "Bəli, sevir.",
+    "function": "short-answer-yes-third", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-yes-she-does-1", "en": "Does he like jazz? Yes, he does.", "az": "O, cazı sevir? Bəli, sevir.", "highlight": "Yes, he does." },
+      { "id": "eg-yes-she-does-2", "en": "Does she play the piano? Yes, she does.", "az": "O, pianoda çalır? Bəli, çalır.", "highlight": "Yes, she does." }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07"
+  },
+  {
+    "id": "ch-no-she-doesnt", "kind": "chunk", "text": "No, she doesn't.", "meaningAz": "Xeyr, sevmir.",
+    "function": "short-answer-no-third", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-no-she-doesnt-1", "en": "Does Kamran like rock? No, he doesn't.", "az": "Kamran roku sevir? Xeyr, sevmir.", "highlight": "No, he doesn't." },
+      { "id": "eg-no-she-doesnt-2", "en": "Does she play the drums? No, she doesn't.", "az": "O, barabanda çalır? Xeyr, çalmır.", "highlight": "No, she doesn't." }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07"
+  },
+  {
+    "id": "ch-what-music-do-you-like", "kind": "chunk", "text": "What music do you like?", "meaningAz": "Hansı musiqini sevirsən?",
+    "function": "ask-like-wh", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["music", "songs", "films"] }],
+    "examples": [
+      { "id": "eg-what-music-do-you-like-1", "en": "What songs do you like?", "az": "Hansı mahnıları sevirsən?", "highlight": "do you like" },
+      { "id": "eg-what-music-do-you-like-2", "en": "What music do you like, Hannah?", "az": "Hannah, hansı musiqini sevirsən?", "highlight": "do you like" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07", "ipaHint": "wʌt ˈmjuzɪk du ju laɪk"
+  },
+  {
+    "id": "ch-i-really-like-jazz", "kind": "chunk", "text": "I really like jazz.", "meaningAz": "Mən cazı çox sevirəm.",
+    "function": "say-like-strong", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "music", "examples": ["jazz", "rock", "pop"] }],
+    "examples": [
+      { "id": "eg-i-really-like-jazz-1", "en": "I really like pop.", "az": "Mən popu çox sevirəm.", "highlight": "really like" },
+      { "id": "eg-i-really-like-jazz-2", "en": "I really love this song!", "az": "Bu mahnını çox sevirəm!", "highlight": "really love" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07"
+  },
+  {
+    "id": "ch-i-love-listening-to-music", "kind": "chunk", "text": "I love listening to music.", "meaningAz": "Musiqiyə qulaq asmağı çox sevirəm.",
+    "function": "say-like-ing", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["music", "jazz", "the radio"] }],
+    "examples": [
+      { "id": "eg-i-love-listening-to-music-1", "en": "I like listening to jazz.", "az": "Caza qulaq asmağı sevirəm.", "highlight": "listening to" },
+      { "id": "eg-i-love-listening-to-music-2", "en": "I love listening to the radio.", "az": "Radio dinləməyi çox sevirəm.", "highlight": "listening to" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07"
+  },
+  {
+    "id": "ch-i-like-playing-the-piano", "kind": "chunk", "text": "I like playing the piano.", "meaningAz": "Pianoda çalmağı sevirəm.",
+    "function": "say-like-ing", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "instrument", "examples": ["the piano", "the guitar", "the drums"] }],
+    "examples": [
+      { "id": "eg-i-like-playing-the-piano-1", "en": "I like playing the guitar.", "az": "Gitarada çalmağı sevirəm.", "highlight": "like playing" },
+      { "id": "eg-i-like-playing-the-piano-2", "en": "I like playing tennis.", "az": "Tennis oynamağı sevirəm.", "highlight": "like playing" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07"
+  },
+  {
+    "id": "ch-i-dont-like-singing", "kind": "chunk", "text": "I don't like singing.", "meaningAz": "Mahnı oxumağı sevmirəm.",
+    "function": "say-dislike-ing", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["singing", "dancing", "playing"] }],
+    "examples": [
+      { "id": "eg-i-dont-like-singing-1", "en": "I don't like dancing.", "az": "Rəqs etməyi sevmirəm.", "highlight": "don't like" },
+      { "id": "eg-i-dont-like-singing-2", "en": "I don't like loud music.", "az": "Gurultulu musiqini sevmirəm.", "highlight": "don't like" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07"
+  },
+  {
+    "id": "ch-do-you-play-an-instrument", "kind": "chunk", "text": "Do you play an instrument?", "meaningAz": "Musiqi alətində çalırsan?",
+    "function": "ask-play-instrument", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "instrument", "examples": ["an instrument", "the guitar", "the piano"] }],
+    "examples": [
+      { "id": "eg-do-you-play-an-instrument-1", "en": "Do you play the guitar?", "az": "Gitarada çalırsan?", "highlight": "Do you play" },
+      { "id": "eg-do-you-play-an-instrument-2", "en": "Do you play the drums? Yes, I do.", "az": "Barabanda çalırsan? Bəli, çalıram.", "highlight": "Do you play" }
+    ],
+    "themes": ["music", "daily"], "introducedIn": "u-a1-07", "ipaHint": "du ju pleɪ ən ˈɪnstrəmənt"
+  }
+]

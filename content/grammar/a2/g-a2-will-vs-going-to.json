@@ -1,0 +1,180 @@
+{
+  "id": "g-a2-will-vs-going-to",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Gələcək: will və going to",
+  "titleEn": "Will or going to",
+  "summaryAz": "Azərbaycanca gələcək çox vaxt «-acaq / -əcək» şəkilçisi ilə deyilir. İngiliscədə iki yol var. Əvvəlcədən hazır plan və gözünün qarşısındakı işarə üçün «going to» deyirik: «I'm going to call Leyla.» Elə indi verdiyin qərar, təklif, vəd və öz fikrin üçün «will» işlədirik: «I'll help you.» «Will» bütün şəxslərdə eynidir, feil isə əsas formada qalır.",
+  "discovery": {
+    "examples": [
+      { "en": "I'm going to call Leyla at seven.", "az": "Saat yeddidə Leylaya zəng edəcəyəm.", "highlight": ["going to call"] },
+      { "en": "Oh, Emma needs help! I'll help her.", "az": "Aha, Emmaya kömək lazımdır! Ona kömək edərəm.", "highlight": ["I'll help"] },
+      { "en": "Look at those clouds! It's going to rain.", "az": "Bu buludlara bax! Yağış yağacaq.", "highlight": ["going to rain"] },
+      { "en": "I think it will be a great evening.", "az": "Məncə, əla axşam olacaq.", "highlight": ["will be"] }
+    ],
+    "questionAz": "Dörd cümlə də gələcəkdən danışır. İkisində «going to», ikisində «will» var. Hansı cümlədə plan əvvəldən hazırdır? Hansında qərar elə indi verilir? «Will» sözündən sonra feil necə yazılıb?",
+    "answerAz": "Plan əvvəldən hazırdırsa və ya işarəni indi görürsənsə, «going to» deyirik: «I'm going to call», «It's going to rain». Qərarı elə indi verirsənsə, kömək təklif edirsənsə və ya öz fikrini deyirsənsə, «will» işlədirik: «I'll help», «it will be». «Will» sözündən sonra feil əsas formada gəlir."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "«Will» da «can» və «should» kimi işləyir: bütün şəxslərdə eynidir, ondan sonra feil əsas formada gəlir. Danışıqda «will» çox vaxt «'ll» olur: «I'll», «you'll», «she'll», «we'll»."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Təsdiq: **I / you / he / she / it / we / they + will + feil**. She **will** call you. Qısa forma: **I'll help**, **she'll call**.",
+        "İnkar: **will not** və ya **won't**: I **won't** be late.",
+        "Sual: **Will** + şəxs + feil: **Will** you help me? «Do» lazım deyil.",
+        "Sual sözü ilə: What **will** you have? Where **will** we meet?",
+        "Qısa cavab: **Yes, I will.** / **No, I won't.**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "«Will» üç iş görür:"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Elə indi verilən qərar və təklif:** The box is heavy. **I'll take** it. Don't worry, **I'll help** you.",
+        "**Vəd:** I promise I **won't forget**. **I'll call** you tonight.",
+        "**Öz fikrin və ehtimal:** I think it **will be** fine. It **will probably** rain tomorrow."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "«Going to» isə iki iş görür:"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Əvvəlcədən hazır plan:** I'm **going to call** Leyla at seven. We're **going to take** a holiday in August.",
+        "**Gözünün qarşısındakı işarə:** Look at those clouds! It's **going to rain**. The train is slow: we're **going to be** late."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sürətli test: qərarı danışmazdan əvvəl vermisən? **Going to.** Qərarı elə indi verirsən? **Will.** Proqnozun səbəbini gözünlə görürsən? **Going to.** Sadəcə fikrini deyirsən? **Will.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "«I think», «probably» və «maybe» fikir bildirir və «will» ilə yaxşı işləyir. «Look!» kimi sözlər isə işarəni göstərir və «going to» ilə gedir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca plan və proqnoz üçün çox vaxt eyni «-acaq / -əcək» şəkilçisi işlənir. Ona görə çoxları ingiliscədə hamısına «will» deyir, ya da hamısına «going to». İngiliscədə seçim mənaya görə dəyişir. Təklif və vəddə isə Azərbaycanca çox vaxt «-ar / -ər» eşidirik: «kömək edərəm», «zəng edərəm». Bu forma «will» ilə daha yaxındır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Bunlar yanlışdır: **I will to help**, **She wills call**, **Do you will help?**, **I don't will go**, **I will calling**. **Will** sözündən sonra **to**, **-s**, **do** və **-ing** yoxdur: **will + əsas feil**."
+    },
+    {
+      "kind": "tip",
+      "textAz": "«I'll» «ayl» kimi, «she'll» «şiil» kimi oxunur. Sürətli danışıqda «I'll help» «I help» kimi eşidilə bilər: sondakı «l» səsinə qulaq as. «Won't» isə «want» sözünə çox oxşayır: «wount» və «waant»."
+    },
+    {
+      "kind": "example",
+      "en": "I'm going to call Leyla at seven, but Emma needs help. I'll call her later.",
+      "az": "Saat yeddidə Leylaya zəng edəcəyəm, amma Emmaya kömək lazımdır. Ona sonra zəng edərəm.",
+      "highlight": "I'll call her later"
+    },
+    {
+      "kind": "example",
+      "en": "Look at those clouds! It's going to rain. I'll take my umbrella.",
+      "az": "Bu buludlara bax! Yağış yağacaq. Çətirimi götürərəm.",
+      "highlight": "going to rain"
+    }
+  ],
+  "forms": {
+    "caption": "will hər şəxs üçün eynidir",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I'll help you.", "I won't help you.", "Will you help me?"],
+      ["She'll call Leyla.", "She won't call Leyla.", "Will she call Leyla?"],
+      ["It will rain.", "It won't rain.", "Will it rain?"],
+      ["We'll stay late.", "We won't stay late.", "Will we stay late?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Saat yeddidə Leylaya zəng edəcəyəm.",
+      "en": "I'm going to call Leyla at seven.",
+      "noteAz": "Plan əvvəldən hazırdır. Azərbaycanca «-əcək» deyirik, ingiliscədə isə burada «going to» təbiidir."
+    },
+    {
+      "az": "Sənə kömək edərəm.",
+      "en": "I'll help you.",
+      "noteAz": "Təklifdə Azərbaycanca çox vaxt «-ar / -ər» eşidirik: «edərəm». İngiliscədə bunun yeri «will»: «I'll help you.»"
+    },
+    {
+      "az": "Çox çəkməz.",
+      "en": "It won't take long.",
+      "noteAz": "Azərbaycanca inkar «-məz» ilə deyilir. İngiliscədə «won't» olur və feil əsas formada qalır: «take»."
+    },
+    {
+      "az": "Bu buludlara bax! Yağış yağacaq.",
+      "en": "Look at those clouds! It's going to rain.",
+      "noteAz": "İşarə gözünün qarşısındadır: buludlar. Belə proqnozda «going to» deyirik."
+    },
+    {
+      "az": "Məncə, hər şey yaxşı olacaq.",
+      "en": "I think it will be fine.",
+      "noteAz": "«Məncə» ilə başlayan proqnoz fikirdir, işarə deyil. Burada «will» işlənir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I will to help you.",
+      "right": "I will help you.",
+      "whyAz": "«Will» sözündən sonra «to» işlənmir.",
+      "tag": "modal"
+    },
+    {
+      "wrong": "She wills call you tonight.",
+      "right": "She will call you tonight.",
+      "whyAz": "«Will» heç vaxt -s almır: he will, she will.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "Do you will help me?",
+      "right": "Will you help me?",
+      "whyAz": "«Will» özü sualı açır, «do» lazım deyil.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "I don't will go.",
+      "right": "I won't go.",
+      "whyAz": "«Will» sözünün inkarı «won't» olur.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "I will calling you tonight.",
+      "right": "I will call you tonight.",
+      "whyAz": "«Will» sözündən sonra feil -ing almır.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "Look at those clouds! It will rain.",
+      "right": "Look at those clouds! It's going to rain.",
+      "whyAz": "Buludları indi gözünlə görürsən. İşarə varsa, «going to» daha təbiidir.",
+      "tag": "tense-future"
+    },
+    {
+      "wrong": "Next month I will visit my sister. I bought the ticket yesterday.",
+      "right": "Next month I'm going to visit my sister. I bought the ticket yesterday.",
+      "whyAz": "Bilet artıq alınıb, plan əvvəldən hazırdır. Belə planda «going to» daha təbiidir.",
+      "tag": "tense-future"
+    }
+  ],
+  "related": ["g-a1-going-to-plans", "g-a2-should-advice", "g-a1-can-ability"],
+  "testYourselfIds": [
+    "ex-a2-10-008",
+    "ex-a2-10-010",
+    "ex-a2-10-011",
+    "ex-a2-10-013",
+    "ex-a2-10-014",
+    "ex-a2-10-017"
+  ],
+  "taughtIn": ["u-a2-10"]
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "ch-im-going-to-visit", "kind": "chunk", "text": "I'm going to visit London.", "meaningAz": "Londona gedəcəyəm.",
+    "function": "say-plan", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["London", "my uncle", "my aunt"] }],
+    "examples": [
+      { "id": "eg-im-going-to-visit-1", "en": "We are going to visit our aunt.", "az": "Biz xalamıza baş çəkəcəyik.", "highlight": "going to visit" },
+      { "id": "eg-im-going-to-visit-2", "en": "Kamran is going to visit Ganja.", "az": "Kamran Gəncəyə gedəcək.", "highlight": "is going to visit" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a1-19", "ipaHint": "aɪm ˈɡoʊɪŋ tə ˈvɪzɪt ˈlʌndən"
+  },
+  {
+    "id": "ch-whats-your-plan", "kind": "chunk", "text": "What are your plans for the weekend?", "meaningAz": "Həftə sonu nə planın var?",
+    "function": "ask-plans-open", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["the weekend", "tomorrow", "the summer"] }],
+    "examples": [
+      { "id": "eg-whats-your-plan-1", "en": "What are your plans for tomorrow?", "az": "Sabah üçün nə planın var?", "highlight": "What are your plans" },
+      { "id": "eg-whats-your-plan-2", "en": "Do you have any plans for tonight?", "az": "Bu axşam üçün planın var?", "highlight": "any plans" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-19", "ipaHint": "wʌt ɑːr jɔːr plænz fɔːr ðə ˈwiːkɛnd"
+  },
+  {
+    "id": "ch-what-are-you-going-to-do", "kind": "chunk", "text": "What are you going to do tomorrow?", "meaningAz": "Sabah nə edəcəksən?",
+    "function": "ask-plan-wh", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["tomorrow", "tonight", "next week"] }],
+    "examples": [
+      { "id": "eg-what-are-you-going-to-do-1", "en": "What are you going to do tonight?", "az": "Bu axşam nə edəcəksən?", "highlight": "are you going to do" },
+      { "id": "eg-what-are-you-going-to-do-2", "en": "What is Leyla going to do on Sunday?", "az": "Leyla bazar günü nə edəcək?", "highlight": "is Leyla going to do" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-19", "ipaHint": "wʌt ɑːr ju ˈɡoʊɪŋ tə du təˈmɑːroʊ"
+  },
+  {
+    "id": "ch-are-you-going-to-practice", "kind": "chunk", "text": "Are you going to practice tonight?", "meaningAz": "Bu axşam məşq edəcəksən?",
+    "function": "ask-plan-yes-no", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["practice", "stay at home", "call Hannah"] }],
+    "examples": [
+      { "id": "eg-are-you-going-to-practice-1", "en": "Are you going to stay at home?", "az": "Evdə qalacaqsan?", "highlight": "Are you going to stay" },
+      { "id": "eg-are-you-going-to-practice-2", "en": "Is Hannah going to call tomorrow?", "az": "Hannah sabah zəng edəcək?", "highlight": "Is Hannah going to call" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-19", "ipaHint": "ɑːr ju ˈɡoʊɪŋ tə ˈpræktɪs təˈnaɪt"
+  },
+  {
+    "id": "ch-im-not-going-to-work", "kind": "chunk", "text": "I'm not going to work tomorrow.", "meaningAz": "Sabah işləməyəcəyəm.",
+    "function": "say-not-plan", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["work", "cook", "call"] }],
+    "examples": [
+      { "id": "eg-im-not-going-to-work-1", "en": "We aren't going to stay at home.", "az": "Biz evdə qalmayacağıq.", "highlight": "aren't going to stay" },
+      { "id": "eg-im-not-going-to-work-2", "en": "Leyla isn't going to cook tonight.", "az": "Leyla bu axşam yemək bişirməyəcək.", "highlight": "isn't going to cook" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-19", "ipaHint": "aɪm nɑːt ˈɡoʊɪŋ tə wɜːrk təˈmɑːroʊ"
+  },
+  {
+    "id": "ch-shes-going-to-pack", "kind": "chunk", "text": "She's going to pack tonight.", "meaningAz": "O, bu axşam çamadanını yığacaq.",
+    "function": "say-plan-third-person", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["she", "he", "Nene"] }],
+    "examples": [
+      { "id": "eg-shes-going-to-pack-1", "en": "He is going to buy a ticket.", "az": "O, bilet alacaq.", "highlight": "is going to buy" },
+      { "id": "eg-shes-going-to-pack-2", "en": "Nene is going to pack tea and honey.", "az": "Nənə çay və bal yığacaq.", "highlight": "is going to pack" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a1-19", "ipaHint": "ʃiz ˈɡoʊɪŋ tə pæk təˈnaɪt"
+  },
+  {
+    "id": "ch-were-going-to-take-the-train", "kind": "chunk", "text": "We're going to take the train.", "meaningAz": "Biz qatarla gedəcəyik.",
+    "function": "say-plan-transport", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "transport", "examples": ["the train", "a bus", "a taxi"] }],
+    "examples": [
+      { "id": "eg-were-going-to-take-the-train-1", "en": "They are going to take a bus.", "az": "Onlar avtobusla gedəcəklər.", "highlight": "are going to take" },
+      { "id": "eg-were-going-to-take-the-train-2", "en": "I'm going to take a taxi to the airport.", "az": "Hava limanına taksi ilə gedəcəyəm.", "highlight": "going to take" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a1-19", "ipaHint": "wɪr ˈɡoʊɪŋ tə teɪk ðə treɪn"
+  },
+  {
+    "id": "ch-im-going-to-book-a-hotel", "kind": "chunk", "text": "I'm going to book a hotel.", "meaningAz": "Otel rezerv edəcəyəm.",
+    "function": "say-plan-booking", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["a hotel", "a room", "a ticket"] }],
+    "examples": [
+      { "id": "eg-im-going-to-book-a-hotel-1", "en": "Leyla is going to book a ticket.", "az": "Leyla bilet rezerv edəcək.", "highlight": "going to book" },
+      { "id": "eg-im-going-to-book-a-hotel-2", "en": "We are going to book a room today.", "az": "Bu gün otaq rezerv edəcəyik.", "highlight": "going to book" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a1-19", "ipaHint": "aɪm ˈɡoʊɪŋ tə bʊk ə hoʊˈtɛl"
+  },
+  {
+    "id": "ch-have-a-good-trip", "kind": "chunk", "text": "Have a good trip!", "meaningAz": "Yolun açıq olsun!",
+    "function": "wish-traveler", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-have-a-good-trip-1", "en": "Bye, Leyla! Have a good trip!", "az": "Hələlik, Leyla! Yolun açıq olsun!", "highlight": "Have a good trip" },
+      { "id": "eg-have-a-good-trip-2", "en": "Have a good trip, Kamran. See you soon!", "az": "Yolun açıq olsun, Kamran. Tezliklə görüşərik!", "highlight": "Have a good trip" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a1-19", "ipaHint": "hæv ə ɡʊd trɪp"
+  },
+  {
+    "id": "ch-are-you-free-tomorrow", "kind": "chunk", "text": "Are you free tomorrow?", "meaningAz": "Sabah vaxtın var?",
+    "function": "ask-availability", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["tomorrow", "tonight", "on Friday"] }],
+    "examples": [
+      { "id": "eg-are-you-free-tomorrow-1", "en": "Are you free on Friday?", "az": "Cümə günü vaxtın var?", "highlight": "Are you free" },
+      { "id": "eg-are-you-free-tomorrow-2", "en": "Is Hannah free tonight?", "az": "Hannah bu axşam boşdur?", "highlight": "Is Hannah free" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-19", "ipaHint": "ɑːr ju friː təˈmɑːroʊ"
+  },
+  {
+    "id": "ch-thats-a-good-idea", "kind": "chunk", "text": "That's a good idea!", "meaningAz": "Yaxşı fikirdir!",
+    "function": "react-to-plan", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-thats-a-good-idea-1", "en": "A picnic on Sunday? That's a good idea!", "az": "Bazar günü piknik? Yaxşı fikirdir!", "highlight": "That's a good idea" },
+      { "id": "eg-thats-a-good-idea-2", "en": "Save money first. That's a good idea.", "az": "Əvvəl pul yığ. Yaxşı fikirdir.", "highlight": "That's a good idea" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-19", "ipaHint": "ðæts ə ɡʊd aɪˈdiːə"
+  },
+  {
+    "id": "ch-maybe-next-week", "kind": "chunk", "text": "Maybe next week.", "meaningAz": "Bəlkə gələn həftə.",
+    "function": "say-uncertain-time", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["next week", "next month", "tomorrow"] }],
+    "examples": [
+      { "id": "eg-maybe-next-week-1", "en": "Is Hannah free? Maybe tomorrow.", "az": "Hannah boşdur? Bəlkə sabah.", "highlight": "Maybe tomorrow" },
+      { "id": "eg-maybe-next-week-2", "en": "Are you going to travel? Maybe next month.", "az": "Səyahət edəcəksən? Bəlkə gələn ay.", "highlight": "Maybe next month" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-19", "ipaHint": "ˈmeɪbi nɛkst wiːk"
+  }
+]

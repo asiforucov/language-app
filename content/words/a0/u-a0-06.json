@@ -1,0 +1,510 @@
+[
+  {
+    "id": "w-door", "kind": "word", "lemma": "door", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/dɔːr/", "uk": "/dɔː/" },
+    "respellAz": { "us": "door", "uk": "doo" },
+    "forms": { "plural": "doors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qapı"],
+        "examples": [
+          { "id": "eg-door-1", "en": "Open the door, please.", "az": "Zəhmət olmasa, qapını aç.", "highlight": "door", "cefr": "A0" },
+          { "id": "eg-door-2", "en": "Look at that door!", "az": "O qapıya bax!", "highlight": "door", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["open the door", "close the door", "front door"],
+    "image": { "kind": "emoji", "value": "1f6aa", "altAz": "qapı" },
+    "mnemonic": { "keywordAz": "dur", "sceneAz": "Qapı döyüləndə qışqırırsan: «Dur, açıram!»", "highlight": "Dur", "score": 10 },
+    "themes": ["home"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-window", "kind": "word", "lemma": "window", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈwɪndoʊ/", "uk": "/ˈwɪndəʊ/" },
+    "respellAz": { "us": "ˈwindou" },
+    "forms": { "plural": "windows" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pəncərə"],
+        "examples": [
+          { "id": "eg-window-1", "en": "Open the window, please.", "az": "Zəhmət olmasa, pəncərəni aç.", "highlight": "window", "cefr": "A0" },
+          { "id": "eg-window-2", "en": "Look at that window!", "az": "O pəncərəyə bax!", "highlight": "window", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["open the window", "close the window"],
+    "image": { "kind": "emoji", "value": "1fa9f", "altAz": "çərçivəli pəncərə" },
+    "noteAz": "«w» «v» deyil: dodaqlarını yuvarlaqla və «u» kimi başla. Vurğu birincidə: WİN-dou.",
+    "themes": ["home"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-open", "kind": "word", "lemma": "open", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/ˈoʊpən/", "uk": "/ˈəʊpən/" },
+    "respellAz": { "us": "ˈoupın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["açmaq"],
+        "examples": [
+          { "id": "eg-open-1", "en": "Open the window.", "az": "Pəncərəni aç.", "highlight": "Open", "cefr": "A0" },
+          { "id": "eg-open-2", "en": "Open the file.", "az": "Faylı aç.", "highlight": "Open", "cefr": "A0" }
+        ] }
+    ],
+    "antonyms": ["close"],
+    "collocations": ["open the door", "open a file"],
+    "noteAz": "Vurğu birinci hecadadır: OU-pın. Sonda n səsini aydın de.",
+    "themes": ["daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-close", "kind": "word", "lemma": "close", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/kloʊz/", "uk": "/kləʊz/" },
+    "respellAz": { "us": "klouz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bağlamaq"],
+        "examples": [
+          { "id": "eg-close-1", "en": "Close the door.", "az": "Qapını bağla.", "highlight": "Close", "cefr": "A0" },
+          { "id": "eg-close-2", "en": "Close the file.", "az": "Faylı bağla.", "highlight": "Close", "cefr": "A0" }
+        ] }
+    ],
+    "antonyms": ["open"],
+    "collocations": ["close the door", "close a file"],
+    "noteAz": "Feil kimi sonda «z» eşidilir: klouz. Mənası: bağlamaq.",
+    "themes": ["daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-key", "kind": "word", "lemma": "key", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/kiː/", "uk": "/kiː/" },
+    "respellAz": { "us": "kii" },
+    "forms": { "plural": "keys" },
+    "senses": [
+      { "n": 1, "meaningAz": ["açar"],
+        "examples": [
+          { "id": "eg-key-1", "en": "Is this your key?", "az": "Bu sənin açarındır?", "highlight": "key", "cefr": "A0" },
+          { "id": "eg-key-2", "en": "This is the hotel key.", "az": "Bu, otelin açarıdır.", "highlight": "key", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["car key", "house key", "key point"],
+    "image": { "kind": "emoji", "value": "1f511", "altAz": "açar" },
+    "mnemonic": { "keywordAz": "ki", "sceneAz": "Bilirəm ki, açar səndədir!", "highlight": "ki", "score": 9 },
+    "themes": ["home"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-chair", "kind": "word", "lemma": "chair", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/tʃer/", "uk": "/tʃeə/" },
+    "respellAz": { "us": "çer", "uk": "çeə" },
+    "forms": { "plural": "chairs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["stul"],
+        "examples": [
+          { "id": "eg-chair-1", "en": "Is this your chair?", "az": "Bu sənin stulundur?", "highlight": "chair", "cefr": "A0" },
+          { "id": "eg-chair-2", "en": "I have two chairs.", "az": "Mənim iki stulum var.", "highlight": "chairs", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["office chair", "two chairs"],
+    "image": { "kind": "emoji", "value": "1fa91", "altAz": "taxta stul" },
+    "noteAz": "«ch» «ç» kimi oxunur: çer. Britaniyada sondakı r səsi eşidilmir.",
+    "themes": ["home"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-table", "kind": "word", "lemma": "table", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈteɪbəl/", "uk": "/ˈteɪbəl/" },
+    "respellAz": { "us": "ˈteybıl" },
+    "forms": { "plural": "tables" },
+    "senses": [
+      { "n": 1, "meaningAz": ["masa"],
+        "examples": [
+          { "id": "eg-table-1", "en": "This is my table.", "az": "Bu, mənim masamdır.", "highlight": "table", "cefr": "A0" },
+          { "id": "eg-table-2", "en": "A table and a chair.", "az": "Bir masa və bir stul.", "highlight": "table", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["coffee table", "dining table"],
+    "noteAz": "Vurğu birinci hecadadır: TEY-bıl. a burada «ey» kimi oxunur, sonda l zəifdir.",
+    "themes": ["daily", "study"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-bed", "kind": "word", "lemma": "bed", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/bed/", "uk": "/bed/" },
+    "respellAz": { "us": "bed" },
+    "forms": { "plural": "beds" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çarpayı", "yataq"],
+        "examples": [
+          { "id": "eg-bed-1", "en": "This is my bed.", "az": "Bu, mənim çarpayımdır.", "highlight": "bed", "cefr": "A0" },
+          { "id": "eg-bed-2", "en": "A bed or a sofa?", "az": "Çarpayı, yoxsa divan?", "highlight": "bed", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["double bed", "single bed"],
+    "image": { "kind": "emoji", "value": "1f6cf", "altAz": "balışlı çarpayı" },
+    "noteAz": "Qısa e səsi: bed. Sonda d səsi aydın eşidilir.",
+    "themes": ["home"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-sofa", "kind": "word", "lemma": "sofa", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈsoʊfə/", "uk": "/ˈsəʊfə/" },
+    "respellAz": { "us": "ˈsoufı" },
+    "forms": { "plural": "sofas" },
+    "senses": [
+      { "n": 1, "meaningAz": ["divan"],
+        "examples": [
+          { "id": "eg-sofa-1", "en": "It's a sofa, not a bed.", "az": "Bu, divandır, çarpayı deyil.", "highlight": "sofa", "cefr": "A0" },
+          { "id": "eg-sofa-2", "en": "Look at that sofa!", "az": "O divana bax!", "highlight": "sofa", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["sofa bed", "leather sofa"],
+    "image": { "kind": "emoji", "value": "1f6cb", "altAz": "divan və yanında lampa" },
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: SOU-fı. Sondakı a zəif «ı» kimi oxunur.",
+    "themes": ["home"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-mirror", "kind": "word", "lemma": "mirror", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈmɪrər/", "uk": "/ˈmɪrə/" },
+    "respellAz": { "us": "ˈmirır", "uk": "ˈmirı" },
+    "forms": { "plural": "mirrors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["güzgü"],
+        "examples": [
+          { "id": "eg-mirror-1", "en": "This is a mirror.", "az": "Bu, güzgüdür.", "highlight": "mirror", "cefr": "A0" },
+          { "id": "eg-mirror-2", "en": "Look at the mirror!", "az": "Güzgüyə bax!", "highlight": "mirror", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["wall mirror", "car mirror"],
+    "image": { "kind": "emoji", "value": "1fa9e", "altAz": "çərçivəli güzgü" },
+    "noteAz": "Vurğu birinci hecadadır: MİR-ır. İkinci heca qısa və zəif deyilir.",
+    "themes": ["home", "daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-book", "kind": "word", "lemma": "book", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/bʊk/", "uk": "/bʊk/" },
+    "respellAz": { "us": "buk" },
+    "forms": { "plural": "books" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kitab"],
+        "examples": [
+          { "id": "eg-book-1", "en": "This is my book.", "az": "Bu, mənim kitabımdır.", "highlight": "book", "cefr": "A0" },
+          { "id": "eg-book-2", "en": "This is an English book.", "az": "Bu, ingiliscə kitabdır.", "highlight": "book", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["English book", "book and pen"],
+    "image": { "kind": "emoji", "value": "1f4d6", "altAz": "açıq kitab" },
+    "mnemonic": { "keywordAz": "bük", "sceneAz": "Kitabı bükmə, vərəqləri əzilər!", "highlight": "bük", "score": 10 },
+    "confusableWith": ["w-notebook"],
+    "themes": ["study"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-bag", "kind": "word", "lemma": "bag", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/bæɡ/", "uk": "/bæɡ/" },
+    "respellAz": { "us": "bəq" },
+    "forms": { "plural": "bags" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çanta"],
+        "examples": [
+          { "id": "eg-bag-1", "en": "That is my bag.", "az": "O, mənim çantamdır.", "highlight": "bag", "cefr": "A0" },
+          { "id": "eg-bag-2", "en": "I have two bags.", "az": "Mənim iki çantam var.", "highlight": "bags", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["school bag", "shopping bag"],
+    "image": { "kind": "emoji", "value": "1f392", "altAz": "bel çantası" },
+    "mnemonic": { "keywordAz": "bağ", "sceneAz": "Çantanı bağda unutdum.", "highlight": "bağ", "score": 8 },
+    "noteAz": "«a» burada «ə» kimi oxunur: bəq. Sonda g səsi «q» kimi aydın deyilir.",
+    "themes": ["daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-box", "kind": "word", "lemma": "box", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/bɑːks/", "uk": "/bɒks/" },
+    "respellAz": { "us": "baaks", "uk": "boks" },
+    "forms": { "plural": "boxes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qutu"],
+        "examples": [
+          { "id": "eg-box-1", "en": "Open the box, please.", "az": "Zəhmət olmasa, qutunu aç.", "highlight": "box", "cefr": "A0" },
+          { "id": "eg-box-2", "en": "I have two boxes.", "az": "Mənim iki qutum var.", "highlight": "boxes", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["gift box", "pizza box"],
+    "image": { "kind": "emoji", "value": "1f4e6", "altAz": "karton qutu" },
+    "mnemonic": { "keywordAz": "boks", "sceneAz": "Boksçu qutuya yumruq vurur: boks!", "highlight": "boks", "score": 8 },
+    "noteAz": "«x» iki səsdir: k + s. Çoxluğu boxes olur: sonda ayrıca «iz» hecası əlavə olunur.",
+    "themes": ["daily", "home"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-watch", "kind": "word", "lemma": "watch", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/wɑːtʃ/", "uk": "/wɒtʃ/" },
+    "respellAz": { "us": "waaç", "uk": "woç" },
+    "forms": { "plural": "watches" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qol saatı"],
+        "examples": [
+          { "id": "eg-watch-1", "en": "This is my watch.", "az": "Bu, mənim qol saatımdır.", "highlight": "watch", "cefr": "A0" },
+          { "id": "eg-watch-2", "en": "I have two watches.", "az": "Mənim iki qol saatım var.", "highlight": "watches", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["smart watch", "wrist watch"],
+    "image": { "kind": "emoji", "value": "231a", "altAz": "qol saatı" },
+    "confusableWith": ["w-clock"],
+    "noteAz": "«w» «v» deyil, tch isə «ç» kimi oxunur: waaç. Çoxluğu watches olur.",
+    "themes": ["daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-pen", "kind": "word", "lemma": "pen", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/pen/", "uk": "/pen/" },
+    "respellAz": { "us": "pen" },
+    "forms": { "plural": "pens" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qələm"],
+        "examples": [
+          { "id": "eg-pen-1", "en": "This is my pen.", "az": "Bu, mənim qələmimdir.", "highlight": "pen", "cefr": "A0" },
+          { "id": "eg-pen-2", "en": "A pen and a book.", "az": "Bir qələm və bir kitab.", "highlight": "pen", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["blue pen", "pen and paper"],
+    "image": { "kind": "emoji", "value": "1f58a", "altAz": "şarikli qələm" },
+    "confusableWith": ["w-pencil"],
+    "noteAz": "Qısa e səsi: pen. Sonda n səsi aydın eşidilir.",
+    "themes": ["study"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-pencil", "kind": "word", "lemma": "pencil", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈpensəl/", "uk": "/ˈpensəl/" },
+    "respellAz": { "us": "ˈpensıl" },
+    "forms": { "plural": "pencils" },
+    "senses": [
+      { "n": 1, "meaningAz": ["karandaş"],
+        "examples": [
+          { "id": "eg-pencil-1", "en": "Pen or pencil?", "az": "Qələm, yoxsa karandaş?", "highlight": "pencil", "cefr": "A0" },
+          { "id": "eg-pencil-2", "en": "I have two pencils.", "az": "Mənim iki karandaşım var.", "highlight": "pencils", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["pencil case", "pen and pencil"],
+    "image": { "kind": "emoji", "value": "270f", "altAz": "sarı karandaş" },
+    "confusableWith": ["w-pen"],
+    "noteAz": "Vurğu birinci hecadadır: PEN-sıl. c hərfi burada «s» kimi oxunur.",
+    "themes": ["study"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-notebook", "kind": "word", "lemma": "notebook", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈnoʊtbʊk/", "uk": "/ˈnəʊtbʊk/" },
+    "respellAz": { "us": "ˈnoutbuk" },
+    "forms": { "plural": "notebooks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dəftər"],
+        "examples": [
+          { "id": "eg-notebook-1", "en": "This is my notebook.", "az": "Bu, mənim dəftərimdir.", "highlight": "notebook", "cefr": "A0" },
+          { "id": "eg-notebook-2", "en": "A notebook and a pen.", "az": "Bir dəftər və bir qələm.", "highlight": "notebook", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["school notebook", "notebook and pen"],
+    "image": { "kind": "emoji", "value": "1f4d3", "altAz": "cildli dəftər" },
+    "cognate": "false",
+    "falseFriend": {
+      "trapAz": "Azərbaycanca «noutbuk» kompüterdir, ona görə notebook sözünü kompüter sanmaq olar.",
+      "noteAz": "İngiliscə notebook kağız dəftərdir. Kompüter üçün laptop deyirlər."
+    },
+    "confusableWith": ["w-book"],
+    "noteAz": "Vurğu birinci hecadadır: NOUT-buk. «Noutbuk» deyil: bu, dəftərdir!",
+    "themes": ["study"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-desk", "kind": "word", "lemma": "desk", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/desk/", "uk": "/desk/" },
+    "respellAz": { "us": "desk" },
+    "forms": { "plural": "desks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iş masası", "yazı masası"],
+        "examples": [
+          { "id": "eg-desk-1", "en": "This is my desk.", "az": "Bu, mənim iş masamdır.", "highlight": "desk", "cefr": "A0" },
+          { "id": "eg-desk-2", "en": "A desk and a chair.", "az": "Bir iş masası və bir stul.", "highlight": "desk", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["office desk", "my desk"],
+    "noteAz": "Tək hecadır, dörd səs: d-e-s-k. Sonda k səsini də de.",
+    "themes": ["study", "daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-printer", "kind": "word", "lemma": "printer", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈprɪntər/", "uk": "/ˈprɪntə/" },
+    "respellAz": { "us": "ˈprintır", "uk": "ˈprintı" },
+    "forms": { "plural": "printers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["printer"],
+        "examples": [
+          { "id": "eg-printer-1", "en": "It's a printer.", "az": "Bu, printerdir.", "highlight": "printer", "cefr": "A0" },
+          { "id": "eg-printer-2", "en": "Is this your printer?", "az": "Bu sənin printerindir?", "highlight": "printer", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["color printer", "3D printer"],
+    "image": { "kind": "emoji", "value": "1f5a8", "altAz": "printer" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: PRİN-tır. Azərbaycanca da «printer» deyirik.",
+    "themes": ["study", "it"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-keyboard", "kind": "word", "lemma": "keyboard", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈkiːbɔːrd/", "uk": "/ˈkiːbɔːd/" },
+    "respellAz": { "us": "ˈkiiboord", "uk": "ˈkiibood" },
+    "forms": { "plural": "keyboards" },
+    "senses": [
+      { "n": 1, "meaningAz": ["klaviatura"],
+        "examples": [
+          { "id": "eg-keyboard-1", "en": "That is my keyboard.", "az": "O, mənim klaviaturamdır.", "highlight": "keyboard", "cefr": "A0" },
+          { "id": "eg-keyboard-2", "en": "I have two keyboards.", "az": "Mənim iki klaviaturam var.", "highlight": "keyboards", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["wireless keyboard", "computer keyboard"],
+    "image": { "kind": "emoji", "value": "2328", "altAz": "klaviatura" },
+    "noteAz": "Vurğu birinci hecadadır: Kİİ-bord. Burada key «düymə» deməkdir, açar yox.",
+    "themes": ["it", "study"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-folder", "kind": "word", "lemma": "folder", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈfoʊldər/", "uk": "/ˈfəʊldə/" },
+    "respellAz": { "us": "ˈfouldır", "uk": "ˈfouldı" },
+    "forms": { "plural": "folders" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qovluq"],
+        "examples": [
+          { "id": "eg-folder-1", "en": "Open the folder, please.", "az": "Zəhmət olmasa, qovluğu aç.", "highlight": "folder", "cefr": "A0" },
+          { "id": "eg-folder-2", "en": "A folder and a file.", "az": "Bir qovluq və bir fayl.", "highlight": "folder", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["new folder", "file and folder"],
+    "image": { "kind": "emoji", "value": "1f4c1", "altAz": "sarı qovluq" },
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: FOUL-dır. l səsini dilin ucu ilə de.",
+    "themes": ["it", "study"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-clock", "kind": "word", "lemma": "clock", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/klɑːk/", "uk": "/klɒk/" },
+    "respellAz": { "us": "klaak", "uk": "klok" },
+    "forms": { "plural": "clocks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["divar saatı", "masa saatı"],
+        "examples": [
+          { "id": "eg-clock-1", "en": "This is a clock.", "az": "Bu, saatdır.", "highlight": "clock", "cefr": "A0" },
+          { "id": "eg-clock-2", "en": "Look at the clock!", "az": "Saata bax!", "highlight": "clock", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["alarm clock", "wall clock"],
+    "image": { "kind": "emoji", "value": "1f570", "altAz": "taxta çərçivəli masa saatı" },
+    "confusableWith": ["w-watch"],
+    "noteAz": "Divarda və ya masada duran saatdır, qolda olan watch-dur. c «k» kimi oxunur: klaak.",
+    "themes": ["home", "daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-umbrella", "kind": "word", "lemma": "umbrella", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ʌmˈbrelə/", "uk": "/ʌmˈbrelə/" },
+    "respellAz": { "us": "amˈbrelı" },
+    "forms": { "plural": "umbrellas" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çətir"],
+        "examples": [
+          { "id": "eg-umbrella-1", "en": "It's an umbrella.", "az": "Bu, çətirdir.", "highlight": "umbrella", "cefr": "A0" },
+          { "id": "eg-umbrella-2", "en": "Is this your umbrella?", "az": "Bu sənin çətirindir?", "highlight": "umbrella", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["open an umbrella", "umbrella and bag"],
+    "image": { "kind": "emoji", "value": "2602", "altAz": "açıq çətir" },
+    "noteAz": "Vurğu ikinci hecadadır: am-BREL-ı. Sona yox, ortaya vurğu qoy.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-envelope", "kind": "word", "lemma": "envelope", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈenvəloʊp/", "uk": "/ˈenvələʊp/" },
+    "respellAz": { "us": "ˈenvıloup" },
+    "forms": { "plural": "envelopes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["zərf"],
+        "examples": [
+          { "id": "eg-envelope-1", "en": "It's an envelope.", "az": "Bu, zərfdir.", "highlight": "envelope", "cefr": "A0" },
+          { "id": "eg-envelope-2", "en": "A card and an envelope.", "az": "Bir kart və bir zərf.", "highlight": "envelope", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["white envelope", "card and envelope"],
+    "image": { "kind": "emoji", "value": "2709", "altAz": "zərf" },
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: EN-vı-loup. Sondakı e səssizdir.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-ticket", "kind": "word", "lemma": "ticket", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈtɪkɪt/", "uk": "/ˈtɪkɪt/" },
+    "respellAz": { "us": "ˈtikit" },
+    "forms": { "plural": "tickets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bilet"],
+        "examples": [
+          { "id": "eg-ticket-1", "en": "This is my ticket.", "az": "Bu, mənim biletimdir.", "highlight": "ticket", "cefr": "A0" },
+          { "id": "eg-ticket-2", "en": "A concert ticket.", "az": "Konsert bileti.", "highlight": "ticket", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["train ticket", "concert ticket"],
+    "image": { "kind": "emoji", "value": "1f3ab", "altAz": "bilet" },
+    "noteAz": "Vurğu birinci hecadadır: Tİ-kit. ck bir «k» səsidir.",
+    "themes": ["daily", "travel"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "w-card", "kind": "word", "lemma": "card", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/kɑːrd/", "uk": "/kɑːd/" },
+    "respellAz": { "us": "kaard", "uk": "kaad" },
+    "forms": { "plural": "cards" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kart"],
+        "examples": [
+          { "id": "eg-card-1", "en": "This is my card.", "az": "Bu, mənim kartımdır.", "highlight": "card", "cefr": "A0" },
+          { "id": "eg-card-2", "en": "I have a card.", "az": "Mənim kartım var.", "highlight": "card", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["credit card", "business card"],
+    "image": { "kind": "emoji", "value": "1f4b3", "altAz": "bank kartı" },
+    "cognate": "true",
+    "noteAz": "«c» «k» kimi oxunur: kaard. Azərbaycanca da «kart» deyirik.",
+    "themes": ["daily", "money"],
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-06"
+  }
+]

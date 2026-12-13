@@ -1,0 +1,370 @@
+[
+  {
+    "id": "w-cv", "kind": "word", "lemma": "CV", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˌsiː ˈviː/", "uk": "/ˌsiː ˈviː/" },
+    "respellAz": { "us": "sii ˈvii" },
+    "forms": { "plural": "CVs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["CV", "tərcümeyi-hal"],
+        "examples": [
+          { "id": "eg-cv-1", "en": "I have a new CV.", "az": "Məndə yeni CV var.", "highlight": "CV", "cefr": "A1" },
+          { "id": "eg-cv-2", "en": "Leyla helps Kamran with his CV.", "az": "Leyla Kamrana CV hazırlamaqda kömək edir.", "highlight": "CV", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["send a CV", "write a CV", "a short CV"],
+    "image": { "kind": "emoji", "value": "1f4c4", "altAz": "üzərində yazı olan sənəd vərəqi" },
+    "cognate": "true",
+    "noteAz": "CV hərf-hərf oxunur: «sii-vii». Amerikada adətən «resume» deyirlər.",
+    "themes": ["business"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-skill", "kind": "word", "lemma": "skill", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/skɪl/", "uk": "/skɪl/" },
+    "respellAz": { "us": "skil" },
+    "forms": { "plural": "skills" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bacarıq", "məharət"],
+        "examples": [
+          { "id": "eg-skill-1", "en": "Kamran has a new skill.", "az": "Kamranın yeni bacarığı var.", "highlight": "skill", "cefr": "A1" },
+          { "id": "eg-skill-2", "en": "What skills do you have?", "az": "Hansı bacarıqların var?", "highlight": "skills", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good skill", "new skills", "language skills"],
+    "cognate": "false",
+    "noteAz": "Cəmdə skills deyilir. CV üçün «Skills» ən vacib bölmələrdən biridir.",
+    "themes": ["business", "study"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-experience", "kind": "word", "lemma": "experience", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ɪkˈspɪriəns/", "uk": "/ɪkˈspɪəriəns/" },
+    "respellAz": { "us": "ikˈspiriıns", "uk": "ikˈspiəriıns" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təcrübə", "iş təcrübəsi"],
+        "examples": [
+          { "id": "eg-experience-1", "en": "I have two years of experience.", "az": "İki illik təcrübəm var.", "highlight": "experience", "cefr": "A1" },
+          { "id": "eg-experience-2", "en": "He has experience in a big company.", "az": "Onun böyük şirkətdə təcrübəsi var.", "highlight": "experience", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["work experience", "years of experience", "have experience"],
+    "cognate": "false",
+    "falseFriend": { "trapAz": "«təcrübə»", "noteAz": "Azərbaycanca «təcrübə» həm experience, həm experiment ola bilər. İş təcrübəsi: experience. Elmi təcrübə: experiment." },
+    "noteAz": "Vurğu ikinci hecadadır: ik-SPI-ri-ıns. İş təcrübəsi üçün cəm yox, tək işlənir.",
+    "themes": ["business"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-year", "kind": "word", "lemma": "year", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/jɪr/", "uk": "/jɪə/" },
+    "respellAz": { "us": "yir", "uk": "yiə" },
+    "forms": { "plural": "years" },
+    "senses": [
+      { "n": 1, "meaningAz": ["il"],
+        "examples": [
+          { "id": "eg-year-1", "en": "Happy New Year!", "az": "Yeni il mübarək!", "highlight": "Year", "cefr": "A1" },
+          { "id": "eg-year-2", "en": "We have a concert every year.", "az": "Hər il konsertimiz olur.", "highlight": "year", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["one year", "two years", "every year"],
+    "cognate": "false",
+    "noteAz": "Birdən çox olanda years deyilir: one year, two years, ten years.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-azerbaijani", "kind": "word", "lemma": "Azerbaijani", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˌæzərbaɪˈdʒɑːni/", "uk": "/ˌæzəbaɪˈdʒɑːni/" },
+    "respellAz": { "us": "əzırbayˈcaani", "uk": "əzıbayˈcaani" },
+    "senses": [
+      { "n": 1, "meaningAz": ["Azərbaycan dili", "azərbaycanlı"],
+        "examples": [
+          { "id": "eg-azerbaijani-1", "en": "Nene speaks Azerbaijani.", "az": "Nənə Azərbaycan dilində danışır.", "highlight": "Azerbaijani", "cefr": "A1" },
+          { "id": "eg-azerbaijani-2", "en": "Kamran speaks Azerbaijani and English.", "az": "Kamran Azərbaycan və ingilis dillərində danışır.", "highlight": "Azerbaijani", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["speak Azerbaijani", "in Azerbaijani"],
+    "family": ["Azerbaijan"],
+    "cognate": "true",
+    "noteAz": "Vurğu dördüncü hecadadır: əzır-bay-CAA-ni. «Azərbaycan» sözündə vurğu sondadır, burada isə yox.",
+    "themes": ["culture", "daily"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-russian", "kind": "word", "lemma": "Russian", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈrʌʃən/", "uk": "/ˈrʌʃən/" },
+    "respellAz": { "us": "ˈraşın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rus dili", "rus"],
+        "examples": [
+          { "id": "eg-russian-1", "en": "Kamran speaks Russian.", "az": "Kamran rus dilində danışır.", "highlight": "Russian", "cefr": "A1" },
+          { "id": "eg-russian-2", "en": "I study Russian at university.", "az": "Universitetdə rus dili öyrənirəm.", "highlight": "Russian", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["speak Russian", "study Russian"],
+    "family": ["Russia"],
+    "cognate": "partial",
+    "noteAz": "ss «ş» kimi oxunur: «raşın». «Ru-si-an» demə.",
+    "themes": ["culture", "daily"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-turkish", "kind": "word", "lemma": "Turkish", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈtɜːrkɪʃ/", "uk": "/ˈtɜːkɪʃ/" },
+    "respellAz": { "us": "ˈtörkiş", "uk": "ˈtökiş" },
+    "senses": [
+      { "n": 1, "meaningAz": ["türk dili", "türk"],
+        "examples": [
+          { "id": "eg-turkish-1", "en": "My friend speaks Turkish.", "az": "Dostum türk dilində danışır.", "highlight": "Turkish", "cefr": "A1" },
+          { "id": "eg-turkish-2", "en": "Leyla likes Turkish music.", "az": "Leyla türk musiqisini sevir.", "highlight": "Turkish", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["speak Turkish", "Turkish music"],
+    "family": ["Turkey"],
+    "cognate": "partial",
+    "noteAz": "İngiliscədə «Türk» yox, Turkish deyilir. u səsi uzun «ö» kimidir: «tör-kiş».",
+    "themes": ["culture", "daily"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-know", "kind": "word", "lemma": "know", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/noʊ/", "uk": "/nəʊ/" },
+    "respellAz": { "us": "nou" },
+    "forms": { "third": "knows", "ing": "knowing", "past": "knew", "pp": "known" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bilmək", "tanımaq"],
+        "examples": [
+          { "id": "eg-know-1", "en": "I know Leyla.", "az": "Leylanı tanıyıram.", "highlight": "know", "cefr": "A1" },
+          { "id": "eg-know-2", "en": "I know this song.", "az": "Bu mahnını bilirəm.", "highlight": "know", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["know a person", "know a song", "I don't know"],
+    "cognate": "false",
+    "falseFriend": { "trapAz": "«bilirəm»", "noteAz": "Azərbaycanca «üzə bilirəm» ifadəsindəki «bilirəm» ingiliscədə can olur. know yalnız məlumatı bilmək və ya kimisə tanımaq üçündür: I know this song." },
+    "noteAz": "k oxunmur: «nou». no sözü ilə eyni səslənir.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-well", "kind": "word", "lemma": "well", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/wel/", "uk": "/wel/" },
+    "respellAz": { "us": "wel" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaxşı"],
+        "examples": [
+          { "id": "eg-well-1", "en": "Leyla sings very well.", "az": "Leyla çox yaxşı mahnı oxuyur.", "highlight": "well", "cefr": "A1" },
+          { "id": "eg-well-2", "en": "He plays the piano well.", "az": "O, pianoda yaxşı çalır.", "highlight": "well", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["very well", "speak well", "not very well"],
+    "cognate": "false",
+    "falseFriend": { "trapAz": "«yaxşı»", "noteAz": "Azərbaycanca «yaxşı» həm sifət, həm zərfdir. İngiliscədə isimdən əvvəl good, feildən sonra well işlənir: a good song, sing well." },
+    "noteAz": "Feildən sonra well deyirik: speak well. «speak good» deyilmir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-drive", "kind": "word", "lemma": "drive", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/draɪv/", "uk": "/draɪv/" },
+    "respellAz": { "us": "drayv" },
+    "forms": { "third": "drives", "ing": "driving", "past": "drove", "pp": "driven" },
+    "senses": [
+      { "n": 1, "meaningAz": ["maşın sürmək", "sürmək"],
+        "examples": [
+          { "id": "eg-drive-1", "en": "My father drives a taxi.", "az": "Atam taksi sürür.", "highlight": "drives", "cefr": "A1" },
+          { "id": "eg-drive-2", "en": "My brother drives a bus.", "az": "Qardaşım avtobus sürür.", "highlight": "drives", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["drive a car", "drive a taxi", "drive fast"],
+    "family": ["driver"],
+    "cognate": "false",
+    "noteAz": "Maşın drive, velosiped isə ride ilə deyilir: drive a car, ride a bike.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-car", "kind": "word", "lemma": "car", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/kɑːr/", "uk": "/kɑː/" },
+    "respellAz": { "us": "kaar", "uk": "kaa" },
+    "forms": { "plural": "cars" },
+    "senses": [
+      { "n": 1, "meaningAz": ["maşın", "avtomobil"],
+        "examples": [
+          { "id": "eg-car-1", "en": "It's a red car.", "az": "Bu, qırmızı maşındır.", "highlight": "car", "cefr": "A1" },
+          { "id": "eg-car-2", "en": "The car is in front of the house.", "az": "Maşın evin qarşısındadır.", "highlight": "car", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a red car", "drive a car", "a new car"],
+    "image": { "kind": "emoji", "value": "1f697", "altAz": "qırmızı maşın" },
+    "cognate": "false",
+    "noteAz": "Amerikada «kaar», Britaniyada «kaa» kimi deyilir. Hər ikisi düzdür.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-build", "kind": "word", "lemma": "build", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/bɪld/", "uk": "/bɪld/" },
+    "respellAz": { "us": "bild" },
+    "forms": { "third": "builds", "ing": "building", "past": "built", "pp": "built" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qurmaq", "hazırlamaq"],
+        "examples": [
+          { "id": "eg-build-1", "en": "Kamran builds a website.", "az": "Kamran sayt hazırlayır.", "highlight": "builds", "cefr": "A1" },
+          { "id": "eg-build-2", "en": "We build a robot in class.", "az": "Dərsdə robot qururuq.", "highlight": "build", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["build a website", "build a team", "build a robot"],
+    "cognate": "false",
+    "noteAz": "u oxunmur: «bild». «Bu-ild» demə.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-website", "kind": "word", "lemma": "website", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈwebsaɪt/", "uk": "/ˈwebsaɪt/" },
+    "respellAz": { "us": "ˈwebsayt" },
+    "forms": { "plural": "websites" },
+    "senses": [
+      { "n": 1, "meaningAz": ["vebsayt", "sayt"],
+        "examples": [
+          { "id": "eg-website-1", "en": "This website is new.", "az": "Bu sayt yenidir.", "highlight": "website", "cefr": "A1" },
+          { "id": "eg-website-2", "en": "I have a website for my band.", "az": "Qrupum üçün saytım var.", "highlight": "website", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new website", "build a website", "open a website"],
+    "image": { "kind": "emoji", "value": "1f310", "altAz": "xətli yer kürəsi, internet" },
+    "cognate": "true",
+    "noteAz": "website bir sözdür: web + site. Vurğu birinci hecadadır: WEB-sayt.",
+    "themes": ["it"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-design", "kind": "word", "lemma": "design", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/dɪˈzaɪn/", "uk": "/dɪˈzaɪn/" },
+    "respellAz": { "us": "diˈzayn" },
+    "forms": { "third": "designs", "ing": "designing", "past": "designed", "pp": "designed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dizayn etmək", "layihələndirmək"],
+        "examples": [
+          { "id": "eg-design-1", "en": "Our designer designs the website.", "az": "Dizaynerimiz saytı dizayn edir.", "highlight": "designs", "cefr": "A1" },
+          { "id": "eg-design-2", "en": "She designs websites for companies.", "az": "O, şirkətlər üçün saytlar dizayn edir.", "highlight": "designs", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["design a website", "design a room"],
+    "family": ["designer"],
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: di-ZAYN. design həm də isimdir: a good design.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-draw", "kind": "word", "lemma": "draw", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/drɔː/", "uk": "/drɔː/" },
+    "respellAz": { "us": "droo" },
+    "forms": { "third": "draws", "ing": "drawing", "past": "drew", "pp": "drawn" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rəsm çəkmək"],
+        "examples": [
+          { "id": "eg-draw-1", "en": "Leyla draws a big robot.", "az": "Leyla böyük robot rəsmi çəkir.", "highlight": "draws", "cefr": "A1" },
+          { "id": "eg-draw-2", "en": "I draw a cat in my notebook.", "az": "Dəftərimə pişik rəsmi çəkirəm.", "highlight": "draw", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["draw a cat", "draw a robot"],
+    "image": { "kind": "emoji", "value": "1f3a8", "altAz": "rəssam palitrası" },
+    "cognate": "false",
+    "noteAz": "aw uzun «oo» səsi verir: «droo». Rəsm çəkmək: draw a cat.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fast", "kind": "word", "lemma": "fast", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/fæst/", "uk": "/fɑːst/" },
+    "respellAz": { "us": "fəst", "uk": "faast" },
+    "forms": { "comp": "faster", "sup": "fastest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tez", "sürətli"],
+        "examples": [
+          { "id": "eg-fast-1", "en": "My laptop is very fast.", "az": "Noutbukum çox sürətlidir.", "highlight": "fast", "cefr": "A1" },
+          { "id": "eg-fast-2", "en": "Leyla runs fast.", "az": "Leyla sürətlə qaçır.", "highlight": "fast", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["very fast", "run fast", "a fast laptop"],
+    "cognate": "false",
+    "noteAz": "fast həm sifət, həm zərfdir: a fast laptop, run fast. «fastly» deyilmir.",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-also", "kind": "word", "lemma": "also", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈɔːlsoʊ/", "uk": "/ˈɔːlsəʊ/" },
+    "respellAz": { "us": "ˈoolsou" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həm də", "də"],
+        "examples": [
+          { "id": "eg-also-1", "en": "I also play the piano.", "az": "Mən həm də pianoda çalıram.", "highlight": "also", "cefr": "A1" },
+          { "id": "eg-also-2", "en": "Leyla is also a student.", "az": "Leyla həm də tələbədir.", "highlight": "also", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["also like", "also have"],
+    "cognate": "false",
+    "noteAz": "also feildən əvvəl, be feilindən sonra gəlir: I also play. She is also a singer.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-easy", "kind": "word", "lemma": "easy", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈiːzi/", "uk": "/ˈiːzi/" },
+    "respellAz": { "us": "ˈiizi" },
+    "forms": { "comp": "easier", "sup": "easiest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["asan", "rahat"],
+        "examples": [
+          { "id": "eg-easy-1", "en": "This code is easy.", "az": "Bu kod asandır.", "highlight": "easy", "cefr": "A1" },
+          { "id": "eg-easy-2", "en": "Is English easy for you?", "az": "İngilis dili sənin üçün asandır?", "highlight": "easy", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["easy for me", "an easy game"],
+    "antonyms": ["difficult"],
+    "cognate": "false",
+    "noteAz": "«iizi» kimi oxunur. Əksi difficult sözüdür.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-difficult", "kind": "word", "lemma": "difficult", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈdɪfɪkəlt/", "uk": "/ˈdɪfɪkəlt/" },
+    "respellAz": { "us": "ˈdifikılt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çətin", "ağır"],
+        "examples": [
+          { "id": "eg-difficult-1", "en": "Russian is difficult for me.", "az": "Rus dili mənim üçün çətindir.", "highlight": "difficult", "cefr": "A1" },
+          { "id": "eg-difficult-2", "en": "This game is difficult.", "az": "Bu oyun çətindir.", "highlight": "difficult", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["difficult for me", "a difficult game"],
+    "antonyms": ["easy"],
+    "cognate": "false",
+    "noteAz": "Vurğu birinci hecadadır: DI-fi-kılt. Sonuncu hecaya vurğu qoyma.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a1-11",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

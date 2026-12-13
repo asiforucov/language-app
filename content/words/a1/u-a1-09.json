@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-tea", "kind": "word", "lemma": "tea", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/tiː/", "uk": "/tiː/" },
+    "respellAz": { "us": "tii" },
+    "forms": { "plural": "teas" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çay"],
+        "examples": [
+          { "id": "eg-tea-1", "en": "I drink tea every morning.", "az": "Mən hər səhər çay içirəm.", "highlight": "tea", "cefr": "A1" },
+          { "id": "eg-tea-2", "en": "Nene has a cup of tea.", "az": "Nənənin bir fincan çayı var.", "highlight": "tea", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a cup of tea", "tea with lemon", "tea with milk"],
+    "image": { "kind": "emoji", "value": "1f375", "altAz": "çay fincanı" },
+    "noteAz": "tea «tii» kimi oxunur: ea burada uzun i səsidir. Sifarişdə «a tea» və «two teas» demək olar.",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-juice", "kind": "word", "lemma": "juice", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/dʒuːs/", "uk": "/dʒuːs/" },
+    "respellAz": { "us": "cuus" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şirə", "meyvə şirəsi"],
+        "examples": [
+          { "id": "eg-juice-1", "en": "Kamran drinks juice at breakfast.", "az": "Kamran səhər yeməyində şirə içir.", "highlight": "juice", "cefr": "A1" },
+          { "id": "eg-juice-2", "en": "Do you like apple juice?", "az": "Alma şirəsini sevirsən?", "highlight": "juice", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["apple juice", "a glass of juice", "some juice"],
+    "image": { "kind": "emoji", "value": "1f9c3", "altAz": "şirə qutusu" },
+    "noteAz": "juice «cuus» kimi oxunur: ui uzun u səsidir. Şirə sayılmır: «some juice».",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-milk", "kind": "word", "lemma": "milk", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/mɪlk/", "uk": "/mɪlk/" },
+    "respellAz": { "us": "milk" },
+    "senses": [
+      { "n": 1, "meaningAz": ["süd"],
+        "examples": [
+          { "id": "eg-milk-1", "en": "The milk is in the fridge.", "az": "Süd soyuducudadır.", "highlight": "milk", "cefr": "A1" },
+          { "id": "eg-milk-2", "en": "Do you like tea with milk?", "az": "Çayı südlə sevirsən?", "highlight": "milk", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a glass of milk", "tea with milk", "some milk"],
+    "image": { "kind": "emoji", "value": "1f95b", "altAz": "bir stəkan süd" },
+    "noteAz": "milk: i səsi qısadır, «miilk» demə. Süd sayılmır: «a milk» yox, «some milk» deyirik.",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-honey", "kind": "word", "lemma": "honey", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈhʌni/", "uk": "/ˈhʌni/" },
+    "respellAz": { "us": "ˈhani" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bal"],
+        "examples": [
+          { "id": "eg-honey-1", "en": "I like tea with honey.", "az": "Mən çayı balla sevirəm.", "highlight": "honey", "cefr": "A1" },
+          { "id": "eg-honey-2", "en": "Nene has honey in the kitchen.", "az": "Nənənin mətbəxdə balı var.", "highlight": "honey", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["tea with honey", "honey and lemon", "some honey"],
+    "image": { "kind": "emoji", "value": "1f36f", "altAz": "bal qabı" },
+    "noteAz": "honey «hani» kimi oxunur: o burada «a» səsidir. Bal sayılmır: «some honey».",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bread", "kind": "word", "lemma": "bread", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/bred/", "uk": "/bred/" },
+    "respellAz": { "us": "bred" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çörək"],
+        "examples": [
+          { "id": "eg-bread-1", "en": "We have bread and cheese.", "az": "Bizdə çörək və pendir var.", "highlight": "bread", "cefr": "A1" },
+          { "id": "eg-bread-2", "en": "The bread is fresh.", "az": "Çörək təzədir.", "highlight": "bread", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["bread and cheese", "fresh bread", "some bread"],
+    "image": { "kind": "emoji", "value": "1f35e", "altAz": "çörək" },
+    "noteAz": "bread «bred» oxunur: ea burada qısa e səsidir. Azərbaycanca «bir çörək» deyirik, ingiliscədə isə «a bread» olmur: «some bread».",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cheese", "kind": "word", "lemma": "cheese", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/tʃiːz/", "uk": "/tʃiːz/" },
+    "respellAz": { "us": "çiiz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pendir"],
+        "examples": [
+          { "id": "eg-cheese-1", "en": "Kamran has a cheese sandwich.", "az": "Kamranın pendirli sendviçi var.", "highlight": "cheese", "cefr": "A1" },
+          { "id": "eg-cheese-2", "en": "Do you like cheese?", "az": "Pendiri sevirsən?", "highlight": "cheese", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["cheese sandwich", "bread and cheese", "some cheese"],
+    "image": { "kind": "emoji", "value": "1f9c0", "altAz": "pendir dilimi" },
+    "noteAz": "cheese «çiiz» kimi oxunur: ee uzun i səsidir. Pendir sayılmır: «some cheese».",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-egg", "kind": "word", "lemma": "egg", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/eɡ/", "uk": "/eɡ/" },
+    "respellAz": { "us": "eq" },
+    "forms": { "plural": "eggs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yumurta"],
+        "examples": [
+          { "id": "eg-egg-1", "en": "I have an egg for breakfast.", "az": "Səhər yeməyində bir yumurta yeyirəm.", "highlight": "egg", "cefr": "A1" },
+          { "id": "eg-egg-2", "en": "Two eggs and bread, please.", "az": "İki yumurta və çörək, zəhmət olmasa.", "highlight": "eggs", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["an egg", "two eggs", "egg sandwich"],
+    "image": { "kind": "emoji", "value": "1f95a", "altAz": "yumurta" },
+    "noteAz": "egg «eq» kimi oxunur. Yumurta sayılır: «an egg», «two eggs». Birdən çox olanda -s əlavə et.",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-rice", "kind": "word", "lemma": "rice", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/raɪs/", "uk": "/raɪs/" },
+    "respellAz": { "us": "rays" },
+    "senses": [
+      { "n": 1, "meaningAz": ["düyü"],
+        "examples": [
+          { "id": "eg-rice-1", "en": "We have rice for dinner.", "az": "Şam yeməyinə düyümüz var.", "highlight": "rice", "cefr": "A1" },
+          { "id": "eg-rice-2", "en": "I like rice and salad.", "az": "Düyünü və salatı sevirəm.", "highlight": "rice", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["rice and salad", "rice for dinner", "some rice"],
+    "image": { "kind": "emoji", "value": "1f35a", "altAz": "bir kasa düyü" },
+    "noteAz": "rice «rays» kimi oxunur. Düyü sayılmır: «some rice», «two rices» deyilmir.",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-soup", "kind": "word", "lemma": "soup", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/suːp/", "uk": "/suːp/" },
+    "respellAz": { "us": "suup" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şorba"],
+        "examples": [
+          { "id": "eg-soup-1", "en": "The soup is delicious.", "az": "Şorba çox dadlıdır.", "highlight": "soup", "cefr": "A1" },
+          { "id": "eg-soup-2", "en": "We have soup for lunch.", "az": "Naharda şorba var.", "highlight": "soup", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["soup for lunch", "bread and soup", "some soup"],
+    "image": { "kind": "emoji", "value": "1f372", "altAz": "qazanda şorba" },
+    "noteAz": "soup «suup» kimi oxunur: ou burada uzun u səsidir. Şorba üçün adətən «some soup» deyirik.",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cake", "kind": "word", "lemma": "cake", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/keɪk/", "uk": "/keɪk/" },
+    "respellAz": { "us": "keyk" },
+    "forms": { "plural": "cakes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tort", "kek"],
+        "examples": [
+          { "id": "eg-cake-1", "en": "This cake is very sweet.", "az": "Bu tort çox şirindir.", "highlight": "cake", "cefr": "A1" },
+          { "id": "eg-cake-2", "en": "Leyla likes chocolate cake.", "az": "Leyla şokoladlı tortu sevir.", "highlight": "cake", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["chocolate cake", "apple cake", "some cake"],
+    "image": { "kind": "emoji", "value": "1f370", "altAz": "tort dilimi" },
+    "noteAz": "cake «keyk» kimi oxunur. Bütöv tort «a cake», bir dilim isə «some cake» olur.",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-apple", "kind": "word", "lemma": "apple", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈæpəl/", "uk": "/ˈæpəl/" },
+    "respellAz": { "us": "ˈəpıl" },
+    "forms": { "plural": "apples" },
+    "senses": [
+      { "n": 1, "meaningAz": ["alma"],
+        "examples": [
+          { "id": "eg-apple-1", "en": "I have an apple in my bag.", "az": "Çantamda bir alma var.", "highlight": "apple", "cefr": "A1" },
+          { "id": "eg-apple-2", "en": "Do you like apple cake?", "az": "Alma tortunu sevirsən?", "highlight": "apple", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["an apple", "apple juice", "apple cake"],
+    "image": { "kind": "emoji", "value": "1f34e", "altAz": "qırmızı alma" },
+    "noteAz": "apple «əpıl» kimi oxunur. a səsi saitdir, ona görə «an apple» deyirik.",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ice-cream", "kind": "word", "lemma": "ice cream", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈaɪs ˌkriːm/", "uk": "/ˌaɪs ˈkriːm/" },
+    "respellAz": { "us": "ˈays kriim", "uk": "ays ˈkriim" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dondurma"],
+        "examples": [
+          { "id": "eg-ice-cream-1", "en": "Do you like ice cream?", "az": "Dondurmanı sevirsən?", "highlight": "ice cream", "cefr": "A1" },
+          { "id": "eg-ice-cream-2", "en": "Leyla loves chocolate ice cream.", "az": "Leyla şokoladlı dondurmanı çox sevir.", "highlight": "ice cream", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["chocolate ice cream", "some ice cream", "ice cream and cake"],
+    "image": { "kind": "emoji", "value": "1f366", "altAz": "dondurma külahı" },
+    "noteAz": "ice cream iki sözdür, amma bir şey kimi işlənir: «some ice cream». Amerikada vurğu birinci sözdədir: ICE cream.",
+    "themes": ["food"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cafe", "kind": "word", "lemma": "cafe", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/kæˈfeɪ/", "uk": "/ˈkæfeɪ/" },
+    "respellAz": { "us": "kəˈfey", "uk": "ˈkəfey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kafe"],
+        "examples": [
+          { "id": "eg-cafe-1", "en": "We are at a cafe in Baku.", "az": "Biz Bakıda bir kafedəyik.", "highlight": "cafe", "cefr": "A1" },
+          { "id": "eg-cafe-2", "en": "Leyla's cafe has tea and cake.", "az": "Leylanın kafesində çay və tort var.", "highlight": "cafe", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a cafe in Baku", "cafe table", "go to a cafe"],
+    "image": { "kind": "emoji", "value": "2615", "altAz": "qəhvə fincanı" },
+    "cognate": "true",
+    "noteAz": "cafe: Amerikada vurğu ikinci hecadadır, kəˈfey. Sondakı e «ey» kimi deyilir.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-menu", "kind": "word", "lemma": "menu", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmenjuː/", "uk": "/ˈmenjuː/" },
+    "respellAz": { "us": "ˈmenyuu" },
+    "senses": [
+      { "n": 1, "meaningAz": ["menyu"],
+        "examples": [
+          { "id": "eg-menu-1", "en": "The menu is on the table.", "az": "Menyu masanın üstündədir.", "highlight": "menu", "cefr": "A1" },
+          { "id": "eg-menu-2", "en": "This cafe has a small menu.", "az": "Bu kafenin menyusu kiçikdir.", "highlight": "menu", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["the menu", "a small menu", "cafe menu"],
+    "image": { "kind": "emoji", "value": "1f4cb", "altAz": "menyu siyahısı" },
+    "cognate": "true",
+    "noteAz": "menu «menyuu» kimi oxunur, vurğu birinci hecadadır. Azərbaycanca da «menyu» deyirik.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bill", "kind": "word", "lemma": "bill", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/bɪl/", "uk": "/bɪl/" },
+    "respellAz": { "us": "bil" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hesab"],
+        "examples": [
+          { "id": "eg-bill-1", "en": "Excuse me, the bill, please.", "az": "Bağışlayın, hesab, zəhmət olmasa.", "highlight": "bill", "cefr": "A1" },
+          { "id": "eg-bill-2", "en": "The bill is twelve manat.", "az": "Hesab on iki manatdır.", "highlight": "bill", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["the bill, please", "the bill for two", "the bill is twelve manat"],
+    "image": { "kind": "emoji", "value": "1f9fe", "altAz": "hesab çeki" },
+    "noteAz": "bill «bil» kimi oxunur: i qısadır. Amerikada kafedə «the check» da deyirlər.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-glass", "kind": "word", "lemma": "glass", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ɡlæs/", "uk": "/ɡlɑːs/" },
+    "respellAz": { "us": "qləs", "uk": "qlaas" },
+    "senses": [
+      { "n": 1, "meaningAz": ["stəkan"],
+        "examples": [
+          { "id": "eg-glass-1", "en": "A glass of water, please.", "az": "Bir stəkan su, zəhmət olmasa.", "highlight": "glass", "cefr": "A1" },
+          { "id": "eg-glass-2", "en": "Kamran has a glass of juice.", "az": "Kamranın bir stəkan şirəsi var.", "highlight": "glass", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a glass of water", "a glass of milk", "a glass of juice"],
+    "image": { "kind": "emoji", "value": "1f943", "altAz": "stəkan" },
+    "noteAz": "glass Amerikada «qləs» oxunur və «stəkan» deməkdir. «glasses» isə həm eynək, həm də bir neçə stəkan ola bilər.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-order", "kind": "word", "lemma": "order", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈɔːrdər/", "uk": "/ˈɔːdə/" },
+    "respellAz": { "us": "ˈoordır", "uk": "ˈoodı" },
+    "forms": { "third": "orders" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sifariş vermək"],
+        "examples": [
+          { "id": "eg-order-1", "en": "Leyla orders ice cream.", "az": "Leyla dondurma sifariş verir.", "highlight": "orders", "cefr": "A1" },
+          { "id": "eg-order-2", "en": "I'd like to order, please.", "az": "Sifariş vermək istərdim, zəhmət olmasa.", "highlight": "order", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["order tea", "order lunch", "order at the table"],
+    "noteAz": "order «oordır» kimi oxunur. «I'd like to order» cümləsində to-nu unutma: I'd like to + feil.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tourist", "kind": "word", "lemma": "tourist", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈtʊrɪst/", "uk": "/ˈtʊərɪst/" },
+    "respellAz": { "us": "ˈturist", "uk": "ˈtuırist" },
+    "forms": { "plural": "tourists" },
+    "senses": [
+      { "n": 1, "meaningAz": ["turist"],
+        "examples": [
+          { "id": "eg-tourist-1", "en": "The tourist has a big bag.", "az": "Turistin böyük çantası var.", "highlight": "tourist", "cefr": "A1" },
+          { "id": "eg-tourist-2", "en": "Tourists love Baku.", "az": "Turistlər Bakını çox sevir.", "highlight": "Tourists", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a tourist in Baku", "a tourist with a bag", "tourist guide"],
+    "image": { "kind": "emoji", "value": "1f9f3", "altAz": "baqaj çantası" },
+    "cognate": "true",
+    "noteAz": "tourist «turist» kimi deyilir, amma vurğu birinci hecadadır: TU-rist.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-delicious", "kind": "word", "lemma": "delicious", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/dɪˈlɪʃəs/", "uk": "/dɪˈlɪʃəs/" },
+    "respellAz": { "us": "diˈlişıs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dadlı", "ləzzətli"],
+        "examples": [
+          { "id": "eg-delicious-1", "en": "The soup is delicious!", "az": "Şorba çox dadlıdır!", "highlight": "delicious", "cefr": "A1" },
+          { "id": "eg-delicious-2", "en": "Nene's tea is delicious.", "az": "Nənənin çayı çox dadlıdır.", "highlight": "delicious", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["delicious cake", "delicious tea", "It's delicious!"],
+    "noteAz": "delicious: vurğu ikinci hecadadır, diˈlişıs. Çox dadlı yemək və içki üçün işlənir.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fresh", "kind": "word", "lemma": "fresh", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/freʃ/", "uk": "/freʃ/" },
+    "respellAz": { "us": "freş" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təzə"],
+        "examples": [
+          { "id": "eg-fresh-1", "en": "The bread is fresh.", "az": "Çörək təzədir.", "highlight": "fresh", "cefr": "A1" },
+          { "id": "eg-fresh-2", "en": "I'd like fresh juice, please.", "az": "Təzə şirə istərdim, zəhmət olmasa.", "highlight": "fresh", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["fresh bread", "fresh juice", "fresh tea"],
+    "noteAz": "fresh «freş» kimi oxunur: sh səsi «ş» kimidir. Təzə çörək = «fresh bread».",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sweet", "kind": "word", "lemma": "sweet", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/swiːt/", "uk": "/swiːt/" },
+    "respellAz": { "us": "swiit" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şirin"],
+        "examples": [
+          { "id": "eg-sweet-1", "en": "Honey is very sweet.", "az": "Bal çox şirindir.", "highlight": "sweet", "cefr": "A1" },
+          { "id": "eg-sweet-2", "en": "Do you like sweet tea?", "az": "Şirin çayı sevirsən?", "highlight": "sweet", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["sweet tea", "very sweet", "sweet cake"],
+    "noteAz": "sweet «swiit» kimi oxunur: ee uzun i səsidir. Tort, bal, şirə kimi şirin şeylər üçün işlənir.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-thirsty", "kind": "word", "lemma": "thirsty", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈθɜːrsti/", "uk": "/ˈθɜːsti/" },
+    "respellAz": { "us": "ˈθörsti", "uk": "ˈθösti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["susamış"],
+        "examples": [
+          { "id": "eg-thirsty-1", "en": "I'm very thirsty. Water, please!", "az": "Çox susamışam. Su, zəhmət olmasa!", "highlight": "thirsty", "cefr": "A1" },
+          { "id": "eg-thirsty-2", "en": "Kamran is thirsty.", "az": "Kamran susayıb.", "highlight": "thirsty", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["very thirsty", "I'm thirsty", "thirsty and hungry"],
+    "noteAz": "thirsty: ˈθörsti. «Susayıram» = I'm thirsty. I thirsty deyilmir, am lazımdır.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a1-09",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

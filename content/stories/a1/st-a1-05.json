@@ -1,0 +1,43 @@
+{
+  "id": "st-a1-05", "level": "A1", "unitId": "u-a1-05", "episode": 5,
+  "titleEn": "A Day in Baku", "titleAz": "Bakıda bir gün",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's bedroom in Baku at seven in the morning; an alarm clock rings on the shelf; Kamran lies under a blanket with his eyes closed; Leyla stands in the doorway with a coffee cup and a big grin", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Səhər saat yeddidir. Zəngli saat çalır, Kamran isə gözlərini yumub yatağında uzanıb. Leyla əlində qəhvə fincanı ilə qapıda dayanıb və gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a1-05-p1", "speaker": "narrator", "en": "It's seven o'clock in Baku.", "az": "Bakıda saat yeddidir." },
+        { "id": "st-a1-05-p2", "speaker": "kamran", "en": "I wake up at seven. It's early! Then I sleep again.", "az": "Saat yeddidə oyanıram. Hələ tezdir! Sonra yenə yatıram." },
+        { "id": "st-a1-05-p3", "speaker": "leyla", "en": "You don't get up at seven. You get up at eight!", "az": "Sən yeddidə durmursan. Səkkizdə durursan!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The kitchen at eight o'clock; Kamran has wet hair and a towel round his neck; Nene puts bread and cheese on the table; Leyla sits with a black coffee and yawns", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Səhər saat səkkizdir. Kamranın saçı hələ yaşdır, boynunda dəsmal var. Nənə stola çörək və pendir qoyur. Leyla qara qəhvə içir və əsnəyir." },
+      "paragraphs": [
+        { "id": "st-a1-05-p4", "speaker": "kamran", "en": "I take a shower. I have breakfast with Nene.", "az": "Duş qəbul edirəm. Nənəmlə səhər yeməyi yeyirəm." },
+        { "id": "st-a1-05-p5", "speaker": "leyla", "en": "I don't have breakfast. I drink coffee.", "az": "Mən səhər yeməyi yemirəm. Qəhvə içirəm." },
+        { "id": "st-a1-05-p6", "speaker": "kamran", "en": "It's half past eight. I leave home!", "az": "Saat səkkiz yarımdır. Evdən çıxıram!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Two moments side by side in Kamran's office in Baku: on the left the wall clock shows nine and Kamran walks in with his bag; on the right the clock shows one and Kamran holds a sandwich and rubs his stomach", "characters": ["kamran"], "mood": "funny", "altAz": "İki mənzərə var. Solda ofisdə divar saatı doqquzu göstərir və Kamran çantası ilə içəri girir. Sağda saat birdir və Kamran əlində sendviç tutub qarnını ovur." },
+      "paragraphs": [
+        { "id": "st-a1-05-p7", "speaker": "kamran", "en": "I arrive at the office at nine. I start at half past nine.", "az": "Saat doqquzda ofisə çatıram. Doqquz yarımda başlayıram." },
+        { "id": "st-a1-05-p8", "speaker": "narrator", "en": "It's one o'clock. It's time for lunch!", "az": "Saat birdir. Nahar vaxtıdır!" },
+        { "id": "st-a1-05-p9", "speaker": "kamran", "en": "I'm hungry!", "az": "Acam!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Night in the flat; the clock shows ten; Kamran sits in bed with the lamp on and rubs his eyes; in the next room Leyla plays music and musical notes float through the wall; Nene covers her ears with a pillow", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Gecə saat ondur. Kamran yataqda oturub gözlərini ovur. Qonşu otaqda Leyla musiqi qoşub, notlar divardan keçib gəlir. Nənə qulaqlarını yastıqla örtüb." },
+      "paragraphs": [
+        { "id": "st-a1-05-p10", "speaker": "kamran", "en": "I finish at six. Then I go home.", "az": "Saat altıda bitirirəm. Sonra evə gedirəm." },
+        { "id": "st-a1-05-p11", "speaker": "kamran", "en": "We have dinner at seven. I go to bed at ten.", "az": "Saat yeddidə şam yeməyi yeyirik. Saat onda yatıram." },
+        { "id": "st-a1-05-p12", "speaker": "leyla", "en": "I don't go to bed at ten. I go to bed at three!", "az": "Mən saat onda yatmıram. Mən saat üçdə yatıram!" },
+        { "id": "st-a1-05-p13", "speaker": "kamran", "en": "Three? That's very late! No music, please!", "az": "Saat üçdə? Bu, çox gecdir! Musiqi olmasın, zəhmət olmasa!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-05-002", "ex-a1-05-025"],
+  "newWordIds": ["w-wake-up", "w-get-up", "w-early", "w-sleep", "w-then", "w-shower", "w-breakfast", "w-drink", "w-leave", "w-arrive", "w-start", "w-lunch", "w-hungry", "w-finish", "w-go", "w-dinner", "w-late"],
+  "targetForms": ["I wake up", "I get up", "I don't have", "I go to bed", "at seven", "Then I"]
+}

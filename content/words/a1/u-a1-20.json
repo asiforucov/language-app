@@ -1,0 +1,433 @@
+[
+  {
+    "id": "w-news", "kind": "word", "lemma": "news", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/nuːz/", "uk": "/njuːz/" },
+    "respellAz": { "us": "nuuz", "uk": "nyuuz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xəbər"],
+        "examples": [
+          { "id": "eg-news-1", "en": "I have good news!", "az": "Yaxşı xəbərim var!", "highlight": "news", "cefr": "A1" },
+          { "id": "eg-news-2", "en": "Is the news good or bad?", "az": "Xəbər yaxşıdır, yoxsa pis?", "highlight": "news", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["good news", "bad news", "the news"],
+    "image": { "kind": "emoji", "value": "1f4f0", "altAz": "qəzet" },
+    "cognate": "false",
+    "noteAz": "news -s ilə bitir, amma tək sayılır: The news is good. «A news» deyilmir.",
+    "themes": ["daily", "business"],
+    "confusableWith": ["w-new"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-offer", "kind": "word", "lemma": "offer", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɔːfər/", "uk": "/ˈɒfə/" },
+    "respellAz": { "us": "ˈoofır", "uk": "ˈofı" },
+    "forms": { "plural": "offers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təklif"],
+        "examples": [
+          { "id": "eg-offer-1", "en": "Orbit Labs has a job offer for Kamran.", "az": "Orbit Labs şirkətinin Kamran üçün iş təklifi var.", "highlight": "offer", "cefr": "A1" },
+          { "id": "eg-offer-2", "en": "That's a great offer!", "az": "Əla təklifdir!", "highlight": "offer", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a job offer", "a great offer", "an offer for you"],
+    "cognate": "false",
+    "noteAz": "a job offer = iş təklifi. offer feil də ola bilər: We offer you a job. Vurğu birinci hecadadır.",
+    "themes": ["business"],
+    "confusableWith": ["w-office"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-true", "kind": "word", "lemma": "true", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/truː/", "uk": "/truː/" },
+    "respellAz": { "us": "truu" },
+    "senses": [
+      { "n": 1, "meaningAz": ["doğru"],
+        "examples": [
+          { "id": "eg-true-1", "en": "It's true! I have an offer.", "az": "Doğrudur! Təklifim var.", "highlight": "true", "cefr": "A1" },
+          { "id": "eg-true-2", "en": "That's not true!", "az": "Bu doğru deyil!", "highlight": "true", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["it's true", "not true", "come true"],
+    "cognate": "false",
+    "noteAz": "true faktın doğru olması deməkdir. right isə «düzgün» mənasındadır: the right answer.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dream", "kind": "word", "lemma": "dream", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/driːm/", "uk": "/driːm/" },
+    "respellAz": { "us": "driim" },
+    "forms": { "plural": "dreams" },
+    "senses": [
+      { "n": 1, "meaningAz": ["arzu", "xəyal"],
+        "examples": [
+          { "id": "eg-dream-1", "en": "London is my dream!", "az": "London mənim arzumdur!", "highlight": "dream", "cefr": "A1" },
+          { "id": "eg-dream-2", "en": "This is a dream job!", "az": "Bu, xəyalımdakı işdir!", "highlight": "dream", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["yuxu"],
+        "examples": [
+          { "id": "eg-dream-3", "en": "I had a funny dream last night.", "az": "Dünən gecə gülməli bir yuxu gördüm.", "highlight": "dream", "cefr": "A1" },
+          { "id": "eg-dream-4", "en": "Nene has a dream about a big suitcase.", "az": "Nənə böyük çamadan haqqında yuxu görür.", "highlight": "dream", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a big dream", "dream job", "a funny dream"],
+    "cognate": "false",
+    "noteAz": "dream həm arzudur, həm gecə yuxusu: my dream, a funny dream. Hər iki mənada yazılış eynidir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-move", "kind": "word", "lemma": "move", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/muːv/", "uk": "/muːv/" },
+    "respellAz": { "us": "muuv" },
+    "forms": { "third": "moves", "ing": "moving", "past": "moved", "pp": "moved" },
+    "senses": [
+      { "n": 1, "meaningAz": ["köçmək"],
+        "examples": [
+          { "id": "eg-move-1", "en": "Kamran is going to move to London.", "az": "Kamran Londona köçəcək.", "highlight": "move", "cefr": "A1" },
+          { "id": "eg-move-2", "en": "We move to a new flat in May.", "az": "Mayda yeni mənzilə köçürük.", "highlight": "move", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["tərpənmək", "hərəkət etmək"],
+        "examples": [
+          { "id": "eg-move-3", "en": "Don't move! Look at the camera.", "az": "Tərpənmə! Kameraya bax.", "highlight": "move", "cefr": "A1" },
+          { "id": "eg-move-4", "en": "The train moves very fast.", "az": "Qatar çox sürətlə hərəkət edir.", "highlight": "moves", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["move to London", "move to a new flat", "don't move"],
+    "cognate": "false",
+    "noteAz": "«Köçmək» üçün move to + yer işlənir: move to London. Keçmişdə moved, -ing formasında moving yazılır.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-back", "kind": "word", "lemma": "back", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/bæk/", "uk": "/bæk/" },
+    "respellAz": { "us": "bək" },
+    "senses": [
+      { "n": 1, "meaningAz": ["geri"],
+        "examples": [
+          { "id": "eg-back-1", "en": "I'm going to come back in three months.", "az": "Üç aydan sonra qayıdacağam.", "highlight": "back", "cefr": "A1" },
+          { "id": "eg-back-2", "en": "Please call me back.", "az": "Zəhmət olmasa, mənə geri zəng et.", "highlight": "back", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["come back", "call back", "back home"],
+    "cognate": "false",
+    "noteAz": "back = geri: come back, call back. Bədən üzvü kimi back «kürək» deməkdir, o başqa mənadır.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-show", "kind": "word", "lemma": "show", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ʃoʊ/", "uk": "/ʃəʊ/" },
+    "respellAz": { "us": "şou" },
+    "forms": { "third": "shows", "ing": "showing", "past": "showed", "pp": "shown" },
+    "senses": [
+      { "n": 1, "meaningAz": ["göstərmək"],
+        "examples": [
+          { "id": "eg-show-1", "en": "Show me the email, please.", "az": "Zəhmət olmasa, e-poçtu mənə göstər.", "highlight": "Show", "cefr": "A1" },
+          { "id": "eg-show-2", "en": "Leyla shows Kamran the map.", "az": "Leyla Kamrana xəritəni göstərir.", "highlight": "shows", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["show me", "show the way", "show a photo"],
+    "cognate": "partial",
+    "noteAz": "show «şou» kimi oxunur, amma feil kimi «göstərmək» deməkdir: Show me! (Mənə göstər!)",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-live", "kind": "word", "lemma": "live", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/lɪv/", "uk": "/lɪv/" },
+    "respellAz": { "us": "liv" },
+    "forms": { "third": "lives", "ing": "living", "past": "lived", "pp": "lived" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaşamaq"],
+        "examples": [
+          { "id": "eg-live-1", "en": "I live in Baku with my family.", "az": "Ailəmlə Bakıda yaşayıram.", "highlight": "live", "cefr": "A1" },
+          { "id": "eg-live-2", "en": "Where does Hannah live?", "az": "Hannah harada yaşayır?", "highlight": "live", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["live in Baku", "live with my family", "live alone"],
+    "cognate": "false",
+    "noteAz": "live qısa «i» ilə deyilir: «liv». leave uzun «ii» ilə: «liiv». Yerdən əvvəl in yaz: live in Baku.",
+    "themes": ["daily", "home"],
+    "confusableWith": ["w-leave"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-want", "kind": "word", "lemma": "want", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/wɑːnt/", "uk": "/wɒnt/" },
+    "respellAz": { "us": "waant", "uk": "wont" },
+    "forms": { "third": "wants", "ing": "wanting", "past": "wanted", "pp": "wanted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["istəmək"],
+        "examples": [
+          { "id": "eg-want-1", "en": "I want to work in London.", "az": "Londonda işləmək istəyirəm.", "highlight": "want", "cefr": "A1" },
+          { "id": "eg-want-2", "en": "Leyla wants a new guitar.", "az": "Leyla yeni gitara istəyir.", "highlight": "wants", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["want to learn", "want a coffee", "What do you want?"],
+    "cognate": "false",
+    "noteAz": "want + to + feil: I want to learn. want birbaşa səslənir, sifarişdə daha nəzakətli I'd like işlət.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-born", "kind": "word", "lemma": "born", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/bɔːrn/", "uk": "/bɔːn/" },
+    "respellAz": { "us": "boorn", "uk": "boon" },
+    "senses": [
+      { "n": 1, "meaningAz": ["doğulmuş"],
+        "examples": [
+          { "id": "eg-born-1", "en": "I was born in Baku.", "az": "Mən Bakıda doğulmuşam.", "highlight": "born", "cefr": "A1" },
+          { "id": "eg-born-2", "en": "Where were you born?", "az": "Harada doğulmusan?", "highlight": "born", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["be born in", "born in Baku", "born in May"],
+    "cognate": "false",
+    "noteAz": "«Doğulmaq» üçün be born işlənir: I was born in Baku. Həmişə was / were ilə: «I am born» deyilmir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-people", "kind": "word", "lemma": "people", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈpiːpəl/", "uk": "/ˈpiːpəl/" },
+    "respellAz": { "us": "ˈpiipıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["insanlar", "adamlar"],
+        "examples": [
+          { "id": "eg-people-1", "en": "Many people live in Baku.", "az": "Bakıda çox insan yaşayır.", "highlight": "people", "cefr": "A1" },
+          { "id": "eg-people-2", "en": "The people at Orbit Labs are friendly.", "az": "Orbit Labs şirkətindəki insanlar mehribandır.", "highlight": "people", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["many people", "young people", "nice people"],
+    "image": { "kind": "emoji", "value": "1f465", "altAz": "bir neçə adamın silueti" },
+    "cognate": "false",
+    "noteAz": "people cəmdir: People are nice. Tək adam üçün person deyirik.",
+    "themes": ["people", "daily"],
+    "confusableWith": ["w-person"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-person", "kind": "word", "lemma": "person", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈpɜːrsən/", "uk": "/ˈpɜːsən/" },
+    "respellAz": { "us": "ˈpörsın", "uk": "ˈpösın" },
+    "forms": { "plural": "people" },
+    "senses": [
+      { "n": 1, "meaningAz": ["insan", "adam"],
+        "examples": [
+          { "id": "eg-person-1", "en": "Hannah is a kind person.", "az": "Hannah mehriban insandır.", "highlight": "person", "cefr": "A1" },
+          { "id": "eg-person-2", "en": "Kamran is a funny person.", "az": "Kamran gülməli insandır.", "highlight": "person", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a kind person", "a funny person", "one person"],
+    "image": { "kind": "emoji", "value": "1f9d1", "altAz": "bir nəfər" },
+    "cognate": "false",
+    "noteAz": "person tək, people cəmdir: one person, two people. «Two persons» deyilmir.",
+    "themes": ["people"],
+    "confusableWith": ["w-people"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-life", "kind": "word", "lemma": "life", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/laɪf/", "uk": "/laɪf/" },
+    "respellAz": { "us": "layf" },
+    "forms": { "plural": "lives" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həyat"],
+        "examples": [
+          { "id": "eg-life-1", "en": "I love my life in Baku.", "az": "Bakıdakı həyatımı sevirəm.", "highlight": "life", "cefr": "A1" },
+          { "id": "eg-life-2", "en": "Life is good!", "az": "Həyat gözəldir!", "highlight": "Life", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my life", "life in Baku", "a new life"],
+    "cognate": "false",
+    "noteAz": "life cəmdə lives olur: one life, two lives. Cəmdə f hərfi v hərfinə dəyişir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-world", "kind": "word", "lemma": "world", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/wɜːrld/", "uk": "/wɜːld/" },
+    "respellAz": { "us": "wörld", "uk": "wöld" },
+    "forms": { "plural": "worlds" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dünya"],
+        "examples": [
+          { "id": "eg-world-1", "en": "The world is big!", "az": "Dünya böyükdür!", "highlight": "world", "cefr": "A1" },
+          { "id": "eg-world-2", "en": "Kamran loves the world of music.", "az": "Kamran musiqi dünyasını sevir.", "highlight": "world", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["the world of music", "around the world", "a big world"],
+    "image": { "kind": "emoji", "value": "1f30d", "altAz": "yer kürəsi" },
+    "cognate": "false",
+    "noteAz": "world sözündə sonda «ld» var: «wörld». word (söz) ilə qarışdırma.",
+    "themes": ["travel", "daily"],
+    "confusableWith": ["w-word"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-place", "kind": "word", "lemma": "place", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/pleɪs/", "uk": "/pleɪs/" },
+    "respellAz": { "us": "pleys" },
+    "forms": { "plural": "places" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yer"],
+        "examples": [
+          { "id": "eg-place-1", "en": "This is a nice place!", "az": "Bura gözəl yerdir!", "highlight": "place", "cefr": "A1" },
+          { "id": "eg-place-2", "en": "Baku is a great place for music.", "az": "Bakı musiqi üçün əla yerdir.", "highlight": "place", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a nice place", "a quiet place", "this place"],
+    "cognate": "false",
+    "noteAz": "place = yer: a nice place, a quiet place. Sonda «s» səsi var: «pleys».",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-thing", "kind": "word", "lemma": "thing", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/θɪŋ/", "uk": "/θɪŋ/" },
+    "respellAz": { "us": "θiŋ" },
+    "forms": { "plural": "things" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şey"],
+        "examples": [
+          { "id": "eg-thing-1", "en": "I have two things in my bag.", "az": "Çantamda iki şey var.", "highlight": "things", "cefr": "A1" },
+          { "id": "eg-thing-2", "en": "Nene has many things in the suitcase.", "az": "Nənənin çamadanında çox şey var.", "highlight": "things", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["good thing", "one thing", "many things"],
+    "cognate": "false",
+    "noteAz": "th səsi üçün dilin ucunu dişlərin arasına qoy. sing deyil, thing de.",
+    "themes": ["daily"],
+    "confusableWith": ["w-sing"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-problem", "kind": "word", "lemma": "problem", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈprɑːbləm/", "uk": "/ˈprɒbləm/" },
+    "respellAz": { "us": "ˈpraablım", "uk": "ˈproblım" },
+    "forms": { "plural": "problems" },
+    "senses": [
+      { "n": 1, "meaningAz": ["problem"],
+        "examples": [
+          { "id": "eg-problem-1", "en": "We have a problem with the file.", "az": "Fayl ilə bağlı problemimiz var.", "highlight": "problem", "cefr": "A1" },
+          { "id": "eg-problem-2", "en": "Is there a problem?", "az": "Problem var?", "highlight": "problem", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["no problem", "a big problem", "have a problem"],
+    "cognate": "true",
+    "noteAz": "Azərbaycanca da «problem» deyirik. Vurğu birinci hecadadır: PROB-lem.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-different", "kind": "word", "lemma": "different", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈdɪfrənt/", "uk": "/ˈdɪfrənt/" },
+    "respellAz": { "us": "ˈdifrınt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fərqli", "başqa"],
+        "examples": [
+          { "id": "eg-different-1", "en": "London is different from Baku.", "az": "London Bakıdan fərqlidir.", "highlight": "different", "cefr": "A1" },
+          { "id": "eg-different-2", "en": "We have different ideas.", "az": "Bizim fərqli fikirlərimiz var.", "highlight": "different", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["same"],
+    "collocations": ["different from", "a different city", "very different"],
+    "cognate": "false",
+    "noteAz": "different from + isim: different from Baku. Azərbaycanca «Bakıdan fərqli» deyilir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-same", "kind": "word", "lemma": "same", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/seɪm/", "uk": "/seɪm/" },
+    "respellAz": { "us": "seym" },
+    "senses": [
+      { "n": 1, "meaningAz": ["eyni"],
+        "examples": [
+          { "id": "eg-same-1", "en": "We are in the same team.", "az": "Biz eyni komandadayıq.", "highlight": "same", "cefr": "A1" },
+          { "id": "eg-same-2", "en": "Kamran and Leyla have the same mother.", "az": "Kamranla Leylanın anası eynidir.", "highlight": "same", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["different"],
+    "collocations": ["the same", "the same team", "at the same time"],
+    "cognate": "false",
+    "noteAz": "same həmişə the ilə işlənir: the same team. Tək «same team» deyilmir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-important", "kind": "word", "lemma": "important", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ɪmˈpɔːrtənt/", "uk": "/ɪmˈpɔːtənt/" },
+    "respellAz": { "us": "imˈpoortınt", "uk": "imˈpootınt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["vacib", "əhəmiyyətli"],
+        "examples": [
+          { "id": "eg-important-1", "en": "Today is an important day.", "az": "Bu gün vacib gündür.", "highlight": "important", "cefr": "A1" },
+          { "id": "eg-important-2", "en": "English is important for work.", "az": "İş üçün ingilis dili vacibdir.", "highlight": "important", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["an important day", "very important", "important for work"],
+    "cognate": "false",
+    "noteAz": "important = vacib. Vurğu ikinci hecadadır: im-POR-tant.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-interesting", "kind": "word", "lemma": "interesting", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈɪntrəstɪŋ/", "uk": "/ˈɪntrəstɪŋ/" },
+    "respellAz": { "us": "ˈintrıstiŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["maraqlı"],
+        "examples": [
+          { "id": "eg-interesting-1", "en": "This is an interesting job.", "az": "Bu, maraqlı işdir.", "highlight": "interesting", "cefr": "A1" },
+          { "id": "eg-interesting-2", "en": "The film is very interesting.", "az": "Film çox maraqlıdır.", "highlight": "interesting", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["an interesting job", "very interesting", "interesting people"],
+    "cognate": "false",
+    "noteAz": "interesting = maraqlı. Vurğu birinci hecadadır: IN-trıs-tiŋ.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-beautiful", "kind": "word", "lemma": "beautiful", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈbjuːtɪfəl/", "uk": "/ˈbjuːtɪfəl/" },
+    "respellAz": { "us": "ˈbyuutifıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gözəl"],
+        "examples": [
+          { "id": "eg-beautiful-1", "en": "Baku is a beautiful city.", "az": "Bakı gözəl şəhərdir.", "highlight": "beautiful", "cefr": "A1" },
+          { "id": "eg-beautiful-2", "en": "The sea is beautiful today.", "az": "Dəniz bu gün gözəldir.", "highlight": "beautiful", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a beautiful city", "a beautiful day", "beautiful music"],
+    "cognate": "false",
+    "noteAz": "Yazılışda eau var: b-eau-ti-ful. Səslənir «byuutifıl».",
+    "themes": ["nature", "daily"],
+    "introducedIn": "u-a1-20",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  }
+]

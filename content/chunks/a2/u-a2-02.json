@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ch-ive-got-a-reservation", "kind": "chunk", "text": "I've got a reservation for three nights.", "meaningAz": "Üç gecəlik rezervasiyam var.",
+    "function": "say-reservation", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "length", "examples": ["one night", "two nights", "a week"] }],
+    "examples": [
+      { "id": "eg-ive-got-a-reservation-1", "en": "I've got a reservation for two nights.", "az": "İki gecəlik rezervasiyam var.", "highlight": "I've got" },
+      { "id": "eg-ive-got-a-reservation-2", "en": "Kamran has got a reservation for one week.", "az": "Kamranın bir həftəlik rezervasiyası var.", "highlight": "has got" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-have-you-got-a-reservation", "kind": "chunk", "text": "Have you got a reservation?", "meaningAz": "Rezervasiyanız var?",
+    "function": "ask-reservation", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-have-you-got-a-reservation-1", "en": "Have you got a reservation for tonight?", "az": "Bu gecə üçün rezervasiyanız var?", "highlight": "Have you got" },
+      { "id": "eg-have-you-got-a-reservation-2", "en": "Has Leyla got a reservation too?", "az": "Leylanın da rezervasiyası var?", "highlight": "Has Leyla got" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-id-like-to-check-in", "kind": "chunk", "text": "I'd like to check in, please.", "meaningAz": "Otelə yerləşmək istərdim, zəhmət olmasa.",
+    "function": "start-check-in", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-id-like-to-check-in-1", "en": "Good evening. I'd like to check in, please.", "az": "Axşamınız xeyir. Otelə yerləşmək istərdim, zəhmət olmasa.", "highlight": "check in" },
+      { "id": "eg-id-like-to-check-in-2", "en": "We'd like to check in, please.", "az": "Otelə yerləşmək istərdik, zəhmət olmasa.", "highlight": "check in" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-has-the-room-got-wifi", "kind": "chunk", "text": "Has the room got Wi-Fi?", "meaningAz": "Otaqda Wi-Fi var?",
+    "function": "ask-facility", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["Wi-Fi", "a view", "a kettle"] }],
+    "examples": [
+      { "id": "eg-has-the-room-got-wifi-1", "en": "Has the room got a view?", "az": "Otağın mənzərəsi var?", "highlight": "Has the room got" },
+      { "id": "eg-has-the-room-got-wifi-2", "en": "Has the hotel got a lift?", "az": "Oteldə lift var?", "highlight": "Has the hotel got" }
+    ],
+    "themes": ["travel", "home"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-yes-it-has", "kind": "chunk", "text": "Yes, it has.", "meaningAz": "Hə, var.",
+    "function": "answer-yes-has-got", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-yes-it-has-1", "en": "Has the room got Wi-Fi? Yes, it has.", "az": "Otaqda Wi-Fi var? Hə, var.", "highlight": "Yes, it has" },
+      { "id": "eg-yes-it-has-2", "en": "Has the hotel got a lobby? Yes, it has.", "az": "Oteldə lobbi var? Hə, var.", "highlight": "Yes, it has" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-no-it-hasnt", "kind": "chunk", "text": "No, it hasn't.", "meaningAz": "Yox, yoxdur.",
+    "function": "answer-no-has-got", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-no-it-hasnt-1", "en": "Has the room got a view? No, it hasn't.", "az": "Otağın mənzərəsi var? Yox, yoxdur.", "highlight": "No, it hasn't" },
+      { "id": "eg-no-it-hasnt-2", "en": "Has the lift got a mirror? No, it hasn't.", "az": "Liftdə güzgü var? Yox, yoxdur.", "highlight": "No, it hasn't" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-the-room-hasnt-got-any-towels", "kind": "chunk", "text": "The room hasn't got any towels.", "meaningAz": "Otaqda dəsmal yoxdur.",
+    "function": "report-missing", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["towels", "a kettle", "hot water"] }],
+    "examples": [
+      { "id": "eg-the-room-hasnt-got-any-towels-1", "en": "The bed hasn't got a pillow.", "az": "Çarpayıda yastıq yoxdur.", "highlight": "hasn't got" },
+      { "id": "eg-the-room-hasnt-got-any-towels-2", "en": "My room hasn't got any hot water.", "az": "Otağımda isti su yoxdur.", "highlight": "hasn't got" }
+    ],
+    "themes": ["travel", "home"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-theres-a-problem-with-the-heater", "kind": "chunk", "text": "There's a problem with the heater.", "meaningAz": "Qızdırıcı ilə bağlı problem var.",
+    "function": "report-problem", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["the heater", "the Wi-Fi", "my key card"] }],
+    "examples": [
+      { "id": "eg-theres-a-problem-with-the-heater-1", "en": "There's a problem with the Wi-Fi.", "az": "Wi-Fi ilə bağlı problem var.", "highlight": "problem with" },
+      { "id": "eg-theres-a-problem-with-the-heater-2", "en": "There's a problem with my key card.", "az": "Açar kartımla bağlı problem var.", "highlight": "problem with" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-the-heater-isnt-working", "kind": "chunk", "text": "The heater isn't working.", "meaningAz": "Qızdırıcı işləmir.",
+    "function": "report-broken", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["the heater", "the lift", "the shower"] }],
+    "examples": [
+      { "id": "eg-the-heater-isnt-working-1", "en": "The lift isn't working today.", "az": "Lift bu gün işləmir.", "highlight": "isn't working" },
+      { "id": "eg-the-heater-isnt-working-2", "en": "The shower isn't working in my room.", "az": "Otağımda duş işləmir.", "highlight": "isn't working" }
+    ],
+    "themes": ["travel", "home"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-sorry-to-bother-you", "kind": "chunk", "text": "Sorry to bother you, but I've got a problem.", "meaningAz": "Sizi narahat etdiyim üçün üzr istəyirəm, amma bir problemim var.",
+    "function": "start-polite-complaint", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-sorry-to-bother-you-1", "en": "Sorry to bother you, but the Wi-Fi isn't working.", "az": "Sizi narahat etdiyim üçün üzr istəyirəm, amma Wi-Fi işləmir.", "highlight": "Sorry to bother you" },
+      { "id": "eg-sorry-to-bother-you-2", "en": "Sorry to bother you, but my room hasn't got any towels.", "az": "Sizi narahat etdiyim üçün üzr istəyirəm, amma otağımda dəsmal yoxdur.", "highlight": "Sorry to bother you" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-i-dont-want-to-complain", "kind": "chunk", "text": "I don't want to complain, but it's freezing in here.", "meaningAz": "Şikayət etmək istəmirəm, amma burada dondurucu soyuqdur.",
+    "function": "soften-complaint", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-dont-want-to-complain-1", "en": "I don't want to complain, but the room is noisy.", "az": "Şikayət etmək istəmirəm, amma otaq səs-küylüdür.", "highlight": "I don't want to complain" },
+      { "id": "eg-i-dont-want-to-complain-2", "en": "I don't want to complain, but the towels are dirty.", "az": "Şikayət etmək istəmirəm, amma dəsmallar çirklidir.", "highlight": "I don't want to complain" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-can-you-bring-me-an-extra-blanket", "kind": "chunk", "text": "Can you bring me an extra blanket, please?", "meaningAz": "Mənə əlavə ədyal gətirə bilərsiniz, zəhmət olmasa?",
+    "function": "request-item", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["an extra blanket", "an extra pillow", "a hot tea"] }],
+    "examples": [
+      { "id": "eg-can-you-bring-me-an-extra-blanket-1", "en": "Can you bring me an extra pillow, please?", "az": "Mənə əlavə yastıq gətirə bilərsiniz, zəhmət olmasa?", "highlight": "Can you bring me" },
+      { "id": "eg-can-you-bring-me-an-extra-blanket-2", "en": "Can you bring me a hot tea, please?", "az": "Mənə isti çay gətirə bilərsiniz, zəhmət olmasa?", "highlight": "Can you bring me" }
+    ],
+    "themes": ["travel", "home"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-can-i-have-another-room", "kind": "chunk", "text": "Can I have another room, please?", "meaningAz": "Başqa otaq ala bilərəm, zəhmət olmasa?",
+    "function": "ask-change-room", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-can-i-have-another-room-1", "en": "Can I have a quiet room, please?", "az": "Sakit otaq ala bilərəm, zəhmət olmasa?", "highlight": "Can I have" },
+      { "id": "eg-can-i-have-another-room-2", "en": "Can I have a room with a view, please?", "az": "Mənzərəli otaq ala bilərəm, zəhmət olmasa?", "highlight": "Can I have" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-whats-the-wifi-password", "kind": "chunk", "text": "What's the Wi-Fi password?", "meaningAz": "Wi-Fi parolu nədir?",
+    "function": "ask-wifi-password", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-whats-the-wifi-password-1", "en": "What's the Wi-Fi password, please?", "az": "Wi-Fi parolu nədir, zəhmət olmasa?", "highlight": "What's the Wi-Fi password" },
+      { "id": "eg-whats-the-wifi-password-2", "en": "The Wi-Fi password is on your key card.", "az": "Wi-Fi parolu açar kartınızın üstündədir.", "highlight": "Wi-Fi password" }
+    ],
+    "themes": ["travel", "it"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-is-breakfast-included", "kind": "chunk", "text": "Is breakfast included?", "meaningAz": "Səhər yeməyi qiymətə daxildir?",
+    "function": "ask-included", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-is-breakfast-included-1", "en": "Is Wi-Fi included?", "az": "Wi-Fi qiymətə daxildir?", "highlight": "included" },
+      { "id": "eg-is-breakfast-included-2", "en": "Is breakfast included, or is it extra?", "az": "Səhər yeməyi qiymətə daxildir, yoxsa əlavə ödənişlidir?", "highlight": "included" }
+    ],
+    "themes": ["travel", "food"], "introducedIn": "u-a2-02"
+  },
+  {
+    "id": "ch-what-time-is-check-out", "kind": "chunk", "text": "What time is check-out?", "meaningAz": "Otaqdan çıxış saat neçədədir?",
+    "function": "ask-check-out-time", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-time-is-check-out-1", "en": "What time is check-out tomorrow?", "az": "Sabah otaqdan çıxış saat neçədədir?", "highlight": "check-out" },
+      { "id": "eg-what-time-is-check-out-2", "en": "Check-out is at eleven.", "az": "Otaqdan çıxış saat on birdədir.", "highlight": "Check-out" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-02"
+  }
+]

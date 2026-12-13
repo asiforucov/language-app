@@ -1,0 +1,62 @@
+{
+  "id": "st-a2-04", "level": "A2", "unitId": "u-a2-04", "episode": 4,
+  "titleEn": "First Day at Orbit Labs", "titleAz": "Orbit Labs şirkətində ilk gün",
+  "characters": ["narrator", "kamran", "hannah", "emma", "marcus", "olivia", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "The glass lobby of Orbit Labs on Monday morning; Kamran stands by the reception desk with a laptop bag and a very big smile; Hannah holds out a key card; behind her Emma comes down the stairs with a notebook and looks at her watch", "characters": ["kamran", "hannah", "emma"], "mood": "nervous but hopeful", "altAz": "Orbit Labs ofisinin şüşəli lobbisidir, bazar ertəsi səhərdir. Kamran çiynində noutbuk çantası ilə, geniş təbəssümlə qəbul masasının yanında dayanıb. Hannah ona açar kartı uzadır. Onun arxasında Emma əlində dəftərlə pillələrdən enir və saata baxır." },
+      "paragraphs": [
+        { "id": "st-a2-04-p1", "speaker": "narrator", "en": "It's Monday morning, Kamran's first day at Orbit Labs.", "az": "Bazar ertəsi səhərdir, Kamranın Orbit Labs şirkətində ilk günüdür." },
+        { "id": "st-a2-04-p2", "speaker": "hannah", "en": "Welcome to Orbit Labs, Kamran! Here is your key card.", "az": "Orbit Labs şirkətinə xoş gəlmisən, Kamran! Açar kartın budur." },
+        { "id": "st-a2-04-p3", "speaker": "emma", "en": "Good morning. I'm Emma, the product manager. Here is today's schedule.", "az": "Sabahın xeyir. Mən Emmayam, məhsul meneceriyəm. Bu da bu günün cədvəli." },
+        { "id": "st-a2-04-p4", "speaker": "emma", "en": "One: a tour. Two: your laptop. Three: lunch. That's all.", "az": "Bir: ofis turu. İki: sənin noutbukun. Üç: nahar. Hamısı budur." },
+        { "id": "st-a2-04-p5", "speaker": "emma", "en": "I like lists. Lists never complain.", "az": "Mən siyahıları sevirəm. Siyahılar heç vaxt şikayət etmir." }
+      ]
+    },
+    {
+      "scene": { "setting": "An open office with long white desks and big screens; Emma walks ahead with her notebook while Kamran follows with slow, careful steps; a screen on the wall shows a music app called Tempo", "characters": ["emma", "kamran"], "mood": "busy", "altAz": "Açıq ofisdir: uzun ağ masalar və iri ekranlar var. Emma dəftəri ilə irəlidə gedir, Kamran ehtiyatla onun arxasınca addımlayır. Divardakı ekranda Tempo adlı musiqi tətbiqi görünür." },
+      "paragraphs": [
+        { "id": "st-a2-04-p6", "speaker": "narrator", "en": "Emma usually walks fast, but today she is walking slowly for Kamran.", "az": "Emma adətən sürətlə yeriyir, amma bu gün Kamran üçün yavaş yeriyir." },
+        { "id": "st-a2-04-p7", "speaker": "emma", "en": "Orbit Labs is a small startup. We build Tempo, an app for musicians.", "az": "Orbit Labs kiçik bir startapdır. Biz musiqiçilər üçün Tempo tətbiqini hazırlayırıq." },
+        { "id": "st-a2-04-p8", "speaker": "emma", "en": "Musicians sell their music on Tempo.", "az": "Musiqiçilər musiqilərini Tempo tətbiqində satırlar." },
+        { "id": "st-a2-04-p9", "speaker": "emma", "en": "I manage the product. I don't write code. The engineers are happy about that.", "az": "Məhsulu mən idarə edirəm. Kod yazmıram. Mühəndislər bundan məmnundur." }
+      ]
+    },
+    {
+      "scene": { "setting": "Kamran's new desk next to Marcus's desk; band and game posters on the wall; Marcus leans back in his chair with a big relaxed grin and two mugs of tea", "characters": ["marcus", "kamran"], "mood": "funny", "altAz": "Kamranın yeni masası Marcusun masasının yanındadır. Divarda qrup və oyun afişaları asılıb. Marcus kresloda arxaya söykənib, geniş və rahat gülümsəyir, əlində iki fincan çay var." },
+      "paragraphs": [
+        { "id": "st-a2-04-p10", "speaker": "marcus", "en": "Hey, Kamran! I'm Marcus, a senior engineer, a drummer and a gamer. I'm also your mentor.", "az": "Salam, Kamran! Mən Marcusam, təcrübəli mühəndis, barabançı və kompüter oyunçusuyam. Eyni zamanda sənin mentorunam." },
+        { "id": "st-a2-04-p11", "speaker": "marcus", "en": "Here is your mouse. Why was the computer cold?", "az": "Bu da sənin siçanın. Bəs kompüter niyə üşüyürdü?" },
+        { "id": "st-a2-04-p12", "speaker": "kamran", "en": "I don't know. Why?", "az": "Bilmirəm. Niyə?" },
+        { "id": "st-a2-04-p13", "speaker": "marcus", "en": "It left its Windows open!", "az": "Çünki pəncərələrini açıq qoyub!" },
+        { "id": "st-a2-04-p14", "speaker": "narrator", "en": "Kamran laughs. It's a very bad joke.", "az": "Kamran gülür. Çox məzəsiz zarafatdır." }
+      ]
+    },
+    {
+      "scene": { "setting": "A glass meeting room at two o'clock; the team sits very straight around a long table; Olivia Bennett, in a dark suit, stands at the head of the table and the Tempo logo glows on the screen behind her; Kamran stands up too fast and his chair rolls away", "characters": ["olivia", "kamran", "emma", "marcus"], "mood": "formal", "altAz": "Şüşə divarlı iclas otağıdır, saat ikidir. Komanda uzun masanın ətrafında dik oturub. Tünd kostyumlu Olivia Bennett masanın başında durub, arxasındakı ekranda Tempo loqosu parlayır. Kamran tələsik ayağa qalxır, kreslosu geri diyirlənir." },
+      "paragraphs": [
+        { "id": "st-a2-04-p15", "speaker": "narrator", "en": "At two o'clock, Olivia Bennett, the founder, comes in. Everyone stops talking.", "az": "Saat ikidə qurucu Olivia Bennett içəri girir. Hamı danışmağı dayandırır." },
+        { "id": "st-a2-04-p16", "speaker": "olivia", "en": "Good afternoon. Kamran, it is a pleasure to meet you.", "az": "Gününüz xeyir. Kamran, tanış olduğumuza şadam." },
+        { "id": "st-a2-04-p17", "speaker": "kamran", "en": "Thank you. It's a pleasure to meet you too.", "az": "Sağ olun. Mən də sizinlə tanış olduğuma şadam." },
+        { "id": "st-a2-04-p18", "speaker": "olivia", "en": "Please introduce yourself to the team.", "az": "Zəhmət olmasa, özünüzü komandaya təqdim edin." },
+        { "id": "st-a2-04-p19", "speaker": "kamran", "en": "I'm Kamran, a front-end developer. This week I'm learning the Tempo code.", "az": "Mən Kamranam, «front-end» proqramçıyam. Bu həftə Tempo kodunu öyrənirəm." },
+        { "id": "st-a2-04-p20", "speaker": "olivia", "en": "We are a small team with a big idea. I want the best work from every member.", "az": "Biz kiçik, amma böyük ideyası olan komandayıq. Hər üzvdən ən yaxşı işi gözləyirəm." }
+      ]
+    },
+    {
+      "scene": { "setting": "Evening in Kamran's small room: Kamran sits at a table with a sandwich and his laptop; Leyla smiles on the screen and Nene waves a wooden spoon behind her", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Axşamdır. Kamran kiçik otağında masa arxasında oturub, qarşısında sendviç və noutbuk var. Ekranda Leyla gülümsəyir, onun arxasında Nənə taxta qaşıq yelləyir." },
+      "paragraphs": [
+        { "id": "st-a2-04-p21", "speaker": "leyla", "en": "So, how are the people?", "az": "Bəs orada adamlar necədir?" },
+        { "id": "st-a2-04-p22", "speaker": "kamran", "en": "Emma plans everything. Marcus tells bad jokes. Olivia is very serious.", "az": "Emma hər şeyi planlaşdırır. Marcus məzəsiz zarafatlar edir. Olivia isə çox ciddidir." },
+        { "id": "st-a2-04-p23", "speaker": "leyla", "en": "And what are you doing now?", "az": "Bəs indi nə edirsən?" },
+        { "id": "st-a2-04-p24", "speaker": "kamran", "en": "I'm eating a sandwich and learning the code.", "az": "Sendviç yeyirəm və kodu öyrənirəm." },
+        { "id": "st-a2-04-p25", "speaker": "leyla", "en": "Nene is asking: does your boss drink tea?", "az": "Nənə soruşur: müdirin çay içir?" },
+        { "id": "st-a2-04-p26", "speaker": "kamran", "en": "Olivia drinks black coffee.", "az": "Olivia qara qəhvə içir." },
+        { "id": "st-a2-04-p27", "speaker": "leyla", "en": "Nene says: Then I'm sending her my tea!", "az": "Nənə deyir: Onda mən ona öz çayımı göndərirəm!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-04-001", "ex-a2-04-033"],
+  "newWordIds": ["w-introduce", "w-product", "w-founder", "w-mentor", "w-senior", "w-gamer", "w-member", "w-startup", "w-app", "w-manage", "w-sell", "w-list", "w-schedule", "w-tour", "w-mouse", "w-joke", "w-serious"],
+  "targetForms": ["I manage the product", "Emma usually walks fast, but today she is walking slowly", "This week I'm learning the Tempo code", "And what are you doing now?", "I'm eating a sandwich and learning the code", "Emma plans everything", "Nene is asking", "Olivia drinks black coffee"]
+}

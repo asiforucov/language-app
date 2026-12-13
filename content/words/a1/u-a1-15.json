@@ -1,0 +1,403 @@
+[
+  {
+    "id": "w-yesterday", "kind": "word", "lemma": "yesterday", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈjɛstərdeɪ/", "uk": "/ˈjɛstədeɪ/" },
+    "respellAz": { "us": "ˈyestırdey", "uk": "ˈyestıdey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dünən"],
+        "examples": [
+          { "id": "eg-yesterday-1", "en": "I was at home yesterday.", "az": "Dünən evdə idim.", "highlight": "yesterday", "cefr": "A1" },
+          { "id": "eg-yesterday-2", "en": "Yesterday was Sunday.", "az": "Dünən bazar günü idi.", "highlight": "Yesterday", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["yesterday morning", "yesterday afternoon", "yesterday evening"],
+    "noteAz": "Vurğu birinci hecadadır: YES-ter-day. Cümlənin əvvəlində də ola bilər: Yesterday I was tired.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-last", "kind": "word", "lemma": "last", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/læst/", "uk": "/lɑːst/" },
+    "respellAz": { "us": "ləst", "uk": "laast" },
+    "senses": [
+      { "n": 1, "meaningAz": ["keçən", "axırıncı"],
+        "examples": [
+          { "id": "eg-last-1", "en": "Kamran was at home last night.", "az": "Kamran dünən gecə evdə idi.", "highlight": "last night", "cefr": "A1" },
+          { "id": "eg-last-2", "en": "Leyla was at the studio last week.", "az": "Leyla keçən həftə studiyada idi.", "highlight": "last week", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["last night", "last week", "last month", "last year"],
+    "noteAz": "«Dünən gecə» ingiliscədə last night olur, yesterday night yox. last həm də «axırıncı» deməkdir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ago", "kind": "word", "lemma": "ago", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/əˈɡoʊ/", "uk": "/əˈɡəʊ/" },
+    "respellAz": { "us": "ıˈqou" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əvvəl"],
+        "examples": [
+          { "id": "eg-ago-1", "en": "Kamran was here an hour ago.", "az": "Kamran bir saat əvvəl burada idi.", "highlight": "ago", "cefr": "A1" },
+          { "id": "eg-ago-2", "en": "We were at the cinema two days ago.", "az": "Biz iki gün əvvəl kinoda idik.", "highlight": "ago", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["an hour ago", "two days ago", "a month ago"],
+    "noteAz": "ago vaxtdan sonra yazılır: two hours ago («iki saat əvvəl»). «ago two hours» deyilmir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hour", "kind": "word", "lemma": "hour", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈaʊər/", "uk": "/ˈaʊə/" },
+    "respellAz": { "us": "ˈauır", "uk": "ˈauı" },
+    "forms": { "plural": "hours" },
+    "senses": [
+      { "n": 1, "meaningAz": ["saat"], "definitionEn": "sixty minutes",
+        "examples": [
+          { "id": "eg-hour-1", "en": "The lights were off for one hour.", "az": "Bir saat işıq yox idi.", "highlight": "hour", "cefr": "A1" },
+          { "id": "eg-hour-2", "en": "It was a very long hour.", "az": "Bu, çox uzun bir saat idi.", "highlight": "hour", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["an hour ago", "one hour", "half an hour"],
+    "falseFriend": { "trapAz": "saat", "noteAz": "Azərbaycanca «saat» həm hour, həm clock, həm watch deməkdir. İngiliscədə hour müddətdir: one hour. Divar saatı clock, qol saatı watch adlanır." },
+    "noteAz": "hour sözündə h oxunmur: «auır». Ona görə «an hour» deyirik, «a hour» yox.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-month", "kind": "word", "lemma": "month", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/mʌnθ/", "uk": "/mʌnθ/" },
+    "respellAz": { "us": "manθ" },
+    "forms": { "plural": "months" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ay"],
+        "examples": [
+          { "id": "eg-month-1", "en": "Last month Leyla was in Ganja.", "az": "Keçən ay Leyla Gəncədə idi.", "highlight": "month", "cefr": "A1" },
+          { "id": "eg-month-2", "en": "There are twelve months in a year.", "az": "İldə on iki ay var.", "highlight": "months", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["last month", "this month", "every month"],
+    "noteAz": "month sözünün sonunda th səsi var: dilini dişlərin arasına qoy. «mans» demə.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-noon", "kind": "word", "lemma": "noon", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/nuːn/", "uk": "/nuːn/" },
+    "respellAz": { "us": "nuun" },
+    "senses": [
+      { "n": 1, "meaningAz": ["günorta"],
+        "examples": [
+          { "id": "eg-noon-1", "en": "We were at the cafe at noon.", "az": "Biz günorta kafedə idik.", "highlight": "noon", "cefr": "A1" },
+          { "id": "eg-noon-2", "en": "It was noon, and I was hungry.", "az": "Günorta idi, mən isə ac idim.", "highlight": "noon", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["at noon", "before noon", "after noon"],
+    "image": { "kind": "emoji", "value": "1f55b", "altAz": "on ikini göstərən saat" },
+    "noteAz": "noon gündüz saat on ikidir. Gecə saat on iki üçün midnight sözü işlənir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-midnight", "kind": "word", "lemma": "midnight", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmɪdnaɪt/", "uk": "/ˈmɪdnaɪt/" },
+    "respellAz": { "us": "ˈmidnayt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gecə yarısı"],
+        "examples": [
+          { "id": "eg-midnight-1", "en": "The lights were off at midnight.", "az": "Gecə yarısı işıq yox idi.", "highlight": "midnight", "cefr": "A1" },
+          { "id": "eg-midnight-2", "en": "Kamran was in bed at midnight.", "az": "Kamran gecə yarısı yataqda idi.", "highlight": "midnight", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["at midnight", "before midnight", "after midnight"],
+    "image": { "kind": "emoji", "value": "1f303", "altAz": "ulduzlu gecə şəhəri" },
+    "noteAz": "midnight = mid (orta) + night (gecə). Vurğu birinci hecadadır: MID-night. gh səsi oxunmur.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-party", "kind": "word", "lemma": "party", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈpɑːrti/", "uk": "/ˈpɑːti/" },
+    "respellAz": { "us": "ˈpaarti", "uk": "ˈpaati" },
+    "forms": { "plural": "parties" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məclis", "şənlik"],
+        "examples": [
+          { "id": "eg-party-1", "en": "Leyla was at a party on Saturday.", "az": "Leyla şənbə günü bir məclisdə idi.", "highlight": "party", "cefr": "A1" },
+          { "id": "eg-party-2", "en": "The party was great!", "az": "Məclis əla idi!", "highlight": "party", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a birthday party", "at a party", "a great party"],
+    "image": { "kind": "emoji", "value": "1f389", "altAz": "konfeti saçan şənlik" },
+    "falseFriend": { "trapAz": "parti", "noteAz": "party «parti» kimi səslənir, amma burada şənlik, məclis deməkdir: a birthday party." },
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wedding", "kind": "word", "lemma": "wedding", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈwɛdɪŋ/", "uk": "/ˈwɛdɪŋ/" },
+    "respellAz": { "us": "ˈwediŋ" },
+    "forms": { "plural": "weddings" },
+    "senses": [
+      { "n": 1, "meaningAz": ["toy", "nikah mərasimi"],
+        "examples": [
+          { "id": "eg-wedding-1", "en": "Leyla and Nene were at a wedding.", "az": "Leyla və Nənə bir toyda idilər.", "highlight": "wedding", "cefr": "A1" },
+          { "id": "eg-wedding-2", "en": "The wedding was on Saturday.", "az": "Toy şənbə günü idi.", "highlight": "wedding", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a wedding party", "at a wedding", "a big wedding"],
+    "image": { "kind": "emoji", "value": "1f492", "altAz": "ürək işarəli toy binası" },
+    "noteAz": "w səsində dodaqlar yumru olur: «wediŋ». v kimi demə.",
+    "themes": ["culture", "people"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-great", "kind": "word", "lemma": "great", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ɡreɪt/", "uk": "/ɡreɪt/" },
+    "respellAz": { "us": "qreyt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əla", "çox yaxşı"],
+        "examples": [
+          { "id": "eg-great-1", "en": "The wedding was great!", "az": "Toy əla idi!", "highlight": "great", "cefr": "A1" },
+          { "id": "eg-great-2", "en": "How was the concert? It was great!", "az": "Konsert necə idi? Əla idi!", "highlight": "great", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["bad"],
+    "collocations": ["a great day", "great music", "It was great!"],
+    "noteAz": "great «qreyt» kimi oxunur: ea burada «ey» səsidir, «i» yox.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bad", "kind": "word", "lemma": "bad", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/bæd/", "uk": "/bæd/" },
+    "respellAz": { "us": "bəd" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pis"],
+        "examples": [
+          { "id": "eg-bad-1", "en": "It was a bad day.", "az": "Pis gün idi.", "highlight": "bad", "cefr": "A1" },
+          { "id": "eg-bad-2", "en": "The music was bad, but the party was great.", "az": "Musiqi pis idi, amma məclis əla idi.", "highlight": "bad", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["good"],
+    "collocations": ["a bad day", "bad music", "not bad"],
+    "noteAz": "bad «bəd» kimi oxunur. «Bədbəxt» sözündəki «bəd» də «pis» deməkdir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-elevator", "kind": "word", "lemma": "elevator", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɛləveɪtər/", "uk": "/ˈɛlɪveɪtə/" },
+    "respellAz": { "us": "ˈelıveytır", "uk": "ˈeliveytı" },
+    "forms": { "plural": "elevators" },
+    "senses": [
+      { "n": 1, "meaningAz": ["lift"],
+        "usukNote": "Amerikada elevator, Britaniyada lift deyirlər (bizdəki kimi).",
+        "examples": [
+          { "id": "eg-elevator-1", "en": "Kamran was in the elevator.", "az": "Kamran liftdə idi.", "highlight": "elevator", "cefr": "A1" },
+          { "id": "eg-elevator-2", "en": "The elevator was dark.", "az": "Lift qaranlıq idi.", "highlight": "elevator", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the elevator", "elevator door", "a small elevator"],
+    "image": { "kind": "emoji", "value": "1f6d7", "altAz": "lift" },
+    "noteAz": "Vurğu birinci hecadadır: EL-i-vey-tır. Hecalar: el-e-va-tor.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-balcony", "kind": "word", "lemma": "balcony", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈbælkəni/", "uk": "/ˈbælkəni/" },
+    "respellAz": { "us": "ˈbəlkıni" },
+    "forms": { "plural": "balconies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["balkon"],
+        "examples": [
+          { "id": "eg-balcony-1", "en": "Leyla was on the balcony.", "az": "Leyla balkonda idi.", "highlight": "balcony", "cefr": "A1" },
+          { "id": "eg-balcony-2", "en": "We were on the balcony at nine.", "az": "Biz saat doqquzda balkonda idik.", "highlight": "balcony", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on the balcony", "a small balcony", "balcony door"],
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: BAL-kı-ni. Azərbaycanca «balkon» sözündə vurğu sondadır.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-stairs", "kind": "word", "lemma": "stairs", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/stɛrz/", "uk": "/steəz/" },
+    "respellAz": { "us": "sterz", "uk": "steəz" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pilləkən"],
+        "examples": [
+          { "id": "eg-stairs-1", "en": "The stairs were dark.", "az": "Pilləkən qaranlıq idi.", "highlight": "stairs", "cefr": "A1" },
+          { "id": "eg-stairs-2", "en": "I was on the stairs at nine.", "az": "Saat doqquzda pilləkəndə idim.", "highlight": "stairs", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on the stairs", "dark stairs", "long stairs"],
+    "noteAz": "stairs cəm sözdür: The stairs were dark. Azərbaycanca «pilləkən» tək olsa da, burada were işlənir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-yard", "kind": "word", "lemma": "yard", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/jɑːrd/", "uk": "/jɑːd/" },
+    "respellAz": { "us": "yaard", "uk": "yaad" },
+    "forms": { "plural": "yards" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həyət"],
+        "examples": [
+          { "id": "eg-yard-1", "en": "Leyla and Nene were in the yard.", "az": "Leyla və Nənə həyətdə idilər.", "highlight": "yard", "cefr": "A1" },
+          { "id": "eg-yard-2", "en": "We were in the yard at six.", "az": "Biz saat altıda həyətdə idik.", "highlight": "yard", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the yard", "a small yard", "the yard door"],
+    "noteAz": "yard evin və ya binanın həyətidir: in the yard.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-garden", "kind": "word", "lemma": "garden", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈɡɑːrdən/", "uk": "/ˈɡɑːdən/" },
+    "respellAz": { "us": "ˈqaardın", "uk": "ˈqaadın" },
+    "forms": { "plural": "gardens" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bağ", "bağça"],
+        "examples": [
+          { "id": "eg-garden-1", "en": "Nene was in the garden.", "az": "Nənə bağda idi.", "highlight": "garden", "cefr": "A1" },
+          { "id": "eg-garden-2", "en": "The garden was green.", "az": "Bağ yaşıl idi.", "highlight": "garden", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the garden", "a small garden", "a green garden"],
+    "image": { "kind": "emoji", "value": "1f3e1", "altAz": "bağı olan ev" },
+    "noteAz": "Vurğu birinci hecadadır: GAR-dn. Sonuncu heca zəifdir və vurğu almır.",
+    "themes": ["home", "nature"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-outage", "kind": "word", "lemma": "outage", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈaʊtɪdʒ/", "uk": "/ˈaʊtɪdʒ/" },
+    "respellAz": { "us": "ˈautic" },
+    "forms": { "plural": "outages" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kəsinti", "işıq kəsintisi"],
+        "examples": [
+          { "id": "eg-outage-1", "en": "There was an outage last night.", "az": "Dünən gecə işıq kəsintisi oldu.", "highlight": "outage", "cefr": "A1" },
+          { "id": "eg-outage-2", "en": "The internet was off during the outage.", "az": "Kəsinti zamanı internet yox idi.", "highlight": "outage", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a power outage", "an internet outage", "during the outage"],
+    "noteAz": "outage işığın və ya internetin dayanmasıdır. Vurğu birinci hecadadır: OUT-ij.",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-light", "kind": "word", "lemma": "light", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/laɪt/", "uk": "/laɪt/" },
+    "respellAz": { "us": "layt" },
+    "forms": { "plural": "lights" },
+    "senses": [
+      { "n": 1, "meaningAz": ["işıq"],
+        "examples": [
+          { "id": "eg-light-1", "en": "The light was on in the kitchen.", "az": "Mətbəxdə işıq yanırdı.", "highlight": "light", "cefr": "A1" },
+          { "id": "eg-light-2", "en": "The lights were off at nine.", "az": "Saat doqquzda işıq yox idi.", "highlight": "lights", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["dark"],
+    "collocations": ["the light is on", "turn on the light", "lights off"],
+    "image": { "kind": "emoji", "value": "1f4a1", "altAz": "yanan lampa" },
+    "noteAz": "light «yüngül» mənasında da işlənir, amma bu dərsdə «işıq» deməkdir. gh səsi oxunmur.",
+    "themes": ["home"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dark", "kind": "word", "lemma": "dark", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/dɑːrk/", "uk": "/dɑːk/" },
+    "respellAz": { "us": "daark", "uk": "daak" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qaranlıq"],
+        "examples": [
+          { "id": "eg-dark-1", "en": "It was dark in the elevator.", "az": "Liftdə qaranlıq idi.", "highlight": "dark", "cefr": "A1" },
+          { "id": "eg-dark-2", "en": "It wasn't dark in the kitchen.", "az": "Mətbəxdə qaranlıq deyildi.", "highlight": "dark", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["light"],
+    "collocations": ["a dark room", "in the dark", "very dark"],
+    "noteAz": "dark həm də tünd rəngi bildirir: dark blue («tünd mavi»).",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sad", "kind": "word", "lemma": "sad", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/sæd/", "uk": "/sæd/" },
+    "respellAz": { "us": "səd" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kədərli", "qəmgin"],
+        "examples": [
+          { "id": "eg-sad-1", "en": "Leyla was sad yesterday.", "az": "Leyla dünən kədərli idi.", "highlight": "sad", "cefr": "A1" },
+          { "id": "eg-sad-2", "en": "I wasn't sad. I was tired.", "az": "Mən kədərli deyildim. Yorğun idim.", "highlight": "sad", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["happy"],
+    "collocations": ["a sad song", "sad music", "very sad"],
+    "image": { "kind": "emoji", "value": "1f622", "altAz": "ağlayan üz" },
+    "noteAz": "sad sifətdir, ona görə yanında was / were lazımdır: I was sad. «I sad» deyilmir.",
+    "themes": ["people"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-afraid", "kind": "word", "lemma": "afraid", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/əˈfreɪd/", "uk": "/əˈfreɪd/" },
+    "respellAz": { "us": "ıˈfreyd" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qorxan", "qorxmuş"],
+        "examples": [
+          { "id": "eg-afraid-1", "en": "I wasn't afraid.", "az": "Mən qorxmurdum.", "highlight": "afraid", "cefr": "A1" },
+          { "id": "eg-afraid-2", "en": "Nene wasn't afraid of the dark.", "az": "Nənə qaranlıqdan qorxmurdu.", "highlight": "afraid", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["afraid of the dark", "not afraid", "very afraid"],
+    "image": { "kind": "emoji", "value": "1f628", "altAz": "qorxmuş üz" },
+    "noteAz": "«Qorxmaq» feildir, afraid isə sifətdir: I was afraid. «Nədən?» sualı of ilə gəlir: afraid of the dark.",
+    "themes": ["people"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-alone", "kind": "word", "lemma": "alone", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/əˈloʊn/", "uk": "/əˈləʊn/" },
+    "respellAz": { "us": "ıˈloun" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tək", "təkbaşına"],
+        "examples": [
+          { "id": "eg-alone-1", "en": "Kamran was alone in the elevator.", "az": "Kamran liftdə tək idi.", "highlight": "alone", "cefr": "A1" },
+          { "id": "eg-alone-2", "en": "Were you alone yesterday?", "az": "Dünən tək idin?", "highlight": "alone", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["alone at home", "not alone", "alone in the dark"],
+    "noteAz": "alone sadəcə «yanında heç kim yox» deməkdir. Kədərli olmaq demək deyil.",
+    "themes": ["people"],
+    "introducedIn": "u-a1-15",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

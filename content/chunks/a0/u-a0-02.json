@@ -1,0 +1,88 @@
+[
+  {
+    "id": "ch-whats-your-name", "kind": "chunk", "text": "What's your name?", "meaningAz": "Adın nədir?",
+    "function": "ask-name", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-whats-your-name-1", "en": "What's your name? Leyla.", "az": "Adın nədir? Leyla.", "highlight": "What's your name?" }
+    ],
+    "themes": ["people", "study"], "introducedIn": "u-a0-02", "ipaHint": "wʌts jɔːr neɪm"
+  },
+  {
+    "id": "ch-how-do-you-spell-it", "kind": "chunk", "text": "How do you spell it?", "meaningAz": "Bu necə yazılır?",
+    "function": "ask-spelling", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-how-do-you-spell-it-1", "en": "How do you spell it? L-E-Y-L-A.", "az": "Bu necə yazılır? L-E-Y-L-A.", "highlight": "How do you spell it?" }
+    ],
+    "themes": ["study", "people"], "introducedIn": "u-a0-02", "ipaHint": "haʊ du ju spel ɪt"
+  },
+  {
+    "id": "ch-its-spelled", "kind": "chunk", "text": "It's spelled K-A-M-R-A-N.", "meaningAz": "Belə yazılır: K-A-M-R-A-N.",
+    "function": "spell-name", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "name", "examples": ["K-A-M-R-A-N", "L-E-Y-L-A", "M-A-double M-A-D-O-V"] }],
+    "examples": [
+      { "id": "eg-its-spelled-1", "en": "It's spelled L-E-Y-L-A.", "az": "Belə yazılır: L-E-Y-L-A.", "highlight": "It's spelled" }
+    ],
+    "themes": ["study", "people"], "introducedIn": "u-a0-02"
+  },
+  {
+    "id": "ch-can-you-spell-it", "kind": "chunk", "text": "Can you spell it?", "meaningAz": "Hərf-hərf deyə bilərsən?",
+    "function": "ask-spell-out", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-can-you-spell-it-1", "en": "Can you spell it, Kamran?", "az": "Hərf-hərf deyə bilərsən, Kamran?", "highlight": "Can you spell it" }
+    ],
+    "themes": ["study", "people"], "introducedIn": "u-a0-02", "ipaHint": "kən ju spel ɪt"
+  },
+  {
+    "id": "ch-is-it-w-or-v", "kind": "chunk", "text": "Is it W or V?", "meaningAz": "W, yoxsa V?",
+    "function": "check-letter", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-is-it-w-or-v-1", "en": "Is it W or V? V.", "az": "W, yoxsa V? V.", "highlight": "Is it W or V?" }
+    ],
+    "themes": ["study"], "introducedIn": "u-a0-02"
+  },
+  {
+    "id": "ch-v-as-in-van", "kind": "chunk", "text": "V as in van.", "meaningAz": "V, «van» sözündəki V.",
+    "function": "clarify-letter", "register": "neutral", "cefr": "A0",
+    "slots": [
+      { "name": "letter", "examples": ["V", "W"] },
+      { "name": "word", "examples": ["van", "water"] }
+    ],
+    "examples": [
+      { "id": "eg-v-as-in-van-1", "en": "W as in water.", "az": "W, «water» sözündəki W.", "highlight": "W as in water" }
+    ],
+    "themes": ["study"], "introducedIn": "u-a0-02"
+  },
+  {
+    "id": "ch-whats-your-phone-number", "kind": "chunk", "text": "What's your phone number?", "meaningAz": "Telefon nömrən nədir?",
+    "function": "ask-phone-number", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-whats-your-phone-number-1", "en": "Leyla, what's your phone number?", "az": "Leyla, telefon nömrən nədir?", "highlight": "what's your phone number?" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a0-02", "ipaHint": "wʌts jɔːr foʊn ˈnʌmbər"
+  },
+  {
+    "id": "ch-my-number-is", "kind": "chunk", "text": "My number is five five five.", "meaningAz": "Nömrəm 5 5 5.",
+    "function": "give-phone-number", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "digits", "examples": ["five five five", "seven zero one", "two four six"] }],
+    "examples": [
+      { "id": "eg-my-number-is-1", "en": "My number is seven zero one.", "az": "Nömrəm 7 0 1.", "highlight": "My number is" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a0-02"
+  },
+  {
+    "id": "ch-can-you-say-it-again", "kind": "chunk", "text": "Can you say it again?", "meaningAz": "Bir daha deyə bilərsən?",
+    "function": "ask-repeat", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-can-you-say-it-again-1", "en": "Can you say it again, Leyla?", "az": "Bir daha deyə bilərsən, Leyla?", "highlight": "Can you say it again" }
+    ],
+    "themes": ["daily", "study"], "introducedIn": "u-a0-02", "ipaHint": "kən ju seɪ ɪt əˈɡen"
+  },
+  {
+    "id": "ch-call-me", "kind": "chunk", "text": "Call me!", "meaningAz": "Mənə zəng et!",
+    "function": "ask-call", "register": "informal", "cefr": "A0",
+    "examples": [
+      { "id": "eg-call-me-1", "en": "My number is five five five. Call me!", "az": "Nömrəm 5 5 5. Mənə zəng et!", "highlight": "Call me!" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a0-02"
+  }
+]

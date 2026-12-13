@@ -1,0 +1,566 @@
+[
+  {
+    "id": "pl-a2-001",
+    "level": "A2",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a2-001",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-improve#1"
+      ],
+      "difficulty": 3,
+      "explainAz": "improve sözü «yaxşılaşdırmaq» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "improve",
+      "answer": true,
+      "refId": "w-improve"
+    }
+  },
+  {
+    "id": "pl-a2-002",
+    "level": "A2",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a2-002",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-suggest#1"
+      ],
+      "difficulty": 3,
+      "explainAz": "suggest sözü «təklif etmək» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "suggest",
+      "answer": true,
+      "refId": "w-suggest"
+    }
+  },
+  {
+    "id": "pl-a2-003",
+    "level": "A2",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a2-003",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-advice#1"
+      ],
+      "difficulty": 3,
+      "explainAz": "advice sözü «məsləhət» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "advice",
+      "answer": true,
+      "refId": "w-advice"
+    }
+  },
+  {
+    "id": "pl-a2-004",
+    "level": "A2",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a2-004",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-reduce#1"
+      ],
+      "difficulty": 3,
+      "explainAz": "reduce sözü «azaltmaq» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "reduce",
+      "answer": true,
+      "refId": "w-reduce"
+    }
+  },
+  {
+    "id": "pl-a2-005",
+    "level": "A2",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a2-005",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-although#1"
+      ],
+      "difficulty": 3,
+      "explainAz": "although sözü «baxmayaraq ki» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "although",
+      "answer": true,
+      "refId": "w-although"
+    }
+  },
+  {
+    "id": "pl-a2-006",
+    "level": "A2",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a2-006",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-experience#1"
+      ],
+      "difficulty": 3,
+      "explainAz": "experience sözü «təcrübə» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "experience",
+      "answer": true,
+      "refId": "w-experience"
+    }
+  },
+  {
+    "id": "pl-a2-007",
+    "level": "A2",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a2-007",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-serious#1"
+      ],
+      "difficulty": 3,
+      "explainAz": "serious sözü «ciddi» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "serious",
+      "answer": true,
+      "refId": "w-serious"
+    }
+  },
+  {
+    "id": "pl-a2-008",
+    "level": "A2",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a2-008",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-snirkle"
+      ],
+      "difficulty": 3,
+      "explainAz": "snirkle ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "snirkle",
+      "answer": false,
+      "refId": "pseudo-snirkle"
+    }
+  },
+  {
+    "id": "pl-a2-009",
+    "level": "A2",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a2-009",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-blorpet"
+      ],
+      "difficulty": 3,
+      "explainAz": "blorpet ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "blorpet",
+      "answer": false,
+      "refId": "pseudo-blorpet"
+    }
+  },
+  {
+    "id": "pl-a2-010",
+    "level": "A2",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a2-010",
+      "cefr": "A2",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-kressle"
+      ],
+      "difficulty": 3,
+      "explainAz": "kressle ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "kressle",
+      "answer": false,
+      "refId": "pseudo-kressle"
+    }
+  },
+  {
+    "id": "pl-a2-011",
+    "level": "A2",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a2-011",
+      "cefr": "A2",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a2-placement-1"
+      ],
+      "difficulty": 3,
+      "explainAz": "«Last year» ilə keçmiş zaman, yəni «went» işlənir.",
+      "type": "cloze-choice",
+      "before": "I ",
+      "after": " to London last year.",
+      "options": [
+        "went",
+        "have gone",
+        "go"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a2-012",
+    "level": "A2",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a2-012",
+      "cefr": "A2",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a2-placement-2"
+      ],
+      "difficulty": 3,
+      "explainAz": "«If» şərt cümləsində nəticə «will» ilə deyilir.",
+      "type": "cloze-choice",
+      "before": "If it rains, we ",
+      "after": " at home.",
+      "options": [
+        "stayed",
+        "stay",
+        "will stay"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a2-013",
+    "level": "A2",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a2-013",
+      "cefr": "A2",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a2-placement-3"
+      ],
+      "difficulty": 3,
+      "explainAz": "«Than» ilə müqayisə «-er» şəkilçisi ilə qurulur.",
+      "type": "cloze-choice",
+      "before": "She is ",
+      "after": " than her sister.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a2-014",
+    "level": "A2",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a2-014",
+      "cefr": "A2",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a2-placement-4"
+      ],
+      "difficulty": 3,
+      "explainAz": "Başlanğıc nöqtəsi ilə «since» işlənir.",
+      "type": "cloze-choice",
+      "before": "I have lived here ",
+      "after": " 2019.",
+      "options": [
+        "since",
+        "during",
+        "for"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a2-015",
+    "level": "A2",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a2-015",
+      "cefr": "A2",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a2-placement-5"
+      ],
+      "difficulty": 3,
+      "explainAz": "Başqa hadisə zamanı davam edən hərəkət «was watching» ilə deyilir.",
+      "type": "cloze-choice",
+      "before": "He ",
+      "after": " TV when I called.",
+      "options": [
+        "watches",
+        "watched",
+        "was watching"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a2-016",
+    "level": "A2",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a2-016",
+      "cefr": "A2",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a2-placement-6"
+      ],
+      "difficulty": 3,
+      "explainAz": "Qanunla tələb olunan şey üçün «must» işlənir.",
+      "type": "cloze-choice",
+      "before": "You ",
+      "after": " wear a seat belt. It is the law.",
+      "options": [
+        "might",
+        "must",
+        "can"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a2-017",
+    "level": "A2",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a2-017",
+      "cefr": "A2",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a2-1"
+      ],
+      "difficulty": 3,
+      "explainAz": "Yeni işdə ilk vaxtlar həmkarlar kömək etdi.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "Last month I started a new job in a software company. At first it was difficult, but my colleagues helped me a lot. What helped the writer at first?"
+      },
+      "options": [
+        "Müdir",
+        "Kurs",
+        "Həmkarlar"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a2-018",
+    "level": "A2",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a2-018",
+      "cefr": "A2",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a2-2"
+      ],
+      "difficulty": 3,
+      "explainAz": "Qatar heç kimi gözləmir, ona görə yazıçı stansiyaya tez gəlir.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "The train to Tbilisi leaves at six thirty and it never waits. So I always arrive at the station early. Why does the writer arrive early?"
+      },
+      "options": [
+        "Bilet ucuzdur",
+        "Qatar heç kimi gözləmir",
+        "Stansiya uzaqdır"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a2-019",
+    "level": "A2",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a2-019",
+      "cefr": "A2",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a2-3"
+      ],
+      "difficulty": 3,
+      "explainAz": "Problem səhər yeməyinin çox erkən olması idi.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "Although the hotel was cheap, the room was clean and quiet. We only had one problem: breakfast was too early. What was the problem?"
+      },
+      "options": [
+        "Səhər yeməyi çox erkən idi",
+        "Otaq səs-küylü idi",
+        "Otel bahalı idi"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a2-020",
+    "level": "A2",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a2-020",
+      "cefr": "A2",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a2-4"
+      ],
+      "difficulty": 3,
+      "explainAz": "Mətndə deyilir ki, böyüklər hər gün məşq etsələr, daha tez öyrənə bilərlər.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "Many people think that learning a language is easy for children. Actually, adults can learn faster if they practise every day. Who can learn faster if they practise daily?"
+      },
+      "options": [
+        "Uşaqlar",
+        "Müəllimlər",
+        "Böyüklər"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a2-021",
+    "level": "A2",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a2-021",
+      "cefr": "A2",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a2-1"
+      ],
+      "difficulty": 3,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "I'm afraid the flight has been delayed.",
+      "options": [
+        "The flight is on time.",
+        "The flight has been cancelled.",
+        "The flight has been delayed."
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a2-022",
+    "level": "A2",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a2-022",
+      "cefr": "A2",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a2-2"
+      ],
+      "difficulty": 3,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "If you hurry, you can still catch the nine o'clock train.",
+      "options": [
+        "The train has already left.",
+        "You can still catch the train.",
+        "You must wait for the next train."
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a2-023",
+    "level": "A2",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a2-023",
+      "cefr": "A2",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a2-3"
+      ],
+      "difficulty": 3,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "I used to play football every weekend, but now I prefer swimming.",
+      "options": [
+        "He now plays football every weekend.",
+        "He never played football.",
+        "He now prefers swimming."
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a2-024",
+    "level": "A2",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a2-024",
+      "cefr": "A2",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a2-4"
+      ],
+      "difficulty": 3,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "Could you tell me how to get to the post office?",
+      "options": [
+        "The speaker offers help.",
+        "The speaker asks for directions.",
+        "The speaker wants to buy stamps."
+      ],
+      "answer": 1
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "id": "st-a1-12", "level": "A1", "unitId": "u-a1-12", "episode": 12,
+  "titleEn": "The Big Call", "titleAz": "Böyük zəng",
+  "characters": ["narrator", "kamran", "hannah", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, nine in the morning; Kamran sits at his desk with the laptop open; Hannah is on the screen", "characters": ["kamran", "hannah"], "mood": "nervous", "altAz": "Bakıda səhər saat doqquzdur. Kamran iş masasının arxasında oturub, noutbuku açıqdır. Ekranda Hannah görünür." },
+      "paragraphs": [
+        { "id": "st-a1-12-p1", "speaker": "narrator", "en": "It's nine o'clock. Kamran has a big call today.", "az": "Saat doqquzdur. Kamranın bu gün vacib zəngi var." },
+        { "id": "st-a1-12-p2", "speaker": "narrator", "en": "He's sitting at his desk. He's nervous.", "az": "O, iş masasının arxasında oturub. Həyəcanlıdır." },
+        { "id": "st-a1-12-p3", "speaker": "hannah", "en": "Good morning, Kamran! Are you ready?", "az": "Sabahın xeyir, Kamran! Hazırsan?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran talks and waves his hands, but the microphone icon on the screen is crossed out; Hannah points at it", "characters": ["kamran", "hannah"], "mood": "funny", "altAz": "Kamran danışır və əl-qol atır, amma ekranda mikrofon işarəsinin üstündən xətt çəkilib. Hannah həmin işarəni göstərir." },
+      "paragraphs": [
+        { "id": "st-a1-12-p4", "speaker": "narrator", "en": "Kamran is talking, but there is no sound.", "az": "Kamran danışır, amma səs yoxdur." },
+        { "id": "st-a1-12-p5", "speaker": "hannah", "en": "Kamran, you're on mute!", "az": "Kamran, mikrofonun bağlıdır!" },
+        { "id": "st-a1-12-p6", "speaker": "kamran", "en": "Sorry! One minute, please.", "az": "Bağışla! Bir dəqiqə, zəhmət olmasa." },
+        { "id": "st-a1-12-p7", "speaker": "narrator", "en": "He isn't talking now. He's turning on his microphone.", "az": "O, indi danışmır. Mikrofonunu açır." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; the door behind Kamran is open; in the kitchen Leyla wears headphones and sings, music notes float in the air", "characters": ["kamran", "hannah", "leyla"], "mood": "playful", "altAz": "Kamranın arxasındakı qapı açıqdır. Mətbəxdə Leyla qulaqlıqla mahnı oxuyur, havada musiqi notları uçuşur." },
+      "paragraphs": [
+        { "id": "st-a1-12-p8", "speaker": "hannah", "en": "Now the sound is OK. Who is singing?", "az": "İndi səs yaxşıdır. Kim mahnı oxuyur?" },
+        { "id": "st-a1-12-p9", "speaker": "kamran", "en": "That's Leyla. She's working in the kitchen.", "az": "Bu, Leyladır. O, mətbəxdə işləyir." },
+        { "id": "st-a1-12-p10", "speaker": "hannah", "en": "Working? She isn't working. She's singing!", "az": "İşləyir? O, işləmir, mahnı oxuyur!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Nene stands behind Kamran with a big spoon and waves at the camera; Kamran covers his eyes; Hannah laughs", "characters": ["kamran", "hannah", "nene"], "mood": "happy", "altAz": "Nənə Kamranın arxasında durub, əlindəki böyük qaşıqla kameraya əl yelləyir. Kamran gözlərini əli ilə örtüb, Hannah isə gülür." },
+      "paragraphs": [
+        { "id": "st-a1-12-p11", "speaker": "hannah", "en": "Hello, Nene! What is she doing, Kamran?", "az": "Salam, Nənə! O, nə edir, Kamran?" },
+        { "id": "st-a1-12-p12", "speaker": "kamran", "en": "She usually cooks dinner at six. Today she's cooking at nine!", "az": "O, adətən şam yeməyini saat altıda bişirir. Bu gün isə doqquzda bişirir!" },
+        { "id": "st-a1-12-p13", "speaker": "narrator", "en": "Nene isn't listening. She's waving at the camera.", "az": "Nənə qulaq asmır. O, kameraya əl yelləyir." },
+        { "id": "st-a1-12-p14", "speaker": "narrator", "en": "Hannah is laughing. Kamran is smiling.", "az": "Hannah gülür. Kamran gülümsəyir." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-12-001", "ex-a1-12-026", "ex-a1-12-027"],
+  "newWordIds": ["w-ready", "w-nervous", "w-sit", "w-talk", "w-mute", "w-minute", "w-microphone", "w-turn-on", "w-now", "w-wave", "w-laugh", "w-smile"],
+  "targetForms": ["Are you ready", "is talking", "He isn't talking", "Who is singing", "What is she doing", "usually cooks", "she's cooking", "is laughing"]
+}

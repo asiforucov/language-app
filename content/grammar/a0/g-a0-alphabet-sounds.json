@@ -1,0 +1,185 @@
+{
+  "id": "g-a0-alphabet-sounds",
+  "kind": "grammar",
+  "cefr": "A0",
+  "titleAz": "Hərflər: ad və səs",
+  "titleEn": "Letter names and sounds",
+  "summaryAz": "Hərfin adı ayrıdır, səsi ayrıdır: C «sii» adlanır, amma cat sözündə «k» eşidilir. Beş sait hərfin isə qısa və uzun səsi var.",
+  "discovery": {
+    "examples": [
+      { "en": "cat", "az": "pişik", "highlight": ["c"] },
+      { "en": "hello", "az": "salam", "highlight": ["h"] },
+      { "en": "good", "az": "yaxşı", "highlight": ["g"] },
+      { "en": "word", "az": "söz", "highlight": ["w"] }
+    ],
+    "questionAz": "Bu sözlər C, H, G və W hərfləri ilə başlayır. Hərflərin adları: «sii», «eyç», «cii», «dabılyuu». Sözün əvvəlindəki səs hərfin adı ilə eynidirmi?",
+    "answerAz": "Yox. C hərfinin adı «sii» olsa da, cat sözündə «k» eşidilir. Qalan hərflərdə də belədir. Ad bir şeydir, səs başqa şey."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Hər hərfin iki tərəfi var: **adı** və **səsi**. Ad: əlifbanı sadalayanda dediyin söz. Səs: hərfin söz içində verdiyi səs."
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycan əlifbasında hərfin adı səsinə yaxındır. İngiliscədə çox vaxt belə deyil: **C** «sii» adlanır, amma *cat* sözündə «k» kimi oxunur."
+    },
+    {
+      "kind": "p",
+      "textAz": "Bu on hərfin ingiliscə adı səni təəccübləndirə bilər, çünki Azərbaycan əlifbasındakı adlara bənzəmir. Əzbərlə:"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**A** = «ey»",
+        "**E** = «ii»",
+        "**I** = «ay»",
+        "**C** = «sii»",
+        "**G** = «cii»",
+        "**H** = «eyç»",
+        "**J** = «cey»",
+        "**Q** = «kyuu»",
+        "**W** = «dabılyuu»",
+        "**Y** = «way»"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Beş sait hərfin (**A, E, I, O, U**) hər birinin iki səsi var: qısa və uzun. Uzun səs hərfin öz adıdır."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**A**: qısa *cat* (kət), uzun *name* (neym)",
+        "**E**: qısa *yes* (yes), uzun *eat* (iit)",
+        "**I**: qısa *ship* (şip), uzun *hi* (hay)",
+        "**O**: qısa *hot* (ABŞ: haat, Britaniya: hot), uzun *no* (nou)",
+        "**U**: qısa *cup* (kap), uzun *use* (yuuz)"
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "**a** hərfi *cat* sözündə Azərbaycan «ə» səsinə çox yaxındır: kət. Bu səsi artıq bilirsən."
+    },
+    {
+      "kind": "p",
+      "textAz": "Qısa və uzun səs sözün mənasını dəyişir: *ship* (şip) gəmidir, *sheep* (şiip) qoyundur. Azərbaycan dilində belə fərq yoxdur. Uzun «ii» səsində dodaqlarını gülümsəyən kimi yana çək və səsi bir az uzat."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Diqqət: ingiliscə **c** hərfi Azərbaycan «c» səsini vermir. *cat* sözündə «k», *city* sözündə «s» eşidilir. Azərbaycan «c» səsini ingiliscə **j** hərfi yazır: *jazz* (cəz)."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Bəzi hərf adları real ingilis sözləri ilə eyni oxunur: **C** = *see* (görmək), **I** = *eye* (göz), **T** = *tea* (çay), **U** = *you* (sən), **Y** = *why* (niyə)."
+    },
+    {
+      "kind": "example",
+      "en": "A ship, not a sheep!",
+      "az": "Gəmi, qoyun yox!",
+      "highlight": "ship"
+    }
+  ],
+  "forms": {
+    "caption": "İngilis əlifbası: ad, səs və nümunə",
+    "columns": ["Hərf", "Adı", "Səsi", "Nümunə"],
+    "rows": [
+      ["A a", "ey", "ə", "alphabet"],
+      ["B b", "bii", "b", "bye"],
+      ["C c", "sii", "k (bəzən s)", "cat (city)"],
+      ["D d", "dii", "d", "day"],
+      ["E e", "ii", "e", "egg"],
+      ["F f", "ef", "f", "film"],
+      ["G g", "cii", "q (bəzən c)", "good (gym)"],
+      ["H h", "eyç", "h", "hello"],
+      ["I i", "ay", "i", "internet"],
+      ["J j", "cey", "c", "jazz"],
+      ["K k", "key", "k", "kilo"],
+      ["L l", "el", "l", "letter"],
+      ["M m", "em", "m", "music"],
+      ["N n", "en", "n", "night"],
+      ["O o", "ou", "ou", "OK"],
+      ["P p", "pii", "p", "park"],
+      ["Q q", "kyuu", "kw", "queen"],
+      ["R r", "aar", "r", "radio"],
+      ["S s", "es", "s", "sound"],
+      ["T t", "tii", "t", "tea"],
+      ["U u", "yuu", "a", "up"],
+      ["V v", "vii", "v", "video"],
+      ["W w", "ˈdabılyuu", "w", "word"],
+      ["X x", "eks", "ks", "box"],
+      ["Y y", "way", "y", "yes"],
+      ["Z z", "zii (Britaniya: zed)", "z", "zoo"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "a, e, i",
+      "en": "A, E, I = ey, ii, ay",
+      "noteAz": "Üç sait hərfin ingiliscə adı Azərbaycan əlifbasındakı adlardan fərqlidir. A «ey», E «ii», I «ay» deyilir."
+    },
+    {
+      "az": "c: cavan",
+      "en": "j: jazz",
+      "noteAz": "Azərbaycan «c» səsini ingiliscə j hərfi yazır: jazz (cəz). C hərfi isə «k» və ya «s» verir: cat, city."
+    },
+    {
+      "az": "q: qara",
+      "en": "g: good",
+      "noteAz": "Azərbaycan «q» səsi ingiliscədə çox vaxt g hərfi ilə yazılır: good (qud). Q hərfi isə «kw» verir: queen."
+    },
+    {
+      "az": "x: xalça",
+      "en": "h: hello",
+      "noteAz": "İngiliscə h xırıltılı «x» deyil, yüngül nəfəsdir. Soyuq əllərini isidirmiş kimi üfür."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "cat = cət",
+      "right": "cat = kət",
+      "whyAz": "İngiliscə c hərfi Azərbaycan «c» səsini vermir. cat sözündə «k» eşidilir.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "ship = şiip",
+      "right": "ship = şip",
+      "whyAz": "Qısa «i» ilə uzun «ii» fərqli sözlər yaradır: şip gəmidir, şiip qoyundur.",
+      "tag": "sound-vowel-length"
+    },
+    {
+      "wrong": "I = i",
+      "right": "I = ay",
+      "whyAz": "İngiliscə I hərfi «ay» adlanır, Azərbaycan «i» kimi yox.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "E = e",
+      "right": "E = ii",
+      "whyAz": "E hərfi «ii» adlanır. Qısa «e» yalnız sözlərin içində eşidilir: yes, letter.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "W = vii",
+      "right": "W = dabılyuu",
+      "whyAz": "V «vii», W isə «dabılyuu» adlanır. W səsində dişlər dodağa toxunmur.",
+      "tag": "sound-w-v"
+    },
+    {
+      "wrong": "Good night! (axşam görüşəndə)",
+      "right": "Good evening!",
+      "whyAz": "Good night yalnız vidalaşanda deyilir. Axşam salamı «Good evening» olur.",
+      "tag": "vocabulary"
+    }
+  ],
+  "testYourselfIds": [
+    "ex-a0-01-012",
+    "ex-a0-01-014",
+    "ex-a0-01-015",
+    "ex-a0-01-017",
+    "ex-a0-01-020"
+  ],
+  "taughtIn": [
+    "u-a0-01"
+  ]
+}

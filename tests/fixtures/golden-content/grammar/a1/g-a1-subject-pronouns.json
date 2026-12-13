@@ -1,0 +1,112 @@
+{
+  "id": "g-a1-subject-pronouns",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Şəxs əvəzlikləri: I, you, he, she, it, we, they",
+  "titleEn": "Subject pronouns",
+  "summaryAz": "Azərbaycan dilindəki «o» ingiliscədə üç sözdür: kişi üçün he, qadın üçün she, əşya, yer və heyvan üçün it.",
+  "discovery": {
+    "examples": [
+      {
+        "en": "Kamran is a developer. He is from Baku.",
+        "az": "Kamran proqramçıdır. O, Bakıdandır.",
+        "highlight": [
+          "He"
+        ]
+      },
+      {
+        "en": "Leyla is a student. She is from Baku.",
+        "az": "Leyla tələbədir. O, Bakıdandır.",
+        "highlight": [
+          "She"
+        ]
+      },
+      {
+        "en": "Baku is a city. It is very big.",
+        "az": "Bakı şəhərdir. O, çox böyükdür.",
+        "highlight": [
+          "It"
+        ]
+      }
+    ],
+    "questionAz": "Azərbaycanca hər üç cümlədə «o» var. İngiliscədə niyə üç fərqli söz işlənir?",
+    "answerAz": "İngiliscədə «o» kimdən danışdığından asılıdır: kişi üçün he, qadın üçün she, əşya, yer və heyvan üçün it."
+  },
+  "rule": [
+    {
+      "kind": "list",
+      "itemsAz": [
+        "I: mən",
+        "you: sən, siz",
+        "he: o (kişi)",
+        "she: o (qadın)",
+        "it: o (əşya, heyvan, yer)",
+        "we: biz",
+        "they: onlar"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**you** həm «sən», həm də «siz» deməkdir. İngiliscədə hörmət sözlə yox, nəzakətli ifadələrlə göstərilir: please, could you…"
+    },
+    {
+      "kind": "p",
+      "textAz": "İngilis cümləsində əvəzlik **buraxılmır**. Azərbaycanca «Bakıdanam» deyə bilərik, ingiliscədə isə mütləq **I am from Baku.** deyirik."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Ən çox edilən səhv: qadın haqqında he demək. Danışmazdan əvvəl bir saniyə düşün: kişi, yoxsa qadın?"
+    }
+  ],
+  "diagram": {
+    "kind": "custom",
+    "params": {
+      "name": "o-splits-into-he-she-it"
+    }
+  },
+  "azContrast": [
+    {
+      "az": "Leyla? O, müəllimdir.",
+      "en": "Leyla? She is a teacher.",
+      "noteAz": "Azərbaycan dilində qrammatik cins yoxdur, ingiliscədə he və ya she seçmək lazımdır."
+    },
+    {
+      "az": "Bakıdanam.",
+      "en": "I am from Baku.",
+      "noteAz": "Azərbaycanca «mən» buraxıla bilər, ingiliscədə I mütləqdir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "My sister is a student. He is nice.",
+      "right": "My sister is a student. She is nice.",
+      "whyAz": "Bacı qadındır, ona görə she.",
+      "tag": "pronoun-gender"
+    },
+    {
+      "wrong": "Am from Baku.",
+      "right": "I am from Baku.",
+      "whyAz": "İngiliscədə əvəzlik buraxılmır.",
+      "tag": "other"
+    },
+    {
+      "wrong": "Baku is a city. She is big.",
+      "right": "Baku is a city. It is big.",
+      "whyAz": "Şəhər, əşya və heyvan üçün it işlənir.",
+      "tag": "pronoun-gender"
+    }
+  ],
+  "related": [
+    "g-a1-be-present"
+  ],
+  "testYourselfIds": [
+    "ex-a1-01-012",
+    "ex-a1-01-013",
+    "ex-a1-01-031",
+    "ex-a1-01-036",
+    "ex-a1-01-037"
+  ],
+  "taughtIn": [
+    "u-a1-01"
+  ]
+}

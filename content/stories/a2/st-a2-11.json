@@ -1,0 +1,65 @@
+{
+  "id": "st-a2-11", "level": "A2", "unitId": "u-a2-11", "episode": 11,
+  "titleEn": "The Pizza Link", "titleAz": "Pitsa linki",
+  "characters": ["narrator", "kamran", "marcus", "emma", "olivia"],
+  "pages": [
+    {
+      "scene": { "setting": "Friday morning, ten minutes before ten, at the door of the meeting room at Orbit Labs; Emma holds a long list, Marcus holds a coffee, and Kamran carries his laptop", "characters": ["emma", "marcus", "kamran"], "mood": "calm", "altAz": "Cümə günü səhər, saat ona on dəqiqə qalıb, Orbit Labs ofisinin iclas otağının qapısıdır. Emma uzun siyahı tutub, Marcus qəhvə, Kamran isə noutbukunu daşıyır." },
+      "paragraphs": [
+        { "id": "st-a2-11-p1", "speaker": "narrator", "en": "It is Friday morning. Emma stands at the meeting room door.", "az": "Cümə günü səhərdir. Emma iclas otağının qapısında dayanıb." },
+        { "id": "st-a2-11-p2", "speaker": "emma", "en": "Security training starts at ten. Everybody must come.", "az": "Təhlükəsizlik təlimi saat onda başlayır. Hamı gəlməlidir." },
+        { "id": "st-a2-11-p3", "speaker": "marcus", "en": "Do I have to? Last year I had to do it twice.", "az": "Mütləq gəlməliyəm? Keçən il təlimi iki dəfə keçməli oldum." },
+        { "id": "st-a2-11-p4", "speaker": "emma", "en": "Because you clicked a link.", "az": "Çünki bir linkə klikləmişdin." },
+        { "id": "st-a2-11-p5", "speaker": "marcus", "en": "It said free game.", "az": "Orada «pulsuz oyun» yazılmışdı." },
+        { "id": "st-a2-11-p6", "speaker": "kamran", "en": "I'm new. Do I have to come too?", "az": "Mən yeniyəm. Mən də gəlməliyəm?" },
+        { "id": "st-a2-11-p7", "speaker": "emma", "en": "Yes. Everybody has to do it. It's the rule.", "az": "Hə. Hamı təlimdən keçməlidir. Qayda belədir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Inside the meeting room: the big screen shows three rules in large letters, Emma points at it, and Kamran and Marcus sit at the long table", "characters": ["emma", "kamran", "marcus"], "mood": "serious", "altAz": "İclas otağının içidir. Böyük ekranda üç qayda iri hərflərlə yazılıb. Emma ekranı göstərir, Kamran və Marcus isə uzun masanın arxasında otururlar." },
+      "paragraphs": [
+        { "id": "st-a2-11-p8", "speaker": "emma", "en": "Rule one: you must wear your badge.", "az": "Birinci qayda: giriş kartını taxmalısan." },
+        { "id": "st-a2-11-p9", "speaker": "kamran", "en": "Do I have to wear a tie?", "az": "Qalstuk da taxmalıyam?" },
+        { "id": "st-a2-11-p10", "speaker": "emma", "en": "No, you don't have to. But you must wear your badge.", "az": "Yox, lazım deyil. Amma giriş kartını taxmalısan." },
+        { "id": "st-a2-11-p11", "speaker": "emma", "en": "Rule two: you must lock your screen when you leave your desk.", "az": "İkinci qayda: masandan qalxanda ekranını kilidləməlisən." },
+        { "id": "st-a2-11-p12", "speaker": "marcus", "en": "But it's only one minute!", "az": "Amma cəmi bir dəqiqədir!" },
+        { "id": "st-a2-11-p13", "speaker": "emma", "en": "Hackers are fast.", "az": "Hakerlər çox tez işləyir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Marcus's laptop on the long table; a yellow note is stuck on its screen; Emma leans over and Marcus tries to cover the note with his hand", "characters": ["emma", "marcus", "kamran"], "mood": "funny", "altAz": "Marcusun noutbuku uzun masanın üstündədir. Ekrana sarı qeyd kağızı yapışdırılıb. Emma əyilib baxır, Marcus isə qeyd kağızını əli ilə örtməyə çalışır." },
+      "paragraphs": [
+        { "id": "st-a2-11-p14", "speaker": "emma", "en": "Rule three: your password is a secret. You mustn't share it.", "az": "Üçüncü qayda: parol sirdir. Onu heç kimlə paylaşmaq olmaz." },
+        { "id": "st-a2-11-p15", "speaker": "emma", "en": "Marcus, what does that yellow note say?", "az": "Marcus, o sarı kağızda nə yazılıb?" },
+        { "id": "st-a2-11-p16", "speaker": "marcus", "en": "Buy milk.", "az": "Süd al." },
+        { "id": "st-a2-11-p17", "speaker": "emma", "en": "It says: My password is password.", "az": "Orada yazılıb: «Parolum parol»." },
+        { "id": "st-a2-11-p18", "speaker": "marcus", "en": "That is a bad place for a secret.", "az": "Sirr üçün yaxşı yer deyil." },
+        { "id": "st-a2-11-p19", "speaker": "emma", "en": "It is also a weak password. You have to change it today.", "az": "Bu həm də zəif paroldur. Onu bu gün dəyişməlisən." }
+      ]
+    },
+    {
+      "scene": { "setting": "Every laptop shows the same email with a big pizza picture; Marcus's finger is above the mouse and Kamran holds his arm", "characters": ["kamran", "marcus", "emma"], "mood": "tense", "altAz": "Bütün noutbuklarda eyni e-poçt görünür: böyük pitsa şəkli var. Marcusun barmağı kompüter siçanının üstündədir, Kamran isə onun qolundan tutur." },
+      "paragraphs": [
+        { "id": "st-a2-11-p20", "speaker": "narrator", "en": "An email arrives: Free pizza for everybody! Click here!", "az": "E-poçt gəlir: «Hamı üçün pulsuz pitsa! Bura klikləyin!»" },
+        { "id": "st-a2-11-p21", "speaker": "kamran", "en": "That looks strange. I think it's fake.", "az": "Bu qəribə görünür. Məncə, saxtadır." },
+        { "id": "st-a2-11-p22", "speaker": "marcus", "en": "Free pizza is never fake.", "az": "Pulsuz pitsa heç vaxt saxta olmur." },
+        { "id": "st-a2-11-p23", "speaker": "kamran", "en": "Marcus, you mustn't click that link!", "az": "Marcus, o linkə klikləmək olmaz!" },
+        { "id": "st-a2-11-p24", "speaker": "narrator", "en": "Too late. Marcus clicks. The screen says: This was a test.", "az": "Gec olub. Marcus klikləyir. Ekranda yazılıb: «Bu sınaq idi.»" },
+        { "id": "st-a2-11-p25", "speaker": "emma", "en": "Marcus has to do the training again.", "az": "Marcus təlimi yenidən keçməlidir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Olivia stands in the doorway in a dark suit; Marcus puts his head on the table, Emma writes on her list, and Kamran smiles", "characters": ["olivia", "marcus", "emma", "kamran"], "mood": "warm", "altAz": "Olivia tünd kostyumda qapının ağzında dayanıb. Marcus başını masanın üstünə qoyub, Emma siyahısına nəsə yazır, Kamran isə gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a2-11-p26", "speaker": "olivia", "en": "Marcus, I have one more rule. Never click a link about pizza.", "az": "Marcus, mənim bir qaydam da var. Pitsa ilə bağlı heç bir linkə klikləmək olmaz." },
+        { "id": "st-a2-11-p27", "speaker": "marcus", "en": "What if the pizza is real?", "az": "Bəs pitsa əsl olsa?" },
+        { "id": "st-a2-11-p28", "speaker": "olivia", "en": "Then I will tell you. Lunch is at one, and I ordered pizza.", "az": "Onda özüm deyəcəyəm. Nahar saat birdədir, pitsanı da mən sifariş etmişəm." },
+        { "id": "st-a2-11-p29", "speaker": "emma", "en": "Rule four. I'll write it on my list.", "az": "Dördüncü qayda. Onu siyahıma yazacağam." },
+        { "id": "st-a2-11-p30", "speaker": "narrator", "en": "Kamran smiles. The rules are easy, and the pizza is real.", "az": "Kamran gülümsəyir. Qaydalar asandır, pitsa isə əsl pitsadır." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-11-001", "ex-a2-11-031"],
+  "newWordIds": ["w-training", "w-rule", "w-badge", "w-note", "w-secret", "w-weak", "w-hacker", "w-fake", "w-real", "w-strange"],
+  "targetForms": ["Everybody must come", "Do I have to? Last year I had to do it twice", "Everybody has to do it", "You must wear your badge", "No, you don't have to", "You mustn't share it", "You have to change it today", "You mustn't click that link", "Marcus has to do the training again"]
+}

@@ -1,0 +1,375 @@
+[
+  {
+    "id": "w-zero", "kind": "word", "lemma": "zero", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈziːroʊ/", "uk": "/ˈzɪərəʊ/" },
+    "respellAz": { "us": "ˈziirou", "uk": "ˈziərou" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sıfır"],
+        "examples": [
+          { "id": "eg-zero-1", "en": "Zero errors!", "az": "Sıfır xəta!", "highlight": "Zero", "cefr": "A0" },
+          { "id": "eg-zero-2", "en": "My number is zero five five.", "az": "Nömrəm: sıfır beş beş.", "highlight": "zero", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["zero errors", "zero degrees"],
+    "image": { "kind": "emoji", "value": "30-20e3", "altAz": "0 rəqəmi" },
+    "noteAz": "Telefon nömrəsində sıfırı çox vaxt «oh» deyirlər: 505 = five oh five.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-one", "kind": "word", "lemma": "one", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/wʌn/", "uk": "/wʌn/" },
+    "respellAz": { "us": "wan" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bir"],
+        "examples": [
+          { "id": "eg-one-1", "en": "Number one!", "az": "Bir nömrə!", "highlight": "one", "cefr": "A0" },
+          { "id": "eg-one-2", "en": "I have one phone.", "az": "Mənim bir telefonum var.", "highlight": "one", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["number one", "one more"],
+    "image": { "kind": "emoji", "value": "31-20e3", "altAz": "1 rəqəmi" },
+    "confusableWith": ["w-van"],
+    "noteAz": "«w» səsi: dodaqları «u» kimi yumru et. «van» yox, wan. Yazılışı (o-n-e) səsə oxşamır.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-two", "kind": "word", "lemma": "two", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/tuː/", "uk": "/tuː/" },
+    "respellAz": { "us": "tuu" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iki"],
+        "examples": [
+          { "id": "eg-two-1", "en": "I have two phones.", "az": "Mənim iki telefonum var.", "highlight": "two phones", "cefr": "A0" },
+          { "id": "eg-two-2", "en": "Two, three, four!", "az": "İki, üç, dörd!", "highlight": "Two", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["two phones", "two, three, four"],
+    "image": { "kind": "emoji", "value": "32-20e3", "altAz": "2 rəqəmi" },
+    "mnemonic": { "keywordAz": "tut", "sceneAz": "Nənə mənə iki qara tut verdi.", "highlight": "tut", "score": 8 },
+    "noteAz": "«w» yazılır, amma oxunmur: tuu. Saydan sonra isim cəmdə olur: two phones.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-three", "kind": "word", "lemma": "three", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/θriː/", "uk": "/θriː/" },
+    "respellAz": { "us": "θrii" },
+    "senses": [
+      { "n": 1, "meaningAz": ["üç"],
+        "examples": [
+          { "id": "eg-three-1", "en": "I have three cats.", "az": "Mənim üç pişiyim var.", "highlight": "three cats", "cefr": "A0" },
+          { "id": "eg-three-2", "en": "Three, two, one!", "az": "Üç, iki, bir!", "highlight": "Three", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["three, two, one", "three phones"],
+    "image": { "kind": "emoji", "value": "33-20e3", "altAz": "üç rəqəmi" },
+    "noteAz": "Θ: dilin ucunu dişlərin arasına qoy və üfür. «tri» yox, θrii. Saydan sonra isim cəmdə olur: three cats.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-four", "kind": "word", "lemma": "four", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/fɔːr/", "uk": "/fɔː/" },
+    "respellAz": { "us": "foor", "uk": "foo" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dörd"],
+        "examples": [
+          { "id": "eg-four-1", "en": "Four, five, six!", "az": "Dörd, beş, altı!", "highlight": "Four", "cefr": "A0" },
+          { "id": "eg-four-2", "en": "It's room four.", "az": "Bu, dörd nömrəli otaqdır.", "highlight": "four", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["room four", "four, five, six"],
+    "image": { "kind": "emoji", "value": "34-20e3", "altAz": "4 rəqəmi" },
+    "noteAz": "Uzun oo səsi: foor. Sondakı r Amerikada deyilir, Britaniyada yox.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-five", "kind": "word", "lemma": "five", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/faɪv/", "uk": "/faɪv/" },
+    "respellAz": { "us": "fayv" },
+    "senses": [
+      { "n": 1, "meaningAz": ["beş"],
+        "examples": [
+          { "id": "eg-five-1", "en": "Five stars!", "az": "Beş ulduz!", "highlight": "Five", "cefr": "A0" },
+          { "id": "eg-five-2", "en": "Five, six, seven!", "az": "Beş, altı, yeddi!", "highlight": "Five", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["five stars", "five, six, seven"],
+    "image": { "kind": "emoji", "value": "35-20e3", "altAz": "5 rəqəmi" },
+    "noteAz": "Sondakı v-ni «f» demə: fayv. Üst dişlər alt dodağa toxunsun.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-six", "kind": "word", "lemma": "six", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/sɪks/", "uk": "/sɪks/" },
+    "respellAz": { "us": "siks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["altı"],
+        "examples": [
+          { "id": "eg-six-1", "en": "Six, seven, eight!", "az": "Altı, yeddi, səkkiz!", "highlight": "Six", "cefr": "A0" },
+          { "id": "eg-six-2", "en": "Six people in one van.", "az": "Bir furqonda altı nəfər.", "highlight": "Six", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["six, seven, eight"],
+    "image": { "kind": "emoji", "value": "36-20e3", "altAz": "6 rəqəmi" },
+    "mnemonic": { "keywordAz": "sıx", "sceneAz": "Altı nəfər kiçik maşına sıx oturub.", "highlight": "sıx", "score": 8 },
+    "noteAz": "Qısa i və sonda ks: siks. i dilin ucuna yaxındır, «ı» kimi arxada deyil.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-seven", "kind": "word", "lemma": "seven", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ˈsevən/", "uk": "/ˈsevən/" },
+    "respellAz": { "us": "ˈsevın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yeddi"],
+        "examples": [
+          { "id": "eg-seven-1", "en": "Seven, eight, nine!", "az": "Yeddi, səkkiz, doqquz!", "highlight": "Seven", "cefr": "A0" },
+          { "id": "eg-seven-2", "en": "Seven out of ten.", "az": "Ondan yeddi.", "highlight": "Seven", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["seven out of ten", "seven, eight, nine"],
+    "image": { "kind": "emoji", "value": "37-20e3", "altAz": "7 rəqəmi" },
+    "mnemonic": { "keywordAz": "sevən", "sceneAz": "Nənənin yeddi sevən nəvəsi var.", "highlight": "sevən", "score": 8 },
+    "noteAz": "Vurğu birinci hecadadır: SE-vın. Ortadakı v-ni «w» demə.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-eight", "kind": "word", "lemma": "eight", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/eɪt/", "uk": "/eɪt/" },
+    "respellAz": { "us": "eyt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səkkiz"],
+        "examples": [
+          { "id": "eg-eight-1", "en": "Eight, nine, ten!", "az": "Səkkiz, doqquz, on!", "highlight": "Eight", "cefr": "A0" },
+          { "id": "eg-eight-2", "en": "Number eight!", "az": "Səkkiz nömrə!", "highlight": "eight", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["number eight", "eight, nine, ten"],
+    "image": { "kind": "emoji", "value": "38-20e3", "altAz": "8 rəqəmi" },
+    "noteAz": "«gh» yazılır, amma oxunmur: eyt. Sondakı t aydın deyilir.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-nine", "kind": "word", "lemma": "nine", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/naɪn/", "uk": "/naɪn/" },
+    "respellAz": { "us": "nayn" },
+    "senses": [
+      { "n": 1, "meaningAz": ["doqquz"],
+        "examples": [
+          { "id": "eg-nine-1", "en": "Nine, ten!", "az": "Doqquz, on!", "highlight": "Nine", "cefr": "A0" },
+          { "id": "eg-nine-2", "en": "Level nine!", "az": "Doqquzuncu səviyyə!", "highlight": "nine", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["level nine", "nine, ten"],
+    "image": { "kind": "emoji", "value": "39-20e3", "altAz": "9 rəqəmi" },
+    "noteAz": "Sondakı e oxunmur, uzun ay səsi var: nayn. İki n-i də aydın de.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ten", "kind": "word", "lemma": "ten", "pos": "num", "cefr": "A0",
+    "ipa": { "us": "/ten/", "uk": "/ten/" },
+    "respellAz": { "us": "ten" },
+    "senses": [
+      { "n": 1, "meaningAz": ["on"],
+        "examples": [
+          { "id": "eg-ten-1", "en": "Ten out of ten!", "az": "Ondan on!", "highlight": "Ten", "cefr": "A0" },
+          { "id": "eg-ten-2", "en": "Ten, nine, eight!", "az": "On, doqquz, səkkiz!", "highlight": "Ten", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["ten out of ten", "ten, nine, eight"],
+    "image": { "kind": "emoji", "value": "1f51f", "altAz": "10 yazılmış düymə" },
+    "falseFriend": { "trapAz": "«on»", "noteAz": "Azərbaycanca «on» 10 deməkdir. İngiliscə 10 ten-dir. İngiliscə on isə başqa sözdür." },
+    "noteAz": "Qısa e və aydın n: ten. Burada th, w və v yoxdur, asan söz!",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-number", "kind": "word", "lemma": "number", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈnʌmbər/", "uk": "/ˈnʌmbə/" },
+    "respellAz": { "us": "ˈnambır", "uk": "ˈnambı" },
+    "forms": { "plural": "numbers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nömrə", "rəqəm", "say"],
+        "examples": [
+          { "id": "eg-number-1", "en": "What's your phone number?", "az": "Telefon nömrən nədir?", "highlight": "number", "cefr": "A0" },
+          { "id": "eg-number-2", "en": "Leyla's number is two, four, six.", "az": "Leylanın nömrəsi: iki, dörd, altı.", "highlight": "number", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["phone number", "number one", "room number"],
+    "image": { "kind": "emoji", "value": "1f522", "altAz": "1 2 3 4 yazılmış düymə" },
+    "cognate": "partial",
+    "noteAz": "Nömrə, rəqəm və say: üçü də number-dir. Vurğu birinci hecadadır: NAM-bır.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-phone", "kind": "word", "lemma": "phone", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/foʊn/", "uk": "/fəʊn/" },
+    "respellAz": { "us": "foun" },
+    "forms": { "plural": "phones" },
+    "senses": [
+      { "n": 1, "meaningAz": ["telefon"],
+        "examples": [
+          { "id": "eg-phone-1", "en": "I have a phone.", "az": "Mənim telefonum var.", "highlight": "phone", "cefr": "A0" },
+          { "id": "eg-phone-2", "en": "This is my phone.", "az": "Bu, mənim telefonumdur.", "highlight": "phone", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["phone number", "cell phone", "phone call"],
+    "family": ["telephone"],
+    "image": { "kind": "emoji", "value": "1f4f1", "altAz": "mobil telefon" },
+    "cognate": "true",
+    "noteAz": "«ph» hərfləri f səsi verir: foun. «Telefon» sözünün qısa formasıdır.",
+    "themes": ["daily", "it"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-spell", "kind": "word", "lemma": "spell", "pos": "verb", "cefr": "A0",
+    "ipa": { "us": "/spel/", "uk": "/spel/" },
+    "respellAz": { "us": "spel" },
+    "forms": { "past": "spelled", "pp": "spelled", "third": "spells", "ing": "spelling" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hərf-hərf demək", "hərflərlə yazmaq"],
+        "usukNote": "Amerikada keçmiş zaman spelled, Britaniyada həm spelled, həm spelt işlənir.",
+        "examples": [
+          { "id": "eg-spell-1", "en": "Can you spell your name?", "az": "Adını hərf-hərf deyə bilərsən?", "highlight": "spell", "cefr": "A0" },
+          { "id": "eg-spell-2", "en": "Leyla spells it: L-E-Y-L-A.", "az": "Leyla hərf-hərf deyir: L-E-Y-L-A.", "highlight": "spells", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["spell a name", "spell a word", "how to spell"],
+    "family": ["spelling"],
+    "image": { "kind": "emoji", "value": "1f524", "altAz": "ABC hərfləri" },
+    "noteAz": "Hərf-hərf demək: spell. Yazılışa spelling deyilir.",
+    "themes": ["study"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-double", "kind": "word", "lemma": "double", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/ˈdʌbəl/", "uk": "/ˈdʌbəl/" },
+    "respellAz": { "us": "ˈdabıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ikiqat", "cüt", "iki dəfə"],
+        "examples": [
+          { "id": "eg-double-1", "en": "Mammadov is M-A-double M-A-D-O-V.", "az": "Mammadov: M, A, iki M, A, D, O, V.", "highlight": "double", "cefr": "A0" },
+          { "id": "eg-double-2", "en": "Double five means five five.", "az": "Double five «beş beş» deməkdir.", "highlight": "Double five", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["double L", "double room", "double click"],
+    "noteAz": "Eyni hərf iki dəfə gələndə «double» deyilir: A-double N-A. Britaniyada nömrədə də: double five.",
+    "themes": ["study", "daily"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-with", "kind": "word", "lemma": "with", "pos": "prep", "cefr": "A0",
+    "ipa": { "us": "/wɪð/", "uk": "/wɪð/" },
+    "respellAz": { "us": "wið" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ilə", "birlikdə"],
+        "examples": [
+          { "id": "eg-with-1", "en": "Kamran is with Leyla.", "az": "Kamran Leyla ilə birlikdədir.", "highlight": "with", "cefr": "A0" },
+          { "id": "eg-with-2", "en": "Tea with lemon.", "az": "Limonlu çay.", "highlight": "with", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["with you", "with me", "tea with lemon"],
+    "noteAz": "«w» və th bir yerdə: «vit» yox, wið. Əvvəl dodaqlar yumru, sonda dil dişlərin arasında.",
+    "themes": ["daily"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-water", "kind": "word", "lemma": "water", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈwɔːtər/", "uk": "/ˈwɔːtə/" },
+    "respellAz": { "us": "ˈwootır", "uk": "ˈwootı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["su"],
+        "usukNote": "Amerikalılar iki sait arasındakı t-ni yumşaq deyir: ˈwɔːɾɚ, qulağa «wooder» kimi gəlir. Britaniyada aydın t eşidilir.",
+        "examples": [
+          { "id": "eg-water-1", "en": "Tea or water?", "az": "Çay, yoxsa su?", "highlight": "water", "cefr": "A0" },
+          { "id": "eg-water-2", "en": "I need water.", "az": "Mənə su lazımdır.", "highlight": "water", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["a glass of water", "hot water", "mineral water"],
+    "image": { "kind": "emoji", "value": "1f4a7", "altAz": "su damlası" },
+    "noteAz": "«w» səsi: dodaqlar yumru, «vater» yox. Vurğu birinci hecadadır: WOO-tır.",
+    "themes": ["daily", "food"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-week", "kind": "word", "lemma": "week", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/wiːk/", "uk": "/wiːk/" },
+    "respellAz": { "us": "wiik" },
+    "forms": { "plural": "weeks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həftə"],
+        "examples": [
+          { "id": "eg-week-1", "en": "Week one.", "az": "Birinci həftə.", "highlight": "Week", "cefr": "A0" },
+          { "id": "eg-week-2", "en": "Three weeks in Baku.", "az": "Bakıda üç həftə.", "highlight": "weeks", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["next week", "this week", "every week"],
+    "noteAz": "«w» səsi: dodaqlar yumru, «viik» yox. week və weak (zəif) eyni oxunur.",
+    "themes": ["daily"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-very", "kind": "word", "lemma": "very", "pos": "adv", "cefr": "A0",
+    "ipa": { "us": "/ˈveri/", "uk": "/ˈveri/" },
+    "respellAz": { "us": "ˈveri" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çox"],
+        "examples": [
+          { "id": "eg-very-1", "en": "Very good!", "az": "Çox yaxşı!", "highlight": "Very", "cefr": "A0" },
+          { "id": "eg-very-2", "en": "The van is very big.", "az": "Furqon çox böyükdür.", "highlight": "very", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["very good", "very big", "very much"],
+    "noteAz": "«v» səsi: üst dişlər alt dodağa toxunur: ˈveri. w kimi yumru dodaqla demə.",
+    "themes": ["daily"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-van", "kind": "word", "lemma": "van", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/væn/", "uk": "/væn/" },
+    "respellAz": { "us": "vən" },
+    "forms": { "plural": "vans" },
+    "senses": [
+      { "n": 1, "meaningAz": ["furqon", "mikroavtobus"],
+        "examples": [
+          { "id": "eg-van-1", "en": "I have a van.", "az": "Mənim furqonum var.", "highlight": "van", "cefr": "A0" },
+          { "id": "eg-van-2", "en": "Leyla is in the van.", "az": "Leyla mikroavtobusdadır.", "highlight": "van", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["white van", "delivery van"],
+    "image": { "kind": "emoji", "value": "1f690", "altAz": "ağ mikroavtobus" },
+    "confusableWith": ["w-one"],
+    "noteAz": "«v» səsi: üst dişlər alt dodağa toxunur. a hərfi ə kimi oxunur: van = vən.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a0-02",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "ch-have-you-ever-been-to", "kind": "chunk", "text": "Have you ever been to Berlin?", "meaningAz": "Heç Berlində olmusan?",
+    "function": "ask-about-experience", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["Berlin", "Rome", "a rock concert"] }],
+    "examples": [
+      { "id": "eg-have-you-ever-been-to-1", "en": "Have you ever been to Rome?", "az": "Heç Romada olmusan?", "highlight": "Have you ever been to" },
+      { "id": "eg-have-you-ever-been-to-2", "en": "Have you ever been to a music festival?", "az": "Heç musiqi festivalında olmusan?", "highlight": "Have you ever been to" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-yes-i-have", "kind": "chunk", "text": "Yes, I have.", "meaningAz": "Hə, olmuşam.",
+    "function": "answer-yes-experience", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-yes-i-have-1", "en": "Have you ever been to Paris? Yes, I have.", "az": "Heç Parisdə olmusan? Hə, olmuşam.", "highlight": "Yes, I have" },
+      { "id": "eg-yes-i-have-2", "en": "Have you ever sung karaoke? Yes, I have!", "az": "Heç karaoke oxumusan? Hə, oxumuşam!", "highlight": "Yes, I have" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-no-i-havent", "kind": "chunk", "text": "No, I haven't.", "meaningAz": "Yox, olmamışam.",
+    "function": "answer-no-experience", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-no-i-havent-1", "en": "Have you ever climbed a mountain? No, I haven't.", "az": "Heç dağa dırmanmısan? Yox, dırmanmamışam.", "highlight": "No, I haven't" },
+      { "id": "eg-no-i-havent-2", "en": "Have you ever been on a boat? No, I haven't.", "az": "Heç qayıqda olmusan? Yox, olmamışam.", "highlight": "No, I haven't" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-ive-been-there-twice", "kind": "chunk", "text": "I've been there twice.", "meaningAz": "Mən orada iki dəfə olmuşam.",
+    "function": "say-how-many-times", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "how many times", "examples": ["once", "twice", "three times"] }],
+    "examples": [
+      { "id": "eg-ive-been-there-twice-1", "en": "I've been to Rome three times.", "az": "Mən Romada üç dəfə olmuşam.", "highlight": "three times" },
+      { "id": "eg-ive-been-there-twice-2", "en": "She has been to Berlin once.", "az": "O, Berlində bir dəfə olub.", "highlight": "once" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-ive-never-been-to", "kind": "chunk", "text": "I've never been to Rome.", "meaningAz": "Mən heç vaxt Romada olmamışam.",
+    "function": "say-never-been", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["Rome", "Paris", "a rock concert"] }],
+    "examples": [
+      { "id": "eg-ive-never-been-to-1", "en": "I've never been to a rock concert.", "az": "Mən heç vaxt rok konsertində olmamışam.", "highlight": "I've never been to" },
+      { "id": "eg-ive-never-been-to-2", "en": "He has never been to Azerbaijan.", "az": "O, heç vaxt Azərbaycanda olmayıb.", "highlight": "has never been to" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-have-you-ever-met-a-famous-person", "kind": "chunk", "text": "Have you ever met a famous person?", "meaningAz": "Heç məşhur biri ilə tanış olmusan?",
+    "function": "ask-if-you-ever-did-something", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "third form + object", "examples": ["met a famous person", "tried karaoke", "slept in a tent"] }],
+    "examples": [
+      { "id": "eg-have-you-ever-met-a-famous-person-1", "en": "Have you ever tried karaoke?", "az": "Heç karaoke sınamısan?", "highlight": "Have you ever tried" },
+      { "id": "eg-have-you-ever-met-a-famous-person-2", "en": "Have you ever slept in a tent?", "az": "Heç çadırda yatmısan?", "highlight": "Have you ever slept" }
+    ],
+    "themes": ["people", "music"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-how-many-times-have-you-been", "kind": "chunk", "text": "How many times have you been there?", "meaningAz": "Orada neçə dəfə olmusan?",
+    "function": "ask-how-many-times", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-how-many-times-have-you-been-1", "en": "How many times have you been to Berlin?", "az": "Berlində neçə dəfə olmusan?", "highlight": "How many times have you" },
+      { "id": "eg-how-many-times-have-you-been-2", "en": "How many times has Marcus lost his drums?", "az": "Marcus barabanlarını neçə dəfə itirib?", "highlight": "How many times has" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-what-was-it-like", "kind": "chunk", "text": "What was it like?", "meaningAz": "Necə idi?",
+    "function": "ask-about-an-experience", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-was-it-like-1", "en": "You went to Berlin. What was it like?", "az": "Sən Berlinə getdin. Necə idi?", "highlight": "What was it like" },
+      { "id": "eg-what-was-it-like-2", "en": "What was the concert like?", "az": "Konsert necə idi?", "highlight": "What was the concert like" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-when-did-you-go", "kind": "chunk", "text": "When did you go there?", "meaningAz": "Ora nə vaxt getdin?",
+    "function": "ask-when-it-happened", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-when-did-you-go-1", "en": "When did you go to Istanbul?", "az": "İstanbula nə vaxt getdin?", "highlight": "When did you go" },
+      { "id": "eg-when-did-you-go-2", "en": "When did Marcus play in Berlin?", "az": "Marcus Berlində nə vaxt çaldı?", "highlight": "When did" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-i-went-there-last-year", "kind": "chunk", "text": "I went there last year.", "meaningAz": "Keçən il ora getdim.",
+    "function": "say-when-it-happened", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "finished time", "examples": ["last year", "two years ago", "last night"] }],
+    "examples": [
+      { "id": "eg-i-went-there-last-year-1", "en": "We went to Rome two years ago.", "az": "Biz iki il əvvəl Romaya getdik.", "highlight": "two years ago" },
+      { "id": "eg-i-went-there-last-year-2", "en": "I saw the band last night.", "az": "Mən qrupu dünən gecə gördüm.", "highlight": "last night" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-me-neither", "kind": "chunk", "text": "Me neither.", "meaningAz": "Mən də yox.",
+    "function": "agree-with-a-negative", "register": "informal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-me-neither-1", "en": "I've never been to Rome. Me neither.", "az": "Mən heç vaxt Romada olmamışam. Mən də yox.", "highlight": "Me neither" },
+      { "id": "eg-me-neither-2", "en": "I haven't tried karaoke. Me neither!", "az": "Mən karaoke sınamamışam. Mən də yox!", "highlight": "Me neither" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-ive-never-tried-it", "kind": "chunk", "text": "I've never tried it.", "meaningAz": "Mən bunu heç vaxt sınamamışam.",
+    "function": "say-never-tried", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ive-never-tried-it-1", "en": "I've never tried karaoke.", "az": "Mən heç vaxt karaoke sınamamışam.", "highlight": "I've never tried" },
+      { "id": "eg-ive-never-tried-it-2", "en": "Have you slept in a tent? No, I've never tried it.", "az": "Çadırda yatmısan? Yox, heç vaxt sınamamışam.", "highlight": "I've never tried it" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-its-my-first-time", "kind": "chunk", "text": "It's my first time.", "meaningAz": "Mən bunu ilk dəfə edirəm.",
+    "function": "say-first-time", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["in London", "at a festival", "at a rock concert"] }],
+    "examples": [
+      { "id": "eg-its-my-first-time-1", "en": "It's my first time in London.", "az": "Mən Londona ilk dəfə gəlmişəm.", "highlight": "my first time" },
+      { "id": "eg-its-my-first-time-2", "en": "It's my first time at a rock concert.", "az": "Mən rok konsertinə ilk dəfə gəlmişəm.", "highlight": "my first time" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-she-has-never-been-on-a-plane", "kind": "chunk", "text": "She has never been on a plane.", "meaningAz": "O, heç vaxt təyyarəyə minməyib.",
+    "function": "say-someone-never-did", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-she-has-never-been-on-a-plane-1", "en": "Nene has never been on a plane.", "az": "Nənə heç vaxt təyyarəyə minməyib.", "highlight": "has never been on a plane" },
+      { "id": "eg-she-has-never-been-on-a-plane-2", "en": "Leyla has never been to London.", "az": "Leyla heç vaxt Londonda olmayıb.", "highlight": "has never been to London" }
+    ],
+    "themes": ["travel", "people"], "introducedIn": "u-a2-07"
+  },
+  {
+    "id": "ch-id-love-to", "kind": "chunk", "text": "I'd love to!", "meaningAz": "Çox istərdim!",
+    "function": "accept-an-invitation", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-id-love-to-1", "en": "Come to my concert! I'd love to!", "az": "Konsertimə gəl! Çox istərdim!", "highlight": "I'd love to" },
+      { "id": "eg-id-love-to-2", "en": "Do you want to come to Baku? I'd love to!", "az": "Bakıya gəlmək istəyirsən? Çox istərdim!", "highlight": "I'd love to" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-07"
+  }
+]

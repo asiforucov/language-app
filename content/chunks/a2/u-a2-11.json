@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ch-its-the-rule", "kind": "chunk", "text": "It's the rule.", "meaningAz": "Qayda belədir.",
+    "function": "explain-rule", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-its-the-rule-1", "en": "Everybody wears a badge. It's the rule.", "az": "Hamı giriş kartı taxır. Qayda belədir.", "highlight": "It's the rule" },
+      { "id": "eg-its-the-rule-2", "en": "Sorry, you can't go in. It's the rule.", "az": "Bağışla, içəri girmək olmaz. Qayda belədir.", "highlight": "It's the rule" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-its-against-the-rules", "kind": "chunk", "text": "It's against the rules.", "meaningAz": "Bu, qaydalara ziddir.",
+    "function": "explain-rule", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-its-against-the-rules-1", "en": "You can't lend your badge. It's against the rules.", "az": "Giriş kartını başqasına vermək olmaz. Bu, qaydalara ziddir.", "highlight": "It's against the rules" },
+      { "id": "eg-its-against-the-rules-2", "en": "Is it against the rules to eat at my desk?", "az": "Masamda yemək qaydalara ziddir?", "highlight": "against the rules" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-what-are-the-rules", "kind": "chunk", "text": "What are the rules?", "meaningAz": "Qaydalar nədir?",
+    "function": "ask-rules", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-are-the-rules-1", "en": "I'm new here. What are the rules?", "az": "Mən burada yeniyəm. Qaydalar nədir?", "highlight": "What are the rules" },
+      { "id": "eg-what-are-the-rules-2", "en": "What are the rules of this game?", "az": "Bu oyunun qaydaları nədir?", "highlight": "What are the rules" }
+    ],
+    "themes": ["business", "games"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-is-it-a-rule", "kind": "chunk", "text": "Is it a rule?", "meaningAz": "Bu, qaydadır?",
+    "function": "ask-rules", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-is-it-a-rule-1", "en": "Do I have to wear a tie? Is it a rule?", "az": "Qalstuk taxmalıyam? Bu, qaydadır?", "highlight": "Is it a rule" },
+      { "id": "eg-is-it-a-rule-2", "en": "Is it a rule or just an idea?", "az": "Bu qaydadır, yoxsa sadəcə fikirdir?", "highlight": "Is it a rule" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-you-must-wear-your-badge", "kind": "chunk", "text": "You must wear your badge.", "meaningAz": "Giriş kartını taxmalısan.",
+    "function": "state-rule", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-you-must-wear-your-badge-1", "en": "You must wear your badge every day.", "az": "Giriş kartını hər gün taxmalısan.", "highlight": "You must wear your badge" },
+      { "id": "eg-you-must-wear-your-badge-2", "en": "Please remember: you must wear your badge.", "az": "Yadında saxla: giriş kartını taxmalısan.", "highlight": "you must wear your badge" }
+    ],
+    "themes": ["business"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-you-mustnt-share-your-password", "kind": "chunk", "text": "You mustn't share your password.", "meaningAz": "Parolunu paylaşmaq olmaz.",
+    "function": "state-prohibition", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-you-mustnt-share-your-password-1", "en": "You mustn't share your password with anybody.", "az": "Parolunu heç kimlə paylaşmaq olmaz.", "highlight": "You mustn't share your password" },
+      { "id": "eg-you-mustnt-share-your-password-2", "en": "You mustn't open strange emails.", "az": "Qəribə e-poçtları açmaq olmaz.", "highlight": "You mustn't open" }
+    ],
+    "themes": ["it", "business"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-do-i-have-to", "kind": "chunk", "text": "Do I have to?", "meaningAz": "Mütləq etməliyəm?",
+    "function": "ask-obligation", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-do-i-have-to-1", "en": "Do I have to come to the training? Yes, you do.", "az": "Təlimə gəlməliyəm? Hə, gəlməlisən.", "highlight": "Do I have to" },
+      { "id": "eg-do-i-have-to-2", "en": "Do I have to bring my laptop?", "az": "Noutbukumu gətirməliyəm?", "highlight": "Do I have to" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-you-dont-have-to-wear-a-tie", "kind": "chunk", "text": "You don't have to wear a tie.", "meaningAz": "Qalstuk taxmaq lazım deyil.",
+    "function": "no-obligation", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-you-dont-have-to-wear-a-tie-1", "en": "You don't have to wear a tie here.", "az": "Burada qalstuk taxmaq lazım deyil.", "highlight": "You don't have to wear a tie" },
+      { "id": "eg-you-dont-have-to-wear-a-tie-2", "en": "You don't have to say sorry.", "az": "Üzr istəmək lazım deyil.", "highlight": "You don't have to say sorry" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-i-have-to-go", "kind": "chunk", "text": "I have to go.", "meaningAz": "Getməliyəm.",
+    "function": "leave-politely", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-i-have-to-go-1", "en": "Sorry, I have to go. I have a meeting.", "az": "Bağışla, getməliyəm. İclasım var.", "highlight": "I have to go" },
+      { "id": "eg-i-have-to-go-2", "en": "I have to go now. See you tomorrow!", "az": "İndi getməliyəm. Sabah görüşərik!", "highlight": "I have to go" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-she-has-to-wear-a-uniform", "kind": "chunk", "text": "She has to wear a uniform.", "meaningAz": "O, forma geyinməlidir.",
+    "function": "state-obligation", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-she-has-to-wear-a-uniform-1", "en": "A pilot has to wear a uniform.", "az": "Pilot forma geyinməlidir.", "highlight": "has to wear a uniform" },
+      { "id": "eg-she-has-to-wear-a-uniform-2", "en": "He has to wear a uniform at work.", "az": "O, işdə forma geyinməlidir.", "highlight": "has to wear a uniform" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-you-have-to-try-this", "kind": "chunk", "text": "You have to try this!", "meaningAz": "Bunu mütləq sınamalısan!",
+    "function": "recommend-strongly", "register": "informal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-you-have-to-try-this-1", "en": "You have to try this pizza!", "az": "Bu pitsanı mütləq dadmalısan!", "highlight": "You have to try this" },
+      { "id": "eg-you-have-to-try-this-2", "en": "You have to meet Hannah. She is great.", "az": "Hannahla mütləq tanış olmalısan. O, əladır.", "highlight": "You have to meet Hannah" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-we-had-to-wait", "kind": "chunk", "text": "We had to wait.", "meaningAz": "Gözləməli olduq.",
+    "function": "past-obligation", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-we-had-to-wait-1", "en": "The train was late, so we had to wait.", "az": "Qatar gecikdi, ona görə gözləməli olduq.", "highlight": "we had to wait" },
+      { "id": "eg-we-had-to-wait-2", "en": "I had to change my password yesterday.", "az": "Dünən parolumu dəyişməli oldum.", "highlight": "I had to change" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-at-least", "kind": "chunk", "text": "at least", "meaningAz": "ən azı",
+    "function": "set-minimum", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-at-least-1", "en": "Use at least eight letters.", "az": "Ən azı səkkiz hərf işlət.", "highlight": "at least" },
+      { "id": "eg-at-least-2", "en": "Wait at least ten minutes.", "az": "Ən azı on dəqiqə gözlə.", "highlight": "at least" }
+    ],
+    "themes": ["daily", "it"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-in-an-emergency-call-nine-nine-nine", "kind": "chunk", "text": "In an emergency, call nine nine nine.", "meaningAz": "Təcili halda 999 nömrəsinə zəng et.",
+    "function": "emergency-instruction", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-in-an-emergency-call-nine-nine-nine-1", "en": "There is a fire! In an emergency, call nine nine nine.", "az": "Yanğın var! Təcili halda 999 nömrəsinə zəng et.", "highlight": "In an emergency, call nine nine nine" },
+      { "id": "eg-in-an-emergency-call-nine-nine-nine-2", "en": "In an emergency, use the stairs.", "az": "Təcili halda pilləkəndən istifadə et.", "highlight": "In an emergency" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a2-11"
+  },
+  {
+    "id": "ch-staff-only", "kind": "chunk", "text": "Staff only.", "meaningAz": "Yalnız əməkdaşlar üçün.",
+    "function": "read-sign", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-staff-only-1", "en": "The sign on the door says: Staff only.", "az": "Qapıdakı lövhədə yazılıb: «Yalnız əməkdaşlar üçün».", "highlight": "Staff only" },
+      { "id": "eg-staff-only-2", "en": "Visitors can't go in. It says: Staff only.", "az": "Ziyarətçilər girə bilməz. Orada yazılıb: «Yalnız əməkdaşlar üçün».", "highlight": "Staff only" }
+    ],
+    "themes": ["business"], "introducedIn": "u-a2-11"
+  }
+]

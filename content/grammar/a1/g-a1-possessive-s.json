@@ -1,0 +1,115 @@
+{
+  "id": "g-a1-possessive-s",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Leyla's brother: sahib və 's",
+  "titleEn": "Possessive 's",
+  "summaryAz": "Azərbaycanca «Leylanın qardaşı» iki şəkilçi ilə qurulur. İngiliscədə yalnız sahibə 's artırılır: Leyla's brother. Sıra eynidir: əvvəl sahib, sonra şey.",
+  "discovery": {
+    "examples": [
+      { "en": "Leyla's brother is Kamran.", "az": "Leylanın qardaşı Kamrandır.", "highlight": ["Leyla's"] },
+      { "en": "My sister's name is Leyla.", "az": "Bacımın adı Leyladır.", "highlight": ["sister's"] },
+      { "en": "This is Nene's phone.", "az": "Bu, Nənənin telefonudur.", "highlight": ["Nene's"] },
+      { "en": "I have two sisters.", "az": "Mənim iki bacım var.", "highlight": ["sisters"] }
+    ],
+    "questionAz": "Azərbaycanca «Leylanın qardaşı» sözündə iki şəkilçi var: -nın və -ı. İngiliscə Leyla's brother ifadəsində neçə dəyişiklik var?",
+    "answerAz": "Bir dəyişiklik: sahibə 's əlavə olunur. brother sözü olduğu kimi qalır."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Sahibin adına **'s** əlavə et, sonra şeyi yaz: **Leyla's brother**, **Kamran's sister**. Sıra Azərbaycan dilindəki kimidir: əvvəl sahib, sonra şey."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Leyla's book**: Leylanın kitabı",
+        "**my sister's name**: bacımın adı",
+        "**Kamran's grandmother**: Kamranın nənəsi",
+        "**Nene's phone**: Nənənin telefonu"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**'s** yalnız sahibdə olur. Şeyə heç nə artırma: Azərbaycanca ikinci şəkilçi var, ingiliscədə yoxdur."
+    },
+    {
+      "kind": "p",
+      "textAz": "**'s** ilə çoxluq **s** fərqlidir. **my sisters** bir neçə bacıdır. **my sister's name** isə bir bacının adıdır. Danışıqda ikisi eyni səslənir, yazıda apostrof fərqi göstərir."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Apostrof yalnız «kimin?» sualının cavabında olur. Rəqəmdən sonra çoxluq üçün apostrof yoxdur: two sisters."
+    },
+    {
+      "kind": "warning",
+      "textAz": "«Leyla brother» səhvdir. Azərbaycanca «-nın» şəkilçisini hiss edirsən, ingiliscədə isə 's yazmağı unutma."
+    },
+    {
+      "kind": "example",
+      "en": "Kamran is Leyla's brother. This is my brother's book.",
+      "az": "Kamran Leylanın qardaşıdır. Bu, mənim qardaşımın kitabıdır.",
+      "highlight": "Leyla's"
+    }
+  ],
+  "forms": {
+    "caption": "Sahib + 's + şey",
+    "columns": ["Azərbaycanca", "İngiliscə", "Quruluş"],
+    "rows": [
+      ["Leylanın qardaşı", "Leyla's brother", "sahib + 's + şey"],
+      ["bacımın adı", "my sister's name", "my sister + 's + name"],
+      ["Nənənin telefonu", "Nene's phone", "Nene + 's + phone"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Leylanın qardaşı",
+      "en": "Leyla's brother",
+      "noteAz": "Azərbaycanca iki şəkilçi var: -nın və -ı. İngiliscədə yalnız sahibdə bir 's var."
+    },
+    {
+      "az": "bacımın adı",
+      "en": "my sister's name",
+      "noteAz": "«my» sister bir bütövdür, 's onun sonuna gəlir. name sözünə heç nə artırılmır."
+    },
+    {
+      "az": "iki bacı",
+      "en": "two sisters",
+      "noteAz": "Azərbaycanca «iki bacı» tək formadadır. İngiliscədə rəqəmdən sonra çoxluq s lazımdır, apostrofsuz."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Leyla brother is a developer.",
+      "right": "Leyla's brother is a developer.",
+      "whyAz": "Azərbaycanca «-nın» şəkilçisi var. İngiliscədə onun yerini 's tutur.",
+      "tag": "possessive"
+    },
+    {
+      "wrong": "This is my sister name.",
+      "right": "This is my sister's name.",
+      "whyAz": "Ad bacıya məxsusdur, ona görə sister's name.",
+      "tag": "possessive"
+    },
+    {
+      "wrong": "I have two sister's.",
+      "right": "I have two sisters.",
+      "whyAz": "Çoxluq üçün apostrof qoyulmur. Apostrof yalnız «kimin?» sualının cavabında lazımdır.",
+      "tag": "plural"
+    },
+    {
+      "wrong": "I have two sister.",
+      "right": "I have two sisters.",
+      "whyAz": "Azərbaycanca «iki bacı» tək formadadır. İngiliscədə rəqəmdən sonra s lazımdır.",
+      "tag": "plural"
+    }
+  ],
+  "related": ["g-a1-possessive-adjectives", "g-a0-plural-s"],
+  "testYourselfIds": [
+    "ex-a1-03-017",
+    "ex-a1-03-018",
+    "ex-a1-03-019",
+    "ex-a1-03-030"
+  ],
+  "taughtIn": ["u-a1-03"]
+}

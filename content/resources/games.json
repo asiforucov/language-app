@@ -1,0 +1,169 @@
+[
+  {
+    "id": "r-game-minecraft", "type": "game", "title": "Minecraft", "creator": "Mojang Studios",
+    "searchUrl": "https://www.youtube.com/results?search_query=Minecraft+official+trailer",
+    "levels": ["A2"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Blokları yığıb ev tikdiyin və alətlər düzəltdiyin oyun. Əşyaların adları və göstərişlər qısa və sadədir.",
+    "howToUseAz": {
+      "A2": "Oyunun dilini ingilis dilinə dəyiş və ekrandakı göstərişləri oxu. Hər 20 dəqiqəlik sessiyadan sonra 5 əşya adını kartlarına əlavə et."
+    },
+    "minutes": 20
+  },
+  {
+    "id": "r-game-stardew-valley", "type": "game", "title": "Stardew Valley", "creator": "ConcernedApe",
+    "searchUrl": "https://www.youtube.com/results?search_query=Stardew+Valley+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Kənddə ferma ilə məşğul olduğun sakit oyun. Sakinlərlə söhbətlər qısa və mehribandır, gündəlik rejim sözləri çoxdur.",
+    "howToUseAz": {
+      "A2": "Hər gün sakinlərlə danış və söhbətləri yavaş-yavaş oxu. Gündə 3 yeni sözü kartlarına əlavə et.",
+      "B1": "Söhbətləri tərcümə etmədən oxu və 5 yeni sözü kartlarına əlavə et. Sonda oyundakı gün haqqında 3 cümlə yaz."
+    },
+    "minutes": 20
+  },
+  {
+    "id": "r-game-animal-crossing-new-horizons", "type": "game", "title": "Animal Crossing: New Horizons", "creator": "Nintendo",
+    "searchUrl": "https://www.youtube.com/results?search_query=Animal+Crossing+New+Horizons+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["games"], "accent": "mixed",
+    "descriptionAz": "Adada sakinlərlə yaşadığın mülayim oyun. Söhbətlər sakit və təkrarlanandır, ona görə eyni ifadələr tez yadda qalır.",
+    "howToUseAz": {
+      "A2": "Hər gün sakinlərlə danış və təkrarlanan ifadələrə diqqət et. Gündə 3 ifadəni kartlarına əlavə et.",
+      "B1": "Sakinlərdən biri danışandan sonra cavabını ingiliscə ucadan de. Həftədə bir dəfə adadakı həyat haqqında 3 cümlə yaz."
+    },
+    "minutes": 20
+  },
+  {
+    "id": "r-game-pokemon", "type": "game", "title": "Pokémon", "creator": "Game Freak",
+    "searchUrl": "https://www.youtube.com/results?search_query=Pok%C3%A9mon+official+game+trailer",
+    "levels": ["A2", "B1"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Əsas seriyanın yeni oyunlarından hər biri uyğundur. Mətn sadədir və eyni ifadələr tez-tez təkrarlanır.",
+    "howToUseAz": {
+      "A2": "Oyunun dilini ingilis dilinə dəyiş. Dialoqları oxu və gündə 5 yeni sözü kartlarına əlavə et.",
+      "B1": "Dialoqları lüğətə baxmadan oxu və ümumi mənanı başa düşməyə çalış. Sonra oyunda baş verənləri 3 cümlə ilə yaz."
+    },
+    "minutes": 20
+  },
+  {
+    "id": "r-game-papers-please", "type": "game", "title": "Papers, Please", "creator": "Lucas Pope",
+    "searchUrl": "https://www.youtube.com/results?search_query=Papers+Please+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Sərhəddə sənədləri yoxlayıb qərar verdiyin oyun. Qısa mətnləri və qaydaları diqqətlə oxumalısan.",
+    "howToUseAz": {
+      "A2": "Hər günün qaydalarını yavaş-yavaş oxu. Sənəddəki ad, tarix və ölkə kimi məlumatları qaydalarla müqayisə et.",
+      "B1": "Qaydaları tərcümə etmədən oxu və birini öz sözlərinlə ingiliscə de. Yeni sözləri kartlarına əlavə et."
+    },
+    "minutes": 20
+  },
+  {
+    "id": "r-game-portal-2", "type": "game", "title": "Portal 2", "creator": "Valve",
+    "searchUrl": "https://www.youtube.com/results?search_query=Portal+2+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["games"], "accent": "mixed",
+    "descriptionAz": "Portal açıb məntiq tapşırıqlarını həll etdiyin oyun. Personajlar yumorla danışır, səslər aydındır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri ilə oyna. Hər sessiyadan sonra bir cümləni kölgə kimi təkrarla və 5 ifadəni kartlarına əlavə et.",
+      "B2": "Tanış hissələri subtitrsiz, yeniləri subtitrlə oyna. Hər sessiyadan sonra 1 dəqiqə kölgə kimi təkrarla."
+    },
+    "minutes": 30
+  },
+  {
+    "id": "r-game-firewatch", "type": "game", "title": "Firewatch", "creator": "Campo Santo",
+    "searchUrl": "https://www.youtube.com/results?search_query=Firewatch+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Meşədə yanğın gözətçisi kimi işləyib radio ilə söhbət edirsən. Söhbətlər təbiidir, səslər aydındır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri ilə oyna. Hər radio söhbətindən sonra 5 ifadəni kartlarına əlavə et.",
+      "B2": "Subtitrsiz oyna, başa düşmədiyin söhbətdə isə subtitri aç. Sonda bir söhbətin əsas fikrini ingiliscə 2 cümlə ilə yaz."
+    },
+    "minutes": 30
+  },
+  {
+    "id": "r-game-life-is-strange", "type": "game", "title": "Life is Strange", "creator": "Dontnod Entertainment",
+    "searchUrl": "https://www.youtube.com/results?search_query=Life+is+Strange+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Yeniyetmələrin gündəlik danışığı və seçimlər üzərində qurulmuş hekayə oyunu. Canlı danışıq ifadələrini öyrənmək üçün yaxşıdır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri ilə oyna. Hər sessiyadan sonra 5 danışıq ifadəsini kartlarına əlavə et.",
+      "B2": "Seçim etməzdən əvvəl variantları ingiliscə oxu. Hansını niyə seçdiyini 2 cümlə ilə yaz."
+    },
+    "minutes": 30,
+    "ageNote": "16+. Ağır mövzular və kobud dil ola bilər."
+  },
+  {
+    "id": "r-game-detroit-become-human", "type": "game", "title": "Detroit: Become Human", "creator": "Quantic Dream",
+    "searchUrl": "https://www.youtube.com/results?search_query=Detroit+Become+Human+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["games", "it"], "accent": "us",
+    "descriptionAz": "Androidlər haqqında hekayə oyunu. Dialoq seçimləri çoxdur, mövzu texnologiyadır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri ilə oyna və seçim cümlələrini ucadan oxu. Hər sessiyada 5 sözü kartlarına əlavə et.",
+      "B2": "Subtitrsiz oyna. Texnologiya ilə bağlı 5 sözü kartlarına əlavə et, sonra bir səhnəni 1 dəqiqə ingiliscə danış."
+    },
+    "minutes": 30,
+    "ageNote": "18+. Zorakılıq və ağır mövzular var."
+  },
+  {
+    "id": "r-game-the-walking-dead-telltale", "type": "game", "title": "The Walking Dead (Telltale)", "creator": "Telltale Games",
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Walking+Dead+Telltale+Games+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Zombi dünyasında hekayə oyunu. Dialoq seçimini az vaxtda etməlisən, bu da sürətli oxumaq üçün yaxşı məşqdir.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri ilə oyna. Seçimləri vaxt bitməmiş oxumağa çalış, başa düşmədiyin sözləri sessiyadan sonra yoxla.",
+      "B2": "Subtitrsiz oyna. Seçdiyin cavabı ucadan təkrarla və səhnənin əsas fikrini 2 cümlə ilə yaz."
+    },
+    "minutes": 30,
+    "ageNote": "18+. Zorakılıq və kobud dil var."
+  },
+  {
+    "id": "r-game-phoenix-wright-ace-attorney", "type": "game", "title": "Phoenix Wright: Ace Attorney", "creator": "Capcom",
+    "searchUrl": "https://www.youtube.com/results?search_query=Phoenix+Wright+Ace+Attorney+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Vəkil olub məhkəmədə şahidləri dindirdiyin oyun. Çox oxumaq və məntiqlə düşünmək lazımdır.",
+    "howToUseAz": {
+      "B1": "Şahid ifadələrini yavaş-yavaş oxu. Ziddiyyət tapanda səbəbini ingiliscə bir cümlə ilə yaz.",
+      "B2": "Hər məhkəmə işinin sonunda hadisəni 4-5 cümlə ilə öz sözlərinlə yenidən danış."
+    },
+    "minutes": 30
+  },
+  {
+    "id": "r-game-the-stanley-parable", "type": "game", "title": "The Stanley Parable", "creator": "Galactic Cafe",
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Stanley+Parable+official+trailer",
+    "levels": ["B2"], "themes": ["games"], "accent": "uk",
+    "descriptionAz": "Hər addımını şərh edən Britaniya səsi ilə yumorlu oyun. Dinləmək və yumoru başa düşmək üçün yaxşı məşqdir.",
+    "howToUseAz": {
+      "B2": "Subtitrsiz oyna, əsasən səsə güvən. Oyunu fərqli seçimlərlə yenidən oyna və nə dəyişdiyini 3 cümlə ilə yaz."
+    },
+    "minutes": 30
+  },
+  {
+    "id": "r-game-baldurs-gate-3", "type": "game", "title": "Baldur's Gate 3", "creator": "Larian Studios",
+    "searchUrl": "https://www.youtube.com/results?search_query=Baldur%27s+Gate+3+official+trailer",
+    "levels": ["B2", "C1"], "themes": ["games"], "accent": "mixed",
+    "descriptionAz": "Nəhəng rol oyunu. Dialoqlar çoxdur, səslər Britaniya və Amerika aksentindədir.",
+    "howToUseAz": {
+      "B2": "İngilis subtitri ilə oyna. Cavab variantlarını diqqətlə oxu və sessiyanın sonunda 5 ifadəni kartlarına əlavə et.",
+      "C1": "Subtitrsiz oyna. Sevdiyin personajı 1 dəqiqə ingiliscə təsvir et və Britaniya ilə Amerika aksentli personajların danışığını müqayisə et."
+    },
+    "minutes": 30,
+    "ageNote": "18+. Zorakılıq, kobud dil və yetkinlərə aid səhnələr var."
+  },
+  {
+    "id": "r-game-disco-elysium", "type": "game", "title": "Disco Elysium", "creator": "ZA/UM",
+    "searchUrl": "https://www.youtube.com/results?search_query=Disco+Elysium+official+trailer",
+    "levels": ["C1"], "themes": ["games"], "accent": "mixed",
+    "descriptionAz": "Zəngin, ədəbi ingilis dili ilə yazılmış detektiv rol oyunu. Mətn çoxdur, oxu üçün yaxşı məşqdir.",
+    "howToUseAz": {
+      "C1": "Mətni lüğətə baxmadan oxu, çətin sözləri yalnız sessiyanın sonunda yoxla. Bir səhnənin xülasəsini 5 cümlə ilə yaz."
+    },
+    "minutes": 30,
+    "ageNote": "18+. Kobud dil, narkotik və digər ağır mövzular var."
+  },
+  {
+    "id": "r-game-kind-words", "type": "game", "title": "Kind Words", "creator": "Popcannibal",
+    "searchUrl": "https://www.youtube.com/results?search_query=Kind+Words+game+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["games", "study"], "accent": "mixed",
+    "descriptionAz": "Başqa oyunçulara anonim, mehriban məktublar yazıb cavabları oxuduğun oyun. Yazı məşqi üçün yaxşıdır.",
+    "howToUseAz": {
+      "A2": "Gündə bir qısa məktub yaz: 2-3 sadə cümlə kifayətdir. Şəxsi məlumat yazma.",
+      "B1": "Məktubu 4-5 cümləyə çatdır. Aldığın cavabı oxu və 3 yeni sözü kartlarına əlavə et."
+    },
+    "minutes": 10
+  }
+]

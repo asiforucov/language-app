@@ -1,0 +1,2149 @@
+[
+  {
+    "id": "iv-cut",
+    "base": "cut",
+    "past": "cut",
+    "participle": "cut",
+    "meaningAz": "kəsmək",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "She cut the cake into six pieces.",
+      "az": "O, tortu altı hissəyə kəsdi."
+    }
+  },
+  {
+    "id": "iv-put",
+    "base": "put",
+    "past": "put",
+    "participle": "put",
+    "meaningAz": "qoymaq",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "He put his keys on the table.",
+      "az": "O, açarlarını stolun üstünə qoydu."
+    }
+  },
+  {
+    "id": "iv-set",
+    "base": "set",
+    "past": "set",
+    "participle": "set",
+    "meaningAz": "təyin etmək, qurmaq",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "She set the alarm for six.",
+      "az": "O, zəngli saatı altıya qurdu."
+    }
+  },
+  {
+    "id": "iv-hit",
+    "base": "hit",
+    "past": "hit",
+    "participle": "hit",
+    "meaningAz": "vurmaq",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "Tom hit the ball very hard.",
+      "az": "Tom topa çox bərk vurdu."
+    }
+  },
+  {
+    "id": "iv-let",
+    "base": "let",
+    "past": "let",
+    "participle": "let",
+    "meaningAz": "icazə vermək",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "My boss let me work from home.",
+      "az": "Müdirim mənə evdən işləməyə icazə verdi."
+    }
+  },
+  {
+    "id": "iv-hurt",
+    "base": "hurt",
+    "past": "hurt",
+    "participle": "hurt",
+    "meaningAz": "ağrımaq, zədələmək",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "He has hurt his back.",
+      "az": "O, belini zədələyib."
+    }
+  },
+  {
+    "id": "iv-cost",
+    "base": "cost",
+    "past": "cost",
+    "participle": "cost",
+    "meaningAz": "başa gəlmək",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "The ticket cost ten manat.",
+      "az": "Bilet on manata başa gəldi."
+    }
+  },
+  {
+    "id": "iv-shut",
+    "base": "shut",
+    "past": "shut",
+    "participle": "shut",
+    "meaningAz": "bağlamaq, örtmək",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "She shut the door quietly.",
+      "az": "O, qapını səssizcə bağladı."
+    }
+  },
+  {
+    "id": "iv-quit",
+    "base": "quit",
+    "past": "quit",
+    "participle": "quit",
+    "meaningAz": "əl çəkmək",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "My brother quit smoking last year.",
+      "az": "Qardaşım keçən il siqaretdən əl çəkdi."
+    }
+  },
+  {
+    "id": "iv-spread",
+    "base": "spread",
+    "past": "spread",
+    "participle": "spread",
+    "meaningAz": "yaymaq, yayılmaq",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "The news spread fast.",
+      "az": "Xəbər tez yayıldı."
+    }
+  },
+  {
+    "id": "iv-bet",
+    "base": "bet",
+    "past": "bet",
+    "participle": "bet",
+    "meaningAz": "mərc gəlmək",
+    "pattern": "same",
+    "level": "A2",
+    "example": {
+      "en": "Daniel bet a coffee on the match.",
+      "az": "Daniel matçın üstündə bir qəhvəyə mərc gəldi."
+    }
+  },
+  {
+    "id": "iv-split",
+    "base": "split",
+    "past": "split",
+    "participle": "split",
+    "meaningAz": "bölmək, yarmaq",
+    "pattern": "same",
+    "level": "B1",
+    "example": {
+      "en": "They have split the bill in half.",
+      "az": "Onlar hesabı yarı-yarıya bölüblər."
+    }
+  },
+  {
+    "id": "iv-burst",
+    "base": "burst",
+    "past": "burst",
+    "participle": "burst",
+    "meaningAz": "partlamaq",
+    "pattern": "same",
+    "level": "B1",
+    "example": {
+      "en": "The balloon burst with a loud bang.",
+      "az": "Şar güclü səslə partladı."
+    }
+  },
+  {
+    "id": "iv-upset",
+    "base": "upset",
+    "past": "upset",
+    "participle": "upset",
+    "meaningAz": "kədərləndirmək, əsəbiləşdirmək",
+    "pattern": "same",
+    "level": "B1",
+    "example": {
+      "en": "The bad news upset my mother.",
+      "az": "Pis xəbər anamı kədərləndirdi."
+    }
+  },
+  {
+    "id": "iv-broadcast",
+    "base": "broadcast",
+    "past": "broadcast",
+    "participle": "broadcast",
+    "meaningAz": "yayımlamaq",
+    "pattern": "same",
+    "level": "B1",
+    "example": {
+      "en": "The channel broadcast the concert live.",
+      "az": "Kanal konserti canlı yayımladı."
+    }
+  },
+  {
+    "id": "iv-reset",
+    "base": "reset",
+    "past": "reset",
+    "participle": "reset",
+    "meaningAz": "sıfırlamaq",
+    "pattern": "same",
+    "level": "B1",
+    "example": {
+      "en": "He reset the password this morning.",
+      "az": "O, parolu bu səhər sıfırladı."
+    }
+  },
+  {
+    "id": "iv-cast",
+    "base": "cast",
+    "past": "cast",
+    "participle": "cast",
+    "meaningAz": "səs vermək, atmaq",
+    "pattern": "same",
+    "level": "B1",
+    "example": {
+      "en": "He cast his vote at nine.",
+      "az": "O, saat doqquzda səs verdi."
+    }
+  },
+  {
+    "id": "iv-shed",
+    "base": "shed",
+    "past": "shed",
+    "participle": "shed",
+    "meaningAz": "tökmək",
+    "pattern": "same",
+    "level": "B1",
+    "example": {
+      "en": "The tree shed its leaves in October.",
+      "az": "Ağac yarpaqlarını oktyabrda tökdü."
+    }
+  },
+  {
+    "id": "iv-buy",
+    "base": "buy",
+    "past": "bought",
+    "participle": "bought",
+    "meaningAz": "satın almaq",
+    "pattern": "ought-aught",
+    "level": "A2",
+    "example": {
+      "en": "I bought a new guitar last week.",
+      "az": "Keçən həftə yeni gitara aldım."
+    }
+  },
+  {
+    "id": "iv-bring",
+    "base": "bring",
+    "past": "brought",
+    "participle": "brought",
+    "meaningAz": "gətirmək",
+    "pattern": "ought-aught",
+    "level": "A2",
+    "example": {
+      "en": "She brought her laptop to the cafe.",
+      "az": "O, noutbukunu kafeyə gətirdi."
+    }
+  },
+  {
+    "id": "iv-think",
+    "base": "think",
+    "past": "thought",
+    "participle": "thought",
+    "meaningAz": "düşünmək",
+    "pattern": "ought-aught",
+    "level": "A2",
+    "example": {
+      "en": "I thought the test was easy.",
+      "az": "Testin asan olduğunu düşündüm."
+    }
+  },
+  {
+    "id": "iv-catch",
+    "base": "catch",
+    "past": "caught",
+    "participle": "caught",
+    "meaningAz": "tutmaq",
+    "pattern": "ought-aught",
+    "level": "A2",
+    "example": {
+      "en": "Tom caught the ball with one hand.",
+      "az": "Tom topu bir əli ilə tutdu."
+    }
+  },
+  {
+    "id": "iv-teach",
+    "base": "teach",
+    "past": "taught",
+    "participle": "taught",
+    "meaningAz": "öyrətmək",
+    "pattern": "ought-aught",
+    "level": "A2",
+    "example": {
+      "en": "My father taught me to swim.",
+      "az": "Atam mənə üzməyi öyrətdi."
+    }
+  },
+  {
+    "id": "iv-fight",
+    "base": "fight",
+    "past": "fought",
+    "participle": "fought",
+    "meaningAz": "dalaşmaq, döyüşmək",
+    "pattern": "ought-aught",
+    "level": "A2",
+    "example": {
+      "en": "They fought over the last slice of pizza.",
+      "az": "Onlar pitsanın axırıncı dilimi üstündə dalaşdılar."
+    }
+  },
+  {
+    "id": "iv-seek",
+    "base": "seek",
+    "past": "sought",
+    "participle": "sought",
+    "meaningAz": "axtarmaq, istəmək",
+    "pattern": "ought-aught",
+    "level": "B1",
+    "example": {
+      "en": "She has sought advice from a doctor.",
+      "az": "O, həkimdən məsləhət istəyib."
+    }
+  },
+  {
+    "id": "iv-rethink",
+    "base": "rethink",
+    "past": "rethought",
+    "participle": "rethought",
+    "meaningAz": "yenidən düşünmək",
+    "pattern": "ought-aught",
+    "level": "B1",
+    "example": {
+      "en": "Tom rethought his plan after the meeting.",
+      "az": "Tom görüşdən sonra planını yenidən düşündü."
+    }
+  },
+  {
+    "id": "iv-build",
+    "base": "build",
+    "past": "built",
+    "participle": "built",
+    "meaningAz": "qurmaq, tikmək",
+    "pattern": "d-t",
+    "level": "A2",
+    "example": {
+      "en": "They built a small house near the sea.",
+      "az": "Onlar dənizin yaxınlığında kiçik ev tikdilər."
+    }
+  },
+  {
+    "id": "iv-send",
+    "base": "send",
+    "past": "sent",
+    "participle": "sent",
+    "meaningAz": "göndərmək",
+    "pattern": "d-t",
+    "level": "A2",
+    "example": {
+      "en": "I sent you a message this morning.",
+      "az": "Bu səhər sənə mesaj göndərdim."
+    }
+  },
+  {
+    "id": "iv-spend",
+    "base": "spend",
+    "past": "spent",
+    "participle": "spent",
+    "meaningAz": "xərcləmək, keçirmək",
+    "pattern": "d-t",
+    "level": "A2",
+    "example": {
+      "en": "We spent the weekend in Quba.",
+      "az": "Həftə sonunu Qubada keçirdik."
+    }
+  },
+  {
+    "id": "iv-lend",
+    "base": "lend",
+    "past": "lent",
+    "participle": "lent",
+    "meaningAz": "borc vermək",
+    "pattern": "d-t",
+    "level": "A2",
+    "example": {
+      "en": "My brother lent me his car.",
+      "az": "Qardaşım maşınını mənə borc verdi."
+    }
+  },
+  {
+    "id": "iv-bend",
+    "base": "bend",
+    "past": "bent",
+    "participle": "bent",
+    "meaningAz": "əymək, əyilmək",
+    "pattern": "d-t",
+    "level": "A2",
+    "example": {
+      "en": "He bent down to tie his shoe.",
+      "az": "O, ayaqqabısının bağını bağlamaq üçün əyildi."
+    }
+  },
+  {
+    "id": "iv-rebuild",
+    "base": "rebuild",
+    "past": "rebuilt",
+    "participle": "rebuilt",
+    "meaningAz": "yenidən tikmək, qurmaq",
+    "pattern": "d-t",
+    "level": "B1",
+    "example": {
+      "en": "They rebuilt the old bridge last year.",
+      "az": "Onlar keçən il köhnə körpünü yenidən tikdilər."
+    }
+  },
+  {
+    "id": "iv-keep",
+    "base": "keep",
+    "past": "kept",
+    "participle": "kept",
+    "meaningAz": "saxlamaq",
+    "pattern": "ee-et",
+    "level": "A2",
+    "example": {
+      "en": "He kept the ticket in his wallet.",
+      "az": "O, bileti pulqabısında saxladı."
+    }
+  },
+  {
+    "id": "iv-sleep",
+    "base": "sleep",
+    "past": "slept",
+    "participle": "slept",
+    "meaningAz": "yatmaq",
+    "pattern": "ee-et",
+    "level": "A2",
+    "example": {
+      "en": "I slept for eight hours last night.",
+      "az": "Dünən gecə səkkiz saat yatdım."
+    }
+  },
+  {
+    "id": "iv-feel",
+    "base": "feel",
+    "past": "felt",
+    "participle": "felt",
+    "meaningAz": "hiss etmək",
+    "pattern": "ee-et",
+    "level": "A2",
+    "example": {
+      "en": "She felt tired after the concert.",
+      "az": "Konsertdən sonra özünü yorğun hiss etdi."
+    }
+  },
+  {
+    "id": "iv-leave",
+    "base": "leave",
+    "past": "left",
+    "participle": "left",
+    "meaningAz": "çıxmaq, tərk etmək",
+    "pattern": "ee-et",
+    "level": "A2",
+    "example": {
+      "en": "We left the office at six.",
+      "az": "Ofisdən saat altıda çıxdıq."
+    }
+  },
+  {
+    "id": "iv-mean",
+    "base": "mean",
+    "past": "meant",
+    "participle": "meant",
+    "meaningAz": "demək istəmək, fikrində olmaq",
+    "pattern": "ee-et",
+    "level": "A2",
+    "example": {
+      "en": "I meant to call you, but I forgot.",
+      "az": "Sənə zəng etmək istəyirdim, amma yadımdan çıxdı."
+    }
+  },
+  {
+    "id": "iv-deal",
+    "base": "deal",
+    "past": "dealt",
+    "participle": "dealt",
+    "meaningAz": "öhdəsindən gəlmək",
+    "pattern": "ee-et",
+    "level": "A2",
+    "example": {
+      "en": "Tom dealt with the problem quickly.",
+      "az": "Tom problemin öhdəsindən tez gəldi."
+    }
+  },
+  {
+    "id": "iv-sweep",
+    "base": "sweep",
+    "past": "swept",
+    "participle": "swept",
+    "meaningAz": "süpürmək",
+    "pattern": "ee-et",
+    "level": "B1",
+    "example": {
+      "en": "She swept the floor after dinner.",
+      "az": "O, şam yeməyindən sonra döşəməni süpürdü."
+    }
+  },
+  {
+    "id": "iv-creep",
+    "base": "creep",
+    "past": "crept",
+    "participle": "crept",
+    "meaningAz": "gizlicə yaxınlaşmaq",
+    "pattern": "ee-et",
+    "level": "B1",
+    "example": {
+      "en": "The cat crept toward the bird.",
+      "az": "Pişik quşa doğru gizlicə yaxınlaşdı."
+    }
+  },
+  {
+    "id": "iv-weep",
+    "base": "weep",
+    "past": "wept",
+    "participle": "wept",
+    "meaningAz": "göz yaşı tökmək",
+    "pattern": "ee-et",
+    "level": "B1",
+    "example": {
+      "en": "She wept when she heard the news.",
+      "az": "O, xəbəri eşidəndə göz yaşı tökdü."
+    }
+  },
+  {
+    "id": "iv-oversleep",
+    "base": "oversleep",
+    "past": "overslept",
+    "participle": "overslept",
+    "meaningAz": "yatıb qalmaq",
+    "pattern": "ee-et",
+    "level": "B1",
+    "example": {
+      "en": "I overslept and missed the bus.",
+      "az": "Yatıb qaldım və avtobusdan qaldım."
+    }
+  },
+  {
+    "id": "iv-kneel",
+    "base": "kneel",
+    "past": "knelt",
+    "participle": "knelt",
+    "altPast": "kneeled",
+    "altParticiple": "kneeled",
+    "meaningAz": "diz çökmək",
+    "pattern": "ee-et",
+    "level": "B1",
+    "example": {
+      "en": "She knelt to pick up the coins.",
+      "az": "O, sikkələri yığmaq üçün diz çökdü."
+    }
+  },
+  {
+    "id": "iv-read",
+    "base": "read",
+    "past": "read",
+    "participle": "read",
+    "meaningAz": "oxumaq",
+    "pattern": "ee-e",
+    "level": "A2",
+    "example": {
+      "en": "She read the whole book in one day.",
+      "az": "O, bütün kitabı bir gündə oxudu."
+    }
+  },
+  {
+    "id": "iv-meet",
+    "base": "meet",
+    "past": "met",
+    "participle": "met",
+    "meaningAz": "tanış olmaq, görüşmək",
+    "pattern": "ee-e",
+    "level": "A2",
+    "example": {
+      "en": "I met your brother yesterday.",
+      "az": "Dünən qardaşınla tanış oldum."
+    }
+  },
+  {
+    "id": "iv-feed",
+    "base": "feed",
+    "past": "fed",
+    "participle": "fed",
+    "meaningAz": "yedizdirmək, yem vermək",
+    "pattern": "ee-e",
+    "level": "A2",
+    "example": {
+      "en": "Hannah fed the cat before work.",
+      "az": "Hannah işdən əvvəl pişiyə yem verdi."
+    }
+  },
+  {
+    "id": "iv-lead",
+    "base": "lead",
+    "past": "led",
+    "participle": "led",
+    "meaningAz": "rəhbərlik etmək, aparmaq",
+    "pattern": "ee-e",
+    "level": "A2",
+    "example": {
+      "en": "Marcus led the team for two years.",
+      "az": "Marcus iki il komandaya rəhbərlik etdi."
+    }
+  },
+  {
+    "id": "iv-bleed",
+    "base": "bleed",
+    "past": "bled",
+    "participle": "bled",
+    "meaningAz": "qanamaq",
+    "pattern": "ee-e",
+    "level": "B1",
+    "example": {
+      "en": "My finger bled for a few minutes.",
+      "az": "Barmağım bir neçə dəqiqə qanadı."
+    }
+  },
+  {
+    "id": "iv-flee",
+    "base": "flee",
+    "past": "fled",
+    "participle": "fled",
+    "meaningAz": "qaçıb getmək",
+    "pattern": "ee-e",
+    "level": "B1",
+    "example": {
+      "en": "The thief fled through the back door.",
+      "az": "Oğru arxa qapıdan qaçıb getdi."
+    }
+  },
+  {
+    "id": "iv-speed",
+    "base": "speed",
+    "past": "sped",
+    "participle": "sped",
+    "altPast": "speeded",
+    "altParticiple": "speeded",
+    "meaningAz": "sürətlə getmək",
+    "pattern": "ee-e",
+    "level": "B1",
+    "example": {
+      "en": "The car sped past us.",
+      "az": "Maşın yanımızdan sürətlə keçdi."
+    }
+  },
+  {
+    "id": "iv-reread",
+    "base": "reread",
+    "past": "reread",
+    "participle": "reread",
+    "meaningAz": "yenidən oxumaq",
+    "pattern": "ee-e",
+    "level": "B1",
+    "example": {
+      "en": "She reread the email twice.",
+      "az": "O, e-poçtu iki dəfə yenidən oxudu."
+    }
+  },
+  {
+    "id": "iv-sell",
+    "base": "sell",
+    "past": "sold",
+    "participle": "sold",
+    "meaningAz": "satmaq",
+    "pattern": "ell-old",
+    "level": "A2",
+    "example": {
+      "en": "We sold our old car in May.",
+      "az": "Köhnə maşınımızı may ayında satdıq."
+    }
+  },
+  {
+    "id": "iv-tell",
+    "base": "tell",
+    "past": "told",
+    "participle": "told",
+    "meaningAz": "demək, danışmaq",
+    "pattern": "ell-old",
+    "level": "A2",
+    "example": {
+      "en": "She told me the good news.",
+      "az": "O, mənə xoş xəbəri dedi."
+    }
+  },
+  {
+    "id": "iv-retell",
+    "base": "retell",
+    "past": "retold",
+    "participle": "retold",
+    "meaningAz": "yenidən danışmaq",
+    "pattern": "ell-old",
+    "level": "B1",
+    "example": {
+      "en": "Leyla retold the story in English.",
+      "az": "Leyla hekayəni ingilis dilində yenidən danışdı."
+    }
+  },
+  {
+    "id": "iv-say",
+    "base": "say",
+    "past": "said",
+    "participle": "said",
+    "meaningAz": "demək",
+    "pattern": "ay-aid",
+    "level": "A2",
+    "example": {
+      "en": "He said hello and smiled.",
+      "az": "O, salam dedi və gülümsədi."
+    }
+  },
+  {
+    "id": "iv-pay",
+    "base": "pay",
+    "past": "paid",
+    "participle": "paid",
+    "meaningAz": "ödəmək",
+    "pattern": "ay-aid",
+    "level": "A2",
+    "example": {
+      "en": "I paid for the coffee.",
+      "az": "Qəhvənin pulunu mən ödədim."
+    }
+  },
+  {
+    "id": "iv-lay",
+    "base": "lay",
+    "past": "laid",
+    "participle": "laid",
+    "meaningAz": "yatırmaq, sərmək",
+    "pattern": "ay-aid",
+    "level": "A2",
+    "example": {
+      "en": "She laid the baby on the bed.",
+      "az": "O, körpəni çarpayıya yatırdı."
+    }
+  },
+  {
+    "id": "iv-repay",
+    "base": "repay",
+    "past": "repaid",
+    "participle": "repaid",
+    "meaningAz": "borcu qaytarmaq",
+    "pattern": "ay-aid",
+    "level": "B1",
+    "example": {
+      "en": "He repaid the money last week.",
+      "az": "O, pulu keçən həftə qaytardı."
+    }
+  },
+  {
+    "id": "iv-sing",
+    "base": "sing",
+    "past": "sang",
+    "participle": "sung",
+    "meaningAz": "mahnı oxumaq",
+    "pattern": "i-a-u",
+    "level": "A2",
+    "example": {
+      "en": "She sang at her friend's wedding.",
+      "az": "O, dostunun toyunda mahnı oxudu."
+    }
+  },
+  {
+    "id": "iv-drink",
+    "base": "drink",
+    "past": "drank",
+    "participle": "drunk",
+    "meaningAz": "içmək",
+    "pattern": "i-a-u",
+    "level": "A2",
+    "example": {
+      "en": "He drank two glasses of tea.",
+      "az": "O, iki stəkan çay içdi."
+    }
+  },
+  {
+    "id": "iv-swim",
+    "base": "swim",
+    "past": "swam",
+    "participle": "swum",
+    "meaningAz": "üzmək",
+    "pattern": "i-a-u",
+    "level": "A2",
+    "example": {
+      "en": "We swam in the sea yesterday.",
+      "az": "Dünən dənizdə üzdük."
+    }
+  },
+  {
+    "id": "iv-begin",
+    "base": "begin",
+    "past": "began",
+    "participle": "begun",
+    "meaningAz": "başlamaq",
+    "pattern": "i-a-u",
+    "level": "A2",
+    "example": {
+      "en": "The concert began at eight.",
+      "az": "Konsert saat səkkizdə başladı."
+    }
+  },
+  {
+    "id": "iv-ring",
+    "base": "ring",
+    "past": "rang",
+    "participle": "rung",
+    "meaningAz": "zəng çalmaq",
+    "pattern": "i-a-u",
+    "level": "A2",
+    "example": {
+      "en": "The phone rang twice.",
+      "az": "Telefon iki dəfə zəng çaldı."
+    }
+  },
+  {
+    "id": "iv-sink",
+    "base": "sink",
+    "past": "sank",
+    "participle": "sunk",
+    "meaningAz": "batmaq",
+    "pattern": "i-a-u",
+    "level": "A2",
+    "example": {
+      "en": "The boat sank in the storm.",
+      "az": "Qayıq fırtınada batdı."
+    }
+  },
+  {
+    "id": "iv-shrink",
+    "base": "shrink",
+    "past": "shrank",
+    "participle": "shrunk",
+    "meaningAz": "büzüşmək, kiçilmək",
+    "pattern": "i-a-u",
+    "level": "B1",
+    "example": {
+      "en": "My sweater shrank in the wash.",
+      "az": "Sviterim yuyulanda büzüşdü."
+    }
+  },
+  {
+    "id": "iv-spring",
+    "base": "spring",
+    "past": "sprang",
+    "participle": "sprung",
+    "meaningAz": "sıçramaq, atılmaq",
+    "pattern": "i-a-u",
+    "level": "B1",
+    "example": {
+      "en": "The cat sprang onto the table.",
+      "az": "Pişik stolun üstünə sıçradı."
+    }
+  },
+  {
+    "id": "iv-stink",
+    "base": "stink",
+    "past": "stank",
+    "participle": "stunk",
+    "meaningAz": "pis iy vermək",
+    "pattern": "i-a-u",
+    "level": "B1",
+    "example": {
+      "en": "The old fish stank.",
+      "az": "Köhnə balıq pis iy verirdi."
+    }
+  },
+  {
+    "id": "iv-run",
+    "base": "run",
+    "past": "ran",
+    "participle": "run",
+    "meaningAz": "qaçmaq",
+    "pattern": "u-a-u",
+    "level": "A2",
+    "example": {
+      "en": "She ran to the bus stop.",
+      "az": "O, avtobus dayanacağına qaçdı."
+    }
+  },
+  {
+    "id": "iv-come",
+    "base": "come",
+    "past": "came",
+    "participle": "come",
+    "meaningAz": "gəlmək",
+    "pattern": "u-a-u",
+    "level": "A2",
+    "example": {
+      "en": "She came home late last night.",
+      "az": "O, dünən gecə evə gec gəldi."
+    }
+  },
+  {
+    "id": "iv-become",
+    "base": "become",
+    "past": "became",
+    "participle": "become",
+    "meaningAz": "olmaq, çevrilmək",
+    "pattern": "u-a-u",
+    "level": "A2",
+    "example": {
+      "en": "Emma became a doctor last year.",
+      "az": "Emma keçən il həkim oldu."
+    }
+  },
+  {
+    "id": "iv-overcome",
+    "base": "overcome",
+    "past": "overcame",
+    "participle": "overcome",
+    "meaningAz": "üstün gəlmək",
+    "pattern": "u-a-u",
+    "level": "B1",
+    "example": {
+      "en": "She has overcome a big problem.",
+      "az": "O, böyük bir problemə üstün gəlib."
+    }
+  },
+  {
+    "id": "iv-rerun",
+    "base": "rerun",
+    "past": "reran",
+    "participle": "rerun",
+    "meaningAz": "yenidən işə salmaq",
+    "pattern": "u-a-u",
+    "level": "B1",
+    "example": {
+      "en": "I reran the tests this morning.",
+      "az": "Testləri bu səhər yenidən işə saldım."
+    }
+  },
+  {
+    "id": "iv-win",
+    "base": "win",
+    "past": "won",
+    "participle": "won",
+    "meaningAz": "udmaq, qalib gəlmək",
+    "pattern": "u-u",
+    "level": "A2",
+    "example": {
+      "en": "Our team won the match.",
+      "az": "Komandamız matçı uddu."
+    }
+  },
+  {
+    "id": "iv-dig",
+    "base": "dig",
+    "past": "dug",
+    "participle": "dug",
+    "meaningAz": "qazmaq",
+    "pattern": "u-u",
+    "level": "A2",
+    "example": {
+      "en": "The children dug a hole in the sand.",
+      "az": "Uşaqlar qumda çuxur qazdılar."
+    }
+  },
+  {
+    "id": "iv-hang",
+    "base": "hang",
+    "past": "hung",
+    "participle": "hung",
+    "meaningAz": "asmaq",
+    "pattern": "u-u",
+    "level": "A2",
+    "example": {
+      "en": "He hung the picture on the wall.",
+      "az": "O, şəkli divara asdı."
+    }
+  },
+  {
+    "id": "iv-stick",
+    "base": "stick",
+    "past": "stuck",
+    "participle": "stuck",
+    "meaningAz": "yapışdırmaq, yapışmaq",
+    "pattern": "u-u",
+    "level": "B1",
+    "example": {
+      "en": "She stuck a note on the fridge.",
+      "az": "O, soyuducuya qeyd yapışdırdı."
+    }
+  },
+  {
+    "id": "iv-sting",
+    "base": "sting",
+    "past": "stung",
+    "participle": "stung",
+    "meaningAz": "sancmaq",
+    "pattern": "u-u",
+    "level": "B1",
+    "example": {
+      "en": "A bee stung my hand.",
+      "az": "Arı əlimi sancdı."
+    }
+  },
+  {
+    "id": "iv-swing",
+    "base": "swing",
+    "past": "swung",
+    "participle": "swung",
+    "meaningAz": "yellənmək",
+    "pattern": "u-u",
+    "level": "B1",
+    "example": {
+      "en": "The children swung on the swings.",
+      "az": "Uşaqlar yelləncəkdə yellənirdilər."
+    }
+  },
+  {
+    "id": "iv-spin",
+    "base": "spin",
+    "past": "spun",
+    "participle": "spun",
+    "meaningAz": "fırlanmaq, hərlənmək",
+    "pattern": "u-u",
+    "level": "B1",
+    "example": {
+      "en": "My head spun after the long ride.",
+      "az": "Uzun yoldan sonra başım hərləndi."
+    }
+  },
+  {
+    "id": "iv-strike",
+    "base": "strike",
+    "past": "struck",
+    "participle": "struck",
+    "meaningAz": "vurmaq, çalmaq",
+    "pattern": "u-u",
+    "level": "B1",
+    "example": {
+      "en": "The clock struck twelve.",
+      "az": "Saat on ikini vurdu."
+    }
+  },
+  {
+    "id": "iv-cling",
+    "base": "cling",
+    "past": "clung",
+    "participle": "clung",
+    "meaningAz": "bərk yapışmaq",
+    "pattern": "u-u",
+    "level": "B1",
+    "example": {
+      "en": "The child clung to his mother's hand.",
+      "az": "Uşaq anasının əlindən bərk yapışdı."
+    }
+  },
+  {
+    "id": "iv-know",
+    "base": "know",
+    "past": "knew",
+    "participle": "known",
+    "meaningAz": "bilmək, tanımaq",
+    "pattern": "ew-own",
+    "level": "A2",
+    "example": {
+      "en": "I have known Leyla for ten years.",
+      "az": "Leylanı on ildir tanıyıram."
+    }
+  },
+  {
+    "id": "iv-grow",
+    "base": "grow",
+    "past": "grew",
+    "participle": "grown",
+    "meaningAz": "böyümək, yetişdirmək",
+    "pattern": "ew-own",
+    "level": "A2",
+    "example": {
+      "en": "The tree has grown a lot.",
+      "az": "Ağac xeyli böyüyüb."
+    }
+  },
+  {
+    "id": "iv-throw",
+    "base": "throw",
+    "past": "threw",
+    "participle": "thrown",
+    "meaningAz": "atmaq",
+    "pattern": "ew-own",
+    "level": "A2",
+    "example": {
+      "en": "Tom threw me the ball.",
+      "az": "Tom topu mənə atdı."
+    }
+  },
+  {
+    "id": "iv-blow",
+    "base": "blow",
+    "past": "blew",
+    "participle": "blown",
+    "meaningAz": "üfləmək, əsmək",
+    "pattern": "ew-own",
+    "level": "A2",
+    "example": {
+      "en": "The wind blew all night.",
+      "az": "Külək bütün gecə əsdi."
+    }
+  },
+  {
+    "id": "iv-fly",
+    "base": "fly",
+    "past": "flew",
+    "participle": "flown",
+    "meaningAz": "uçmaq",
+    "pattern": "ew-own",
+    "level": "A2",
+    "example": {
+      "en": "We flew to Istanbul last summer.",
+      "az": "Keçən yay İstanbula uçduq."
+    }
+  },
+  {
+    "id": "iv-draw",
+    "base": "draw",
+    "past": "drew",
+    "participle": "drawn",
+    "meaningAz": "rəsm çəkmək",
+    "pattern": "ew-own",
+    "level": "A2",
+    "example": {
+      "en": "She drew a picture of a cat.",
+      "az": "O, pişiyin rəsmini çəkdi."
+    }
+  },
+  {
+    "id": "iv-withdraw",
+    "base": "withdraw",
+    "past": "withdrew",
+    "participle": "withdrawn",
+    "meaningAz": "pul çıxarmaq, geri çəkilmək",
+    "pattern": "ew-own",
+    "level": "B1",
+    "example": {
+      "en": "She withdrew some money from the ATM.",
+      "az": "O, bankomatdan bir az pul çıxardı."
+    }
+  },
+  {
+    "id": "iv-break",
+    "base": "break",
+    "past": "broke",
+    "participle": "broken",
+    "meaningAz": "sındırmaq, qırmaq",
+    "pattern": "o-o-en",
+    "level": "A2",
+    "example": {
+      "en": "He has broken his arm.",
+      "az": "O, qolunu sındırıb."
+    }
+  },
+  {
+    "id": "iv-speak",
+    "base": "speak",
+    "past": "spoke",
+    "participle": "spoken",
+    "meaningAz": "danışmaq",
+    "pattern": "o-o-en",
+    "level": "A2",
+    "example": {
+      "en": "She has spoken to the manager.",
+      "az": "O, müdirlə danışıb."
+    }
+  },
+  {
+    "id": "iv-choose",
+    "base": "choose",
+    "past": "chose",
+    "participle": "chosen",
+    "meaningAz": "seçmək",
+    "pattern": "o-o-en",
+    "level": "A2",
+    "example": {
+      "en": "We chose the blue one.",
+      "az": "Biz mavi olanı seçdik."
+    }
+  },
+  {
+    "id": "iv-wake",
+    "base": "wake",
+    "past": "woke",
+    "participle": "woken",
+    "meaningAz": "oyanmaq, oyatmaq",
+    "pattern": "o-o-en",
+    "level": "A2",
+    "example": {
+      "en": "I woke up at seven today.",
+      "az": "Bu gün saat yeddidə oyandım."
+    }
+  },
+  {
+    "id": "iv-steal",
+    "base": "steal",
+    "past": "stole",
+    "participle": "stolen",
+    "meaningAz": "oğurlamaq",
+    "pattern": "o-o-en",
+    "level": "A2",
+    "example": {
+      "en": "Someone has stolen my bike.",
+      "az": "Kimsə velosipedimi oğurlayıb."
+    }
+  },
+  {
+    "id": "iv-freeze",
+    "base": "freeze",
+    "past": "froze",
+    "participle": "frozen",
+    "meaningAz": "donmaq",
+    "pattern": "o-o-en",
+    "level": "A2",
+    "example": {
+      "en": "The water froze last night.",
+      "az": "Su dünən gecə dondu."
+    }
+  },
+  {
+    "id": "iv-awake",
+    "base": "awake",
+    "past": "awoke",
+    "participle": "awoken",
+    "meaningAz": "oyanmaq",
+    "pattern": "o-o-en",
+    "level": "B1",
+    "example": {
+      "en": "She awoke to the sound of rain.",
+      "az": "O, yağış səsinə oyandı."
+    }
+  },
+  {
+    "id": "iv-wear",
+    "base": "wear",
+    "past": "wore",
+    "participle": "worn",
+    "meaningAz": "geyinmək, taxmaq",
+    "pattern": "ore-orn",
+    "level": "A2",
+    "example": {
+      "en": "She wore a red dress.",
+      "az": "O, qırmızı paltar geyinmişdi."
+    }
+  },
+  {
+    "id": "iv-tear",
+    "base": "tear",
+    "past": "tore",
+    "participle": "torn",
+    "meaningAz": "yırtmaq",
+    "pattern": "ore-orn",
+    "level": "A2",
+    "example": {
+      "en": "He tore the letter in half.",
+      "az": "O, məktubu ikiyə yırtdı."
+    }
+  },
+  {
+    "id": "iv-swear",
+    "base": "swear",
+    "past": "swore",
+    "participle": "sworn",
+    "meaningAz": "and içmək",
+    "pattern": "ore-orn",
+    "level": "B1",
+    "example": {
+      "en": "She swore to tell the truth.",
+      "az": "O, həqiqəti deyəcəyinə and içdi."
+    }
+  },
+  {
+    "id": "iv-write",
+    "base": "write",
+    "past": "wrote",
+    "participle": "written",
+    "meaningAz": "yazmaq",
+    "pattern": "i-o-i",
+    "level": "A2",
+    "example": {
+      "en": "I wrote an email to my boss.",
+      "az": "Müdirimə e-poçt yazdım."
+    }
+  },
+  {
+    "id": "iv-drive",
+    "base": "drive",
+    "past": "drove",
+    "participle": "driven",
+    "meaningAz": "maşın sürmək",
+    "pattern": "i-o-i",
+    "level": "A2",
+    "example": {
+      "en": "My father drove all night.",
+      "az": "Atam bütün gecə maşın sürdü."
+    }
+  },
+  {
+    "id": "iv-ride",
+    "base": "ride",
+    "past": "rode",
+    "participle": "ridden",
+    "meaningAz": "minmək, velosiped sürmək",
+    "pattern": "i-o-i",
+    "level": "A2",
+    "example": {
+      "en": "I rode my bike to work.",
+      "az": "İşə velosipedlə getdim."
+    }
+  },
+  {
+    "id": "iv-rise",
+    "base": "rise",
+    "past": "rose",
+    "participle": "risen",
+    "meaningAz": "qalxmaq, doğmaq",
+    "pattern": "i-o-i",
+    "level": "A2",
+    "example": {
+      "en": "The sun rose at six.",
+      "az": "Günəş saat altıda doğdu."
+    }
+  },
+  {
+    "id": "iv-arise",
+    "base": "arise",
+    "past": "arose",
+    "participle": "arisen",
+    "meaningAz": "yaranmaq, ortaya çıxmaq",
+    "pattern": "i-o-i",
+    "level": "B1",
+    "example": {
+      "en": "A new problem has arisen.",
+      "az": "Yeni problem yaranıb."
+    }
+  },
+  {
+    "id": "iv-rewrite",
+    "base": "rewrite",
+    "past": "rewrote",
+    "participle": "rewritten",
+    "meaningAz": "yenidən yazmaq",
+    "pattern": "i-o-i",
+    "level": "B1",
+    "example": {
+      "en": "I rewrote the whole function.",
+      "az": "Bütün funksiyanı yenidən yazdım."
+    }
+  },
+  {
+    "id": "iv-overwrite",
+    "base": "overwrite",
+    "past": "overwrote",
+    "participle": "overwritten",
+    "meaningAz": "üzərinə yazmaq",
+    "pattern": "i-o-i",
+    "level": "B1",
+    "example": {
+      "en": "He overwrote the old file by mistake.",
+      "az": "O, köhnə faylın üzərinə səhvən yazdı."
+    }
+  },
+  {
+    "id": "iv-override",
+    "base": "override",
+    "past": "overrode",
+    "participle": "overridden",
+    "meaningAz": "əvəz etmək, ləğv etmək",
+    "pattern": "i-o-i",
+    "level": "B1",
+    "example": {
+      "en": "He overrode the default setting.",
+      "az": "O, standart parametri əvəz etdi."
+    }
+  },
+  {
+    "id": "iv-hide",
+    "base": "hide",
+    "past": "hid",
+    "participle": "hidden",
+    "meaningAz": "gizlətmək, gizlənmək",
+    "pattern": "i-i-i",
+    "level": "A2",
+    "example": {
+      "en": "She hid the gift under the bed.",
+      "az": "O, hədiyyəni çarpayının altına gizlətdi."
+    }
+  },
+  {
+    "id": "iv-bite",
+    "base": "bite",
+    "past": "bit",
+    "participle": "bitten",
+    "meaningAz": "dişləmək",
+    "pattern": "i-i-i",
+    "level": "A2",
+    "example": {
+      "en": "The dog bit the postman.",
+      "az": "İt poçtalyonu dişlədi."
+    }
+  },
+  {
+    "id": "iv-light",
+    "base": "light",
+    "past": "lit",
+    "participle": "lit",
+    "meaningAz": "yandırmaq",
+    "pattern": "i-i-i",
+    "level": "A2",
+    "example": {
+      "en": "She lit a candle.",
+      "az": "O, şam yandırdı."
+    }
+  },
+  {
+    "id": "iv-slide",
+    "base": "slide",
+    "past": "slid",
+    "participle": "slid",
+    "meaningAz": "sürüşmək",
+    "pattern": "i-i-i",
+    "level": "B1",
+    "example": {
+      "en": "He slid on the ice and fell.",
+      "az": "O, buzun üstündə sürüşüb yıxıldı."
+    }
+  },
+  {
+    "id": "iv-take",
+    "base": "take",
+    "past": "took",
+    "participle": "taken",
+    "meaningAz": "götürmək",
+    "pattern": "ake-ook-aken",
+    "level": "A2",
+    "example": {
+      "en": "I took my umbrella today.",
+      "az": "Bu gün çətirimi götürdüm."
+    }
+  },
+  {
+    "id": "iv-shake",
+    "base": "shake",
+    "past": "shook",
+    "participle": "shaken",
+    "meaningAz": "silkələmək, əl sıxmaq",
+    "pattern": "ake-ook-aken",
+    "level": "A2",
+    "example": {
+      "en": "He shook my hand and smiled.",
+      "az": "O, əlimi sıxıb gülümsədi."
+    }
+  },
+  {
+    "id": "iv-mistake",
+    "base": "mistake",
+    "past": "mistook",
+    "participle": "mistaken",
+    "meaningAz": "səhv salmaq",
+    "pattern": "ake-ook-aken",
+    "level": "B1",
+    "example": {
+      "en": "I mistook you for your sister.",
+      "az": "Səni bacınla səhv saldım."
+    }
+  },
+  {
+    "id": "iv-overtake",
+    "base": "overtake",
+    "past": "overtook",
+    "participle": "overtaken",
+    "meaningAz": "ötmək, qabaqlamaq",
+    "pattern": "ake-ook-aken",
+    "level": "B1",
+    "example": {
+      "en": "A truck overtook us on the bridge.",
+      "az": "Yük maşını körpüdə bizi ötdü."
+    }
+  },
+  {
+    "id": "iv-give",
+    "base": "give",
+    "past": "gave",
+    "participle": "given",
+    "meaningAz": "vermək",
+    "pattern": "i-a-i",
+    "level": "A2",
+    "example": {
+      "en": "My sister gave me a book.",
+      "az": "Bacım mənə kitab verdi."
+    }
+  },
+  {
+    "id": "iv-forgive",
+    "base": "forgive",
+    "past": "forgave",
+    "participle": "forgiven",
+    "meaningAz": "bağışlamaq",
+    "pattern": "i-a-i",
+    "level": "A2",
+    "example": {
+      "en": "She has forgiven her brother.",
+      "az": "O, qardaşını bağışlayıb."
+    }
+  },
+  {
+    "id": "iv-forbid",
+    "base": "forbid",
+    "past": "forbade",
+    "participle": "forbidden",
+    "meaningAz": "qadağan etmək",
+    "pattern": "i-a-i",
+    "level": "B1",
+    "example": {
+      "en": "My parents forbade me to go out.",
+      "az": "Valideynlərim mənə çölə çıxmağı qadağan etdilər."
+    }
+  },
+  {
+    "id": "iv-get",
+    "base": "get",
+    "past": "got",
+    "participle": "got",
+    "altParticiple": "gotten",
+    "meaningAz": "almaq, əldə etmək",
+    "pattern": "o-o",
+    "level": "A2",
+    "example": {
+      "en": "I got a message from my boss.",
+      "az": "Müdirimdən mesaj aldım."
+    }
+  },
+  {
+    "id": "iv-forget",
+    "base": "forget",
+    "past": "forgot",
+    "participle": "forgotten",
+    "meaningAz": "unutmaq",
+    "pattern": "o-o",
+    "level": "A2",
+    "example": {
+      "en": "I have forgotten my password.",
+      "az": "Parolumu unutmuşam."
+    }
+  },
+  {
+    "id": "iv-lose",
+    "base": "lose",
+    "past": "lost",
+    "participle": "lost",
+    "meaningAz": "itirmək, uduzmaq",
+    "pattern": "o-o",
+    "level": "A2",
+    "example": {
+      "en": "He lost his keys yesterday.",
+      "az": "O, dünən açarlarını itirdi."
+    }
+  },
+  {
+    "id": "iv-shoot",
+    "base": "shoot",
+    "past": "shot",
+    "participle": "shot",
+    "meaningAz": "atəş açmaq, film çəkmək",
+    "pattern": "o-o",
+    "level": "A2",
+    "example": {
+      "en": "They shot the music video in Baku.",
+      "az": "Onlar musiqi klipini Bakıda çəkdilər."
+    }
+  },
+  {
+    "id": "iv-find",
+    "base": "find",
+    "past": "found",
+    "participle": "found",
+    "meaningAz": "tapmaq",
+    "pattern": "ind-ound",
+    "level": "A2",
+    "example": {
+      "en": "I found my keys in the car.",
+      "az": "Açarlarımı maşının içində tapdım."
+    }
+  },
+  {
+    "id": "iv-grind",
+    "base": "grind",
+    "past": "ground",
+    "participle": "ground",
+    "meaningAz": "üyütmək",
+    "pattern": "ind-ound",
+    "level": "B1",
+    "example": {
+      "en": "She ground the coffee beans.",
+      "az": "O, qəhvə dənələrini üyütdü."
+    }
+  },
+  {
+    "id": "iv-bind",
+    "base": "bind",
+    "past": "bound",
+    "participle": "bound",
+    "meaningAz": "bağlamaq, sarımaq",
+    "pattern": "ind-ound",
+    "level": "B1",
+    "example": {
+      "en": "She bound the papers with string.",
+      "az": "O, kağızları iplə bağladı."
+    }
+  },
+  {
+    "id": "iv-wind",
+    "base": "wind",
+    "past": "wound",
+    "participle": "wound",
+    "meaningAz": "dolamaq",
+    "pattern": "ind-ound",
+    "level": "B1",
+    "example": {
+      "en": "She wound the scarf around her neck.",
+      "az": "O, şalı boynuna doladı."
+    }
+  },
+  {
+    "id": "iv-rewind",
+    "base": "rewind",
+    "past": "rewound",
+    "participle": "rewound",
+    "meaningAz": "geri sarımaq",
+    "pattern": "ind-ound",
+    "level": "B1",
+    "example": {
+      "en": "He rewound the video a little.",
+      "az": "O, videonu bir az geri sardı."
+    }
+  },
+  {
+    "id": "iv-unwind",
+    "base": "unwind",
+    "past": "unwound",
+    "participle": "unwound",
+    "meaningAz": "rahatlanmaq",
+    "pattern": "ind-ound",
+    "level": "B1",
+    "example": {
+      "en": "I unwound by playing guitar after work.",
+      "az": "İşdən sonra gitara çalıb rahatlandım."
+    }
+  },
+  {
+    "id": "iv-stand",
+    "base": "stand",
+    "past": "stood",
+    "participle": "stood",
+    "meaningAz": "ayaq üstə durmaq",
+    "pattern": "a-oo-oo",
+    "level": "A2",
+    "example": {
+      "en": "She stood by the window.",
+      "az": "O, pəncərənin yanında dayanmışdı."
+    }
+  },
+  {
+    "id": "iv-understand",
+    "base": "understand",
+    "past": "understood",
+    "participle": "understood",
+    "meaningAz": "başa düşmək",
+    "pattern": "a-oo-oo",
+    "level": "A2",
+    "example": {
+      "en": "Leyla understood the joke at once.",
+      "az": "Leyla zarafatı dərhal başa düşdü."
+    }
+  },
+  {
+    "id": "iv-misunderstand",
+    "base": "misunderstand",
+    "past": "misunderstood",
+    "participle": "misunderstood",
+    "meaningAz": "səhv başa düşmək",
+    "pattern": "a-oo-oo",
+    "level": "B1",
+    "example": {
+      "en": "I misunderstood your question.",
+      "az": "Sualını səhv başa düşdüm."
+    }
+  },
+  {
+    "id": "iv-sit",
+    "base": "sit",
+    "past": "sat",
+    "participle": "sat",
+    "meaningAz": "oturmaq",
+    "pattern": "i-a-a",
+    "level": "A2",
+    "example": {
+      "en": "We sat near the window.",
+      "az": "Biz pəncərənin yanında oturduq."
+    }
+  },
+  {
+    "id": "iv-babysit",
+    "base": "babysit",
+    "past": "babysat",
+    "participle": "babysat",
+    "meaningAz": "uşağa baxmaq",
+    "pattern": "i-a-a",
+    "level": "B1",
+    "example": {
+      "en": "She babysat our kids on Friday.",
+      "az": "O, cümə günü uşaqlarımıza baxdı."
+    }
+  },
+  {
+    "id": "iv-do",
+    "base": "do",
+    "past": "did",
+    "participle": "done",
+    "meaningAz": "etmək",
+    "pattern": "oo-i-u",
+    "level": "A2",
+    "example": {
+      "en": "What have you done?",
+      "az": "Sən nə etmisən?"
+    }
+  },
+  {
+    "id": "iv-undo",
+    "base": "undo",
+    "past": "undid",
+    "participle": "undone",
+    "meaningAz": "geri qaytarmaq, açmaq",
+    "pattern": "oo-i-u",
+    "level": "B1",
+    "example": {
+      "en": "I have undone the last change.",
+      "az": "Son dəyişikliyi geri qaytarmışam."
+    }
+  },
+  {
+    "id": "iv-redo",
+    "base": "redo",
+    "past": "redid",
+    "participle": "redone",
+    "meaningAz": "yenidən etmək",
+    "pattern": "oo-i-u",
+    "level": "B1",
+    "example": {
+      "en": "She redid the whole page.",
+      "az": "O, bütün səhifəni yenidən hazırladı."
+    }
+  },
+  {
+    "id": "iv-eat",
+    "base": "eat",
+    "past": "ate",
+    "participle": "eaten",
+    "meaningAz": "yemək",
+    "pattern": "base-n",
+    "level": "A2",
+    "example": {
+      "en": "We ate pizza for dinner.",
+      "az": "Şam yeməyində pitsa yedik."
+    }
+  },
+  {
+    "id": "iv-fall",
+    "base": "fall",
+    "past": "fell",
+    "participle": "fallen",
+    "meaningAz": "düşmək, yıxılmaq",
+    "pattern": "base-n",
+    "level": "A2",
+    "example": {
+      "en": "He fell off his bike.",
+      "az": "O, velosipeddən yıxıldı."
+    }
+  },
+  {
+    "id": "iv-see",
+    "base": "see",
+    "past": "saw",
+    "participle": "seen",
+    "meaningAz": "görmək",
+    "pattern": "base-n",
+    "level": "A2",
+    "example": {
+      "en": "I saw Leyla at the market.",
+      "az": "Leylanı bazarda gördüm."
+    }
+  },
+  {
+    "id": "iv-beat",
+    "base": "beat",
+    "past": "beat",
+    "participle": "beaten",
+    "meaningAz": "məğlub etmək",
+    "pattern": "base-n",
+    "level": "A2",
+    "example": {
+      "en": "Tom has beaten me at chess again.",
+      "az": "Tom məni yenə şahmatda məğlub edib."
+    }
+  },
+  {
+    "id": "iv-overeat",
+    "base": "overeat",
+    "past": "overate",
+    "participle": "overeaten",
+    "meaningAz": "həddindən artıq yemək",
+    "pattern": "base-n",
+    "level": "B1",
+    "example": {
+      "en": "We overate at the wedding.",
+      "az": "Toyda həddindən artıq yedik."
+    }
+  },
+  {
+    "id": "iv-learn",
+    "base": "learn",
+    "past": "learned",
+    "participle": "learned",
+    "altPast": "learnt",
+    "altParticiple": "learnt",
+    "meaningAz": "öyrənmək",
+    "pattern": "ed-t",
+    "level": "A2",
+    "example": {
+      "en": "We learned ten new words today.",
+      "az": "Bu gün on yeni söz öyrəndik."
+    }
+  },
+  {
+    "id": "iv-burn",
+    "base": "burn",
+    "past": "burned",
+    "participle": "burned",
+    "altPast": "burnt",
+    "altParticiple": "burnt",
+    "meaningAz": "yanmaq, yandırmaq",
+    "pattern": "ed-t",
+    "level": "A2",
+    "example": {
+      "en": "She burned the toast this morning.",
+      "az": "O, bu səhər tostu yandırdı."
+    }
+  },
+  {
+    "id": "iv-dream",
+    "base": "dream",
+    "past": "dreamed",
+    "participle": "dreamed",
+    "altPast": "dreamt",
+    "altParticiple": "dreamt",
+    "meaningAz": "yuxu görmək",
+    "pattern": "ed-t",
+    "level": "A2",
+    "example": {
+      "en": "I dreamed about you last night.",
+      "az": "Dünən gecə səni yuxuda gördüm."
+    }
+  },
+  {
+    "id": "iv-spell",
+    "base": "spell",
+    "past": "spelled",
+    "participle": "spelled",
+    "altPast": "spelt",
+    "altParticiple": "spelt",
+    "meaningAz": "hərf-hərf demək",
+    "pattern": "ed-t",
+    "level": "A2",
+    "example": {
+      "en": "Daniel spelled his surname slowly.",
+      "az": "Daniel soyadını hərf-hərf dedi."
+    }
+  },
+  {
+    "id": "iv-smell",
+    "base": "smell",
+    "past": "smelled",
+    "participle": "smelled",
+    "altPast": "smelt",
+    "altParticiple": "smelt",
+    "meaningAz": "iyləmək, iy vermək",
+    "pattern": "ed-t",
+    "level": "A2",
+    "example": {
+      "en": "The kitchen smelled of fresh bread.",
+      "az": "Mətbəxdən təzə çörək iyi gəlirdi."
+    }
+  },
+  {
+    "id": "iv-spill",
+    "base": "spill",
+    "past": "spilled",
+    "participle": "spilled",
+    "altPast": "spilt",
+    "altParticiple": "spilt",
+    "meaningAz": "tökmək",
+    "pattern": "ed-t",
+    "level": "B1",
+    "example": {
+      "en": "He spilled coffee on his laptop.",
+      "az": "O, qəhvəni noutbukunun üstünə tökdü."
+    }
+  },
+  {
+    "id": "iv-spoil",
+    "base": "spoil",
+    "past": "spoiled",
+    "participle": "spoiled",
+    "altPast": "spoilt",
+    "altParticiple": "spoilt",
+    "meaningAz": "korlamaq",
+    "pattern": "ed-t",
+    "level": "B1",
+    "example": {
+      "en": "The rain spoiled our picnic.",
+      "az": "Yağış piknikimizi korladı."
+    }
+  },
+  {
+    "id": "iv-lean",
+    "base": "lean",
+    "past": "leaned",
+    "participle": "leaned",
+    "altPast": "leant",
+    "altParticiple": "leant",
+    "meaningAz": "söykənmək, əyilmək",
+    "pattern": "ed-t",
+    "level": "B1",
+    "example": {
+      "en": "She leaned against the wall.",
+      "az": "O, divara söykəndi."
+    }
+  },
+  {
+    "id": "iv-leap",
+    "base": "leap",
+    "past": "leaped",
+    "participle": "leaped",
+    "altPast": "leapt",
+    "altParticiple": "leapt",
+    "meaningAz": "tullanmaq",
+    "pattern": "ed-t",
+    "level": "B1",
+    "example": {
+      "en": "The dog leaped over the fence.",
+      "az": "İt çəpərin üstündən tullandı."
+    }
+  },
+  {
+    "id": "iv-show",
+    "base": "show",
+    "past": "showed",
+    "participle": "shown",
+    "altParticiple": "showed",
+    "meaningAz": "göstərmək",
+    "pattern": "ed-n",
+    "level": "A2",
+    "example": {
+      "en": "She has shown me her photos.",
+      "az": "O, mənə şəkillərini göstərib."
+    }
+  },
+  {
+    "id": "iv-prove",
+    "base": "prove",
+    "past": "proved",
+    "participle": "proven",
+    "altParticiple": "proved",
+    "meaningAz": "sübut etmək",
+    "pattern": "ed-n",
+    "level": "B1",
+    "example": {
+      "en": "The results have proven that he was right.",
+      "az": "Nəticələr onun haqlı olduğunu sübut edib."
+    }
+  },
+  {
+    "id": "iv-sew",
+    "base": "sew",
+    "past": "sewed",
+    "participle": "sewn",
+    "altParticiple": "sewed",
+    "meaningAz": "tikmək",
+    "pattern": "ed-n",
+    "level": "B1",
+    "example": {
+      "en": "She has sewn a button on my shirt.",
+      "az": "O, köynəyimə düymə tikib."
+    }
+  },
+  {
+    "id": "iv-swell",
+    "base": "swell",
+    "past": "swelled",
+    "participle": "swollen",
+    "altParticiple": "swelled",
+    "meaningAz": "şişmək",
+    "pattern": "ed-n",
+    "level": "B1",
+    "example": {
+      "en": "My ankle has swollen badly.",
+      "az": "Topuğum çox şişib."
+    }
+  },
+  {
+    "id": "iv-be",
+    "base": "be",
+    "past": "was",
+    "participle": "been",
+    "altPast": "were",
+    "meaningAz": "olmaq",
+    "pattern": "one-offs",
+    "level": "A2",
+    "example": {
+      "en": "Leyla has been here since nine.",
+      "az": "Leyla saat doqquzdan bəri buradadır."
+    }
+  },
+  {
+    "id": "iv-have",
+    "base": "have",
+    "past": "had",
+    "participle": "had",
+    "meaningAz": "sahib olmaq, yemək",
+    "pattern": "one-offs",
+    "level": "A2",
+    "example": {
+      "en": "She had a big breakfast.",
+      "az": "O, bol səhər yeməyi yedi."
+    }
+  },
+  {
+    "id": "iv-go",
+    "base": "go",
+    "past": "went",
+    "participle": "gone",
+    "meaningAz": "getmək",
+    "pattern": "one-offs",
+    "level": "A2",
+    "example": {
+      "en": "She has gone home.",
+      "az": "O, evə gedib."
+    }
+  },
+  {
+    "id": "iv-make",
+    "base": "make",
+    "past": "made",
+    "participle": "made",
+    "meaningAz": "düzəltmək, hazırlamaq",
+    "pattern": "one-offs",
+    "level": "A2",
+    "example": {
+      "en": "My mother made a cake.",
+      "az": "Anam tort hazırladı."
+    }
+  },
+  {
+    "id": "iv-hear",
+    "base": "hear",
+    "past": "heard",
+    "participle": "heard",
+    "meaningAz": "eşitmək",
+    "pattern": "one-offs",
+    "level": "A2",
+    "example": {
+      "en": "I heard a strange noise last night.",
+      "az": "Dünən gecə qəribə səs eşitdim."
+    }
+  },
+  {
+    "id": "iv-hold",
+    "base": "hold",
+    "past": "held",
+    "participle": "held",
+    "meaningAz": "əlində tutmaq",
+    "pattern": "one-offs",
+    "level": "A2",
+    "example": {
+      "en": "He held my hand tightly.",
+      "az": "O, əlimi bərk tutdu."
+    }
+  },
+  {
+    "id": "iv-lie",
+    "base": "lie",
+    "past": "lay",
+    "participle": "lain",
+    "meaningAz": "uzanmaq",
+    "pattern": "one-offs",
+    "level": "A2",
+    "example": {
+      "en": "He lay on the sofa all day.",
+      "az": "O, bütün gün divanda uzanıb yatdı."
+    }
+  },
+  {
+    "id": "iv-shine",
+    "base": "shine",
+    "past": "shone",
+    "participle": "shone",
+    "meaningAz": "parlamaq",
+    "pattern": "one-offs",
+    "level": "B1",
+    "example": {
+      "en": "The sun shone all morning.",
+      "az": "Günəş bütün səhər parlayırdı."
+    }
+  },
+  {
+    "id": "iv-overhear",
+    "base": "overhear",
+    "past": "overheard",
+    "participle": "overheard",
+    "meaningAz": "təsadüfən eşitmək",
+    "pattern": "one-offs",
+    "level": "B1",
+    "example": {
+      "en": "She overheard a strange phone call.",
+      "az": "O, qəribə telefon söhbətini təsadüfən eşitdi."
+    }
+  },
+  {
+    "id": "iv-undergo",
+    "base": "undergo",
+    "past": "underwent",
+    "participle": "undergone",
+    "meaningAz": "keçirmək, məruz qalmaq",
+    "pattern": "one-offs",
+    "level": "B1",
+    "example": {
+      "en": "She has undergone a knee operation.",
+      "az": "O, diz əməliyyatı keçirib."
+    }
+  }
+]

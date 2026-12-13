@@ -1,0 +1,566 @@
+[
+  {
+    "id": "pl-a1-001",
+    "level": "A1",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a1-001",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-kitchen#1"
+      ],
+      "difficulty": 2,
+      "explainAz": "kitchen sözü «mətbəx» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "kitchen",
+      "answer": true,
+      "refId": "w-kitchen"
+    }
+  },
+  {
+    "id": "pl-a1-002",
+    "level": "A1",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a1-002",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-holiday#1"
+      ],
+      "difficulty": 2,
+      "explainAz": "holiday sözü «tətil» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "holiday",
+      "answer": true,
+      "refId": "w-holiday"
+    }
+  },
+  {
+    "id": "pl-a1-003",
+    "level": "A1",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a1-003",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-ticket#1"
+      ],
+      "difficulty": 2,
+      "explainAz": "ticket sözü «bilet» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "ticket",
+      "answer": true,
+      "refId": "w-ticket"
+    }
+  },
+  {
+    "id": "pl-a1-004",
+    "level": "A1",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a1-004",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-colleague#1"
+      ],
+      "difficulty": 2,
+      "explainAz": "colleague sözü «həmkar» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "colleague",
+      "answer": true,
+      "refId": "w-colleague"
+    }
+  },
+  {
+    "id": "pl-a1-005",
+    "level": "A1",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a1-005",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-weather#1"
+      ],
+      "difficulty": 2,
+      "explainAz": "weather sözü «hava» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "weather",
+      "answer": true,
+      "refId": "w-weather"
+    }
+  },
+  {
+    "id": "pl-a1-006",
+    "level": "A1",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a1-006",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-borrow#1"
+      ],
+      "difficulty": 2,
+      "explainAz": "borrow sözü «borc almaq» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "borrow",
+      "answer": true,
+      "refId": "w-borrow"
+    }
+  },
+  {
+    "id": "pl-a1-007",
+    "level": "A1",
+    "section": "vocab",
+    "exercise": {
+      "id": "pl-a1-007",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "w-invite#1"
+      ],
+      "difficulty": 2,
+      "explainAz": "invite sözü «dəvət etmək» deməkdir.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "invite",
+      "answer": true,
+      "refId": "w-invite"
+    }
+  },
+  {
+    "id": "pl-a1-008",
+    "level": "A1",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a1-008",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-vendiff"
+      ],
+      "difficulty": 2,
+      "explainAz": "vendiff ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "vendiff",
+      "answer": false,
+      "refId": "pseudo-vendiff"
+    }
+  },
+  {
+    "id": "pl-a1-009",
+    "level": "A1",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a1-009",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-trundish"
+      ],
+      "difficulty": 2,
+      "explainAz": "trundish ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "trundish",
+      "answer": false,
+      "refId": "pseudo-trundish"
+    }
+  },
+  {
+    "id": "pl-a1-010",
+    "level": "A1",
+    "section": "pseudo",
+    "exercise": {
+      "id": "pl-a1-010",
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "strand": "language",
+      "targets": [
+        "pseudo-mestrick"
+      ],
+      "difficulty": 2,
+      "explainAz": "mestrick ingilis dilində real söz deyil.",
+      "type": "true-false",
+      "instructionAz": "Bu sözün mənasını bilirsən?",
+      "statement": "mestrick",
+      "answer": false,
+      "refId": "pseudo-mestrick"
+    }
+  },
+  {
+    "id": "pl-a1-011",
+    "level": "A1",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a1-011",
+      "cefr": "A1",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a1-placement-1"
+      ],
+      "difficulty": 2,
+      "explainAz": "«She» ilə feil «-s» və ya «-es» qəbul edir.",
+      "type": "cloze-choice",
+      "before": "She ",
+      "after": " to work by bus.",
+      "options": [
+        "going",
+        "go",
+        "goes"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a1-012",
+    "level": "A1",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a1-012",
+      "cefr": "A1",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a1-placement-2"
+      ],
+      "difficulty": 2,
+      "explainAz": "«I» ilə feil dəyişmir.",
+      "type": "cloze-choice",
+      "before": "I ",
+      "after": " coffee every morning.",
+      "options": [
+        "drink",
+        "drinks",
+        "drinking"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a1-013",
+    "level": "A1",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a1-013",
+      "cefr": "A1",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a1-placement-3"
+      ],
+      "difficulty": 2,
+      "explainAz": "Cəm üçün «there are» işlənir.",
+      "type": "cloze-choice",
+      "before": "There ",
+      "after": " two chairs in the room.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a1-014",
+    "level": "A1",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a1-014",
+      "cefr": "A1",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a1-placement-4"
+      ],
+      "difficulty": 2,
+      "explainAz": "İsmin qarşısında «your» işlənir.",
+      "type": "cloze-choice",
+      "before": "Is this ",
+      "after": " book?",
+      "options": [
+        "yours",
+        "you",
+        "your"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a1-015",
+    "level": "A1",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a1-015",
+      "cefr": "A1",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a1-placement-5"
+      ],
+      "difficulty": 2,
+      "explainAz": "«We» ilə «have» işlənir.",
+      "type": "cloze-choice",
+      "before": "We ",
+      "after": " dinner at seven.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a1-016",
+    "level": "A1",
+    "section": "grammar",
+    "exercise": {
+      "id": "pl-a1-016",
+      "cefr": "A1",
+      "skill": "grammar",
+      "strand": "language",
+      "targets": [
+        "g-a1-placement-6"
+      ],
+      "difficulty": 2,
+      "explainAz": "«Tom» ilə inkar «does not» ilə düzəlir.",
+      "type": "cloze-choice",
+      "before": "Tom ",
+      "after": " not like tea.",
+      "options": [
+        "do",
+        "does",
+        "is"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a1-017",
+    "level": "A1",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a1-017",
+      "cefr": "A1",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a1-1"
+      ],
+      "difficulty": 2,
+      "explainAz": "Tom işə avtobusla gedir.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "Tom gets up at seven. He has breakfast at eight. Then he goes to work by bus. How does Tom go to work?"
+      },
+      "options": [
+        "Maşınla",
+        "Piyada",
+        "Avtobusla"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a1-018",
+    "level": "A1",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a1-018",
+      "cefr": "A1",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a1-2"
+      ],
+      "difficulty": 2,
+      "explainAz": "Yağış axşam yağır.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "We are in Baku for three days. The weather is warm. But it rains in the evening. When does it rain?"
+      },
+      "options": [
+        "Gün boyu",
+        "Axşam",
+        "Səhər"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a1-019",
+    "level": "A1",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a1-019",
+      "cefr": "A1",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a1-3"
+      ],
+      "difficulty": 2,
+      "explainAz": "Leylanın xoşuna gəlməyən uzun iclaslardır.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "Leyla works in an office. She likes her job. But she does not like the long meetings. What does Leyla not like?"
+      },
+      "options": [
+        "Uzun iclaslar",
+        "İşi",
+        "Ofis"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a1-020",
+    "level": "A1",
+    "section": "reading",
+    "exercise": {
+      "id": "pl-a1-020",
+      "cefr": "A1",
+      "skill": "reading",
+      "strand": "input",
+      "targets": [
+        "reading-a1-4"
+      ],
+      "difficulty": 2,
+      "explainAz": "Bazar günü mağaza bağlıdır.",
+      "type": "mcq-meaning",
+      "instructionAz": "Mətni oxu və suala cavab ver",
+      "stem": {
+        "en": "The shop opens at nine and closes at six. On Sunday it is closed. Can you buy things on Sunday?"
+      },
+      "options": [
+        "Bəli, saat doqquzda",
+        "Bəli, saat altıda",
+        "Xeyr, mağaza bağlıdır"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a1-021",
+    "level": "A1",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a1-021",
+      "cefr": "A1",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a1-1"
+      ],
+      "difficulty": 2,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "I get up at half past six.",
+      "options": [
+        "I get up at six.",
+        "I get up at seven.",
+        "I get up at half past six."
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "pl-a1-022",
+    "level": "A1",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a1-022",
+      "cefr": "A1",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a1-2"
+      ],
+      "difficulty": 2,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "She has two brothers and one sister.",
+      "options": [
+        "She has two brothers and one sister.",
+        "She has one brother and two sisters.",
+        "She has two sisters and no brothers."
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pl-a1-023",
+    "level": "A1",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a1-023",
+      "cefr": "A1",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a1-3"
+      ],
+      "difficulty": 2,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "Can I have a coffee, please?",
+      "options": [
+        "Can I have a toffee, please?",
+        "Can I have a coffee, please?",
+        "Can I have some tea, please?"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "pl-a1-024",
+    "level": "A1",
+    "section": "listening",
+    "exercise": {
+      "id": "pl-a1-024",
+      "cefr": "A1",
+      "skill": "listening",
+      "strand": "input",
+      "targets": [
+        "listening-a1-4"
+      ],
+      "difficulty": 2,
+      "explainAz": "Düzgün cavab eşitdiyin cümlənin mənasına uyğun gələndir.",
+      "type": "listen-pick",
+      "audioText": "The museum is next to the bank.",
+      "options": [
+        "The museum is behind the bank.",
+        "The bank is next to the museum.",
+        "The museum is next to the bank."
+      ],
+      "answer": 2
+    }
+  }
+]

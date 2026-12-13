@@ -1,0 +1,41 @@
+{
+  "id": "st-a1-15", "level": "A1", "unitId": "u-a1-15", "episode": 15,
+  "titleEn": "Where Was Kamran?", "titleAz": "Kamran haradaydı?",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kitchen in Baku, Tuesday morning; Kamran sits at the table, yawning, with messy hair; Leyla stands next to him with a glass of tea", "characters": ["kamran", "leyla"], "mood": "curious", "altAz": "Çərşənbə axşamı səhəridir. Kamran mətbəxdə stolun arxasında əsnəyir, saçları dağınıqdır. Leyla əlində çay stəkanı ilə onun yanında dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-15-p1", "speaker": "narrator", "en": "There was an outage last night. The lights were off at nine.", "az": "Dünən gecə işıq kəsintisi oldu. Saat doqquzda işıq yox idi." },
+        { "id": "st-a1-15-p2", "speaker": "leyla", "en": "Kamran, where were you during the outage?", "az": "Kamran, işıq kəsiləndə haradaydın?" },
+        { "id": "st-a1-15-p3", "speaker": "kamran", "en": "I was in my room!", "az": "Mən otağımda idim!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same kitchen; Leyla raises one finger and smiles while Kamran hides behind his glass of tea", "characters": ["kamran", "leyla"], "mood": "playful", "altAz": "Eyni mətbəxdir. Leyla gülümsəyərək bir barmağını qaldırıb, Kamran isə çay stəkanının arxasında gizlənir." },
+      "paragraphs": [
+        { "id": "st-a1-15-p4", "speaker": "leyla", "en": "No, you weren't. I was in your room!", "az": "Yox, deyildin. Mən sənin otağında idim!" },
+        { "id": "st-a1-15-p5", "speaker": "leyla", "en": "Were you in the kitchen? Were you in the bathroom?", "az": "Mətbəxdə idin? Hamamda idin?" },
+        { "id": "st-a1-15-p6", "speaker": "kamran", "en": "No, I wasn't. No, I wasn't!", "az": "Yox, deyildim. Yox, deyildim!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same kitchen; Kamran covers his face with both hands and Leyla leans toward him", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Kamran hər iki əli ilə üzünü örtüb, Leyla isə ona doğru əyilib." },
+      "paragraphs": [
+        { "id": "st-a1-15-p7", "speaker": "leyla", "en": "Then where were you?", "az": "Bəs onda haradaydın?" },
+        { "id": "st-a1-15-p8", "speaker": "kamran", "en": "I was in the elevator! For one hour!", "az": "Liftdə idim! Düz bir saat!" },
+        { "id": "st-a1-15-p9", "speaker": "leyla", "en": "Were you nervous?", "az": "Həyəcanlı idin?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Nene's bedroom door is open; Nene sleeps in bed with a sleeping mask and a smile; Kamran and Leyla look at her from the door", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Nənənin otağının qapısı açıqdır. Nənə yuxu maskası ilə, gülümsəyərək yatır. Kamranla Leyla qapıdan ona baxırlar." },
+      "paragraphs": [
+        { "id": "st-a1-15-p10", "speaker": "kamran", "en": "Yes, I was. Very nervous!", "az": "Hə, idim. Çox həyəcanlı!" },
+        { "id": "st-a1-15-p11", "speaker": "narrator", "en": "Nene wasn't nervous. She was in bed!", "az": "Nənə həyəcanlı deyildi. O, yataqda idi!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-15-001", "ex-a1-15-028"],
+  "newWordIds": ["w-outage", "w-light", "w-elevator", "w-hour", "w-last"],
+  "targetForms": ["There was an outage", "where were you", "I was in", "you weren't", "No, I wasn't", "Were you nervous", "She was in bed"]
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "ch-im-always-at-home", "kind": "chunk", "text": "I'm always at home on Saturday.", "meaningAz": "Şənbə günləri həmişə evdəyəm.",
+    "function": "say-always-be", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["at home", "in the kitchen", "at the cinema"] }],
+    "examples": [
+      { "id": "eg-im-always-at-home-1", "en": "Kamran is always on the sofa.", "az": "Kamran həmişə divandadır.", "highlight": "is always" },
+      { "id": "eg-im-always-at-home-2", "en": "We are always at home on Sunday.", "az": "Bazar günləri həmişə evdəyik.", "highlight": "are always" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-i-always-play-games", "kind": "chunk", "text": "I always play games on Saturday.", "meaningAz": "Şənbə günləri həmişə oyun oynayıram.",
+    "function": "say-always-do", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["play games", "play chess", "eat popcorn"] }],
+    "examples": [
+      { "id": "eg-i-always-play-games-1", "en": "I always eat popcorn at the cinema.", "az": "Kinoda həmişə popkorn yeyirəm.", "highlight": "always" },
+      { "id": "eg-i-always-play-games-2", "en": "We always play chess on Sunday.", "az": "Bazar günləri həmişə şahmat oynayırıq.", "highlight": "always" }
+    ],
+    "themes": ["daily", "games"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-we-usually-watch-a-movie", "kind": "chunk", "text": "We usually watch a movie on Sunday.", "meaningAz": "Bazar günləri adətən filmə baxırıq.",
+    "function": "say-usually-do", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["watch a movie", "watch TV", "play chess"] }],
+    "examples": [
+      { "id": "eg-we-usually-watch-a-movie-1", "en": "I usually watch TV in the evening.", "az": "Axşamlar adətən televizora baxıram.", "highlight": "usually" },
+      { "id": "eg-we-usually-watch-a-movie-2", "en": "They usually watch a movie on Friday.", "az": "Cümə günləri onlar adətən filmə baxırlar.", "highlight": "usually" }
+    ],
+    "themes": ["film", "daily"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-i-often-ride-my-bike", "kind": "chunk", "text": "I often ride my bike.", "meaningAz": "Tez-tez velosiped sürürəm.",
+    "function": "say-often-do", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["ride my bike", "play games", "play football"] }],
+    "examples": [
+      { "id": "eg-i-often-ride-my-bike-1", "en": "We often play football on Sunday.", "az": "Bazar günləri tez-tez futbol oynayırıq.", "highlight": "often" },
+      { "id": "eg-i-often-ride-my-bike-2", "en": "I often listen to music in the park.", "az": "Parkda tez-tez musiqi dinləyirəm.", "highlight": "often" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-sometimes-i-swim", "kind": "chunk", "text": "Sometimes I swim in the sea.", "meaningAz": "Bəzən dənizdə üzürəm.",
+    "function": "say-sometimes-do", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["swim in the sea", "read a book", "visit my friends"] }],
+    "examples": [
+      { "id": "eg-sometimes-i-swim-1", "en": "Sometimes I visit my friends.", "az": "Bəzən dostlarıma baş çəkirəm.", "highlight": "Sometimes" },
+      { "id": "eg-sometimes-i-swim-2", "en": "Sometimes we watch a movie.", "az": "Bəzən filmə baxırıq.", "highlight": "Sometimes" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-i-never-run", "kind": "chunk", "text": "I never run in the park.", "meaningAz": "Heç vaxt parkda qaçmıram.",
+    "function": "say-never-do", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["run in the park", "play chess", "watch TV"] }],
+    "examples": [
+      { "id": "eg-i-never-run-1", "en": "I never play football.", "az": "Mən heç vaxt futbol oynamıram.", "highlight": "never" },
+      { "id": "eg-i-never-run-2", "en": "We never watch TV in the morning.", "az": "Səhərlər heç vaxt televizora baxmırıq.", "highlight": "never" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-how-often", "kind": "chunk", "text": "How often?", "meaningAz": "Nə qədər tez-tez?",
+    "function": "ask-frequency", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-how-often-1", "en": "I play chess. How often? Sometimes.", "az": "Şahmat oynayıram. Nə qədər tez-tez? Bəzən.", "highlight": "How often?" },
+      { "id": "eg-how-often-2", "en": "How often are you at the cinema?", "az": "Kinoya nə qədər tez-tez gedirsən?", "highlight": "How often" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-not-often", "kind": "chunk", "text": "Not often.", "meaningAz": "Tez-tez yox.",
+    "function": "short-answer-rare", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-not-often-1", "en": "How often are you at the park? Not often.", "az": "Parkda nə qədər tez-tez olursan? Tez-tez yox.", "highlight": "Not often." },
+      { "id": "eg-not-often-2", "en": "Are you always at home? Not always.", "az": "Həmişə evdəsən? Həmişə yox.", "highlight": "Not always." }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-whats-your-hobby", "kind": "chunk", "text": "What's your hobby?", "meaningAz": "Hobbin nədir?",
+    "function": "ask-hobby", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-whats-your-hobby-1", "en": "What's your hobby, Leyla?", "az": "Hobbin nədir, Leyla?", "highlight": "What's your hobby" },
+      { "id": "eg-whats-your-hobby-2", "en": "What's your hobby? I play chess.", "az": "Hobbin nədir? Şahmat oynayıram.", "highlight": "What's your hobby" }
+    ],
+    "themes": ["daily", "games"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-my-hobby-is", "kind": "chunk", "text": "My hobby is chess.", "meaningAz": "Hobbim şahmatdır.",
+    "function": "say-hobby", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "hobby", "examples": ["chess", "football", "movies"] }],
+    "examples": [
+      { "id": "eg-my-hobby-is-1", "en": "My hobby is football.", "az": "Hobbim futboldur.", "highlight": "My hobby is" },
+      { "id": "eg-my-hobby-is-2", "en": "My hobby is movies.", "az": "Hobbim filmlərdir.", "highlight": "My hobby is" }
+    ],
+    "themes": ["daily", "games"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-in-my-free-time", "kind": "chunk", "text": "In my free time, I play chess.", "meaningAz": "Boş vaxtımda şahmat oynayıram.",
+    "function": "say-free-time", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["play chess", "ride my bike", "watch a movie"] }],
+    "examples": [
+      { "id": "eg-in-my-free-time-1", "en": "In my free time, I often ride my bike.", "az": "Boş vaxtımda tez-tez velosiped sürürəm.", "highlight": "In my free time" },
+      { "id": "eg-in-my-free-time-2", "en": "In my free time, I never run.", "az": "Boş vaxtımda heç vaxt qaçmıram.", "highlight": "In my free time" }
+    ],
+    "themes": ["daily", "games"], "introducedIn": "u-a1-08"
+  },
+  {
+    "id": "ch-have-fun", "kind": "chunk", "text": "Have fun!", "meaningAz": "Yaxşı əylən!",
+    "function": "wish-fun", "register": "informal", "cefr": "A1",
+    "examples": [
+      { "id": "eg-have-fun-1", "en": "Bye, Leyla! Have fun!", "az": "Hələlik, Leyla! Yaxşı əylən!", "highlight": "Have fun!" },
+      { "id": "eg-have-fun-2", "en": "Have fun at the cinema!", "az": "Kinoda yaxşı əylən!", "highlight": "Have fun" }
+    ],
+    "themes": ["daily", "film"], "introducedIn": "u-a1-08"
+  }
+]

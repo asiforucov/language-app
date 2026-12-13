@@ -1,0 +1,223 @@
+[
+  {
+    "id": "r-series-extra-english", "type": "series", "title": "Extr@ (English)",
+    "searchUrl": "https://www.youtube.com/results?search_query=Extra+English+episode+1",
+    "levels": ["A2"], "themes": ["daily"], "accent": "uk",
+    "descriptionAz": "İngilis dili öyrənənlər üçün çəkilmiş sitkom. Gündəlik həyat vəziyyətlərini sadə dillə göstərir.",
+    "howToUseAz": {
+      "A2": "Hər dəfə 1 seriya, ingilis subtitri ilə izlə. Ən çox xoşuna gələn seriyanı 3 dəfə təkrar izlə."
+    }
+  },
+  {
+    "id": "r-series-friends", "type": "series", "title": "Friends", "year": 1994,
+    "searchUrl": "https://www.youtube.com/results?search_query=Friends+TV+series+official+trailer",
+    "levels": ["B1"], "themes": ["daily"], "accent": "us",
+    "descriptionAz": "Nyu-Yorkda yaşayan altı dostun məşhur sitkomu. Dil öyrənənlərin sevdiyi klassikdir: gündəlik ifadələr çoxdur.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun, gündə 1 seriya. Dayanıb 5 ifadə seçib kartlarına əlavə et."
+    },
+    "minutes": 22
+  },
+  {
+    "id": "r-series-modern-family", "type": "series", "title": "Modern Family", "year": 2009,
+    "searchUrl": "https://www.youtube.com/results?search_query=Modern+Family+official+trailer",
+    "levels": ["B1"], "themes": ["daily", "people"], "accent": "us",
+    "descriptionAz": "Bir-biri ilə qohum üç ailənin gündəlik həyatı haqqında sitkom. Səhnələr qısa və aydındır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun, gündə 1 seriya. Bir səhnədən 3 cümləni kölgə kimi təkrarla."
+    },
+    "minutes": 22
+  },
+  {
+    "id": "r-series-how-i-met-your-mother", "type": "series", "title": "How I Met Your Mother", "year": 2005,
+    "searchUrl": "https://www.youtube.com/results?search_query=How+I+Met+Your+Mother+official+trailer",
+    "levels": ["B1"], "themes": ["daily"], "accent": "us",
+    "descriptionAz": "Ted uşaqlarına anaları ilə necə tanış olduğunu danışır. Hekayə danışmaq və keçmiş zaman üçün yaxşı nümunədir.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun, gündə 1 seriya. Bir səhnədə baş verənləri keçmiş zamanda 3 cümlə ilə danış."
+    },
+    "minutes": 22
+  },
+  {
+    "id": "r-series-the-big-bang-theory", "type": "series", "title": "The Big Bang Theory", "year": 2007,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Big+Bang+Theory+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["it"], "accent": "us",
+    "descriptionAz": "Elm və texnologiyanı sevən dostların sitkomu. Bu mühitin sözlərini və yumorunu öyrənmək üçün yaxşıdır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun, gündə 1 seriya. Elm və texnologiyaya aid 5 söz seçib kartlarına əlavə et.",
+      "B2": "Serial yenidirsə ingilis subtitri ilə, tanışdırsa subtitrsiz izlə. Güldüyün bir zarafatı ingiliscə izah et."
+    },
+    "minutes": 22
+  },
+  {
+    "id": "r-series-brooklyn-nine-nine", "type": "series", "title": "Brooklyn Nine-Nine", "year": 2013,
+    "searchUrl": "https://www.youtube.com/results?search_query=Brooklyn+Nine-Nine+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Bruklində polis bölməsində keçən iş yeri komediyası. Dialoqlar sürətlidir, personajlar yadda qalır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun, gündə 1 seriya. Sevdiyin səhnəni 2 dəfə izlə və 3 cümləni kölgə kimi təkrarla.",
+      "B2": "Serial yenidirsə ingilis subtitri ilə, tanışdırsa subtitrsiz izlə. Bir personajı 1 dəqiqə ingiliscə təsvir et."
+    },
+    "minutes": 22,
+    "ageNote": "16+"
+  },
+  {
+    "id": "r-series-the-office-us", "type": "series", "title": "The Office (US)", "year": 2005,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Office+US+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Kağız satan şirkətin ofisində keçən sitkom. Ofis həyatı və yöndəmsiz gündəlik söhbətlər.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun, gündə 1 seriya. Ofis söhbətlərindən 5 ifadə seçib kartlarına əlavə et.",
+      "B2": "Subtitrsiz izləməyə çalış. Başa düşmədiyin yerdə dayandır, subtitrə bax, sonra eyni səhnəni yenidən subtitrsiz izlə."
+    },
+    "minutes": 22
+  },
+  {
+    "id": "r-series-abbott-elementary", "type": "series", "title": "Abbott Elementary", "year": 2021,
+    "searchUrl": "https://www.youtube.com/results?search_query=Abbott+Elementary+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Məktəbdə işləyən müəllimlər haqqında sitkom. Dialoqlar təbii və yumorludur.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun, gündə 1 seriya. Məktəb və işlə bağlı 5 söz seçib kartlarına əlavə et.",
+      "B2": "Serial yenidirsə ingilis subtitri ilə, tanışdırsa subtitrsiz izlə. Sonda 3 cümləlik rəy yaz."
+    },
+    "minutes": 22
+  },
+  {
+    "id": "r-series-shark-tank-dragons-den", "type": "series", "title": "Shark Tank / Dragons' Den",
+    "searchUrl": "https://www.youtube.com/results?search_query=Shark+Tank+Dragons%27+Den+pitch",
+    "levels": ["B1", "B2"], "themes": ["business"], "accent": "mixed",
+    "descriptionAz": "Sahibkarlar investorlara öz ideyalarını təqdim edir və razılaşmaq üçün danışıqlar aparır. Shark Tank Amerikada, Dragons' Den isə Britaniyada çəkilir.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Hər dəfə 1 təqdimat izlə, pul və razılaşma ilə bağlı 5 ifadə seçib kartlarına əlavə et.",
+      "B2": "Subtitrsiz izlə. Bir təqdimatı seçib öz sözlərinlə 1 dəqiqə ingiliscə təkrar danış."
+    }
+  },
+  {
+    "id": "r-series-high-score", "type": "series", "title": "High Score", "year": 2020,
+    "searchUrl": "https://www.youtube.com/results?search_query=High+Score+Netflix+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Video oyunların tarixini danışan sənədli serial. Oyunları yaradanlar öz hekayələrini özləri danışır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun, hər dəfə 1 seriya. Oyun tarixinə aid 5 söz seçib kartlarına əlavə et.",
+      "B2": "Subtitrsiz izlə. Sonra seriyanın ən maraqlı hissəsini 3-4 cümlə ilə ingiliscə danış."
+    }
+  },
+  {
+    "id": "r-series-ted-lasso", "type": "series", "title": "Ted Lasso", "year": 2020,
+    "searchUrl": "https://www.youtube.com/results?search_query=Ted+Lasso+official+trailer",
+    "levels": ["B2"], "themes": ["business"], "accent": "mixed",
+    "descriptionAz": "Amerikalı məşqçi İngiltərədə futbol komandasına rəhbərlik edir. Amerika və Britaniya aksentlərini yan-yana eşidirsən.",
+    "howToUseAz": {
+      "B2": "Serial yenidirsə ingilis subtitri ilə izlə. İki aksenti müqayisə et: eyni sözü amerikalı və britaniyalı personaj necə deyir?"
+    },
+    "ageNote": "16+: kobud dil"
+  },
+  {
+    "id": "r-series-arcane", "type": "series", "title": "Arcane", "year": 2021,
+    "searchUrl": "https://www.youtube.com/results?search_query=Arcane+League+of+Legends+official+trailer",
+    "levels": ["B2"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "League of Legends oyununun dünyasında keçən cizgi serialı. Hekayə güclüdür, dil isə təbiidir.",
+    "howToUseAz": {
+      "B2": "Serial yenidirsə ingilis subtitri ilə izlə. Hər seriyadan sonra 3 cümləlik xülasə yaz."
+    },
+    "minutes": 40,
+    "ageNote": "16+"
+  },
+  {
+    "id": "r-series-black-mirror", "type": "series", "title": "Black Mirror", "year": 2011,
+    "searchUrl": "https://www.youtube.com/results?search_query=Black+Mirror+official+trailer",
+    "levels": ["B2", "C1"], "themes": ["it"], "accent": "mixed",
+    "descriptionAz": "Texnologiyanın cəmiyyətə təsiri haqqında müstəqil hekayələr silsiləsi. Hər seriya ayrıca hekayədir, istədiyin seriyadan başlaya bilərsən.",
+    "howToUseAz": {
+      "B2": "İngilis subtitri ilə hər dəfə 1 seriya izlə. Texnologiyaya aid 5 söz seçib kartlarına əlavə et.",
+      "C1": "Subtitrsiz izlə. Seriyadan sonra hekayəyə öz fikrini 5-6 cümlə ilə ingiliscə yaz."
+    },
+    "ageNote": "16+ və ya 18+, seriyaya görə"
+  },
+  {
+    "id": "r-series-halt-and-catch-fire", "type": "series", "title": "Halt and Catch Fire", "year": 2014,
+    "searchUrl": "https://www.youtube.com/results?search_query=Halt+and+Catch+Fire+official+trailer",
+    "levels": ["B2", "C1"], "themes": ["it", "business"], "accent": "us",
+    "descriptionAz": "Şəxsi kompüter sənayesinin ilk illərində rəqabət aparan insanların hekayəsi. Texnologiya və biznes dili.",
+    "howToUseAz": {
+      "B2": "Serial yenidirsə ingilis subtitri ilə izlə. Danışıq və texnologiya ilə bağlı 5 ifadə seçib kartlarına əlavə et.",
+      "C1": "Subtitrsiz izlə. Bir seriyanın süjetini və personajların qərarlarını 5-6 cümlə ilə yaz."
+    },
+    "ageNote": "16+"
+  },
+  {
+    "id": "r-series-silicon-valley", "type": "series", "title": "Silicon Valley", "year": 2014,
+    "searchUrl": "https://www.youtube.com/results?search_query=Silicon+Valley+HBO+official+trailer",
+    "levels": ["B2", "C1"], "themes": ["it", "business"], "accent": "us",
+    "descriptionAz": "Startap dünyasına gülən sitkom. Texnologiya və investisiya dilini yumorla göstərir.",
+    "howToUseAz": {
+      "B2": "Serial yenidirsə ingilis subtitri ilə izlə. Startap və investisiya ilə bağlı 5 söz seçib kartlarına əlavə et.",
+      "C1": "Subtitrsiz izlə. Sürətli texniki söhbətdən sonra yarım dəqiqəlik xülasə danış."
+    },
+    "minutes": 28,
+    "ageNote": "18+: kobud dil"
+  },
+  {
+    "id": "r-series-suits", "type": "series", "title": "Suits", "year": 2011,
+    "searchUrl": "https://www.youtube.com/results?search_query=Suits+TV+series+official+trailer",
+    "levels": ["B2", "C1"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Nyu-Yorkda hüquq firmasında keçən serial. Sürətli danışıqlar və inandırma dili.",
+    "howToUseAz": {
+      "B2": "Serial yenidirsə ingilis subtitri ilə izlə. Razılaşma və mübahisə ilə bağlı 5 ifadə seçib kartlarına əlavə et.",
+      "C1": "Subtitrsiz izlə. Bir mübahisədə tərəflərin dəlillərini 5-6 cümlə ilə ingiliscə yaz."
+    },
+    "ageNote": "16+"
+  },
+  {
+    "id": "r-series-mr-robot", "type": "series", "title": "Mr. Robot", "year": 2015,
+    "searchUrl": "https://www.youtube.com/results?search_query=Mr.+Robot+official+trailer",
+    "levels": ["C1"], "themes": ["it"], "accent": "us",
+    "descriptionAz": "Kibertəhlükəsizlik mühəndisinin hakerlərə qoşulduğu psixoloji triller. Təhlükəsizlik və hakerlik sözləri çoxdur.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Texniki söhbətdə bilmədiyin sözləri qeyd et, seriyadan sonra mənalarını yoxla."
+    },
+    "ageNote": "18+"
+  },
+  {
+    "id": "r-series-sherlock", "type": "series", "title": "Sherlock", "year": 2010,
+    "searchUrl": "https://www.youtube.com/results?search_query=Sherlock+BBC+official+trailer",
+    "levels": ["C1"], "themes": ["culture"], "accent": "uk",
+    "descriptionAz": "Müasir Londonda Şerlok Holms hekayələri. Dialoq sürətli və ağıllıdır, Britaniya ingiliscəsi zəngindir.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Şerlokun sürətli təhlillərini dinləyib bir səhnədən 5-6 cümləlik xülasə yaz."
+    },
+    "minutes": 90,
+    "ageNote": "16+"
+  },
+  {
+    "id": "r-series-the-crown", "type": "series", "title": "The Crown", "year": 2016,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Crown+Netflix+official+trailer",
+    "levels": ["C1"], "themes": ["culture"], "accent": "uk",
+    "descriptionAz": "Britaniya kral ailəsinin onilliklər boyu davam edən hekayəsi. Rəsmi Britaniya ingiliscəsi.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Rəsmi söhbətlərdən 5 ifadə seçib kartlarına əlavə et."
+    },
+    "ageNote": "16+"
+  },
+  {
+    "id": "r-series-succession", "type": "series", "title": "Succession", "year": 2018,
+    "searchUrl": "https://www.youtube.com/results?search_query=Succession+HBO+official+trailer",
+    "levels": ["C1"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Böyük bir media şirkətinin sahibi olan ailənin hakimiyyət mübarizəsi. Güc və danışıqlar dili sərt və sürətlidir.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Bir söhbətdə kimin kimə necə təsir etməyə çalışdığını 5-6 cümlə ilə yaz."
+    },
+    "ageNote": "18+: kobud dil"
+  },
+  {
+    "id": "r-series-peaky-blinders", "type": "series", "title": "Peaky Blinders", "year": 2013,
+    "searchUrl": "https://www.youtube.com/results?search_query=Peaky+Blinders+official+trailer",
+    "levels": ["C1"], "themes": ["culture"], "accent": "uk",
+    "descriptionAz": "Birinci Dünya müharibəsindən sonra Birminqemdə keçən cinayətkar ailənin hekayəsi. Birminqem aksentini dinləmək üçün yaxşıdır.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Aksent çətindirsə, səhnəni yenidən dinlə və yalnız sonda subtitrə bax."
+    },
+    "ageNote": "18+: zorakılıq"
+  }
+]

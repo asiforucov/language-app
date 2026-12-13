@@ -1,0 +1,181 @@
+{
+  "id": "g-a2-must-have-to",
+  "kind": "grammar",
+  "cefr": "A2",
+  "titleAz": "Qaydalar: must və have to",
+  "titleEn": "Must and have to",
+  "summaryAz": "Azərbaycanca «-malı / -məli» şəkilçisi bir neçə mənanı birlikdə verir: «taxmalısan», «getməliyəm». İngiliscədə isə ayrı-ayrı ifadələr var. «Must» və «have to» məcburi olanı deyir: «You must wear your badge.» «Mustn't» qadağan edir: «You mustn't share your password.» «Don't have to» isə lazım olmadığını bildirir: «You don't have to wear a tie.»",
+  "discovery": {
+    "examples": [
+      { "en": "You must wear your badge.", "az": "Giriş kartını taxmalısan.", "highlight": ["must wear"] },
+      { "en": "I have to finish the training today.", "az": "Təlimi bu gün bitirməliyəm.", "highlight": ["have to finish"] },
+      { "en": "You mustn't share your password.", "az": "Parolunu paylaşmaq olmaz.", "highlight": ["mustn't share"] },
+      { "en": "You don't have to wear a tie.", "az": "Qalstuk taxmaq lazım deyil.", "highlight": ["don't have to wear"] }
+    ],
+    "questionAz": "Dörd cümlə də qaydalardan danışır. Hansı cümlədə etmək məcburidir? Hansında etmək olmaz? Hansında isə etmək lazım deyil? «Must» sözündən sonra feil necə yazılıb?",
+    "answerAz": "«Must» və «have to» məcburi olanı deyir: «must wear», «have to finish». «Mustn't» qadağan edir: etmək olmaz. «Don't have to» isə məcburi olmadığını bildirir: istəsən edərsən, istəməsən etməzsən. «Must» sözündən sonra «to» yoxdur: feil əsas formada gəlir."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "«Must» «can», «should» və «will» kimi işləyir: bütün şəxslərdə eynidir, ondan sonra feil əsas formada gəlir. «Have to» isə adi feil kimi dəyişir: «I have to», «she has to»."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Təsdiq: **I / you / he / she / it / we / they + must + feil**: You **must lock** your screen.",
+        "Təsdiq (have to): **I / you / we / they + have to**, **he / she / it + has to**: She **has to** wear a badge.",
+        "Qadağan: **mustn't** (**must not**): You **mustn't** share your password. «Don't must» deyilmir.",
+        "Lazım deyil: **don't have to** və **doesn't have to**: You **don't have to** wear a tie. She **doesn't have to** come.",
+        "Sual: **Do / Does + şəxs + have to + feil**: **Do** I **have to** wear a badge? **Does** she **have to** come?",
+        "Qısa cavab: **Yes, you do.** / **No, you don't.** «Must I…?» də düzgündür, amma çox rəsmidir."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Qayda lövhədə və ya yazılı təlimatda olanda «must» çox işlənir: «Visitors must wait at reception.» Danışıqda isə adətən «have to» deyirik: «I have to wear a badge.»"
+    },
+    {
+      "kind": "p",
+      "textAz": "Bu ifadələr dörd iş görür:"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Məcburidir:** You **must** wear your badge. I **have to** finish the training today.",
+        "**Qadağandır:** You **mustn't** open strange emails.",
+        "**Lazım deyil:** You **don't have to** bring a laptop.",
+        "**Güclü tövsiyə:** You **have to** try this pizza! (Bunu mütləq dadmalısan!)"
+      ]
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Mustn't** və **don't have to** eyni deyil! «You mustn't click the link» deməkdir: linkə klikləmək olmaz. «You don't have to click the link» isə deməkdir: klikləmək lazım deyil, istəsən klikləyə bilərsən."
+    },
+    {
+      "kind": "p",
+      "textAz": "Keçmişdə «must» işlənmir. Əvəzinə «had to» deyirik: «I had to change my password yesterday.» İnkarı «didn't have to» olur: «We didn't have to wait.»"
+    },
+    {
+      "kind": "tip",
+      "textAz": "«Should» məsləhətdir, «must» və «have to» isə qaydadır. «You should lock your screen» məsləhət verir. «You must lock your screen» isə şirkətin qaydasını deyir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «-malı / -məli» həm məsləhət, həm məcburiyyət bildirir: «ekranı kilidləməlisən». İngiliscədə «should», «must» və «have to» ayrı sözlərdir. Qadağan üçün Azərbaycanca «olmaz» deyirik, ingiliscədə bunun yeri «mustn't» ifadəsidir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Bunlar yanlışdır: **You must to lock**, **She musts lock**, **I don't must lock**, **Do you must lock?** **Must** sözündən sonra **to** yazılmır, **-s** əlavə olunmur, **do** və **don't** isə ona qoşulmur: **must + əsas feil**. Sualda və inkarda **have to** işlət."
+    },
+    {
+      "kind": "example",
+      "en": "You don't have to wear a tie, but you must wear your badge.",
+      "az": "Qalstuk taxmaq lazım deyil, amma giriş kartını taxmalısan.",
+      "highlight": "don't have to wear a tie"
+    },
+    {
+      "kind": "example",
+      "en": "Visitors must wait at reception. They mustn't walk alone.",
+      "az": "Ziyarətçilər qəbul masasında gözləməlidir. Ofisdə tək gəzmək olmaz.",
+      "highlight": "mustn't walk alone"
+    }
+  ],
+  "forms": {
+    "caption": "have to dəyişir, must dəyişmir",
+    "columns": ["Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I have to wear a badge.", "I don't have to wear a tie.", "Do I have to wear a badge?"],
+      ["She has to wear a badge.", "She doesn't have to wear a tie.", "Does she have to wear a badge?"],
+      ["You must wear a badge.", "You mustn't share your password.", "Must I wear a badge? (rəsmi)"],
+      ["We had to wait.", "We didn't have to wait.", "Did we have to wait?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Giriş kartını taxmalısan.",
+      "en": "You must wear your badge.",
+      "noteAz": "Azərbaycanca «-malı / -məli» həm «must», həm «have to», həm də «should» deməkdir. İngiliscədə bunları ayırırıq."
+    },
+    {
+      "az": "Parolunu paylaşmaq olmaz.",
+      "en": "You mustn't share your password.",
+      "noteAz": "«Olmaz» qadağan deməkdir. İngiliscədə bunun yeri «mustn't» ifadəsidir, feil isə əsas formada qalır."
+    },
+    {
+      "az": "Qalstuk taxmaq lazım deyil.",
+      "en": "You don't have to wear a tie.",
+      "noteAz": "«Lazım deyil» məcburi olmamaq deməkdir. İngiliscədə «don't have to» deyirik. «Mustn't» isə qadağandır: mənası tam başqadır."
+    },
+    {
+      "az": "Dünən gec qalmalı oldum.",
+      "en": "I had to stay late yesterday.",
+      "noteAz": "«Must» keçmiş zamanda işlənmir. Keçmişdə «had to» deyirik."
+    },
+    {
+      "az": "Bunu etməliyəmmi?",
+      "en": "Do I have to do this?",
+      "noteAz": "Azərbaycanca sual «-mı / -mi» ilə qurulur. İngiliscədə «have to» sualında «do» işlənir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "You must to wear a badge.",
+      "right": "You must wear a badge.",
+      "whyAz": "«Must» sözündən sonra «to» işlənmir.",
+      "tag": "modal"
+    },
+    {
+      "wrong": "She musts wear a badge.",
+      "right": "She must wear a badge.",
+      "whyAz": "«Must» heç vaxt -s almır: he must, she must.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "She have to wear a badge.",
+      "right": "She has to wear a badge.",
+      "whyAz": "«Have to» adi feil kimi dəyişir: he has to, she has to.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "I don't must wear a tie.",
+      "right": "I don't have to wear a tie.",
+      "whyAz": "«Must» sözünə «don't» qoşulmur. Lazım deyilsə, «don't have to» deyirik.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Do you must wear a badge?",
+      "right": "Do you have to wear a badge?",
+      "whyAz": "«Do» ilə «have to» işlənir, «must» yox.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "You don't have to share your password.",
+      "right": "You mustn't share your password.",
+      "whyAz": "«Don't have to» lazım deyil deməkdir. Qadağan üçün «mustn't» lazımdır.",
+      "tag": "modal"
+    },
+    {
+      "wrong": "Yesterday I must wait for Emma.",
+      "right": "Yesterday I had to wait for Emma.",
+      "whyAz": "«Must» keçmişdə işlənmir. Keçmiş üçün «had to» lazımdır.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "He has to wears a badge.",
+      "right": "He has to wear a badge.",
+      "whyAz": "«To» sözündən sonra feil əsas formada qalır: «has to wear».",
+      "tag": "verb-pattern"
+    }
+  ],
+  "related": ["g-a2-should-advice", "g-a2-will-vs-going-to", "g-a1-can-ability"],
+  "testYourselfIds": [
+    "ex-a2-11-007",
+    "ex-a2-11-009",
+    "ex-a2-11-010",
+    "ex-a2-11-011",
+    "ex-a2-11-012",
+    "ex-a2-11-013"
+  ],
+  "taughtIn": ["u-a2-11"]
+}

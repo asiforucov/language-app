@@ -1,0 +1,189 @@
+[
+  {
+    "id": "r-yt-ted-ed", "type": "youtube-channel", "title": "TED and TED-Ed", "creator": "TED",
+    "searchUrl": "https://www.youtube.com/results?search_query=TED+TED-Ed",
+    "levels": ["B1", "B2", "C1"], "themes": ["study", "culture"], "accent": "mixed",
+    "descriptionAz": "TED çıxışları fikir və ideyalar haqqındadır, TED-Ed isə qısa animasiyalı dərslərdir. Subtitr və transkriptlə izləmək asandır.",
+    "howToUseAz": {
+      "B1": "TED-Ed videolarından başla, təxminən 5 dəqiqə, ingilis subtitri açıq olsun. Sonda 5 sözü kartlarına əlavə et.",
+      "B2": "Sənə maraqlı mövzuda bir TED çıxışı seç və subtitrsiz izlə. Anlamadığın yerləri transkriptdə yoxla.",
+      "C1": "Çıxışı subtitrsiz izlə. Əsas fikri yazı studiyasında 5 cümlə ilə xülasə et."
+    },
+    "minutes": 5
+  },
+  {
+    "id": "r-yt-kurzgesagt", "type": "youtube-channel", "title": "Kurzgesagt (In a Nutshell)",
+    "searchUrl": "https://www.youtube.com/results?search_query=Kurzgesagt+In+a+Nutshell",
+    "levels": ["B2", "C1"], "themes": ["nature", "study"], "accent": "other",
+    "descriptionAz": "Elmi mövzuları gözəl animasiyalarla izah edir. Dil sıxdır: hər cümlədə çox məlumat var.",
+    "howToUseAz": {
+      "B2": "Videonu ingilis subtitri ilə izlə, 10 dəqiqə bəs edir. Videodan 5 elmi sözü kartlarına əlavə et.",
+      "C1": "Videonu subtitrsiz izlə. Əsas fikri yazı studiyasında 5 cümlə ilə yaz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-crashcourse", "type": "youtube-channel", "title": "CrashCourse",
+    "searchUrl": "https://www.youtube.com/results?search_query=CrashCourse",
+    "levels": ["B2", "C1"], "themes": ["study"], "accent": "us",
+    "descriptionAz": "Tarixdən elmə qədər geniş mövzularda sürətli dərslər. Nitq sürətli olduğu üçün qulağını ciddi məşq etdirir.",
+    "howToUseAz": {
+      "B2": "Bildiyin bir mövzudan başla, sürətli nitqi tutmaq asan olur. İngilis subtitri ilə izlə, sonra bir hissəni subtitrsiz təkrar izlə.",
+      "C1": "Subtitrsiz izlə. Videonun əsas fikirlərini yazı studiyasında 5 cümlə ilə xülasə et."
+    },
+    "minutes": 12
+  },
+  {
+    "id": "r-yt-veritasium", "type": "youtube-channel", "title": "Veritasium", "creator": "Derek Muller",
+    "searchUrl": "https://www.youtube.com/results?search_query=Veritasium",
+    "levels": ["C1"], "themes": ["nature", "study"], "accent": "other",
+    "descriptionAz": "Elm və texnologiya suallarına uzun, dərin izahlar. Mövzular mürəkkəb olduğu üçün C1 səviyyəsində yaxşı məşqdir.",
+    "howToUseAz": {
+      "C1": "Videonu subtitrsiz izlə, hər 5 dəqiqədən bir dayanıb eşitdiyini 1 cümlə ilə yaz. Sonda bütün videonu 5 cümlə ilə xülasə et."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-tom-scott", "type": "youtube-channel", "title": "Tom Scott",
+    "searchUrl": "https://www.youtube.com/results?search_query=Tom+Scott",
+    "levels": ["B2", "C1"], "themes": ["culture", "it"], "accent": "uk",
+    "descriptionAz": "Britaniyalı müəllif maraqlı faktları qısa hekayə kimi danışır. Dil aydındır, mövzular mədəniyyət və texnologiyadır.",
+    "howToUseAz": {
+      "B2": "Qısa bir videonu əvvəl ingilis subtitri ilə, sonra subtitrsiz izlə. Bir faktı öz sözlərinlə 2 cümlə ilə yenidən danış.",
+      "C1": "Subtitrsiz izlə. Hekayənin əvvəlini, ortasını və sonunu 3 cümlə ilə yaz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-freecodecamp", "type": "youtube-channel", "title": "freeCodeCamp.org",
+    "searchUrl": "https://www.youtube.com/results?search_query=freeCodeCamp.org",
+    "levels": ["B1", "B2"], "themes": ["it"], "accent": "mixed",
+    "descriptionAz": "Proqramçılar üçün pulsuz kurslar, aydın texniki ingiliscə ilə. Çox kurs uzundur, ona görə hissə-hissə izlə.",
+    "howToUseAz": {
+      "B1": "Artıq bildiyin bir mövzuda kurs seç, məsələn HTML. Hər dəfə 15-20 dəqiqəlik hissəni ingilis subtitri ilə izlə.",
+      "B2": "Yeni bir mövzuda kursu subtitrsiz izlə. Müəllimin izahından 5 texniki ifadəni kartlarına əlavə et."
+    }
+  },
+  {
+    "id": "r-yt-web-dev-simplified", "type": "youtube-channel", "title": "Web Dev Simplified", "creator": "Kyle Cook",
+    "searchUrl": "https://www.youtube.com/results?search_query=Web+Dev+Simplified",
+    "levels": ["B1", "B2"], "themes": ["it"], "accent": "us",
+    "descriptionAz": "Frontend mövzularında sadə və aydın dərslər, Amerika ingiliscəsi ilə. Koda baxıb dinləmək rahatdır.",
+    "howToUseAz": {
+      "B1": "Bildiyin bir frontend mövzusunda qısa video seç, ingilis subtitri ilə izlə. Videodan 5 texniki sözü kartlarına əlavə et.",
+      "B2": "Videonu subtitrsiz izlə. Bir anlayışı (məsələn, flexbox) 1 dəqiqə ingiliscə özün izah et."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-traversy-media", "type": "youtube-channel", "title": "Traversy Media", "creator": "Brad Traversy",
+    "searchUrl": "https://www.youtube.com/results?search_query=Traversy+Media",
+    "levels": ["B1", "B2"], "themes": ["it"], "accent": "us",
+    "descriptionAz": "Layihə üzərində veb proqramlaşdırma dərsləri. Müəllif videoda bir şey qurur və hər addımı ingiliscə izah edir.",
+    "howToUseAz": {
+      "B1": "Uzun layihə videosunu 15-20 dəqiqəlik hissələrlə izlə, ingilis subtitri açıq olsun. Hər hissədən 5 texniki sözü kartlarına əlavə et.",
+      "B2": "Layihəni subtitrsiz izləyib özün də qur. Sonda nə etdiyini ingiliscə 5 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-yt-fireship", "type": "youtube-channel", "title": "Fireship", "creator": "Jeff Delaney",
+    "searchUrl": "https://www.youtube.com/results?search_query=Fireship",
+    "levels": ["C1"], "themes": ["it"], "accent": "us",
+    "descriptionAz": "Texnologiyanı çox sürətli və yığcam izah edir. Danışıq ifadələri və texniki jarqon çoxdur.",
+    "howToUseAz": {
+      "C1": "Videonu əvvəl subtitrsiz izlə, sonra 0,75x sürətlə təkrar dinlə. Müəllifin işlətdiyi 5 jarqon ifadəsini kartlarına əlavə et."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-mkbhd", "type": "youtube-channel", "title": "Marques Brownlee (MKBHD)",
+    "searchUrl": "https://www.youtube.com/results?search_query=MKBHD",
+    "levels": ["B2"], "themes": ["it"], "accent": "us",
+    "descriptionAz": "Texnologiya cihazlarının aydın icmalları. Cihaz sözlərini və fikir bildirmək ifadələrini öyrənmək üçün yaxşıdır.",
+    "howToUseAz": {
+      "B2": "Maraqlandığın cihazın icmalını subtitrsiz izlə. Cihazı təsvir edən 5 sözü kartlarına əlavə et, sonra 3 cümləlik rəy yaz."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-y-combinator", "type": "youtube-channel", "title": "Y Combinator",
+    "searchUrl": "https://www.youtube.com/results?search_query=Y+Combinator",
+    "levels": ["B2", "C1"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Startap çıxışları və qurucularla müsahibələr. Biznes və startap sözlərini real danışıqda eşidirsən.",
+    "howToUseAz": {
+      "B2": "Qısa bir müsahibəni əvvəl ingilis subtitri ilə, sonra subtitrsiz izlə. Qurucunun cavablarından 5 ifadəni kartlarına əlavə et.",
+      "C1": "Çıxışı subtitrsiz izlə. Əsas məsləhətləri yazı studiyasında 5 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-yt-ali-abdaal", "type": "youtube-channel", "title": "Ali Abdaal",
+    "searchUrl": "https://www.youtube.com/results?search_query=Ali+Abdaal",
+    "levels": ["B2"], "themes": ["business", "study"], "accent": "uk",
+    "descriptionAz": "Məhsuldarlıq və öyrənmə üsulları haqqında aydın Britaniya ingiliscəsi ilə videolar. Mövzu sənin öz öyrənməyinə də kömək edir.",
+    "howToUseAz": {
+      "B2": "Videonu subtitrsiz izlə. Bir məsləhəti seç və onu öz gününə necə uyğunlaşdıracağını ingiliscə 3 cümlə ilə yaz."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-rick-beato", "type": "youtube-channel", "title": "Rick Beato",
+    "searchUrl": "https://www.youtube.com/results?search_query=Rick+Beato",
+    "levels": ["B2", "C1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Musiqi nəzəriyyəsi, musiqiçilərlə müsahibələr və musiqi sənayesi haqqında söhbətlər. Musiqi terminləri çox işlənir.",
+    "howToUseAz": {
+      "B2": "Musiqi nəzəriyyəsi videosunu ingilis subtitri ilə izlə. Hər videodan 5 musiqi terminini kartlarına əlavə et.",
+      "C1": "Müsahibəni subtitrsiz izlə. Musiqiçinin əsas fikrini yazı studiyasında 5 cümlə ilə xülasə et."
+    },
+    "minutes": 20
+  },
+  {
+    "id": "r-yt-polyphonic", "type": "youtube-channel", "title": "Polyphonic",
+    "searchUrl": "https://www.youtube.com/results?search_query=Polyphonic+music+essays",
+    "levels": ["C1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Musiqi təhlilinə həsr olunmuş video esselər. Dil esse üslubundadır: daha ədəbi və sıx.",
+    "howToUseAz": {
+      "C1": "Videonu subtitrsiz izlə. Müəllifin əsas fikrini 3 cümlə ilə yaz, sonra öz fikrini bir cümlə ilə əlavə et."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-game-makers-toolkit", "type": "youtube-channel", "title": "Game Maker's Toolkit", "creator": "Mark Brown",
+    "searchUrl": "https://www.youtube.com/results?search_query=Game+Maker%27s+Toolkit",
+    "levels": ["B2", "C1"], "themes": ["games"], "accent": "uk",
+    "descriptionAz": "Kanal oyun dizaynını nümunələrlə izah edir: oyun niyə maraqlı olur, necə hazırlanır. Britaniya ingiliscəsi ilə.",
+    "howToUseAz": {
+      "B2": "Oynadığın bir oyun haqqında videonu ingilis subtitri ilə izlə. Oyun dizaynına aid 5 sözü kartlarına əlavə et.",
+      "C1": "Videonu subtitrsiz izlə. Müəllifin fikri ilə razılaşırsan? Fikrini yazı studiyasında 5 cümlə ilə yaz."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-noclip", "type": "youtube-channel", "title": "Noclip",
+    "searchUrl": "https://www.youtube.com/results?search_query=Noclip+video+game+documentaries",
+    "levels": ["C1"], "themes": ["games"], "accent": "mixed",
+    "descriptionAz": "Oyun sənayesi haqqında sənədli videolar: oyunlar necə hazırlanır, onları hazırlayanlar nə deyir. Müxtəlif aksentlər eşidirsən.",
+    "howToUseAz": {
+      "C1": "Sənədli videonu 20 dəqiqəlik hissələrlə subtitrsiz izlə. Müsahibə verənlərin aksentini qeyd et, əsas fikirləri yazı studiyasında xülasə et."
+    }
+  },
+  {
+    "id": "r-yt-lessons-from-the-screenplay", "type": "youtube-channel", "title": "Lessons from the Screenplay", "creator": "Michael Tucker",
+    "searchUrl": "https://www.youtube.com/results?search_query=Lessons+from+the+Screenplay",
+    "levels": ["C1"], "themes": ["film"], "accent": "us",
+    "descriptionAz": "Filmlərdə hekayənin necə qurulduğunu təhlil edən videolar. Süjet, personaj və sonluq haqqında dəqiq söz ehtiyatı öyrənirsən.",
+    "howToUseAz": {
+      "C1": "Bildiyin bir filmin təhlilini subtitrsiz izlə. Sonra həmin filmi ingiliscə 3 cümlə ilə təhlil et: süjet, personaj, sonluq."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-nerdwriter1", "type": "youtube-channel", "title": "Nerdwriter1", "creator": "Evan Puschak",
+    "searchUrl": "https://www.youtube.com/results?search_query=Nerdwriter1",
+    "levels": ["C1"], "themes": ["film", "culture"], "accent": "us",
+    "descriptionAz": "Film və mədəniyyət haqqında video esselər. Dil ədəbi, fikirlər isə dərindir.",
+    "howToUseAz": {
+      "C1": "Bir esseni subtitrsiz izlə. Səni ən çox düşündürən cümləni yaz və öz sözlərinlə izah et."
+    },
+    "minutes": 10
+  }
+]

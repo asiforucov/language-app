@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ch-where-were-you", "kind": "chunk", "text": "Where were you yesterday?", "meaningAz": "Dünən haradaydın?",
+    "function": "ask-where-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["yesterday", "last night", "at nine"] }],
+    "examples": [
+      { "id": "eg-where-were-you-1", "en": "Where were you last night?", "az": "Dünən gecə haradaydın?", "highlight": "Where were you" },
+      { "id": "eg-where-were-you-2", "en": "Where were you at nine?", "az": "Saat doqquzda haradaydın?", "highlight": "Where were you" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15", "ipaHint": "wɛr wɜːr ju ˈjɛstərdeɪ"
+  },
+  {
+    "id": "ch-i-was-at-home", "kind": "chunk", "text": "I was at home last night.", "meaningAz": "Dünən gecə evdə idim.",
+    "function": "say-where-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["at home", "at the cinema", "in the kitchen"] }],
+    "examples": [
+      { "id": "eg-i-was-at-home-1", "en": "I was at the cafe at noon.", "az": "Günorta kafedə idim.", "highlight": "I was" },
+      { "id": "eg-i-was-at-home-2", "en": "I was in the kitchen at nine.", "az": "Saat doqquzda mətbəxdə idim.", "highlight": "I was" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-15"
+  },
+  {
+    "id": "ch-i-wasnt-at-home", "kind": "chunk", "text": "I wasn't at home.", "meaningAz": "Evdə deyildim.",
+    "function": "say-not-where-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["at home", "at work", "in my room"] }],
+    "examples": [
+      { "id": "eg-i-wasnt-at-home-1", "en": "Kamran wasn't in his room.", "az": "Kamran otağında deyildi.", "highlight": "wasn't" },
+      { "id": "eg-i-wasnt-at-home-2", "en": "I wasn't at work yesterday.", "az": "Dünən işdə deyildim.", "highlight": "wasn't" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-15"
+  },
+  {
+    "id": "ch-were-you-at-the-party", "kind": "chunk", "text": "Were you at the party?", "meaningAz": "Məclisdə idin?",
+    "function": "ask-yes-no-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["at the party", "at home", "at the cinema"] }],
+    "examples": [
+      { "id": "eg-were-you-at-the-party-1", "en": "Were you at home last night?", "az": "Dünən gecə evdə idin?", "highlight": "Were you" },
+      { "id": "eg-were-you-at-the-party-2", "en": "Were they at the cinema?", "az": "Onlar kinoda idilər?", "highlight": "Were they" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15", "ipaHint": "wɜːr ju æt ðə ˈpɑːrti"
+  },
+  {
+    "id": "ch-yes-i-was", "kind": "chunk", "text": "Yes, I was.", "meaningAz": "Hə, idim.",
+    "function": "short-answer-yes-past", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-yes-i-was-1", "en": "Were you tired? Yes, I was.", "az": "Yorğun idin? Hə, idim.", "highlight": "Yes, I was." },
+      { "id": "eg-yes-i-was-2", "en": "Were they at home? Yes, they were.", "az": "Onlar evdə idilər? Hə, idilər.", "highlight": "Yes, they were." }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15"
+  },
+  {
+    "id": "ch-no-i-wasnt", "kind": "chunk", "text": "No, I wasn't.", "meaningAz": "Yox, deyildim.",
+    "function": "short-answer-no-past", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-no-i-wasnt-1", "en": "Were you at the cafe? No, I wasn't.", "az": "Kafedə idin? Yox, deyildim.", "highlight": "No, I wasn't." },
+      { "id": "eg-no-i-wasnt-2", "en": "Was she tired? No, she wasn't.", "az": "O, yorğun idi? Yox, deyildi.", "highlight": "No, she wasn't." }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15"
+  },
+  {
+    "id": "ch-we-were-at-the-cinema", "kind": "chunk", "text": "We were at the cinema.", "meaningAz": "Biz kinoda idik.",
+    "function": "say-where-past-plural", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "subject", "examples": ["we", "they", "you"] },
+      { "name": "place", "examples": ["at the cinema", "at the park", "at home"] }
+    ],
+    "examples": [
+      { "id": "eg-we-were-at-the-cinema-1", "en": "They were at the museum.", "az": "Onlar muzeydə idilər.", "highlight": "They were" },
+      { "id": "eg-we-were-at-the-cinema-2", "en": "You were at the park with Leyla.", "az": "Sən parkda Leyla ilə idin.", "highlight": "You were" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15"
+  },
+  {
+    "id": "ch-they-werent-here", "kind": "chunk", "text": "They weren't here.", "meaningAz": "Onlar burada deyildilər.",
+    "function": "say-not-where-past-plural", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "subject", "examples": ["they", "we", "you"] }],
+    "examples": [
+      { "id": "eg-they-werent-here-1", "en": "We weren't at home on Sunday.", "az": "Bazar günü evdə deyildik.", "highlight": "weren't" },
+      { "id": "eg-they-werent-here-2", "en": "You weren't in the kitchen.", "az": "Sən mətbəxdə deyildin.", "highlight": "weren't" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15"
+  },
+  {
+    "id": "ch-was-he-at-work", "kind": "chunk", "text": "Was he at work yesterday?", "meaningAz": "O, dünən işdə idi?",
+    "function": "ask-yes-no-past-third", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["he", "she", "Kamran"] }],
+    "examples": [
+      { "id": "eg-was-he-at-work-1", "en": "Was she at the studio?", "az": "O, studiyada idi?", "highlight": "Was she" },
+      { "id": "eg-was-he-at-work-2", "en": "Was Kamran at home? No, he wasn't.", "az": "Kamran evdə idi? Yox, deyildi.", "highlight": "Was Kamran" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-15", "ipaHint": "wʌz hi æt wɜːrk ˈjɛstərdeɪ"
+  },
+  {
+    "id": "ch-how-was-your-day", "kind": "chunk", "text": "How was your day?", "meaningAz": "Gün necə keçdi?",
+    "function": "ask-about-event", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "event", "examples": ["day", "weekend", "concert"] }],
+    "examples": [
+      { "id": "eg-how-was-your-day-1", "en": "How was the concert?", "az": "Konsert necə idi?", "highlight": "How was" },
+      { "id": "eg-how-was-your-day-2", "en": "How was your weekend?", "az": "Həftə sonun necə keçdi?", "highlight": "How was" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15"
+  },
+  {
+    "id": "ch-it-was-great", "kind": "chunk", "text": "It was great!", "meaningAz": "Əla idi!",
+    "function": "say-opinion-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "opinion", "examples": ["great", "bad", "very good"] }],
+    "examples": [
+      { "id": "eg-it-was-great-1", "en": "How was the party? It was great!", "az": "Məclis necə idi? Əla idi!", "highlight": "It was great!" },
+      { "id": "eg-it-was-great-2", "en": "The music wasn't bad.", "az": "Musiqi pis deyildi.", "highlight": "wasn't bad" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15"
+  },
+  {
+    "id": "ch-there-was-an-outage", "kind": "chunk", "text": "There was an outage.", "meaningAz": "Kəsinti oldu.",
+    "function": "say-there-was", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["an outage", "a party", "a wedding"] }],
+    "examples": [
+      { "id": "eg-there-was-an-outage-1", "en": "There was an outage last night.", "az": "Dünən gecə kəsinti oldu.", "highlight": "There was" },
+      { "id": "eg-there-was-an-outage-2", "en": "There were two lamps in the kitchen.", "az": "Mətbəxdə iki lampa var idi.", "highlight": "There were" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-15", "ipaHint": "ðɛr wʌz ən ˈaʊtɪdʒ"
+  }
+]

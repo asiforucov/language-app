@@ -1,0 +1,576 @@
+[
+  {
+    "id": "w-ever", "kind": "word", "lemma": "ever", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ˈɛvər/", "uk": "/ˈɛvə/" },
+    "respellAz": { "us": "ˈevır" },
+    "senses": [
+      { "n": 1, "meaningAz": ["heç (sualda)", "nə vaxtsa"],
+        "examples": [
+          { "id": "eg-ever-1", "en": "Have you ever been to Berlin?", "az": "Heç Berlində olmusan?", "highlight": "ever", "cefr": "A2" },
+          { "id": "eg-ever-2", "en": "Has Marcus ever lost his drums?", "az": "Marcus heç barabanlarını itirib?", "highlight": "ever", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["have you ever", "has she ever", "ever been"],
+    "antonyms": ["never"],
+    "confusableWith": ["w-never"],
+    "cognate": "false",
+    "noteAz": "«ever» sualda «heç» deməkdir: «Have you ever…?» «Heç vaxt» demək üçün isə «never» deyirik.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-once", "kind": "word", "lemma": "once", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/wʌns/", "uk": "/wʌns/" },
+    "respellAz": { "us": "wans" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bir dəfə"],
+        "examples": [
+          { "id": "eg-once-1", "en": "I have been to Rome once.", "az": "Mən Romada bir dəfə olmuşam.", "highlight": "once", "cefr": "A2" },
+          { "id": "eg-once-2", "en": "Marcus lost his drums once.", "az": "Marcus barabanlarını bir dəfə itirib.", "highlight": "once", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["once a week", "once or twice", "once more"],
+    "cognate": "false",
+    "noteAz": "«once» «wans» kimi oxunur, «onse» yox. Bir dəfə «once», iki dəfə «twice», üç dəfə «three times» olur.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-twice", "kind": "word", "lemma": "twice", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/twaɪs/", "uk": "/twaɪs/" },
+    "respellAz": { "us": "tways" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iki dəfə"],
+        "examples": [
+          { "id": "eg-twice-1", "en": "Kamran has been to Turkey twice.", "az": "Kamran Türkiyədə iki dəfə olub.", "highlight": "twice", "cefr": "A2" },
+          { "id": "eg-twice-2", "en": "We saw that band twice.", "az": "Biz o qrupu iki dəfə gördük.", "highlight": "twice", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["twice a week", "twice a year", "been there twice"],
+    "cognate": "false",
+    "noteAz": "«twice» «iki dəfə» deməkdir. «Two times» da düzdür, amma «twice» daha qısa və daha təbiidir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fly", "kind": "word", "lemma": "fly", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/flaɪ/", "uk": "/flaɪ/" },
+    "respellAz": { "us": "flay" },
+    "forms": { "third": "flies", "ing": "flying", "past": "flew", "pp": "flown" },
+    "senses": [
+      { "n": 1, "meaningAz": ["uçmaq", "təyyarə ilə getmək"],
+        "examples": [
+          { "id": "eg-fly-1", "en": "Have you ever flown in a small plane?", "az": "Heç kiçik təyyarə ilə uçmusan?", "highlight": "flown", "cefr": "A2" },
+          { "id": "eg-fly-2", "en": "Marcus flew to Berlin with his drums.", "az": "Marcus barabanları ilə Berlinə uçdu.", "highlight": "flew", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["fly to Rome", "fly home", "fly in a plane"],
+    "cognate": "false",
+    "noteAz": "«fly → flew → flown» qaydasızdır. «Have you ever flown?» deyilir, «flyed» yox.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-climb", "kind": "word", "lemma": "climb", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/klaɪm/", "uk": "/klaɪm/" },
+    "respellAz": { "us": "klaym" },
+    "forms": { "third": "climbs", "ing": "climbing", "past": "climbed", "pp": "climbed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dırmanmaq", "çıxmaq (dağa)"],
+        "examples": [
+          { "id": "eg-climb-1", "en": "Have you ever climbed a mountain?", "az": "Heç dağa dırmanmısan?", "highlight": "climbed", "cefr": "A2" },
+          { "id": "eg-climb-2", "en": "We climbed to the castle in the morning.", "az": "Səhər qalaya dırmandıq.", "highlight": "climbed", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["climb a mountain", "climb the stairs", "climb up"],
+    "cognate": "false",
+    "noteAz": "«climb» sözündə sondakı «b» oxunmur: «klaym». «Climbed» də «klaymd» kimi oxunur.",
+    "themes": ["travel", "nature"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-win", "kind": "word", "lemma": "win", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/wɪn/", "uk": "/wɪn/" },
+    "respellAz": { "us": "win" },
+    "forms": { "third": "wins", "ing": "winning", "past": "won", "pp": "won" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qazanmaq", "qalib gəlmək"],
+        "examples": [
+          { "id": "eg-win-1", "en": "I've never won a game of chess.", "az": "Mən heç vaxt şahmat oyununu qazanmamışam.", "highlight": "won", "cefr": "A2" },
+          { "id": "eg-win-2", "en": "Our team won the game last night.", "az": "Komandamız dünən gecə oyunu qazandı.", "highlight": "won", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["win a game", "win at chess", "win easily"],
+    "antonyms": ["lose"],
+    "cognate": "false",
+    "noteAz": "«win → won → won» qaydasızdır. «Won» sözü «one» (bir) ilə eyni oxunur: «wan».",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-camp", "kind": "word", "lemma": "camp", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/kæmp/", "uk": "/kæmp/" },
+    "respellAz": { "us": "kəmp" },
+    "forms": { "third": "camps", "ing": "camping", "past": "camped", "pp": "camped" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çadırda qalmaq", "düşərgə salmaq"],
+        "examples": [
+          { "id": "eg-camp-1", "en": "Have you ever camped in the mountains?", "az": "Heç dağlarda çadırda qalmısan?", "highlight": "camped", "cefr": "A2" },
+          { "id": "eg-camp-2", "en": "We camped by the sea last summer.", "az": "Keçən yay dənizin kənarında çadırda qaldıq.", "highlight": "camped", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["camp in the mountains", "camp by the sea", "a camping trip"],
+    "cognate": "partial",
+    "noteAz": "«camp» çadırda gecələməkdir. «Tent» isə çadırın özüdür: «We camp in a tent».",
+    "themes": ["travel", "nature"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-perform", "kind": "word", "lemma": "perform", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/pərˈfɔːrm/", "uk": "/pəˈfɔːm/" },
+    "respellAz": { "us": "pırˈfoorm" },
+    "forms": { "third": "performs", "ing": "performing", "past": "performed", "pp": "performed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ifa etmək", "səhnədə çıxış etmək"],
+        "examples": [
+          { "id": "eg-perform-1", "en": "Have you ever performed on a big stage?", "az": "Heç böyük səhnədə çıxış etmisən?", "highlight": "performed", "cefr": "A2" },
+          { "id": "eg-perform-2", "en": "Marcus's band performs at a festival every summer.", "az": "Marcusun qrupu hər yay festivalda çıxış edir.", "highlight": "performs", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["perform on stage", "perform a song", "perform at a festival"],
+    "cognate": "false",
+    "noteAz": "Vurğu ikinci hecadadır: «pır-FORM». Səhnədə çıxış etməyi «perform on stage» deyirik.",
+    "themes": ["music"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-record", "kind": "word", "lemma": "record", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rɪˈkɔːrd/", "uk": "/rɪˈkɔːd/" },
+    "respellAz": { "us": "riˈkoord" },
+    "forms": { "third": "records", "ing": "recording", "past": "recorded", "pp": "recorded" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səsə almaq", "səs yazmaq"],
+        "examples": [
+          { "id": "eg-record-1", "en": "Leyla is recording a new song in the studio.", "az": "Leyla studiyada yeni mahnısını səsə alır.", "highlight": "recording", "cefr": "A2" },
+          { "id": "eg-record-2", "en": "Has your band ever recorded an album?", "az": "Qrupun heç albom yazıb?", "highlight": "recorded", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["record a song", "record an album", "record in a studio"],
+    "falseFriend": { "trapAz": "«rekord»", "noteAz": "Azərbaycanca «rekord» idmanda ən yüksək nəticədir. Bu dərsdəki «record» isə feildir: səsi və ya videonu yazmaq." },
+    "cognate": "partial",
+    "noteAz": "Feil olanda vurğu ikinci hecadadır: «ri-KORD». İsim olanda vurğu birinci hecaya düşür: «RE-kırd».",
+    "themes": ["music"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tent", "kind": "word", "lemma": "tent", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/tɛnt/", "uk": "/tɛnt/" },
+    "respellAz": { "us": "tent" },
+    "forms": { "plural": "tents" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çadır"],
+        "examples": [
+          { "id": "eg-tent-1", "en": "We slept in a tent by the sea.", "az": "Biz dənizin kənarında çadırda yatdıq.", "highlight": "tent", "cefr": "A2" },
+          { "id": "eg-tent-2", "en": "Have you ever slept in a tent?", "az": "Heç çadırda yatmısan?", "highlight": "tent", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["sleep in a tent", "a big tent", "a tent by the sea"],
+    "image": { "kind": "emoji", "value": "26fa", "altAz": "çadır" },
+    "cognate": "false",
+    "noteAz": "«tent» çadırdır. Çadırda qalmağa «camp» və ya «sleep in a tent» deyirik.",
+    "themes": ["travel", "nature"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-castle", "kind": "word", "lemma": "castle", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkæsəl/", "uk": "/ˈkɑːsəl/" },
+    "respellAz": { "us": "ˈkəsıl" },
+    "forms": { "plural": "castles" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qala", "qəsr"],
+        "examples": [
+          { "id": "eg-castle-1", "en": "Have you ever visited a castle?", "az": "Heç qalaya getmisən?", "highlight": "castle", "cefr": "A2" },
+          { "id": "eg-castle-2", "en": "There is an old castle near our village.", "az": "Kəndimizin yaxınlığında köhnə bir qala var.", "highlight": "castle", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["an old castle", "visit a castle", "a castle near the sea"],
+    "image": { "kind": "emoji", "value": "1f3f0", "altAz": "qala" },
+    "cognate": "false",
+    "noteAz": "«castle» sözündə «t» oxunmur: «kəsıl». «Castles» də «kəsılz» kimi deyilir.",
+    "themes": ["travel", "culture"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-desert", "kind": "word", "lemma": "desert", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdɛzərt/", "uk": "/ˈdɛzət/" },
+    "respellAz": { "us": "ˈdezırt" },
+    "forms": { "plural": "deserts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səhra", "çöl"],
+        "examples": [
+          { "id": "eg-desert-1", "en": "Have you ever been to a desert?", "az": "Heç səhrada olmusan?", "highlight": "desert", "cefr": "A2" },
+          { "id": "eg-desert-2", "en": "The desert is very hot in summer and very cold at night.", "az": "Səhra yayda çox isti, gecələr isə çox soyuq olur.", "highlight": "desert", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a hot desert", "in the desert", "a desert at night"],
+    "image": { "kind": "emoji", "value": "1f3dc", "altAz": "səhra" },
+    "cognate": "false",
+    "noteAz": "«desert» sözündə vurğu birinci hecadadır: «DE-zırt». Əsas mənası: səhra.",
+    "themes": ["travel", "nature"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-adventure", "kind": "word", "lemma": "adventure", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ədˈvɛntʃər/", "uk": "/ədˈvɛntʃə/" },
+    "respellAz": { "us": "ıdˈvençır" },
+    "forms": { "plural": "adventures" },
+    "senses": [
+      { "n": 1, "meaningAz": ["macəra"],
+        "examples": [
+          { "id": "eg-adventure-1", "en": "Our trip to the mountains was a big adventure.", "az": "Dağlara səfərimiz böyük macəra idi.", "highlight": "adventure", "cefr": "A2" },
+          { "id": "eg-adventure-2", "en": "Kamran's London adventure begins today.", "az": "Kamranın London macərası bu gün başlayır.", "highlight": "adventure", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a big adventure", "an adventure in London", "a travel adventure"],
+    "falseFriend": { "trapAz": "«avantüra»", "noteAz": "Azərbaycanca «avantüra» çox vaxt riskli və şübhəli işdir. İngiliscə «adventure» isə maraqlı səfər və ya təcrübədir." },
+    "cognate": "partial",
+    "noteAz": "Vurğu ikinci hecadadır: «ıd-VEN-çır». «Adventure» yaxşı mənada macəradır.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-souvenir", "kind": "word", "lemma": "souvenir", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˌsuːvəˈnɪr/", "uk": "/ˌsuːvəˈnɪə/" },
+    "respellAz": { "us": "suuvıˈnir" },
+    "forms": { "plural": "souvenirs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["suvenir", "xatirə hədiyyəsi"],
+        "examples": [
+          { "id": "eg-souvenir-1", "en": "I bought a small souvenir at the castle.", "az": "Qalada kiçik bir suvenir aldım.", "highlight": "souvenir", "cefr": "A2" },
+          { "id": "eg-souvenir-2", "en": "Marcus brings a souvenir from every city.", "az": "Marcus hər şəhərdən bir suvenir gətirir.", "highlight": "souvenir", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["buy a souvenir", "a small souvenir", "a souvenir from Rome"],
+    "cognate": "true",
+    "noteAz": "Vurğu sonuncu hecadadır: «su-vı-NİR». Azərbaycanca «suvenir» ilə eyni sözdür.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-horse", "kind": "word", "lemma": "horse", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/hɔːrs/", "uk": "/hɔːs/" },
+    "respellAz": { "us": "hoors" },
+    "forms": { "plural": "horses" },
+    "senses": [
+      { "n": 1, "meaningAz": ["at"],
+        "examples": [
+          { "id": "eg-horse-1", "en": "Have you ever ridden a horse?", "az": "Heç ata minmisən?", "highlight": "horse", "cefr": "A2" },
+          { "id": "eg-horse-2", "en": "The horse is very big and very strong.", "az": "At çox böyük və çox güclüdür.", "highlight": "horse", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["ride a horse", "a big horse", "a white horse"],
+    "image": { "kind": "emoji", "value": "1f40e", "altAz": "at" },
+    "cognate": "false",
+    "noteAz": "«horse» «hoors» kimi oxunur. «House» (ev) ilə qarışdırma: o, «haus» kimi oxunur.",
+    "themes": ["travel", "nature"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-boat", "kind": "word", "lemma": "boat", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/boʊt/", "uk": "/bəʊt/" },
+    "respellAz": { "us": "bout" },
+    "forms": { "plural": "boats" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qayıq"],
+        "examples": [
+          { "id": "eg-boat-1", "en": "We took a small boat to the island.", "az": "Adaya kiçik qayıqla getdik.", "highlight": "boat", "cefr": "A2" },
+          { "id": "eg-boat-2", "en": "Have you ever been on a boat?", "az": "Heç qayıqda olmusan?", "highlight": "boat", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a small boat", "go by boat", "a boat trip"],
+    "image": { "kind": "emoji", "value": "26f5", "altAz": "qayıq" },
+    "cognate": "false",
+    "noteAz": "«boat» kiçik gəmidir. Böyük gəmi «ship» olur. «By boat» «qayıqla» deməkdir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-festival", "kind": "word", "lemma": "festival", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈfɛstɪvəl/", "uk": "/ˈfɛstɪvəl/" },
+    "respellAz": { "us": "ˈfestivıl" },
+    "forms": { "plural": "festivals" },
+    "senses": [
+      { "n": 1, "meaningAz": ["festival"],
+        "examples": [
+          { "id": "eg-festival-1", "en": "Marcus's band played at a big festival in Berlin.", "az": "Marcusun qrupu Berlində böyük festivalda çıxış etdi.", "highlight": "festival", "cefr": "A2" },
+          { "id": "eg-festival-2", "en": "Have you ever been to a music festival?", "az": "Heç musiqi festivalında olmusan?", "highlight": "festival", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a music festival", "a festival in Berlin", "go to a festival"],
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: «FES-ti-vıl». Azərbaycanca «festival» ilə eyni sözdür.",
+    "themes": ["music", "culture"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-audience", "kind": "word", "lemma": "audience", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈɔːdiəns/", "uk": "/ˈɔːdiəns/" },
+    "respellAz": { "us": "ˈoodiıns" },
+    "forms": { "plural": "audiences" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tamaşaçılar", "dinləyicilər"],
+        "examples": [
+          { "id": "eg-audience-1", "en": "The audience sang with us at the festival.", "az": "Tamaşaçılar festivalda bizimlə birlikdə oxudu.", "highlight": "audience", "cefr": "A2" },
+          { "id": "eg-audience-2", "en": "Leyla is nervous about the big audience.", "az": "Leyla böyük tamaşaçı kütləsindən həyəcanlanır.", "highlight": "audience", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a big audience", "a small audience", "the audience sings"],
+    "cognate": "partial",
+    "noteAz": "«audience» konsertdə olan hamıdır. Oxunuşu «OO-di-ıns», vurğu birinci hecadadır.",
+    "themes": ["music", "people"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-famous", "kind": "word", "lemma": "famous", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈfeɪməs/", "uk": "/ˈfeɪməs/" },
+    "respellAz": { "us": "ˈfeymıs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məşhur"],
+        "examples": [
+          { "id": "eg-famous-1", "en": "Have you ever met a famous singer?", "az": "Heç məşhur bir müğənni ilə tanış olmusan?", "highlight": "famous", "cefr": "A2" },
+          { "id": "eg-famous-2", "en": "London is famous for its castles and museums.", "az": "London qalaları və muzeyləri ilə məşhurdur.", "highlight": "famous", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a famous singer", "famous for", "a famous band"],
+    "cognate": "false",
+    "noteAz": "«famous for» ilə nə üçün məşhur olduğunu deyirik: «famous for its castles».",
+    "themes": ["music", "people"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-karaoke", "kind": "word", "lemma": "karaoke", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˌkɛriˈoʊki/", "uk": "/ˌkæriˈəʊki/" },
+    "respellAz": { "us": "keriˈouki" },
+    "senses": [
+      { "n": 1, "meaningAz": ["karaoke"],
+        "examples": [
+          { "id": "eg-karaoke-1", "en": "Have you ever sung karaoke?", "az": "Heç karaoke oxumusan?", "highlight": "karaoke", "cefr": "A2" },
+          { "id": "eg-karaoke-2", "en": "We sang karaoke all night in Rome.", "az": "Biz Romada bütün gecəni karaoke oxuduq.", "highlight": "karaoke", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["sing karaoke", "a karaoke night", "a karaoke bar"],
+    "cognate": "true",
+    "noteAz": "Vurğu üçüncü hecadadır: «ke-ri-OU-ki». Azərbaycanca «ka-ra-o-ke» deyilişi ilə eyni deyil.",
+    "themes": ["music"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-autograph", "kind": "word", "lemma": "autograph", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈɔːtəɡræf/", "uk": "/ˈɔːtəɡrɑːf/" },
+    "respellAz": { "us": "ˈootıqrəf" },
+    "forms": { "plural": "autographs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["avtoqraf"],
+        "examples": [
+          { "id": "eg-autograph-1", "en": "Marcus has got an autograph from a famous singer.", "az": "Marcusun məşhur bir müğənnidən avtoqrafı var.", "highlight": "autograph", "cefr": "A2" },
+          { "id": "eg-autograph-2", "en": "Can I have your autograph, please?", "az": "Avtoqrafınızı ala bilərəm, zəhmət olmasa?", "highlight": "autograph", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["get an autograph", "ask for an autograph", "a famous autograph"],
+    "cognate": "true",
+    "noteAz": "«autograph» məşhur adamın imzasıdır. Vurğu birinci hecadadır: «OO-tı-qrəf».",
+    "themes": ["music", "people"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-story", "kind": "word", "lemma": "story", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈstɔːri/", "uk": "/ˈstɔːri/" },
+    "respellAz": { "us": "ˈstoori" },
+    "forms": { "plural": "stories" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hekayə", "əhvalat"],
+        "examples": [
+          { "id": "eg-story-1", "en": "Marcus tells funny stories about his band.", "az": "Marcus öz qrupu haqqında gülməli əhvalatlar danışır.", "highlight": "stories", "cefr": "A2" },
+          { "id": "eg-story-2", "en": "Tell me a story about your trip.", "az": "Mənə səfərin haqqında bir əhvalat danış.", "highlight": "story", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["tell a story", "a funny story", "a true story"],
+    "cognate": "false",
+    "noteAz": "«story» «STO-ri» kimi oxunur. Əhvalat danışmaq «tell a story» olur. Cəm forması: «stories».",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-memory", "kind": "word", "lemma": "memory", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈmɛməri/", "uk": "/ˈmɛməri/" },
+    "respellAz": { "us": "ˈmemıri" },
+    "forms": { "plural": "memories" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xatirə", "yaddaş"],
+        "examples": [
+          { "id": "eg-memory-1", "en": "This trip is a great memory for me.", "az": "Bu səfər mənim üçün gözəl xatirədir.", "highlight": "memory", "cefr": "A2" },
+          { "id": "eg-memory-2", "en": "My best memory is the night at the festival.", "az": "Ən gözəl xatirəm festivaldakı o gecədir.", "highlight": "memory", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a good memory", "a great memory", "a memory of the trip"],
+    "cognate": "false",
+    "noteAz": "«memory» həm «xatirə», həm də «yaddaş» deməkdir. Cəm forması: «memories».",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wonderful", "kind": "word", "lemma": "wonderful", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈwʌndərfəl/", "uk": "/ˈwʌndəfəl/" },
+    "respellAz": { "us": "ˈwandırfıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əla", "çox gözəl"],
+        "examples": [
+          { "id": "eg-wonderful-1", "en": "The audience was wonderful.", "az": "Tamaşaçılar əla idi.", "highlight": "wonderful", "cefr": "A2" },
+          { "id": "eg-wonderful-2", "en": "We had a wonderful time in Rome.", "az": "Biz Romada çox gözəl vaxt keçirdik.", "highlight": "wonderful", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a wonderful time", "a wonderful day", "wonderful music"],
+    "antonyms": ["terrible"],
+    "cognate": "false",
+    "noteAz": "«wonderful» sözündə «o» «a» kimi oxunur: «WAN-dır-fıl». Əksi: «terrible».",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-terrible", "kind": "word", "lemma": "terrible", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈtɛrəbəl/", "uk": "/ˈtɛrəbəl/" },
+    "respellAz": { "us": "ˈterıbıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dəhşətli", "çox pis"],
+        "examples": [
+          { "id": "eg-terrible-1", "en": "The weather was terrible, but the concert was great.", "az": "Hava dəhşətli idi, amma konsert əla keçdi.", "highlight": "terrible", "cefr": "A2" },
+          { "id": "eg-terrible-2", "en": "That hotel was terrible. The room was dirty and noisy.", "az": "O otel dəhşətli idi. Otaq çirkli və səs-küylü idi.", "highlight": "terrible", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a terrible day", "terrible weather", "a terrible hotel"],
+    "antonyms": ["wonderful"],
+    "cognate": "false",
+    "noteAz": "«terrible» çox pis şey haqqındadır. Oxunuşu «TE-rı-bıl». Əksi: «wonderful».",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-scary", "kind": "word", "lemma": "scary", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈskɛri/", "uk": "/ˈskeəri/" },
+    "respellAz": { "us": "ˈskeri" },
+    "forms": { "comp": "scarier", "sup": "scariest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qorxunc", "qorxulu"],
+        "examples": [
+          { "id": "eg-scary-1", "en": "The film was scary, but I loved it.", "az": "Film qorxunc idi, amma mənim xoşuma gəldi.", "highlight": "scary", "cefr": "A2" },
+          { "id": "eg-scary-2", "en": "Is a big stage scary for you?", "az": "Böyük səhnə sənin üçün qorxuludur?", "highlight": "scary", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a scary film", "a scary story", "scary at night"],
+    "cognate": "false",
+    "noteAz": "«scary» qorxu yaradan şeydir. Özün qorxanda «afraid» deyirsən: «I'm afraid».",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dangerous", "kind": "word", "lemma": "dangerous", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈdeɪndʒərəs/", "uk": "/ˈdeɪndʒərəs/" },
+    "respellAz": { "us": "ˈdeyncırıs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təhlükəli"],
+        "examples": [
+          { "id": "eg-dangerous-1", "en": "The road is dark and dangerous at night.", "az": "Yol gecələr qaranlıq və təhlükəli olur.", "highlight": "dangerous", "cefr": "A2" },
+          { "id": "eg-dangerous-2", "en": "Is that mountain dangerous?", "az": "O dağ təhlükəlidir?", "highlight": "dangerous", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a dangerous road", "a dangerous mountain", "dangerous at night"],
+    "antonyms": ["safe"],
+    "cognate": "false",
+    "noteAz": "«dangerous» «DEYN-cı-rıs» kimi oxunur. Əksi: «safe» (təhlükəsiz).",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lucky", "kind": "word", "lemma": "lucky", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈlʌki/", "uk": "/ˈlʌki/" },
+    "respellAz": { "us": "ˈlaki" },
+    "forms": { "comp": "luckier", "sup": "luckiest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şanslı"],
+        "examples": [
+          { "id": "eg-lucky-1", "en": "I'm lucky. I've been to many countries.", "az": "Mən şanslıyam. Çox ölkədə olmuşam.", "highlight": "lucky", "cefr": "A2" },
+          { "id": "eg-lucky-2", "en": "Marcus was lucky: his drums came back on Monday.", "az": "Marcus şanslı idi: barabanları bazar ertəsi geri gəldi.", "highlight": "lucky", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a lucky day", "very lucky", "lucky with the weather"],
+    "cognate": "false",
+    "noteAz": "«lucky» şanslı deməkdir. «Luck» şansdır: «Good luck!» «Uğurlar!» deməkdir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-brave", "kind": "word", "lemma": "brave", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/breɪv/", "uk": "/breɪv/" },
+    "respellAz": { "us": "breyv" },
+    "forms": { "comp": "braver", "sup": "bravest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cəsarətli", "igid"],
+        "examples": [
+          { "id": "eg-brave-1", "en": "You are brave! I'm nervous on a stage.", "az": "Sən cəsarətlisən! Mən səhnədə həyəcanlanıram.", "highlight": "brave", "cefr": "A2" },
+          { "id": "eg-brave-2", "en": "Leyla is brave. She sings in front of everyone.", "az": "Leyla cəsarətlidir. O, hamının qarşısında oxuyur.", "highlight": "brave", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["very brave", "brave and strong", "be brave"],
+    "cognate": "false",
+    "noteAz": "«brave» «breyv» kimi oxunur, sondakı «e» oxunmur. Qorxsa da geri çəkilməyən adam «brave» olur.",
+    "themes": ["people"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-foreign", "kind": "word", "lemma": "foreign", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈfɔːrən/", "uk": "/ˈfɒrən/" },
+    "respellAz": { "us": "ˈfoorın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xarici"],
+        "examples": [
+          { "id": "eg-foreign-1", "en": "English is a foreign language for me.", "az": "İngilis dili mənim üçün xarici dildir.", "highlight": "foreign", "cefr": "A2" },
+          { "id": "eg-foreign-2", "en": "Marcus has been to six foreign countries.", "az": "Marcus altı xarici ölkədə olub.", "highlight": "foreign", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a foreign language", "a foreign country", "foreign music"],
+    "cognate": "false",
+    "noteAz": "«foreign» sözündə «g» oxunmur: «FOO-rın». «Foreign language» «xarici dil» deməkdir.",
+    "themes": ["travel", "study"],
+    "introducedIn": "u-a2-07",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

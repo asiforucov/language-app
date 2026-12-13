@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-09-1", "level": "A1", "unitId": "u-a1-09",
+    "scenarioAz": "Evdə, mətbəxdə. Leyla «Leylanın kafesi» oyununu oynayır, Kamran isə müştəridir.",
+    "scenarioEn": "At home, in the kitchen. Leyla plays Cafe Leyla, and Kamran is the customer.",
+    "setting": "kitchen",
+    "lines": [
+      { "id": "dl-a1-09-1-l1", "speaker": "leyla", "en": "Welcome to Cafe Leyla! What would you like?", "az": "Leylanın kafesinə xoş gəlmisən! Nə istərdin?", "chunkIds": ["ch-what-would-you-like"] },
+      { "id": "dl-a1-09-1-l2", "speaker": "kamran", "en": "I'd like a tea, please. Do you have any cake?", "az": "Bir çay istərdim, zəhmət olmasa. Tortun var?", "chunkIds": ["ch-id-like-a-coffee", "ch-do-you-have-any-juice"] },
+      { "id": "dl-a1-09-1-l3", "speaker": "leyla", "en": "Sorry, we don't have any cake. Would you like some ice cream?", "az": "Bağışla, tortumuz yoxdur. Bir az dondurma istəyirsən?", "chunkIds": ["ch-we-dont-have-any-cake", "ch-would-you-like-some-tea"] },
+      { "id": "dl-a1-09-1-l4", "speaker": "kamran", "en": "Ice cream? Yes, please!", "az": "Dondurma? Hə, olar!", "chunkIds": ["ch-yes-please"] },
+      { "id": "dl-a1-09-1-l5", "speaker": "leyla", "en": "Here you are. Anything else?", "az": "Buyur. Başqa nəsə?", "chunkIds": ["ch-here-you-are", "ch-anything-else"] },
+      { "id": "dl-a1-09-1-l6", "speaker": "kamran", "en": "No, thanks. The bill, please.", "az": "Yox, sağ ol. Hesab, zəhmət olmasa.", "chunkIds": ["ch-no-thanks", "ch-the-bill-please"] },
+      { "id": "dl-a1-09-1-l7", "speaker": "leyla", "en": "That's ten manat.", "az": "On manat olur." },
+      { "id": "dl-a1-09-1-l8", "speaker": "kamran", "en": "Ten manat? That's too expensive!", "az": "On manat? Bu çox bahadır!", "chunkIds": ["ch-thats-too-expensive"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-09-2", "level": "A1", "unitId": "u-a1-09",
+    "scenarioAz": "Onlayn English Club. Hannah turist, Kamran isə ofisiant rolunu oynayır.",
+    "scenarioEn": "Online English Club. Hannah plays a tourist, and Kamran plays the waiter.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-09-2-l1", "speaker": "hannah", "en": "Today I'm a tourist in Baku. You're the waiter, Kamran!", "az": "Bu gün mən Bakıda turistəm. Sən ofisiantsan, Kamran!" },
+      { "id": "dl-a1-09-2-l2", "speaker": "kamran", "en": "OK! Hello! What would you like?", "az": "Oldu! Salam! Nə istərdiniz?", "chunkIds": ["ch-what-would-you-like"] },
+      { "id": "dl-a1-09-2-l3", "speaker": "hannah", "en": "I'd like a tea with milk, please.", "az": "Südlü bir çay istərdim, zəhmət olmasa.", "chunkIds": ["ch-id-like-a-coffee"] },
+      { "id": "dl-a1-09-2-l4", "speaker": "kamran", "en": "Tea with milk? OK! Would you like some cake?", "az": "Südlü çay? Oldu! Bir az tort istərdiniz?", "chunkIds": ["ch-would-you-like-some-tea"] },
+      { "id": "dl-a1-09-2-l5", "speaker": "hannah", "en": "Yes, please. Do you have any apple cake?", "az": "Hə, olar. Alma tortunuz var?", "chunkIds": ["ch-yes-please", "ch-do-you-have-any-juice"] },
+      { "id": "dl-a1-09-2-l6", "speaker": "kamran", "en": "Yes, we do! Tea and apple cake. Here you are!", "az": "Hə, var! Çay və alma tortu. Buyurun!", "chunkIds": ["ch-here-you-are"] },
+      { "id": "dl-a1-09-2-l7", "speaker": "hannah", "en": "It's delicious! The bill, please.", "az": "Çox dadlıdır! Hesab, zəhmət olmasa.", "chunkIds": ["ch-the-bill-please"] },
+      { "id": "dl-a1-09-2-l8", "speaker": "kamran", "en": "Twelve manat, please. And welcome to Baku!", "az": "On iki manat olur. Bakıya xoş gəlmisiniz!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

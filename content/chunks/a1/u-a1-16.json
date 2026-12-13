@@ -1,0 +1,126 @@
+[
+  {
+    "id": "ch-what-did-you-do", "kind": "chunk", "text": "What did you do last weekend?", "meaningAz": "Keçən həftə sonu nə etdin?",
+    "function": "ask-past-activity", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["last weekend", "yesterday", "on Saturday"] }],
+    "examples": [
+      { "id": "eg-what-did-you-do-1", "en": "What did you do yesterday?", "az": "Dünən nə etdin?", "highlight": "What did you do" },
+      { "id": "eg-what-did-you-do-2", "en": "What did you do on Sunday?", "az": "Bazar günü nə etdin?", "highlight": "What did you do" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-16", "ipaHint": "wʌt dɪd ju du læst ˈwiːkɛnd"
+  },
+  {
+    "id": "ch-i-watched-a-movie", "kind": "chunk", "text": "I watched a movie on Saturday.", "meaningAz": "Şənbə günü film izlədim.",
+    "function": "say-activity-past", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "activity", "examples": ["watched a movie", "cleaned the flat", "called Nene"] },
+      { "name": "time", "examples": ["on Saturday", "on Sunday", "last night"] }
+    ],
+    "examples": [
+      { "id": "eg-i-watched-a-movie-1", "en": "Leyla watched a movie with Nene.", "az": "Leyla Nənə ilə film izlədi.", "highlight": "watched" },
+      { "id": "eg-i-watched-a-movie-2", "en": "We watched a funny movie last night.", "az": "Dünən gecə məzəli film izlədik.", "highlight": "watched" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-16", "ipaHint": "aɪ wɑːtʃt ə ˈmuːvi ɑːn ˈsætərdeɪ"
+  },
+  {
+    "id": "ch-we-cooked-dinner", "kind": "chunk", "text": "We cooked dinner together.", "meaningAz": "Birlikdə şam yeməyi hazırladıq.",
+    "function": "say-activity-with-others", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "meal", "examples": ["breakfast", "lunch", "dinner"] }],
+    "examples": [
+      { "id": "eg-we-cooked-dinner-1", "en": "Leyla cooked lunch on Sunday.", "az": "Leyla bazar günü nahar hazırladı.", "highlight": "cooked" },
+      { "id": "eg-we-cooked-dinner-2", "en": "Kamran cooked rice and soup.", "az": "Kamran düyü və şorba bişirdi.", "highlight": "cooked" }
+    ],
+    "themes": ["daily", "food"], "introducedIn": "u-a1-16"
+  },
+  {
+    "id": "ch-i-visited-my-aunt", "kind": "chunk", "text": "I visited my aunt on Sunday.", "meaningAz": "Bazar günü xalama baş çəkdim.",
+    "function": "say-visit-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["my aunt", "my uncle", "my grandmother"] }],
+    "examples": [
+      { "id": "eg-i-visited-my-aunt-1", "en": "Kamran visited his uncle on Sunday.", "az": "Kamran bazar günü dayısına baş çəkdi.", "highlight": "visited" },
+      { "id": "eg-i-visited-my-aunt-2", "en": "We visited our grandmother in Ganja.", "az": "Gəncədə nənəmizə baş çəkdik.", "highlight": "visited" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-16", "ipaHint": "aɪ ˈvɪzɪtɪd maɪ ænt ɑːn ˈsʌndeɪ"
+  },
+  {
+    "id": "ch-i-stayed-at-home", "kind": "chunk", "text": "I stayed at home all weekend.", "meaningAz": "Bütün həftə sonu evdə qaldım.",
+    "function": "say-stay-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["at home", "in my room", "at the studio"] }],
+    "examples": [
+      { "id": "eg-i-stayed-at-home-1", "en": "Nene stayed at home on Saturday.", "az": "Nənə şənbə günü evdə qaldı.", "highlight": "stayed" },
+      { "id": "eg-i-stayed-at-home-2", "en": "Leyla stayed at the studio on Sunday.", "az": "Leyla bazar günü studiyada qaldı.", "highlight": "stayed" }
+    ],
+    "themes": ["daily", "home"], "introducedIn": "u-a1-16"
+  },
+  {
+    "id": "ch-we-walked-by-the-sea", "kind": "chunk", "text": "We walked by the sea.", "meaningAz": "Dənizin kənarında gəzdik.",
+    "function": "say-walk-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["by the sea", "in the park", "on the beach"] }],
+    "examples": [
+      { "id": "eg-we-walked-by-the-sea-1", "en": "Leyla and Kamran walked in the park.", "az": "Leyla ilə Kamran parkda gəzdilər.", "highlight": "walked" },
+      { "id": "eg-we-walked-by-the-sea-2", "en": "We walked on the beach at noon.", "az": "Günorta çimərlikdə gəzdik.", "highlight": "walked" }
+    ],
+    "themes": ["daily", "nature"], "introducedIn": "u-a1-16", "ipaHint": "wi wɔːkt baɪ ðə siː"
+  },
+  {
+    "id": "ch-i-didnt-watch-tv", "kind": "chunk", "text": "I didn't watch TV.", "meaningAz": "Televizora baxmadım.",
+    "function": "say-not-activity-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["watch TV", "cook", "work"] }],
+    "examples": [
+      { "id": "eg-i-didnt-watch-tv-1", "en": "Kamran didn't cook on Sunday.", "az": "Kamran bazar günü yemək bişirmədi.", "highlight": "didn't cook" },
+      { "id": "eg-i-didnt-watch-tv-2", "en": "We didn't stay at home.", "az": "Biz evdə qalmadıq.", "highlight": "didn't stay" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-16", "ipaHint": "aɪ ˈdɪdnt wɑːtʃ ˌtiːˈviː"
+  },
+  {
+    "id": "ch-did-you-watch-the-movie", "kind": "chunk", "text": "Did you watch the movie?", "meaningAz": "Filmə baxdın?",
+    "function": "ask-yes-no-past", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "activity", "examples": ["watch the movie", "clean the flat", "call Nene"] }],
+    "examples": [
+      { "id": "eg-did-you-watch-the-movie-1", "en": "Did you clean the flat?", "az": "Mənzili təmizlədin?", "highlight": "Did you clean" },
+      { "id": "eg-did-you-watch-the-movie-2", "en": "Did Leyla call on Saturday?", "az": "Leyla şənbə günü zəng etdi?", "highlight": "Did Leyla call" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-16", "ipaHint": "dɪd ju wɑːtʃ ðə ˈmuːvi"
+  },
+  {
+    "id": "ch-yes-i-did", "kind": "chunk", "text": "Yes, I did.", "meaningAz": "Hə, etdim.",
+    "function": "short-answer-yes-did", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-yes-i-did-1", "en": "Did you enjoy the game? Yes, I did.", "az": "Oyundan zövq aldın? Hə, aldım.", "highlight": "Yes, I did." },
+      { "id": "eg-yes-i-did-2", "en": "Did they stay at home? Yes, they did.", "az": "Onlar evdə qaldılar? Hə, qaldılar.", "highlight": "Yes, they did." }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-16"
+  },
+  {
+    "id": "ch-no-i-didnt", "kind": "chunk", "text": "No, I didn't.", "meaningAz": "Yox, etmədim.",
+    "function": "short-answer-no-did", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-no-i-didnt-1", "en": "Did you cook? No, I didn't.", "az": "Yemək bişirdin? Yox, bişirmədim.", "highlight": "No, I didn't." },
+      { "id": "eg-no-i-didnt-2", "en": "Did she answer? No, she didn't.", "az": "O, cavab verdi? Yox, vermədi.", "highlight": "No, she didn't." }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-16"
+  },
+  {
+    "id": "ch-did-you-have-a-good-weekend", "kind": "chunk", "text": "Did you have a good weekend?", "meaningAz": "Həftə sonun yaxşı keçdi?",
+    "function": "ask-about-weekend", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["weekend", "day", "evening"] }],
+    "examples": [
+      { "id": "eg-did-you-have-a-good-weekend-1", "en": "Did you have a good day?", "az": "Günün yaxşı keçdi?", "highlight": "Did you have a good" },
+      { "id": "eg-did-you-have-a-good-weekend-2", "en": "Did you have a good weekend, Hannah?", "az": "Həftə sonun yaxşı keçdi, Hannah?", "highlight": "Did you have a good weekend" }
+    ],
+    "themes": ["daily", "business"], "introducedIn": "u-a1-16", "ipaHint": "dɪd ju hæv ə ɡʊd ˈwiːkɛnd"
+  },
+  {
+    "id": "ch-first-then", "kind": "chunk", "text": "First I cleaned. Then I cooked.", "meaningAz": "Əvvəl təmizlik etdim. Sonra yemək hazırladım.",
+    "function": "tell-sequence-past", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "first", "examples": ["cleaned the flat", "painted the balcony", "called Nene"] },
+      { "name": "then", "examples": ["cooked dinner", "relaxed", "watched a movie"] }
+    ],
+    "examples": [
+      { "id": "eg-first-then-1", "en": "First we walked. Then we relaxed.", "az": "Əvvəl gəzdik. Sonra dincəldik.", "highlight": "Then" },
+      { "id": "eg-first-then-2", "en": "First Kamran cooked. Then Leyla cleaned.", "az": "Əvvəl Kamran yemək hazırladı. Sonra Leyla təmizlik etdi.", "highlight": "First" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-16"
+  }
+]

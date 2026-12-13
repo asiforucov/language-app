@@ -1,0 +1,90 @@
+{
+  "level": "A1",
+  "sections": [
+    {
+      "id": "listening",
+      "titleAz": "Dinləmə",
+      "exerciseIds": [
+        "ex-a1-01-025",
+        "ex-a1-02-027",
+        "ex-a1-03-028",
+        "ex-a1-04-028",
+        "ex-a1-06-025",
+        "ex-a1-05-021",
+        "ex-a1-07-025",
+        "ex-a1-08-025",
+        "ex-a1-09-022",
+        "ex-a1-10-023",
+        "ex-a1-11-021",
+        "ex-a1-12-024"
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "reading",
+      "titleAz": "Oxu",
+      "exerciseIds": [
+        "ex-a1-01-024",
+        "ex-a1-02-030",
+        "ex-a1-03-001",
+        "ex-a1-04-001",
+        "ex-a1-05-002",
+        "ex-a1-06-028",
+        "ex-a1-07-027",
+        "ex-a1-08-027"
+      ],
+      "minutes": 8
+    },
+    {
+      "id": "grammar",
+      "titleAz": "Qrammatika",
+      "exerciseIds": [
+        "ex-a1-01-018",
+        "ex-a1-02-018",
+        "ex-a1-03-012",
+        "ex-a1-04-010",
+        "ex-a1-05-009",
+        "ex-a1-06-017",
+        "ex-a1-07-013",
+        "ex-a1-08-010",
+        "ex-a1-09-008",
+        "ex-a1-10-009",
+        "ex-a1-11-012",
+        "ex-a1-12-029",
+        "ex-a1-13-019",
+        "ex-a1-14-009"
+      ],
+      "minutes": 14
+    },
+    {
+      "id": "vocabulary",
+      "titleAz": "Söz ehtiyatı",
+      "exerciseIds": [
+        "ex-a1-01-001",
+        "ex-a1-02-001",
+        "ex-a1-03-020",
+        "ex-a1-04-024",
+        "ex-a1-05-004",
+        "ex-a1-06-007",
+        "ex-a1-07-004",
+        "ex-a1-09-004",
+        "ex-a1-08-017",
+        "ex-a1-10-029",
+        "ex-a1-11-002",
+        "ex-a1-12-002",
+        "ex-a1-13-004",
+        "ex-a1-14-005"
+      ],
+      "minutes": 10
+    }
+  ],
+  "writingTask": "ex-a1-01-034",
+  "speakingTasks": [
+    "ex-a1-01-033",
+    "ex-a1-01-029"
+  ],
+  "passRule": {
+    "overall": 0.7,
+    "perSection": 0.6
+  }
+}

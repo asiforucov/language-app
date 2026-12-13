@@ -1,0 +1,393 @@
+[
+  {
+    "id": "r-film-toy-story", "type": "film", "title": "Toy Story", "year": 1995,
+    "searchUrl": "https://www.youtube.com/results?search_query=Toy+Story+1995+official+trailer",
+    "levels": ["A2"], "themes": ["people"], "accent": "us",
+    "descriptionAz": "Oyuncaqların canlandığı məşhur cizgi filmi. Dialoq sadə və aydındır, təkrar izləməyə dəyər.",
+    "howToUseAz": {
+      "A2": "Hər dəfə 15-20 dəqiqə, ingilis subtitri ilə izlə. Sonda ən çox xoşuna gələn 3 cümləni kölgə kimi təkrarla."
+    },
+    "minutes": 81
+  },
+  {
+    "id": "r-film-finding-nemo", "type": "film", "title": "Finding Nemo", "year": 2003,
+    "searchUrl": "https://www.youtube.com/results?search_query=Finding+Nemo+2003+official+trailer",
+    "levels": ["A2"], "themes": ["nature"], "accent": "us",
+    "descriptionAz": "Balıq ata itirdiyi oğlu Nemonu axtarır. Cizgi filminin səsləri aydın, süjeti sadədir.",
+    "howToUseAz": {
+      "A2": "İngilis subtitri ilə 20 dəqiqəlik hissələrlə izlə. Dəniz və heyvanlarla bağlı 5 söz seçib kartlarına əlavə et."
+    },
+    "minutes": 100
+  },
+  {
+    "id": "r-film-inside-out", "type": "film", "title": "Inside Out", "year": 2015,
+    "searchUrl": "https://www.youtube.com/results?search_query=Inside+Out+2015+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["people"], "accent": "us",
+    "descriptionAz": "Bir qızın başındakı hisslər personaj kimi danışır. Hisslərə aid sözləri öyrənmək üçün əladır.",
+    "howToUseAz": {
+      "A2": "Hər dəfə 15-20 dəqiqə, ingilis subtitri ilə izlə. Beş hissin ingiliscə adlarını kartlarına əlavə et.",
+      "B1": "İngilis subtitri açıq olsun. Bitirəndən sonra bu gün necə hiss etdiyini 3 cümlə ilə ingiliscə yaz."
+    },
+    "minutes": 95
+  },
+  {
+    "id": "r-film-up", "type": "film", "title": "Up", "year": 2009,
+    "searchUrl": "https://www.youtube.com/results?search_query=Up+2009+official+trailer",
+    "levels": ["A2"], "themes": ["travel"], "accent": "us",
+    "descriptionAz": "Yaşlı kişinin evini şarlarla uçurub səyahətə çıxdığı cizgi filmi. Dialoq azdır, hekayə güclüdür.",
+    "howToUseAz": {
+      "A2": "Dialoq az olduğu üçün səhnələri başa düşmək asandır. İngilis subtitri ilə izlə, sonda hekayəni 3 sadə cümlə ilə yaz."
+    },
+    "minutes": 96
+  },
+  {
+    "id": "r-film-ratatouille", "type": "film", "title": "Ratatouille", "year": 2007,
+    "searchUrl": "https://www.youtube.com/results?search_query=Ratatouille+2007+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["food"], "accent": "us",
+    "descriptionAz": "Paris restoranında aşpaz olmaq istəyən siçovul haqqında cizgi filmi. Mətbəx və restoran sözləri üçün yaxşıdır.",
+    "howToUseAz": {
+      "A2": "İngilis subtitri ilə 20 dəqiqəlik hissələrlə izlə. Mətbəxə aid 5 söz seçib kartlarına əlavə et.",
+      "B1": "İngilis subtitri açıq olsun. Sevdiyin bir yeməyi 1 dəqiqə ingiliscə təsvir et."
+    },
+    "minutes": 111
+  },
+  {
+    "id": "r-film-zootopia", "type": "film", "title": "Zootopia", "year": 2016,
+    "searchUrl": "https://www.youtube.com/results?search_query=Zootopia+2016+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["business", "daily"], "accent": "us",
+    "descriptionAz": "Heyvanların yaşadığı şəhərdə polis olmaq istəyən dovşan haqqında cizgi filmi. İş və şəhər həyatı sözləri üçün yaxşıdır.",
+    "howToUseAz": {
+      "A2": "İngilis subtitri ilə hər dəfə 20 dəqiqə izlə. Peşə adlarından 5 söz seçib kartlarına əlavə et.",
+      "B1": "İngilis subtitri açıq olsun. Bir personajın nə iş gördüyünü 3 cümlə ilə ingiliscə danış."
+    },
+    "minutes": 108
+  },
+  {
+    "id": "r-film-sing", "type": "film", "title": "Sing", "year": 2016,
+    "searchUrl": "https://www.youtube.com/results?search_query=Sing+2016+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Heyvanların mahnı müsabiqəsi keçirdiyi cizgi filmi. Musiqi və şou sözləri üçün yaxşıdır, davamı Sing 2 də eyni səviyyədədir.",
+    "howToUseAz": {
+      "A2": "İngilis subtitri ilə hər dəfə 20 dəqiqə izlə. Danışıq səhnələrindən 3 cümləni kölgə kimi təkrarla.",
+      "B1": "İngilis subtitri açıq olsun. Bitirəndən sonra 3 cümləlik rəy yaz, istəsən Sing 2 ilə davam et."
+    },
+    "minutes": 108
+  },
+  {
+    "id": "r-film-coco", "type": "film", "title": "Coco", "year": 2017,
+    "searchUrl": "https://www.youtube.com/results?search_query=Coco+2017+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["music", "people"], "accent": "us",
+    "descriptionAz": "Musiqini sevən meksikalı oğlan haqqında cizgi filmi. Ailə və musiqi sözlərini öyrənmək üçün yaxşıdır.",
+    "howToUseAz": {
+      "A2": "İngilis subtitri ilə hər dəfə 20 dəqiqə izlə. Filmdəki ailə sözlərini öz ailən haqqında 3 sadə cümlədə işlət.",
+      "B1": "İngilis subtitri açıq olsun. Bir personajı 1 dəqiqə ingiliscə təsvir et."
+    },
+    "minutes": 105
+  },
+  {
+    "id": "r-film-soul", "type": "film", "title": "Soul", "year": 2020,
+    "searchUrl": "https://www.youtube.com/results?search_query=Soul+2020+official+trailer",
+    "levels": ["B1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Caz musiqiçisinin həyatın mənası haqqında düşündüyü cizgi filmi. Caz və həyat seçimləri barədə söhbət üçün yaxşıdır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Bitirəndən sonra «Həyatda ən çox nəyi sevirəm?» sualına 3 cümlə ilə ingiliscə cavab yaz."
+    },
+    "minutes": 100
+  },
+  {
+    "id": "r-film-wreck-it-ralph", "type": "film", "title": "Wreck-It Ralph", "year": 2012,
+    "searchUrl": "https://www.youtube.com/results?search_query=Wreck-It+Ralph+2012+official+trailer",
+    "levels": ["A2", "B1"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Video oyun personajlarının öz dünyalarında yaşadığı cizgi filmi. Oyun dünyasının sözləri üçün yaxşıdır.",
+    "howToUseAz": {
+      "A2": "İngilis subtitri ilə hər dəfə 20 dəqiqə izlə. Oyunlara aid 5 söz seçib kartlarına əlavə et.",
+      "B1": "İngilis subtitri açıq olsun. Sevdiyin oyun haqqında 3 cümlə yaz və ucadan oxu."
+    },
+    "minutes": 101
+  },
+  {
+    "id": "r-film-free-guy", "type": "film", "title": "Free Guy", "year": 2021,
+    "searchUrl": "https://www.youtube.com/results?search_query=Free+Guy+2021+official+trailer",
+    "levels": ["B1"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "Video oyunun fon personajının öz yolunu seçməyə başladığı komediya. Oyun mədəniyyəti və yüngül yumor.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Gündə 20-30 dəqiqə izlə, dayanıb 5 söz seçib kartlarına əlavə et."
+    },
+    "minutes": 115,
+    "ageNote": "12+"
+  },
+  {
+    "id": "r-film-the-terminal", "type": "film", "title": "The Terminal", "year": 2004,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Terminal+2004+official+trailer",
+    "levels": ["B1"], "themes": ["travel"], "accent": "us",
+    "descriptionAz": "Aeroportda ilişib qalan və ingiliscəni orada öyrənən kişinin hekayəsi. Aeroport həyatı üçün faydalı ifadələr var.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Aeroport səhnələrindən 5 yararlı ifadə seçib kartlarına əlavə et."
+    },
+    "minutes": 128
+  },
+  {
+    "id": "r-film-the-intern", "type": "film", "title": "The Intern", "year": 2015,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Intern+2015+official+trailer",
+    "levels": ["B1"], "themes": ["business", "it"], "accent": "us",
+    "descriptionAz": "Moda startapında təcrübəçi işləməyə başlayan yaşlı kişi haqqında film. Ofis həyatı və aydın dialoq.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. İş yerində işlənən 5 ifadə seçib kartlarına əlavə et, sonra bu ifadələrlə 2 cümlə qur."
+    },
+    "minutes": 121
+  },
+  {
+    "id": "r-film-the-devil-wears-prada", "type": "film", "title": "The Devil Wears Prada", "year": 2006,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Devil+Wears+Prada+2006+official+trailer",
+    "levels": ["B1"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Moda jurnalında tələbkar müdirin yanında işləyən köməkçi haqqında film. İş yeri dili sürətlidir, amma aydındır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Sürətli bir səhnəni 2 dəfə izlə, sonra 3 cümləni kölgə kimi təkrarla."
+    },
+    "minutes": 109
+  },
+  {
+    "id": "r-film-the-pursuit-of-happyness", "type": "film", "title": "The Pursuit of Happyness", "year": 2006,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Pursuit+of+Happyness+2006+official+trailer",
+    "levels": ["B1"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Həqiqi hadisəyə əsaslanan film: çətin günlər keçirən satıcı yeni iş üçün mübarizə aparır. Satış və müsahibə səhnələri var.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. İş müsahibəsi səhnəsini 2 dəfə izlə və 3 faydalı ifadəni kartlarına əlavə et."
+    },
+    "minutes": 117
+  },
+  {
+    "id": "r-film-school-of-rock", "type": "film", "title": "School of Rock", "year": 2003,
+    "searchUrl": "https://www.youtube.com/results?search_query=School+of+Rock+2003+official+trailer",
+    "levels": ["B1"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Əvəzedici müəllimin şagirdləri ilə rok qrupu qurduğu komediya. Musiqi sözləri və yumor.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Musiqi ilə bağlı 5 söz seçib kartlarına əlavə et."
+    },
+    "minutes": 109
+  },
+  {
+    "id": "r-film-begin-again", "type": "film", "title": "Begin Again", "year": 2013,
+    "searchUrl": "https://www.youtube.com/results?search_query=Begin+Again+2013+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["music", "business"], "accent": "mixed",
+    "descriptionAz": "Nyu-Yorkda musiqi albomu yazmağa çalışan iki nəfərin hekayəsi. Musiqi sənayesini içəridən göstərir.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Hər 20 dəqiqədən bir dayanıb nə olduğunu 2 cümlə ilə ingiliscə danış.",
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə, tanışdırsa subtitrsiz izlə. Musiqi biznesi haqqında 5 ifadə seçib kartlarına əlavə et."
+    },
+    "minutes": 104
+  },
+  {
+    "id": "r-film-yesterday", "type": "film", "title": "Yesterday", "year": 2019,
+    "searchUrl": "https://www.youtube.com/results?search_query=Yesterday+2019+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Dünya Beatles mahnılarını unudur, onları yalnız bir musiqiçi xatırlayır. Britaniya yumoru və musiqi karyerası mövzusu.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Yumorlu yerlərdən 3 ifadə seçib kartlarına əlavə et.",
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Britaniya aksentini dinləyib 1 dəqiqə kölgə kimi təkrarla."
+    },
+    "minutes": 116
+  },
+  {
+    "id": "r-film-la-la-land", "type": "film", "title": "La La Land", "year": 2016,
+    "searchUrl": "https://www.youtube.com/results?search_query=La+La+Land+2016+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Los-Ancelesdə aktrisa və caz pianoçusunun musiqili məhəbbət hekayəsi. Caz və karyera ilə bağlı sözlər.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. Danışıq səhnələrindən 5 ifadə seçib kartlarına əlavə et, mahnıları isə sadəcə dinlə.",
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Karyera və arzular haqqında bir səhnənin xülasəsini 3 cümlə ilə yaz."
+    },
+    "minutes": 128
+  },
+  {
+    "id": "r-film-hidden-figures", "type": "film", "title": "Hidden Figures", "year": 2016,
+    "searchUrl": "https://www.youtube.com/results?search_query=Hidden+Figures+2016+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["it", "business"], "accent": "us",
+    "descriptionAz": "1960-cı illərdə NASA-da işləyən üç afroamerikalı qadının hekayəsi. Kompüterin ilk illəri və komanda işi haqqındadır.",
+    "howToUseAz": {
+      "B1": "İngilis subtitri açıq olsun. İş və texnikaya aid 5 söz seçib kartlarına əlavə et.",
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Bir səhnəni seçib 1 dəqiqə kölgə kimi təkrarla."
+    },
+    "minutes": 127
+  },
+  {
+    "id": "r-film-ready-player-one", "type": "film", "title": "Ready Player One", "year": 2018,
+    "searchUrl": "https://www.youtube.com/results?search_query=Ready+Player+One+2018+official+trailer",
+    "levels": ["B1", "B2"], "themes": ["games"], "accent": "us",
+    "descriptionAz": "İnsanların virtual dünyada oyunlarla yaşadığı gələcəyin macəra filmi. Oyun mədəniyyətinin sözləri üçün yaxşıdır.",
+    "howToUseAz": {
+      "B1": "Film uzundur, onu 3-4 hissəyə böl. İngilis subtitri açıq olsun, hər hissədən 5 söz seçib kartlarına əlavə et.",
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Sonda virtual dünyanı 5-6 cümlə ilə ingiliscə təsvir et."
+    },
+    "minutes": 140,
+    "ageNote": "12+"
+  },
+  {
+    "id": "r-film-the-imitation-game", "type": "film", "title": "The Imitation Game", "year": 2014,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Imitation+Game+2014+official+trailer",
+    "levels": ["B2", "C1"], "themes": ["it"], "accent": "uk",
+    "descriptionAz": "Alan Turing və Enigma şifrəsinin açılması haqqında film. Kompüter tarixi və rəsmi Britaniya ingiliscəsi.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Rəsmi üslubda işlənən 5 ifadə seçib kartlarına əlavə et.",
+      "C1": "Subtitrsiz izlə. Sonra filmin süjetini 5-6 cümlə ilə ingiliscə yaz."
+    },
+    "minutes": 114
+  },
+  {
+    "id": "r-film-moneyball", "type": "film", "title": "Moneyball", "year": 2011,
+    "searchUrl": "https://www.youtube.com/results?search_query=Moneyball+2011+official+trailer",
+    "levels": ["B2"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Beysbol komandasının meneceri oyunçuları statistikaya görə seçir. Məlumata əsaslanan qərarlar haqqında film.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Sonda baş qəhrəmanın əsas qərarını 3 cümlə ilə ingiliscə izah et."
+    },
+    "minutes": 133
+  },
+  {
+    "id": "r-film-the-founder", "type": "film", "title": "The Founder", "year": 2016,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Founder+2016+official+trailer",
+    "levels": ["B2"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "McDonald's şirkətinin necə böyüdüyünü göstərən film. Biznes strategiyası və danışıqlar üçün yaxşıdır.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Tərəflərin necə razılaşdığını bir səhnədə izləyib 3 cümlə ilə ingiliscə danış."
+    },
+    "minutes": 115
+  },
+  {
+    "id": "r-film-air", "type": "film", "title": "Air", "year": 2023,
+    "searchUrl": "https://www.youtube.com/results?search_query=Air+2023+official+trailer",
+    "levels": ["B2"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Nike şirkətinin Michael Jordan ilə müqavilə üçün apardığı danışıqlar haqqında film. Marketinq və razılaşma dili.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Bir danışıq səhnəsini 2 dəfə izləyib 1 dəqiqə kölgə kimi təkrarla."
+    },
+    "minutes": 112,
+    "ageNote": "16+: kobud dil"
+  },
+  {
+    "id": "r-film-tetris", "type": "film", "title": "Tetris", "year": 2023,
+    "searchUrl": "https://www.youtube.com/results?search_query=Tetris+2023+official+trailer",
+    "levels": ["B2"], "themes": ["games", "business"], "accent": "mixed",
+    "descriptionAz": "Tetris oyununun hüquqlarını almaq üçün aparılan danışıqlar haqqında film. Lisenziya sazişi və müxtəlif aksentlər.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Müqavilə və lisenziya ilə bağlı 5 söz seçib kartlarına əlavə et."
+    },
+    "minutes": 118
+  },
+  {
+    "id": "r-film-bohemian-rhapsody", "type": "film", "title": "Bohemian Rhapsody", "year": 2018,
+    "searchUrl": "https://www.youtube.com/results?search_query=Bohemian+Rhapsody+2018+official+trailer",
+    "levels": ["B2"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Queen qrupunun hekayəsini danışan film. Səhnə həyatı və musiqi biznesi haqqında.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Sevdiyin səhnəni subtitrsiz yenidən dinlə və 3 cümləni kölgə kimi təkrarla."
+    },
+    "minutes": 134
+  },
+  {
+    "id": "r-film-rocketman", "type": "film", "title": "Rocketman", "year": 2019,
+    "searchUrl": "https://www.youtube.com/results?search_query=Rocketman+2019+official+trailer",
+    "levels": ["B2"], "themes": ["music"], "accent": "uk",
+    "descriptionAz": "Müğənni Elton John haqqında film. Britaniya ingiliscəsi və musiqi karyerası ilə bağlı sözlər.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Şöhrət və karyera haqqında 5 ifadə seçib kartlarına əlavə et."
+    },
+    "minutes": 121,
+    "ageNote": "16+"
+  },
+  {
+    "id": "r-film-whiplash", "type": "film", "title": "Whiplash", "year": 2014,
+    "searchUrl": "https://www.youtube.com/results?search_query=Whiplash+2014+official+trailer",
+    "levels": ["B2"], "themes": ["music"], "accent": "us",
+    "descriptionAz": "Caz ifaçısı olmaq istəyən gənclə sərt müəllimi arasındakı gərgin münasibət. Dil sərt və dəqiqdir.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. İki əsas personajın münasibətini 3 cümlə ilə ingiliscə təsvir et."
+    },
+    "minutes": 106,
+    "ageNote": "16+: kobud dil"
+  },
+  {
+    "id": "r-film-the-martian", "type": "film", "title": "The Martian", "year": 2015,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Martian+2015+official+trailer",
+    "levels": ["B2"], "themes": ["it"], "accent": "us",
+    "descriptionAz": "Marsda tək qalan astronavtın sağ qalmaq üçün problemləri necə həll etdiyini göstərən film. Problem həlli dili və yumor.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Astronavtın problemi izah etdiyi hissələrdən 5 ifadə seçib kartlarına əlavə et."
+    },
+    "minutes": 144
+  },
+  {
+    "id": "r-film-catch-me-if-you-can", "type": "film", "title": "Catch Me If You Can", "year": 2002,
+    "searchUrl": "https://www.youtube.com/results?search_query=Catch+Me+If+You+Can+2002+official+trailer",
+    "levels": ["B2"], "themes": ["business"], "accent": "us",
+    "descriptionAz": "Həqiqi hadisələrə əsaslanan film: gənc fırıldaqçı özünü pilot, həkim və vəkil kimi göstərir. İnandırma dili və maraqlı süjet.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Bir səhnədə qəhrəmanın insanları necə inandırdığını 3 cümlə ilə ingiliscə danış."
+    },
+    "minutes": 141
+  },
+  {
+    "id": "r-film-the-kings-speech", "type": "film", "title": "The King's Speech", "year": 2010,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+King%27s+Speech+2010+official+trailer",
+    "levels": ["B2", "C1"], "themes": ["culture", "people"], "accent": "uk",
+    "descriptionAz": "Kəkələmə problemi olan Britaniya kralı ilə loqopedinin hekayəsi. Danışmaq qorxusunu yenmək haqqında film.",
+    "howToUseAz": {
+      "B2": "Film sənə yenidirsə ingilis subtitri ilə izlə. Britaniya aksentini dinləyib 3 cümləni kölgə kimi təkrarla.",
+      "C1": "Subtitrsiz izlə. Nitq səhnələrində fasilələrə və tələffüzə fikir ver, sonra 5-6 cümləlik xülasə yaz."
+    },
+    "minutes": 118
+  },
+  {
+    "id": "r-film-the-social-network", "type": "film", "title": "The Social Network", "year": 2010,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Social+Network+2010+official+trailer",
+    "levels": ["C1"], "themes": ["it", "business"], "accent": "us",
+    "descriptionAz": "Facebook şirkətinin yaranması haqqında film. Startap dialoqları çox sürətlidir.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Sürətli bir səhnəni 3 dəfə dinlə, yalnız sonra subtitrlə yoxla."
+    },
+    "minutes": 120
+  },
+  {
+    "id": "r-film-steve-jobs", "type": "film", "title": "Steve Jobs", "year": 2015,
+    "searchUrl": "https://www.youtube.com/results?search_query=Steve+Jobs+2015+official+trailer",
+    "levels": ["C1"], "themes": ["it", "business"], "accent": "us",
+    "descriptionAz": "Steve Jobs haqqında, üç məhsul təqdimatının kulisini göstərən film. Dialoq sıx və çox sürətlidir.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Hər hissədən sonra dayanıb baş verənləri 3 cümlə ilə ingiliscə yaz."
+    },
+    "minutes": 122
+  },
+  {
+    "id": "r-film-blackberry", "type": "film", "title": "BlackBerry", "year": 2023,
+    "searchUrl": "https://www.youtube.com/results?search_query=BlackBerry+2023+official+trailer",
+    "levels": ["C1"], "themes": ["it", "business"], "accent": "mixed",
+    "descriptionAz": "BlackBerry telefonunun yüksəlişi və çöküşü haqqında film. Texnologiya biznesinin dili və qarışıq aksentlər.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Sonra şirkətin əsas qərarlarını 5-6 cümlə ilə ingiliscə yaz."
+    },
+    "minutes": 119,
+    "ageNote": "16+: kobud dil"
+  },
+  {
+    "id": "r-film-margin-call", "type": "film", "title": "Margin Call", "year": 2011,
+    "searchUrl": "https://www.youtube.com/results?search_query=Margin+Call+2011+official+trailer",
+    "levels": ["C1"], "themes": ["business", "money"], "accent": "us",
+    "descriptionAz": "Maliyyə böhranı ərəfəsində investisiya bankında keçən bir gün və bir gecənin hekayəsi. Maliyyə söhbətləri sıxdır.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Maliyyə ilə bağlı 5 söz seçib kartlarına əlavə et, sonra bir dialoqu öz sözlərinlə izah et."
+    },
+    "minutes": 107,
+    "ageNote": "16+: kobud dil"
+  },
+  {
+    "id": "r-film-the-big-short", "type": "film", "title": "The Big Short", "year": 2015,
+    "searchUrl": "https://www.youtube.com/results?search_query=The+Big+Short+2015+official+trailer",
+    "levels": ["C1"], "themes": ["business", "money"], "accent": "us",
+    "descriptionAz": "2008-ci il maliyyə böhranı haqqında film. Mürəkkəb maliyyə terminlərini yumorla və sadə nümunələrlə izah edir.",
+    "howToUseAz": {
+      "C1": "Subtitrsiz izlə. Terminləri izah edən qısa hissələrdə dayanıb öz sözlərinlə təkrar et."
+    },
+    "minutes": 130,
+    "ageNote": "18+: kobud dil"
+  }
+]

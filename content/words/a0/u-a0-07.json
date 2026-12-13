@@ -1,0 +1,627 @@
+[
+  {
+    "id": "w-day", "kind": "word", "lemma": "day", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/deɪ/", "uk": "/deɪ/" },
+    "respellAz": { "us": "dey", "uk": "dey" },
+    "forms": { "plural": "days" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gün"],
+        "examples": [
+          { "id": "eg-day-1", "en": "Today is a good day.", "az": "Bu gün yaxşı gündür.", "highlight": "day", "cefr": "A0" },
+          { "id": "eg-day-2", "en": "Is it a good day? Yes, it is!", "az": "Yaxşı gündür? Hə, elədir!", "highlight": "day", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["good day", "every day", "What day is it?"],
+    "family": ["today", "daily"],
+    "noteAz": "Hər gün adının sonunda -day var: Mon-day, Fri-day. Sözü ayrıca da işlədirik: What day is it?",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-today", "kind": "word", "lemma": "today", "pos": "adv", "cefr": "A0",
+    "ipa": { "us": "/təˈdeɪ/", "uk": "/təˈdeɪ/" },
+    "respellAz": { "us": "tıˈdey", "uk": "tıˈdey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bu gün"],
+        "examples": [
+          { "id": "eg-today-1", "en": "The concert is today!", "az": "Konsert bu gündür!", "highlight": "today", "cefr": "A0" },
+          { "id": "eg-today-2", "en": "Hi! What day is it today?", "az": "Salam! Bu gün həftənin hansı günüdür?", "highlight": "today", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["today is", "see you today"],
+    "family": ["day"],
+    "noteAz": "Today is Monday: is buraxma. Azərbaycanca «-dir» şəkilçisi ingiliscədə ayrıca söz olur: is.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-monday", "kind": "word", "lemma": "Monday", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈmʌndeɪ/", "uk": "/ˈmʌndeɪ/" },
+    "respellAz": { "us": "ˈmandey", "uk": "ˈmandey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bazar ertəsi"],
+        "examples": [
+          { "id": "eg-monday-1", "en": "Monday is a good day.", "az": "Bazar ertəsi yaxşı gündür.", "highlight": "Monday", "cefr": "A0" },
+          { "id": "eg-monday-2", "en": "See you on Monday!", "az": "Bazar ertəsi görüşərik!", "highlight": "Monday", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["on Monday", "every Monday"],
+    "family": ["day"],
+    "noteAz": "Gün adı həmişə böyük hərflə yazılır: Monday. Oxunuşu: MAN-dey.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-tuesday", "kind": "word", "lemma": "Tuesday", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈtuːzdeɪ/", "uk": "/ˈtjuːzdeɪ/" },
+    "respellAz": { "us": "ˈtuuzdey", "uk": "ˈtyuuzdey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çərşənbə axşamı"],
+        "examples": [
+          { "id": "eg-tuesday-1", "en": "The film is on Tuesday.", "az": "Film çərşənbə axşamıdır.", "highlight": "Tuesday", "cefr": "A0" },
+          { "id": "eg-tuesday-2", "en": "Today is Tuesday.", "az": "Bu gün çərşənbə axşamıdır.", "highlight": "Tuesday", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["on Tuesday", "every Tuesday"],
+    "family": ["day"],
+    "confusableWith": ["w-thursday"],
+    "noteAz": "Tuesday: TUUZ-dey. Çərşənbə axşamı = Tuesday, çərşənbə isə Wednesday-dir.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-wednesday", "kind": "word", "lemma": "Wednesday", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈwenzdeɪ/", "uk": "/ˈwenzdeɪ/" },
+    "respellAz": { "us": "ˈwenzdey", "uk": "ˈwenzdey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çərşənbə"],
+        "examples": [
+          { "id": "eg-wednesday-1", "en": "The concert is on Wednesday.", "az": "Konsert çərşənbə günüdür.", "highlight": "Wednesday", "cefr": "A0" },
+          { "id": "eg-wednesday-2", "en": "Today is Wednesday.", "az": "Bu gün çərşənbədir.", "highlight": "Wednesday", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["on Wednesday", "every Wednesday"],
+    "family": ["day"],
+    "noteAz": "Birinci d yazılır, amma oxunmur: WENZ-dey. Çərşənbə = Wednesday.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-thursday", "kind": "word", "lemma": "Thursday", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈθɜːrzdeɪ/", "uk": "/ˈθɜːzdeɪ/" },
+    "respellAz": { "us": "ˈθörzdey", "uk": "ˈθözdey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cümə axşamı"],
+        "examples": [
+          { "id": "eg-thursday-1", "en": "See you on Thursday!", "az": "Cümə axşamı görüşərik!", "highlight": "Thursday", "cefr": "A0" },
+          { "id": "eg-thursday-2", "en": "Today is Thursday.", "az": "Bu gün cümə axşamıdır.", "highlight": "Thursday", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["on Thursday", "every Thursday"],
+    "family": ["day"],
+    "confusableWith": ["w-tuesday"],
+    "noteAz": "Th səsi üçün dilini dişlərin arasına qoy: THÖRZ-dey. Cümə axşamı = Thursday.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-friday", "kind": "word", "lemma": "Friday", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈfraɪdeɪ/", "uk": "/ˈfraɪdeɪ/" },
+    "respellAz": { "us": "ˈfraydey", "uk": "ˈfraydey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cümə"],
+        "examples": [
+          { "id": "eg-friday-1", "en": "Today is Friday.", "az": "Bu gün cümədir.", "highlight": "Friday", "cefr": "A0" },
+          { "id": "eg-friday-2", "en": "My birthday is on Friday.", "az": "Ad günüm cümə günüdür.", "highlight": "Friday", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["on Friday", "every Friday"],
+    "family": ["day"],
+    "noteAz": "FRAY-dey. Cümə = Friday, cümə axşamı isə Thursday-dir.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-saturday", "kind": "word", "lemma": "Saturday", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈsætərdeɪ/", "uk": "/ˈsætədeɪ/" },
+    "respellAz": { "us": "ˈsətırdey", "uk": "ˈsətıdey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şənbə"],
+        "examples": [
+          { "id": "eg-saturday-1", "en": "Today is Saturday!", "az": "Bu gün şənbədir!", "highlight": "Saturday", "cefr": "A0" },
+          { "id": "eg-saturday-2", "en": "See you on Saturday!", "az": "Şənbə günü görüşərik!", "highlight": "Saturday", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["on Saturday", "every Saturday"],
+    "family": ["day"],
+    "noteAz": "Vurğu birinci hecadadır: SƏT-ır-dey. Şənbə günü = on Saturday.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-sunday", "kind": "word", "lemma": "Sunday", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈsʌndeɪ/", "uk": "/ˈsʌndeɪ/" },
+    "respellAz": { "us": "ˈsandey", "uk": "ˈsandey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bazar"],
+        "examples": [
+          { "id": "eg-sunday-1", "en": "Sunday is a good day.", "az": "Bazar günü yaxşı gündür.", "highlight": "Sunday", "cefr": "A0" },
+          { "id": "eg-sunday-2", "en": "See you on Sunday!", "az": "Bazar günü görüşərik!", "highlight": "Sunday", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["on Sunday", "every Sunday"],
+    "family": ["sun", "day"],
+    "noteAz": "Sunday = sun + day, yəni günəşin günü. Oxunuşu: SAN-dey.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-sun",
+    "kind": "word",
+    "lemma": "sun",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": { "us": "/sʌn/", "uk": "/sʌn/" },
+    "respellAz": { "us": "san" },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": ["günəş"],
+        "examples": [
+          { "id": "eg-sun-1", "en": "The sun is hot.", "az": "Günəş istidir.", "highlight": "sun", "cefr": "A0" },
+          { "id": "eg-sun-2", "en": "The sun is yellow.", "az": "Günəş sarıdır.", "highlight": "sun", "cefr": "A0" }
+        ]
+      }
+    ],
+    "family": ["Sunday"],
+    "image": { "kind": "emoji", "value": "2600", "altAz": "günəş" },
+    "mnemonic": {
+      "keywordAz": "sən",
+      "sceneAz": "Sən mənim günəşimsən!",
+      "highlight": "Sən",
+      "score": 10
+    },
+    "noteAz": "«sun» (günəş) və son (oğul) eyni oxunur: san. Sunday = sun + day, yəni günəşin günü.",
+    "themes": ["nature", "daily"],
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-red", "kind": "word", "lemma": "red", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/red/", "uk": "/red/" },
+    "respellAz": { "us": "red", "uk": "red" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qırmızı"],
+        "examples": [
+          { "id": "eg-red-1", "en": "It's a red guitar.", "az": "Bu qırmızı gitaradır.", "highlight": "red", "cefr": "A0" },
+          { "id": "eg-red-2", "en": "The bus is red.", "az": "Avtobus qırmızıdır.", "highlight": "red", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["red guitar", "red light"],
+    "image": { "kind": "emoji", "value": "1f534", "altAz": "qırmızı dairə" },
+    "noteAz": "Qısa e səsi: red.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-blue", "kind": "word", "lemma": "blue", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/bluː/", "uk": "/bluː/" },
+    "respellAz": { "us": "bluu", "uk": "bluu" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mavi", "göy"],
+        "examples": [
+          { "id": "eg-blue-1", "en": "It's a blue phone.", "az": "Bu mavi telefondur.", "highlight": "blue", "cefr": "A0" },
+          { "id": "eg-blue-2", "en": "My camera is blue.", "az": "Mənim kameram mavidir.", "highlight": "blue", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["blue phone", "blue sky"],
+    "image": { "kind": "emoji", "value": "1f535", "altAz": "mavi dairə" },
+    "noteAz": "Mavi də, göy də ingiliscə blue deyilir. Oxunuşu: bluu.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-green", "kind": "word", "lemma": "green", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/ɡriːn/", "uk": "/ɡriːn/" },
+    "respellAz": { "us": "qriin", "uk": "qriin" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaşıl"],
+        "examples": [
+          { "id": "eg-green-1", "en": "It's a green banana.", "az": "Bu yaşıl banandır.", "highlight": "green", "cefr": "A0" },
+          { "id": "eg-green-2", "en": "The robot is green.", "az": "Robot yaşıldır.", "highlight": "green", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["green light", "green tea"],
+    "image": { "kind": "emoji", "value": "1f7e2", "altAz": "yaşıl dairə" },
+    "noteAz": "Uzun ee səsi: qriin.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-yellow", "kind": "word", "lemma": "yellow", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/ˈjeloʊ/", "uk": "/ˈjeləʊ/" },
+    "respellAz": { "us": "ˈyelou", "uk": "ˈyelou" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sarı"],
+        "examples": [
+          { "id": "eg-yellow-1", "en": "It's a yellow lemon.", "az": "Bu sarı limondur.", "highlight": "yellow", "cefr": "A0" },
+          { "id": "eg-yellow-2", "en": "The taxi is yellow.", "az": "Taksi sarıdır.", "highlight": "yellow", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["yellow taxi", "yellow lemon"],
+    "image": { "kind": "emoji", "value": "1f7e1", "altAz": "sarı dairə" },
+    "noteAz": "Vurğu birinci hecadadır: YE-lou.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-black", "kind": "word", "lemma": "black", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/blæk/", "uk": "/blæk/" },
+    "respellAz": { "us": "blək", "uk": "blək" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qara"],
+        "examples": [
+          { "id": "eg-black-1", "en": "It's a black cat.", "az": "Bu qara pişikdir.", "highlight": "black", "cefr": "A0" },
+          { "id": "eg-black-2", "en": "The piano is black.", "az": "Piano qaradır.", "highlight": "black", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["black cat", "black coffee"],
+    "image": { "kind": "emoji", "value": "26ab", "altAz": "qara dairə" },
+    "noteAz": "«a» səsi azərbaycanca «ə»-yə yaxındır: blək.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-white", "kind": "word", "lemma": "white", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/waɪt/", "uk": "/waɪt/" },
+    "respellAz": { "us": "wayt", "uk": "wayt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ağ"],
+        "examples": [
+          { "id": "eg-white-1", "en": "It's a white ship.", "az": "Bu ağ gəmidir.", "highlight": "white", "cefr": "A0" },
+          { "id": "eg-white-2", "en": "The sheep is white.", "az": "Qoyun ağdır.", "highlight": "white", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["white ship", "white coffee"],
+    "image": { "kind": "emoji", "value": "26aa", "altAz": "ağ dairə" },
+    "noteAz": "«w» ilə başlayır, «v» demə: wayt. h yazılır, amma oxunmur.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-orange", "kind": "word", "lemma": "orange", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/ˈɔːrɪndʒ/", "uk": "/ˈɒrɪndʒ/" },
+    "respellAz": { "us": "ˈoorinc", "uk": "ˈorinc" },
+    "senses": [
+      { "n": 1, "meaningAz": ["narıncı"],
+        "examples": [
+          { "id": "eg-orange-1", "en": "It's an orange taxi.", "az": "Bu narıncı taksidir.", "highlight": "orange", "cefr": "A0" },
+          { "id": "eg-orange-2", "en": "The bus is orange.", "az": "Avtobus narıncıdır.", "highlight": "orange", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["orange taxi", "orange bus"],
+    "image": { "kind": "emoji", "value": "1f7e0", "altAz": "narıncı dairə" },
+    "noteAz": "Vurğu birinci hecadadır: O-rinc. orange həm rəng, həm də meyvədir (portağal).",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-pink", "kind": "word", "lemma": "pink", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/pɪŋk/", "uk": "/pɪŋk/" },
+    "respellAz": { "us": "piŋk", "uk": "piŋk" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çəhrayı"],
+        "examples": [
+          { "id": "eg-pink-1", "en": "It's a pink camera.", "az": "Bu çəhrayı kameradır.", "highlight": "pink", "cefr": "A0" },
+          { "id": "eg-pink-2", "en": "The guitar is pink.", "az": "Gitara çəhrayıdır.", "highlight": "pink", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["pink guitar", "pink phone"],
+    "image": { "kind": "emoji", "value": "1fa77", "altAz": "çəhrayı ürək" },
+    "noteAz": "«n» hərfi burada burundan çıxır: piŋk.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-gray", "kind": "word", "lemma": "gray", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/ɡreɪ/", "uk": "/ɡreɪ/" },
+    "respellAz": { "us": "qrey", "uk": "qrey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["boz"],
+        "examples": [
+          { "id": "eg-gray-1", "en": "It's a gray computer.", "az": "Bu boz kompüterdir.", "highlight": "gray", "cefr": "A0" },
+          { "id": "eg-gray-2", "en": "The cat is gray.", "az": "Pişik bozdur.", "highlight": "gray", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["gray cat", "gray computer"],
+    "family": ["grey"],
+    "image": { "kind": "emoji", "value": "1fa76", "altAz": "boz ürək" },
+    "noteAz": "Amerikada gray, Britaniyada grey yazılır. Oxunuşu eynidir: qrey.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-color", "kind": "word", "lemma": "color", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈkʌlər/", "uk": "/ˈkʌlə/" },
+    "respellAz": { "us": "ˈkalır", "uk": "ˈkalı" },
+    "forms": { "plural": "colors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rəng"],
+        "examples": [
+          { "id": "eg-color-1", "en": "Blue is a good color.", "az": "Mavi yaxşı rəngdir.", "highlight": "color", "cefr": "A0" },
+          { "id": "eg-color-2", "en": "What color is the bus?", "az": "Avtobus hansı rəngdədir?", "highlight": "color", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["good color", "What color is it?"],
+    "family": ["colour", "colorful"],
+    "image": { "kind": "emoji", "value": "1f3a8", "altAz": "rəng palitrası" },
+    "noteAz": "Amerikada color, Britaniyada colour yazılır. Oxunuşu eynidir: KA-lır.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-time", "kind": "word", "lemma": "time", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/taɪm/", "uk": "/taɪm/" },
+    "respellAz": { "us": "taym", "uk": "taym" },
+    "forms": { "plural": "times" },
+    "senses": [
+      { "n": 1, "meaningAz": ["vaxt", "saat"],
+        "examples": [
+          { "id": "eg-time-1", "en": "What time is the concert?", "az": "Konsert saat neçədədir?", "highlight": "time", "cefr": "A0" },
+          { "id": "eg-time-2", "en": "Eight o'clock is a good time.", "az": "Saat səkkiz yaxşı vaxtdır.", "highlight": "time", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["What time is it?", "good time"],
+    "mnemonic": {
+      "keywordAz": "taym",
+      "sceneAz": "Futbolda ikinci taym başlayır, hakim saata baxır: vaxt gəldi!",
+      "highlight": "taym",
+      "score": 8
+    },
+    "falseFriend": { "trapAz": "«saat»", "noteAz": "Azərbaycanca «saat» həm cihazdır, həm vaxt. İngiliscədə cihaz = clock, vaxt = time. Ona görə: What time is it?" },
+    "confusableWith": ["w-clock"],
+    "noteAz": "What time is it? deyəndə time işlənir, clock yox. Clock divarda və ya masada duran saatdır.",
+    "themes": ["daily"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-january", "kind": "word", "lemma": "January", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈdʒænjueri/", "uk": "/ˈdʒænjuəri/" },
+    "respellAz": { "us": "ˈcənyueri", "uk": "ˈcənyuıri" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yanvar"],
+        "examples": [
+          { "id": "eg-january-1", "en": "My birthday is in January.", "az": "Ad günüm yanvar ayındadır.", "highlight": "January", "cefr": "A0" },
+          { "id": "eg-january-2", "en": "The concert is in January.", "az": "Konsert yanvar ayındadır.", "highlight": "January", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in January"],
+    "cognate": "partial",
+    "noteAz": "Ay adı həmişə böyük hərflə yazılır: January. J hərfi «c» kimi oxunur: CƏN-yu-eri.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-february", "kind": "word", "lemma": "February", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈfebrueri/", "uk": "/ˈfebruəri/" },
+    "respellAz": { "us": "ˈfebrueri", "uk": "ˈfebruıri" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fevral"],
+        "examples": [
+          { "id": "eg-february-1", "en": "The film is in February.", "az": "Film fevral ayındadır.", "highlight": "February", "cefr": "A0" },
+          { "id": "eg-february-2", "en": "See you in February!", "az": "Fevral ayında görüşərik!", "highlight": "February", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in February"],
+    "cognate": "partial",
+    "noteAz": "Çətin yazılır: Feb-ru-ary. Birinci r-i unutma!",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-march", "kind": "word", "lemma": "March", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/mɑːrtʃ/", "uk": "/mɑːtʃ/" },
+    "respellAz": { "us": "maarç", "uk": "maaç" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mart"],
+        "examples": [
+          { "id": "eg-march-1", "en": "My birthday is in March.", "az": "Ad günüm mart ayındadır.", "highlight": "March", "cefr": "A0" },
+          { "id": "eg-march-2", "en": "See you in March!", "az": "Mart ayında görüşərik!", "highlight": "March", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in March"],
+    "cognate": "partial",
+    "confusableWith": ["w-may"],
+    "noteAz": "March = mart. ch səsi «ç» kimi oxunur: maarç.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-april", "kind": "word", "lemma": "April", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈeɪprəl/", "uk": "/ˈeɪprəl/" },
+    "respellAz": { "us": "ˈeyprıl", "uk": "ˈeyprıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["aprel"],
+        "examples": [
+          { "id": "eg-april-1", "en": "The concert is in April.", "az": "Konsert aprel ayındadır.", "highlight": "April", "cefr": "A0" },
+          { "id": "eg-april-2", "en": "The film is in April.", "az": "Film aprel ayındadır.", "highlight": "April", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in April"],
+    "cognate": "partial",
+    "noteAz": "April = aprel. Vurğu birinci hecadadır: EY-prıl.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-may", "kind": "word", "lemma": "May", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/meɪ/", "uk": "/meɪ/" },
+    "respellAz": { "us": "mey", "uk": "mey" },
+    "senses": [
+      { "n": 1, "meaningAz": ["may"],
+        "examples": [
+          { "id": "eg-may-1", "en": "The concert is in May.", "az": "Konsert may ayındadır.", "highlight": "May", "cefr": "A0" },
+          { "id": "eg-may-2", "en": "See you in May!", "az": "May ayında görüşərik!", "highlight": "May", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in May"],
+    "cognate": "true",
+    "confusableWith": ["w-march"],
+    "noteAz": "Həmişə böyük hərflə: May. Kiçik may ingiliscədə başqa sözdür, onu sonra öyrənəcəksən.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-june", "kind": "word", "lemma": "June", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/dʒuːn/", "uk": "/dʒuːn/" },
+    "respellAz": { "us": "cuun", "uk": "cuun" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iyun"],
+        "examples": [
+          { "id": "eg-june-1", "en": "The film is in June.", "az": "Film iyun ayındadır.", "highlight": "June", "cefr": "A0" },
+          { "id": "eg-june-2", "en": "See you in June!", "az": "İyun ayında görüşərik!", "highlight": "June", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in June"],
+    "cognate": "partial",
+    "confusableWith": ["w-july"],
+    "noteAz": "June = iyun. J hərfi «c» kimi oxunur: cuun. July ilə qarışdırma.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-july", "kind": "word", "lemma": "July", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/dʒuˈlaɪ/", "uk": "/dʒuˈlaɪ/" },
+    "respellAz": { "us": "cuˈlay", "uk": "cuˈlay" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iyul"],
+        "examples": [
+          { "id": "eg-july-1", "en": "The concert is in July.", "az": "Konsert iyul ayındadır.", "highlight": "July", "cefr": "A0" },
+          { "id": "eg-july-2", "en": "My birthday is in July.", "az": "Ad günüm iyul ayındadır.", "highlight": "July", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in July"],
+    "cognate": "partial",
+    "confusableWith": ["w-june"],
+    "noteAz": "July = iyul. Vurğu ikinci hecadadır: cu-LAY.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-august", "kind": "word", "lemma": "August", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈɔːɡəst/", "uk": "/ˈɔːɡəst/" },
+    "respellAz": { "us": "ˈooqıst", "uk": "ˈooqıst" },
+    "senses": [
+      { "n": 1, "meaningAz": ["avqust"],
+        "examples": [
+          { "id": "eg-august-1", "en": "My birthday is in August.", "az": "Ad günüm avqust ayındadır.", "highlight": "August", "cefr": "A0" },
+          { "id": "eg-august-2", "en": "The film is in August.", "az": "Film avqust ayındadır.", "highlight": "August", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in August"],
+    "cognate": "partial",
+    "noteAz": "August = avqust. Vurğu birinci hecadadır: OO-qıst.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-september", "kind": "word", "lemma": "September", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/sepˈtembər/", "uk": "/sepˈtembə/" },
+    "respellAz": { "us": "sepˈtembır", "uk": "sepˈtembı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sentyabr"],
+        "examples": [
+          { "id": "eg-september-1", "en": "The concert is in September.", "az": "Konsert sentyabr ayındadır.", "highlight": "September", "cefr": "A0" },
+          { "id": "eg-september-2", "en": "See you in September!", "az": "Sentyabr ayında görüşərik!", "highlight": "September", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in September"],
+    "cognate": "partial",
+    "noteAz": "September = sentyabr. Vurğu ikinci hecadadır: sep-TEM-bır.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-october", "kind": "word", "lemma": "October", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ɑːkˈtoʊbər/", "uk": "/ɒkˈtəʊbə/" },
+    "respellAz": { "us": "aakˈtoubır", "uk": "okˈtoubı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oktyabr"],
+        "examples": [
+          { "id": "eg-october-1", "en": "My birthday is in October.", "az": "Ad günüm oktyabr ayındadır.", "highlight": "October", "cefr": "A0" },
+          { "id": "eg-october-2", "en": "The film is in October.", "az": "Film oktyabr ayındadır.", "highlight": "October", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in October"],
+    "cognate": "partial",
+    "noteAz": "October = oktyabr. Vurğu ikinci hecadadır: aak-TOU-bır.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-november", "kind": "word", "lemma": "November", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/noʊˈvembər/", "uk": "/nəʊˈvembə/" },
+    "respellAz": { "us": "nouˈvembır", "uk": "nouˈvembı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["noyabr"],
+        "examples": [
+          { "id": "eg-november-1", "en": "The concert is in November.", "az": "Konsert noyabr ayındadır.", "highlight": "November", "cefr": "A0" },
+          { "id": "eg-november-2", "en": "See you in November!", "az": "Noyabr ayında görüşərik!", "highlight": "November", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in November"],
+    "cognate": "partial",
+    "noteAz": "November = noyabr. Vurğu ikinci hecadadır: nou-VEM-bır.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  },
+  {
+    "id": "w-december", "kind": "word", "lemma": "December", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/dɪˈsembər/", "uk": "/dɪˈsembə/" },
+    "respellAz": { "us": "diˈsembır", "uk": "diˈsembı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dekabr"],
+        "examples": [
+          { "id": "eg-december-1", "en": "The film is in December.", "az": "Film dekabr ayındadır.", "highlight": "December", "cefr": "A0" },
+          { "id": "eg-december-2", "en": "See you in December!", "az": "Dekabr ayında görüşərik!", "highlight": "December", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["in December"],
+    "cognate": "partial",
+    "noteAz": "December = dekabr. Vurğu ikinci hecadadır: di-SEM-bır.",
+    "themes": ["daily", "culture"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-07"
+  }
+]

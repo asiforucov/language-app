@@ -1,0 +1,111 @@
+[
+  {
+    "id": "ch-this-is-my-sister", "kind": "chunk", "text": "This is my sister.", "meaningAz": "Bu, mənim bacımdır.",
+    "function": "introduce-family", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "qohum", "examples": ["sister", "brother", "mother", "father"] }],
+    "examples": [
+      { "id": "eg-this-is-my-sister-1", "en": "This is my brother.", "az": "Bu, mənim qardaşımdır.", "highlight": "This is my" },
+      { "id": "eg-this-is-my-sister-2", "en": "This is my grandmother.", "az": "Bu, mənim nənəmdir.", "highlight": "This is my" }
+    ],
+    "themes": ["people", "home"], "introducedIn": "u-a1-03", "ipaHint": "ðɪs ɪz maɪ ˈsɪstər"
+  },
+  {
+    "id": "ch-her-name-is-leyla", "kind": "chunk", "text": "Her name is Leyla.", "meaningAz": "Onun adı Leyladır.",
+    "function": "say-name-she", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "ad", "examples": ["Leyla", "Nene", "Hannah"] }],
+    "examples": [
+      { "id": "eg-her-name-is-leyla-1", "en": "This is my sister. Her name is Leyla.", "az": "Bu, mənim bacımdır. Onun adı Leyladır.", "highlight": "Her name is" },
+      { "id": "eg-her-name-is-leyla-2", "en": "My grandmother is kind. Her name is Nene.", "az": "Nənəm mehribandır. Onun adı Nənədir.", "highlight": "Her name is" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-03", "ipaHint": "hɜːr neɪm ɪz ˈleɪlə"
+  },
+  {
+    "id": "ch-his-name-is", "kind": "chunk", "text": "His name is Kamran.", "meaningAz": "Onun adı Kamrandır.",
+    "function": "say-name-he", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "ad", "examples": ["Kamran", "Ali"] }],
+    "examples": [
+      { "id": "eg-his-name-is-1", "en": "This is my brother. His name is Kamran.", "az": "Bu, mənim qardaşımdır. Onun adı Kamrandır.", "highlight": "His name is" },
+      { "id": "eg-his-name-is-2", "en": "This is my friend. His name is Ali.", "az": "Bu, mənim dostumdur. Onun adı Əlidir.", "highlight": "His name is" }
+    ],
+    "themes": ["people"], "introducedIn": "u-a1-03", "ipaHint": "hɪz neɪm ɪz kæmˈrɑːn"
+  },
+  {
+    "id": "ch-they-are-my-parents", "kind": "chunk", "text": "They are my parents.", "meaningAz": "Onlar mənim valideynlərimdir.",
+    "function": "introduce-family", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-they-are-my-parents-1", "en": "This is a photo. They are my parents.", "az": "Bu, bir şəkildir. Onlar mənim valideynlərimdir.", "highlight": "They are my parents" },
+      { "id": "eg-they-are-my-parents-2", "en": "They are my grandmother and grandfather.", "az": "Onlar mənim nənəm və babamdır.", "highlight": "They are my" }
+    ],
+    "themes": ["people", "home"], "introducedIn": "u-a1-03", "ipaHint": "ðeɪ ɑːr maɪ ˈperənts"
+  },
+  {
+    "id": "ch-my-family-is-big", "kind": "chunk", "text": "My family is big.", "meaningAz": "Mənim ailəm böyükdür.",
+    "function": "describe-family", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "sifət", "examples": ["big", "small", "happy"] }],
+    "examples": [
+      { "id": "eg-my-family-is-big-1", "en": "My family is small.", "az": "Mənim ailəm kiçikdir.", "highlight": "My family is" },
+      { "id": "eg-my-family-is-big-2", "en": "Her family is very happy.", "az": "Onun ailəsi çox xoşbəxtdir.", "highlight": "family is" }
+    ],
+    "themes": ["people", "home"], "introducedIn": "u-a1-03"
+  },
+  {
+    "id": "ch-we-are-a-small-family", "kind": "chunk", "text": "We are a small family.", "meaningAz": "Biz kiçik ailəyik.",
+    "function": "describe-family", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "sifət", "examples": ["small", "big", "happy"] }],
+    "examples": [
+      { "id": "eg-we-are-a-small-family-1", "en": "We are a big family.", "az": "Biz böyük ailəyik.", "highlight": "We are a" },
+      { "id": "eg-we-are-a-small-family-2", "en": "We are a happy family.", "az": "Biz xoşbəxt ailəyik.", "highlight": "We are a" }
+    ],
+    "themes": ["people", "home"], "introducedIn": "u-a1-03"
+  },
+  {
+    "id": "ch-how-old-is-she", "kind": "chunk", "text": "How old is she?", "meaningAz": "O, neçə yaşındadır?",
+    "function": "ask-age", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "şəxs", "examples": ["she", "he", "your brother"] }],
+    "examples": [
+      { "id": "eg-how-old-is-she-1", "en": "How old is he?", "az": "O, neçə yaşındadır?", "highlight": "How old is" },
+      { "id": "eg-how-old-is-she-2", "en": "How old is your brother?", "az": "Qardaşın neçə yaşındadır?", "highlight": "How old is" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a1-03", "ipaHint": "haʊ oʊld ɪz ʃi"
+  },
+  {
+    "id": "ch-she-is-twenty-two", "kind": "chunk", "text": "She is twenty-two.", "meaningAz": "O, iyirmi iki yaşındadır.",
+    "function": "say-age", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "yaş", "examples": ["twenty-two", "seventy", "five"] }],
+    "examples": [
+      { "id": "eg-she-is-twenty-two-1", "en": "He is twenty-four.", "az": "O, iyirmi dörd yaşındadır.", "highlight": "He is twenty-four" },
+      { "id": "eg-she-is-twenty-two-2", "en": "My grandmother is seventy.", "az": "Nənəm yetmiş yaşındadır.", "highlight": "is seventy" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a1-03", "ipaHint": "ʃi ɪz ˈtwenti tuː"
+  },
+  {
+    "id": "ch-leylas-brother", "kind": "chunk", "text": "Kamran is Leyla's brother.", "meaningAz": "Kamran Leylanın qardaşıdır.",
+    "function": "say-relation", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "sahib və qohum", "examples": ["Leyla's brother", "Kamran's sister", "Nene's phone"] }],
+    "examples": [
+      { "id": "eg-leylas-brother-1", "en": "Leyla is Kamran's sister.", "az": "Leyla Kamranın bacısıdır.", "highlight": "Kamran's" },
+      { "id": "eg-leylas-brother-2", "en": "This is Nene's phone.", "az": "Bu, Nənənin telefonudur.", "highlight": "Nene's" }
+    ],
+    "themes": ["people", "home"], "introducedIn": "u-a1-03", "ipaHint": "ˈkæmrɑːn ɪz ˈleɪləz ˈbrʌðər"
+  },
+  {
+    "id": "ch-i-have-a-brother", "kind": "chunk", "text": "I have a brother.", "meaningAz": "Mənim bir qardaşım var.",
+    "function": "say-have-family", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "qohum", "examples": ["a brother", "a sister", "a big family"] }],
+    "examples": [
+      { "id": "eg-i-have-a-brother-1", "en": "I have a sister.", "az": "Mənim bir bacım var.", "highlight": "I have a" },
+      { "id": "eg-i-have-a-brother-2", "en": "We have a big family.", "az": "Bizim böyük ailəmiz var.", "highlight": "We have a" }
+    ],
+    "themes": ["people", "home"], "introducedIn": "u-a1-03"
+  },
+  {
+    "id": "ch-i-have-two-sisters", "kind": "chunk", "text": "I have two sisters.", "meaningAz": "Mənim iki bacım var.",
+    "function": "say-have-family-many", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "say və qohum", "examples": ["two sisters", "three brothers", "two children"] }],
+    "examples": [
+      { "id": "eg-i-have-two-sisters-1", "en": "I have two brothers.", "az": "Mənim iki qardaşım var.", "highlight": "two brothers" },
+      { "id": "eg-i-have-two-sisters-2", "en": "They have two children.", "az": "Onların iki uşağı var.", "highlight": "two children" }
+    ],
+    "themes": ["people", "home"], "introducedIn": "u-a1-03"
+  }
+]

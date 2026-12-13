@@ -1,0 +1,405 @@
+[
+  {
+    "id": "w-now", "kind": "word", "lemma": "now", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/naʊ/", "uk": "/naʊ/" },
+    "respellAz": { "us": "nau" },
+    "senses": [
+      { "n": 1, "meaningAz": ["indi", "hazırda"],
+        "examples": [
+          { "id": "eg-now-1", "en": "I'm working now.", "az": "İndi işləyirəm.", "highlight": "now", "cefr": "A1" },
+          { "id": "eg-now-2", "en": "Hannah is waiting for you now.", "az": "Hannah səni indi gözləyir.", "highlight": "now", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["right now", "not now"],
+    "noteAz": "«now» indi deməkdir. Hazırda baş verəni deyəndə am / is / are + -ing ilə işlənir: I'm working now.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-screen", "kind": "word", "lemma": "screen", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/skriːn/", "uk": "/skriːn/" },
+    "respellAz": { "us": "skriin" },
+    "forms": { "plural": "screens" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ekran"],
+        "examples": [
+          { "id": "eg-screen-1", "en": "Share your screen, please.", "az": "Ekranını paylaş, zəhmət olmasa.", "highlight": "screen", "cefr": "A1" },
+          { "id": "eg-screen-2", "en": "My laptop screen is small.", "az": "Noutbukumun ekranı kiçikdir.", "highlight": "screen", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["share your screen", "laptop screen", "big screen"],
+    "image": { "kind": "emoji", "value": "1f5a5", "altAz": "kompüter ekranı" },
+    "cognate": "false",
+    "noteAz": "s-k-r birlikdə başlayır: «skriin». Əvvəlinə «i» qoşma: «iskrin» yox.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-microphone", "kind": "word", "lemma": "microphone", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmaɪkrəfoʊn/", "uk": "/ˈmaɪkrəfəʊn/" },
+    "respellAz": { "us": "ˈmaykrıfoun" },
+    "forms": { "plural": "microphones" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mikrofon"],
+        "examples": [
+          { "id": "eg-microphone-1", "en": "Turn on your microphone, please.", "az": "Mikrofonunu aç, zəhmət olmasa.", "highlight": "microphone", "cefr": "A1" },
+          { "id": "eg-microphone-2", "en": "My microphone is off.", "az": "Mikrofonum bağlıdır.", "highlight": "microphone", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["turn on the microphone", "microphone is off", "a good microphone"],
+    "image": { "kind": "emoji", "value": "1f3a4", "altAz": "mikrofon" },
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: MAY-kro-fon. Sondakı «fon» hecasına vurğu qoyma.",
+    "themes": ["it"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-message", "kind": "word", "lemma": "message", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmesɪdʒ/", "uk": "/ˈmesɪdʒ/" },
+    "respellAz": { "us": "ˈmesic" },
+    "forms": { "plural": "messages" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mesaj"],
+        "examples": [
+          { "id": "eg-message-1", "en": "Send me a message, please.", "az": "Mənə mesaj göndər, zəhmət olmasa.", "highlight": "message", "cefr": "A1" },
+          { "id": "eg-message-2", "en": "I have a new message.", "az": "Yeni mesajım var.", "highlight": "message", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["send a message", "write a message", "new message"],
+    "image": { "kind": "emoji", "value": "1f4ac", "altAz": "mesaj balonu" },
+    "cognate": "partial",
+    "noteAz": "Sondakı -age «ic» kimi oxunur: «mesic», «mesaj» yox. Sözdə iki s var.",
+    "themes": ["it", "business", "daily"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-minute", "kind": "word", "lemma": "minute", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmɪnɪt/", "uk": "/ˈmɪnɪt/" },
+    "respellAz": { "us": "ˈminit" },
+    "forms": { "plural": "minutes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dəqiqə"],
+        "examples": [
+          { "id": "eg-minute-1", "en": "One minute, please.", "az": "Bir dəqiqə, zəhmət olmasa.", "highlight": "minute", "cefr": "A1" },
+          { "id": "eg-minute-2", "en": "The break is ten minutes.", "az": "Fasilə on dəqiqədir.", "highlight": "minutes", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["one minute", "ten minutes", "wait a minute"],
+    "image": { "kind": "emoji", "value": "23f1", "altAz": "saniyəölçən" },
+    "noteAz": "Vurğu birinci hecadadır: MI-nit. Rəqəmdən sonra isim -s alır: ten minutes.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ready", "kind": "word", "lemma": "ready", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈredi/", "uk": "/ˈredi/" },
+    "respellAz": { "us": "ˈredi" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hazır"],
+        "examples": [
+          { "id": "eg-ready-1", "en": "Are you ready?", "az": "Hazırsan?", "highlight": "ready", "cefr": "A1" },
+          { "id": "eg-ready-2", "en": "Kamran is ready for the call.", "az": "Kamran zəngə hazırdır.", "highlight": "ready", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["get ready", "ready for the call", "I'm ready"],
+    "cognate": "false",
+    "noteAz": "«ea» burada «e» kimi oxunur: «redi». «get ready» hazırlaşmaq deməkdir.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-nervous", "kind": "word", "lemma": "nervous", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈnɜːrvəs/", "uk": "/ˈnɜːvəs/" },
+    "respellAz": { "us": "ˈnörvıs", "uk": "ˈnövıs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həyəcanlı", "narahat"],
+        "examples": [
+          { "id": "eg-nervous-1", "en": "Kamran is nervous before the call.", "az": "Kamran zəngdən əvvəl həyəcanlıdır.", "highlight": "nervous", "cefr": "A1" },
+          { "id": "eg-nervous-2", "en": "I'm nervous, but I'm ready.", "az": "Həyəcanlıyam, amma hazıram.", "highlight": "nervous", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["very nervous", "nervous before a call"],
+    "falseFriend": { "trapAz": "Azərbaycanca «əsəbi» çox vaxt hirsli deməkdir.", "noteAz": "İngiliscə «nervous» qorxu və həyəcandır, hirs deyil." },
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: NER-vıs. «nervous» hirs yox, həyəcan bildirir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-mute", "kind": "word", "lemma": "mute", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/mjuːt/", "uk": "/mjuːt/" },
+    "respellAz": { "us": "myuut" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səssiz rejim", "mikrofonun bağlı olması"],
+        "definitionEn": "the setting that turns your sound off on a call",
+        "examples": [
+          { "id": "eg-mute-1", "en": "You're on mute, Kamran!", "az": "Kamran, mikrofonun bağlıdır!", "highlight": "mute", "cefr": "A1" },
+          { "id": "eg-mute-2", "en": "Am I on mute?", "az": "Mikrofonum bağlıdır?", "highlight": "mute", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on mute", "mute button"],
+    "image": { "kind": "emoji", "value": "1f507", "altAz": "səsi bağlı dinamik" },
+    "noteAz": "«on mute»: mikrofon bağlıdır, səni eşitmirlər. Bu cümlə video zənglərdə tez-tez eşidilir.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-turn-on", "kind": "word", "lemma": "turn on", "pos": "phrasal-verb", "cefr": "A1",
+    "ipa": { "us": "/ˌtɜːrn ˈɑːn/", "uk": "/ˌtɜːn ˈɒn/" },
+    "respellAz": { "us": "törn ˈaan", "uk": "tön ˈon" },
+    "forms": { "third": "turns on", "ing": "turning on", "past": "turned on", "pp": "turned on" },
+    "senses": [
+      { "n": 1, "meaningAz": ["açmaq", "işə salmaq"],
+        "examples": [
+          { "id": "eg-turn-on-1", "en": "Turn on your camera, please.", "az": "Kameranı aç, zəhmət olmasa.", "highlight": "Turn on", "cefr": "A1" },
+          { "id": "eg-turn-on-2", "en": "Kamran turns on the TV.", "az": "Kamran televizoru açır.", "highlight": "turns on", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["turn on the camera", "turn on the microphone", "turn on the TV"],
+    "antonyms": ["turn off"],
+    "noteAz": "«turn on» cihazı açır: kamera, mikrofon, televizor. Əksi «turn off»-dur.",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-turn-off", "kind": "word", "lemma": "turn off", "pos": "phrasal-verb", "cefr": "A1",
+    "ipa": { "us": "/ˌtɜːrn ˈɔːf/", "uk": "/ˌtɜːn ˈɒf/" },
+    "respellAz": { "us": "törn ˈoof", "uk": "tön ˈof" },
+    "forms": { "third": "turns off", "ing": "turning off", "past": "turned off", "pp": "turned off" },
+    "senses": [
+      { "n": 1, "meaningAz": ["söndürmək", "bağlamaq"],
+        "examples": [
+          { "id": "eg-turn-off-1", "en": "Turn off your phone, please.", "az": "Telefonunu söndür, zəhmət olmasa.", "highlight": "Turn off", "cefr": "A1" },
+          { "id": "eg-turn-off-2", "en": "Leyla turns off the music.", "az": "Leyla musiqini söndürür.", "highlight": "turns off", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["turn off the TV", "turn off the camera", "turn off the phone"],
+    "antonyms": ["turn on"],
+    "noteAz": "«turn off» cihazı söndürür. Azərbaycanca «mikrofonu bağla» deyirik, ingiliscədə «turn off».",
+    "themes": ["it", "daily"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-share", "kind": "word", "lemma": "share", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ʃer/", "uk": "/ʃeə/" },
+    "respellAz": { "us": "şer", "uk": "şeə" },
+    "forms": { "third": "shares", "ing": "sharing", "past": "shared", "pp": "shared" },
+    "senses": [
+      { "n": 1, "meaningAz": ["paylaşmaq"],
+        "examples": [
+          { "id": "eg-share-1", "en": "Leyla shares her songs online.", "az": "Leyla mahnılarını onlayn paylaşır.", "highlight": "shares", "cefr": "A1" },
+          { "id": "eg-share-2", "en": "I'm sharing my screen now.", "az": "İndi ekranımı paylaşıram.", "highlight": "sharing", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["share your screen", "share a file", "share a song"],
+    "noteAz": "share → sharing: sondakı e düşür. Ekran, fayl, mahnı: hamısı «share» ilə paylaşılır.",
+    "themes": ["it", "business"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-join", "kind": "word", "lemma": "join", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/dʒɔɪn/", "uk": "/dʒɔɪn/" },
+    "respellAz": { "us": "coyn" },
+    "forms": { "third": "joins", "ing": "joining", "past": "joined", "pp": "joined" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qoşulmaq"],
+        "examples": [
+          { "id": "eg-join-1", "en": "Join the call at nine.", "az": "Zəngə saat doqquzda qoşul.", "highlight": "Join", "cefr": "A1" },
+          { "id": "eg-join-2", "en": "Hannah is joining the meeting.", "az": "Hannah iclasa qoşulur.", "highlight": "joining", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["join the call", "join a meeting", "join the team"],
+    "noteAz": "Azərbaycanca «zəngə qoşulmaq» deyirik. İngiliscədə «to» yoxdur: join the call.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wait", "kind": "word", "lemma": "wait", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/weɪt/", "uk": "/weɪt/" },
+    "respellAz": { "us": "weyt" },
+    "forms": { "third": "waits", "ing": "waiting", "past": "waited", "pp": "waited" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gözləmək"],
+        "examples": [
+          { "id": "eg-wait-1", "en": "Wait a minute, please.", "az": "Bir dəqiqə gözlə, zəhmət olmasa.", "highlight": "Wait", "cefr": "A1" },
+          { "id": "eg-wait-2", "en": "I'm waiting for you.", "az": "Səni gözləyirəm.", "highlight": "waiting for", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["wait for", "wait a minute"],
+    "noteAz": "Azərbaycanca «səni gözləyirəm» deyirik. İngiliscədə «wait for you» deyilir: «for» yadından çıxmasın.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-talk", "kind": "word", "lemma": "talk", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/tɔːk/", "uk": "/tɔːk/" },
+    "respellAz": { "us": "took" },
+    "forms": { "third": "talks", "ing": "talking", "past": "talked", "pp": "talked" },
+    "senses": [
+      { "n": 1, "meaningAz": ["danışmaq", "söhbət etmək"],
+        "examples": [
+          { "id": "eg-talk-1", "en": "Kamran is talking to Hannah.", "az": "Kamran Hannah ilə danışır.", "highlight": "talking", "cefr": "A1" },
+          { "id": "eg-talk-2", "en": "We talk every day.", "az": "Biz hər gün söhbət edirik.", "highlight": "talk", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["talk to", "talk on the phone", "talk every day"],
+    "confusableWith": ["w-speak"],
+    "noteAz": "«talk» sözündə «l» səssizdir: «took». Dil haqqında «speak» deyirik: speak English.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-smile", "kind": "word", "lemma": "smile", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/smaɪl/", "uk": "/smaɪl/" },
+    "respellAz": { "us": "smayl" },
+    "forms": { "third": "smiles", "ing": "smiling", "past": "smiled", "pp": "smiled" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gülümsəmək"],
+        "examples": [
+          { "id": "eg-smile-1", "en": "Smile, Kamran!", "az": "Gülümsə, Kamran!", "highlight": "Smile", "cefr": "A1" },
+          { "id": "eg-smile-2", "en": "Hannah is smiling at the camera.", "az": "Hannah kameraya gülümsəyir.", "highlight": "smiling", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["smile at the camera", "smile at a friend"],
+    "image": { "kind": "emoji", "value": "1f642", "altAz": "gülümsəyən üz" },
+    "cognate": "false",
+    "noteAz": "s-m birlikdə başlayır: «smayl». Əvvəlinə «i» qoşma: «ismayl» yox.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-laugh", "kind": "word", "lemma": "laugh", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/læf/", "uk": "/lɑːf/" },
+    "respellAz": { "us": "ləf", "uk": "laaf" },
+    "forms": { "third": "laughs", "ing": "laughing", "past": "laughed", "pp": "laughed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gülmək"],
+        "examples": [
+          { "id": "eg-laugh-1", "en": "The movie is funny. We laugh.", "az": "Film məzəlidir. Biz gülürük.", "highlight": "laugh", "cefr": "A1" },
+          { "id": "eg-laugh-2", "en": "Hannah is laughing.", "az": "Hannah gülür.", "highlight": "laughing", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["laugh at", "laugh and smile"],
+    "image": { "kind": "emoji", "value": "1f602", "altAz": "gülən üz" },
+    "cognate": "false",
+    "noteAz": "«gh» burada «f» səsi verir: «ləf». Yazılışı oxunuşa oxşamır, sözü bütöv yadda saxla.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sit", "kind": "word", "lemma": "sit", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/sɪt/", "uk": "/sɪt/" },
+    "respellAz": { "us": "sit" },
+    "forms": { "third": "sits", "ing": "sitting", "past": "sat", "pp": "sat" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oturmaq"],
+        "examples": [
+          { "id": "eg-sit-1", "en": "Kamran is sitting on the sofa.", "az": "Kamran divanda oturub.", "highlight": "sitting", "cefr": "A1" },
+          { "id": "eg-sit-2", "en": "Please sit at the table.", "az": "Zəhmət olmasa, masanın arxasında otur.", "highlight": "sit", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["sit on the sofa", "sit at the desk", "sit next to"],
+    "antonyms": ["stand"],
+    "noteAz": "sit → sitting: son t ikilənir. «sit» qısa «i» ilə deyilir: «sit», «siit» yox.",
+    "themes": ["daily", "home"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-stand", "kind": "word", "lemma": "stand", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/stænd/", "uk": "/stænd/" },
+    "respellAz": { "us": "stənd" },
+    "forms": { "third": "stands", "ing": "standing", "past": "stood", "pp": "stood" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ayaq üstə durmaq"],
+        "examples": [
+          { "id": "eg-stand-1", "en": "Leyla is standing next to the window.", "az": "Leyla pəncərənin yanında durub.", "highlight": "standing", "cefr": "A1" },
+          { "id": "eg-stand-2", "en": "Nene is standing behind Kamran.", "az": "Nənə Kamranın arxasında durub.", "highlight": "standing", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["stand up", "stand next to", "stand behind"],
+    "antonyms": ["sit"],
+    "image": { "kind": "emoji", "value": "1f9cd", "altAz": "ayaq üstə duran adam" },
+    "cognate": "false",
+    "noteAz": "«stand» ayaq üstə durmaqdır. Oturmaq üçün «sit» deyirik.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-type", "kind": "word", "lemma": "type", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/taɪp/", "uk": "/taɪp/" },
+    "respellAz": { "us": "tayp" },
+    "forms": { "third": "types", "ing": "typing", "past": "typed", "pp": "typed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["klaviaturada yazmaq"],
+        "examples": [
+          { "id": "eg-type-1", "en": "I'm typing a message.", "az": "Mən klaviaturada mesaj yazıram.", "highlight": "typing", "cefr": "A1" },
+          { "id": "eg-type-2", "en": "She types on her laptop.", "az": "O, noutbukunda yazır.", "highlight": "types", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["type a message", "type an email", "type your name"],
+    "confusableWith": ["w-write"],
+    "image": { "kind": "emoji", "value": "2328", "altAz": "klaviatura" },
+    "noteAz": "type → typing: sondakı e düşür. Əllə yazmaq «write», klaviaturada yazmaq «type» deməkdir.",
+    "themes": ["it"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wave", "kind": "word", "lemma": "wave", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/weɪv/", "uk": "/weɪv/" },
+    "respellAz": { "us": "weyv" },
+    "forms": { "third": "waves", "ing": "waving", "past": "waved", "pp": "waved" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əl yelləmək"],
+        "examples": [
+          { "id": "eg-wave-1", "en": "Nene is waving at the camera.", "az": "Nənə kameraya əl yelləyir.", "highlight": "waving", "cefr": "A1" },
+          { "id": "eg-wave-2", "en": "Wave and say hello.", "az": "Əl yelləyib salam de.", "highlight": "Wave", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["wave at the camera", "wave and smile", "wave goodbye"],
+    "image": { "kind": "emoji", "value": "1f44b", "altAz": "əl yelləyən əl" },
+    "cognate": "false",
+    "noteAz": "wave → waving: sondakı e düşür. «wave at»: kiməsə və ya nəyəsə əl yelləmək.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-clean", "kind": "word", "lemma": "clean", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/kliːn/", "uk": "/kliːn/" },
+    "respellAz": { "us": "kliin" },
+    "forms": { "third": "cleans", "ing": "cleaning", "past": "cleaned", "pp": "cleaned" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təmizləmək"],
+        "examples": [
+          { "id": "eg-clean-1", "en": "Leyla is cleaning the kitchen.", "az": "Leyla mətbəxi təmizləyir.", "highlight": "cleaning", "cefr": "A1" },
+          { "id": "eg-clean-2", "en": "I clean my desk on Friday.", "az": "Cümə günü iş masamı təmizləyirəm.", "highlight": "clean", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["clean the kitchen", "clean the desk", "clean the room"],
+    "image": { "kind": "emoji", "value": "1f9f9", "altAz": "süpürgə" },
+    "cognate": "false",
+    "noteAz": "«clean» həm feildir (təmizləmək), həm sifətdir (təmiz): a clean desk.",
+    "themes": ["home", "daily"],
+    "introducedIn": "u-a1-12",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  }
+]

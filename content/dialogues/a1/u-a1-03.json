@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-03-1", "level": "A1", "unitId": "u-a1-03",
+    "scenarioAz": "Orbit Labs English Club. Hannah Kamrandan ailəsi haqqında soruşur.",
+    "scenarioEn": "Orbit Labs' English Club. Hannah asks Kamran about his family.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-03-1-l1", "speaker": "hannah", "en": "Kamran, is your family big?", "az": "Kamran, ailən böyükdür?" },
+      { "id": "dl-a1-03-1-l2", "speaker": "kamran", "en": "No, it isn't. We are a small family.", "az": "Xeyr, deyil. Biz kiçik ailəyik.", "chunkIds": ["ch-we-are-a-small-family"] },
+      { "id": "dl-a1-03-1-l3", "speaker": "hannah", "en": "Do you have a brother or a sister?", "az": "Qardaşın və ya bacın var?" },
+      { "id": "dl-a1-03-1-l4", "speaker": "kamran", "en": "I have a sister. Her name is Leyla.", "az": "Bir bacım var. Onun adı Leyladır.", "chunkIds": ["ch-i-have-a-brother", "ch-her-name-is-leyla"] },
+      { "id": "dl-a1-03-1-l5", "speaker": "hannah", "en": "How old is she?", "az": "O, neçə yaşındadır?", "chunkIds": ["ch-how-old-is-she"] },
+      { "id": "dl-a1-03-1-l6", "speaker": "kamran", "en": "She is twenty-two. She is a music student.", "az": "O, iyirmi iki yaşındadır. O, musiqi tələbəsidir.", "chunkIds": ["ch-she-is-twenty-two"] },
+      { "id": "dl-a1-03-1-l7", "speaker": "hannah", "en": "Nice! And is Leyla's English good?", "az": "Əla! Bəs Leylanın ingiliscəsi yaxşıdır?" },
+      { "id": "dl-a1-03-1-l8", "speaker": "kamran", "en": "Yes, it is. She is my teacher!", "az": "Bəli, yaxşıdır. O, mənim müəllimimdir!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-03-2", "level": "A1", "unitId": "u-a1-03",
+    "scenarioAz": "Axşam, evdə. Leyla Kamrana köhnə ailə şəklini göstərir.",
+    "scenarioEn": "Evening at home. Leyla shows Kamran an old family photo.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-03-2-l1", "speaker": "leyla", "en": "Look, Kamran! This is Nene's photo.", "az": "Bax, Kamran! Bu, Nənənin şəklidir.", "chunkIds": ["ch-leylas-brother"] },
+      { "id": "dl-a1-03-2-l2", "speaker": "kamran", "en": "Nice! Is this Nene? She is very young!", "az": "Əla! Bu Nənədir? O, çox cavandır!" },
+      { "id": "dl-a1-03-2-l3", "speaker": "leyla", "en": "Yes, it is. And this is her husband.", "az": "Bəli. Bu da onun əridir." },
+      { "id": "dl-a1-03-2-l4", "speaker": "kamran", "en": "He is our grandfather! He is young, too.", "az": "O, bizim babamızdır! O da cavandır." },
+      { "id": "dl-a1-03-2-l5", "speaker": "leyla", "en": "And look at this baby. It's you!", "az": "Bu körpəyə də bax. Bu, sənsən!" },
+      { "id": "dl-a1-03-2-l6", "speaker": "kamran", "en": "Me? I'm a very small baby!", "az": "Mənəm? Mən çox balaca körpəyəm!" },
+      { "id": "dl-a1-03-2-l7", "speaker": "leyla", "en": "Yes! And you are my big brother.", "az": "Bəli! Sən isə mənim böyük qardaşımsan." },
+      { "id": "dl-a1-03-2-l8", "speaker": "kamran", "en": "And you are my funny sister!", "az": "Sən də mənim məzəli bacımsan!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

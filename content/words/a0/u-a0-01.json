@@ -1,0 +1,466 @@
+[
+  {
+    "id": "w-hello", "kind": "word", "lemma": "hello", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/həˈloʊ/", "uk": "/həˈləʊ/" },
+    "respellAz": { "us": "hıˈlou" },
+    "senses": [
+      { "n": 1, "meaningAz": ["salam", "alo (telefonda)"],
+        "examples": [
+          { "id": "eg-hello-1", "en": "Hello, Kamran!", "az": "Salam, Kamran!", "highlight": "Hello", "cefr": "A0" },
+          { "id": "eg-hello-2", "en": "Hello, Baku!", "az": "Salam, Bakı!", "highlight": "Hello", "cefr": "A0" },
+          { "id": "eg-hello-3", "en": "Hello? Leyla?", "az": "Alo? Leyla?", "highlight": "Hello", "cefr": "A0" }
+        ] }
+    ],
+    "synonyms": ["hi"],
+    "collocations": ["say hello", "hello there"],
+    "image": { "kind": "emoji", "value": "1f44b", "altAz": "əl yelləyən insan" },
+    "mnemonic": { "keywordAz": "alo", "sceneAz": "Telefonu qaldırıb «Alo!» deyirsən, yəni salamlaşırsan: ingiliscə hello.", "highlight": "Alo", "score": 9 },
+    "noteAz": "Vurğu ikinci hecadadır: hıˈlou. h yüngül nəfəsdir, xırıltılı «x» deyil.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL-S" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hi", "kind": "word", "lemma": "hi", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/haɪ/", "uk": "/haɪ/" },
+    "respellAz": { "us": "hay" },
+    "senses": [
+      { "n": 1, "meaningAz": ["salam"],
+        "examples": [
+          { "id": "eg-hi-1", "en": "Hi, Leyla!", "az": "Salam, Leyla!", "highlight": "Hi", "cefr": "A0" },
+          { "id": "eg-hi-2", "en": "Hi, everyone!", "az": "Hamıya salam!", "highlight": "Hi", "cefr": "A0" }
+        ] }
+    ],
+    "synonyms": ["hello"],
+    "collocations": ["hi there", "say hi"],
+    "noteAz": "Qısa və səmimi salamdır. Rəsmi görüşdə Hello daha yerinə düşür.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL-S" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bye", "kind": "word", "lemma": "bye", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/baɪ/", "uk": "/baɪ/" },
+    "respellAz": { "us": "bay" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hələlik"],
+        "examples": [
+          { "id": "eg-bye-1", "en": "Bye, Leyla!", "az": "Hələlik, Leyla!", "highlight": "Bye", "cefr": "A0" },
+          { "id": "eg-bye-2", "en": "Bye! See you!", "az": "Hələlik! Görüşərik!", "highlight": "Bye", "cefr": "A0" }
+        ] }
+    ],
+    "synonyms": ["goodbye"],
+    "collocations": ["say bye", "bye for now"],
+    "noteAz": "Dostlar və ailə arasında işlənir. Bir az ciddi vidalaşmada goodbye daha yaxşıdır.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL-S" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-goodbye", "kind": "word", "lemma": "goodbye", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/ɡʊdˈbaɪ/", "uk": "/ɡʊdˈbaɪ/" },
+    "respellAz": { "us": "qudˈbay" },
+    "senses": [
+      { "n": 1, "meaningAz": ["görüşənədək", "əlvida"],
+        "examples": [
+          { "id": "eg-goodbye-1", "en": "Goodbye, Leyla!", "az": "Görüşənədək, Leyla!", "highlight": "Goodbye", "cefr": "A0" },
+          { "id": "eg-goodbye-2", "en": "Goodbye, Baku!", "az": "Görüşənədək, Bakı!", "highlight": "Goodbye", "cefr": "A0" }
+        ] }
+    ],
+    "synonyms": ["bye"],
+    "collocations": ["say goodbye"],
+    "noteAz": "Vurğu ikinci hecadadır: qudˈbay. Bye daha səmimidir, goodbye bir az ciddi səslənir.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL-S" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-yes", "kind": "word", "lemma": "yes", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/jes/", "uk": "/jes/" },
+    "respellAz": { "us": "yes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bəli", "hə"],
+        "examples": [
+          { "id": "eg-yes-1", "en": "English? Yes!", "az": "İngiliscə? Bəli!", "highlight": "Yes", "cefr": "A0" },
+          { "id": "eg-yes-2", "en": "Yes, Leyla!", "az": "Hə, Leyla!", "highlight": "Yes", "cefr": "A0" }
+        ] }
+    ],
+    "antonyms": ["no"],
+    "collocations": ["yes or no", "say yes"],
+    "image": { "kind": "emoji", "value": "2705", "altAz": "yaşıl kvadratda ağ işarə" },
+    "themes": ["daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-no", "kind": "word", "lemma": "no", "pos": "interj", "cefr": "A0",
+    "ipa": { "us": "/noʊ/", "uk": "/nəʊ/" },
+    "respellAz": { "us": "nou" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yox", "xeyr"],
+        "examples": [
+          { "id": "eg-no-1", "en": "English? No, no, no!", "az": "İngiliscə? Yox, yox, yox!", "highlight": "No", "cefr": "A0" },
+          { "id": "eg-no-2", "en": "Ship? No, sheep!", "az": "Gəmi? Yox, qoyun!", "highlight": "No", "cefr": "A0" }
+        ] }
+    ],
+    "antonyms": ["yes"],
+    "collocations": ["yes or no", "say no"],
+    "image": { "kind": "emoji", "value": "274c", "altAz": "qırmızı çarpaz işarə" },
+    "themes": ["daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-good", "kind": "word", "lemma": "good", "pos": "adj", "cefr": "A0",
+    "ipa": { "us": "/ɡʊd/", "uk": "/ɡʊd/" },
+    "respellAz": { "us": "qud" },
+    "forms": { "comp": "better", "sup": "best" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yaxşı"],
+        "examples": [
+          { "id": "eg-good-1", "en": "Good cat!", "az": "Yaxşı pişik!", "highlight": "Good", "cefr": "A0" },
+          { "id": "eg-good-2", "en": "Good English, Kamran!", "az": "Yaxşı ingiliscə, Kamran!", "highlight": "Good", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["good evening", "good night", "very good"],
+    "noteAz": "«oo» qısa səs verir: qud. «quud» kimi uzatma.",
+    "themes": ["daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-evening", "kind": "word", "lemma": "evening", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈiːvnɪŋ/", "uk": "/ˈiːvnɪŋ/" },
+    "respellAz": { "us": "ˈiivniŋ" },
+    "forms": { "plural": "evenings" },
+    "senses": [
+      { "n": 1, "meaningAz": ["axşam"],
+        "examples": [
+          { "id": "eg-evening-1", "en": "Good evening, Leyla!", "az": "Axşamın xeyir, Leyla!", "highlight": "evening", "cefr": "A0" },
+          { "id": "eg-evening-2", "en": "An evening in Baku.", "az": "Bakıda bir axşam.", "highlight": "evening", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["good evening", "in the evening"],
+    "image": { "kind": "emoji", "value": "1f307", "altAz": "binaların üstündə gün batımı" },
+    "noteAz": "Vurğu birinci hecadadır: ˈiivniŋ. Ortadakı e demək olar eşidilmir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-night", "kind": "word", "lemma": "night", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/naɪt/", "uk": "/naɪt/" },
+    "respellAz": { "us": "nayt" },
+    "forms": { "plural": "nights" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gecə"],
+        "examples": [
+          { "id": "eg-night-1", "en": "Good night, Kamran!", "az": "Gecən xeyrə, Kamran!", "highlight": "night", "cefr": "A0" },
+          { "id": "eg-night-2", "en": "A night in Baku.", "az": "Bakıda bir gecə.", "highlight": "night", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["good night", "at night"],
+    "image": { "kind": "emoji", "value": "1f319", "altAz": "aypara" },
+    "noteAz": "«gh» oxunmur: night = nayt.",
+    "themes": ["daily"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-alphabet", "kind": "word", "lemma": "alphabet", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈælfəbet/", "uk": "/ˈælfəbet/" },
+    "respellAz": { "us": "ˈəlfıbet" },
+    "forms": { "plural": "alphabets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əlifba"],
+        "examples": [
+          { "id": "eg-alphabet-1", "en": "The English alphabet has 26 letters.", "az": "İngilis əlifbasında 26 hərf var.", "highlight": "alphabet", "cefr": "A0" },
+          { "id": "eg-alphabet-2", "en": "A, B, C: the alphabet.", "az": "A, B, C: əlifba.", "highlight": "alphabet", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["English alphabet", "say the alphabet"],
+    "image": { "kind": "emoji", "value": "1f524", "altAz": "ABCD hərfləri" },
+    "cognate": "partial",
+    "noteAz": "«alphabet» = alpha + beta. Bizim «əlifba» da belədir: əlif + ba. Fikir eynidir.",
+    "themes": ["study"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-letter", "kind": "word", "lemma": "letter", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈletər/", "uk": "/ˈletə/" },
+    "respellAz": { "us": "ˈletır", "uk": "ˈletı" },
+    "forms": { "plural": "letters" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hərf"],
+        "usukNote": "Amerikalılar iki sait arasındakı t-ni yumşaq deyir: ˈleɾır, qulağa «ledır» kimi gəlir. Britaniyada aydın t eşidilir.",
+        "examples": [
+          { "id": "eg-letter-1", "en": "A is a letter.", "az": "A bir hərfdir.", "highlight": "letter", "cefr": "A0" },
+          { "id": "eg-letter-2", "en": "One letter, many sounds.", "az": "Bir hərf, bir neçə səs.", "highlight": "letter", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["capital letter", "first letter"],
+    "image": { "kind": "emoji", "value": "1f170", "altAz": "A hərfi yazılmış qırmızı düymə" },
+    "noteAz": "«letter» «məktub» mənasında da işlənir. Burada yalnız «hərf» deməkdir.",
+    "themes": ["study"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sound", "kind": "word", "lemma": "sound", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/saʊnd/", "uk": "/saʊnd/" },
+    "respellAz": { "us": "saund" },
+    "forms": { "plural": "sounds" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səs"],
+        "examples": [
+          { "id": "eg-sound-1", "en": "C has 2 sounds.", "az": "C hərfinin 2 səsi var.", "highlight": "sounds", "cefr": "A0" },
+          { "id": "eg-sound-2", "en": "Cat has 3 sounds.", "az": "Cat sözündə 3 səs var.", "highlight": "sounds", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["vowel sound", "same sound"],
+    "image": { "kind": "emoji", "value": "1f50a", "altAz": "səsli dinamik" },
+    "cognate": "partial",
+    "noteAz": "Soundtrack (filmin musiqisi) sözündə də var: sound = səs.",
+    "themes": ["study"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-word", "kind": "word", "lemma": "word", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/wɝːd/", "uk": "/wɜːd/" },
+    "respellAz": { "us": "wörd", "uk": "wöd" },
+    "forms": { "plural": "words" },
+    "senses": [
+      { "n": 1, "meaningAz": ["söz"],
+        "usukNote": "Amerikada r eşidilir: wörd. Britaniyada r düşür: wöd.",
+        "examples": [
+          { "id": "eg-word-1", "en": "Cat is a word.", "az": "Cat bir sözdür.", "highlight": "word", "cefr": "A0" },
+          { "id": "eg-word-2", "en": "A word has letters.", "az": "Sözün hərfləri var.", "highlight": "word", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["new word", "English word"],
+    "noteAz": "«w» səsini yumru dodaqlarla de, dişləri dodağa toxundurma: «vörd» yox, wörd.",
+    "themes": ["study"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-vowel", "kind": "word", "lemma": "vowel", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈvaʊəl/", "uk": "/ˈvaʊəl/" },
+    "respellAz": { "us": "ˈvauıl" },
+    "forms": { "plural": "vowels" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sait", "sait hərf"],
+        "examples": [
+          { "id": "eg-vowel-1", "en": "A is a vowel.", "az": "A sait hərfdir.", "highlight": "vowel", "cefr": "A0" },
+          { "id": "eg-vowel-2", "en": "A, E, I, O, U: vowels.", "az": "A, E, I, O, U: sait hərflər.", "highlight": "vowels", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["vowel sound", "vowel letter"],
+    "noteAz": "Beş sait hərf var, amma sait səslər bundan xeyli çoxdur.",
+    "themes": ["study"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-english", "kind": "word", "lemma": "English", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈɪŋɡlɪʃ/", "uk": "/ˈɪŋɡlɪʃ/" },
+    "respellAz": { "us": "ˈiŋqliş" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ingilis dili", "ingiliscə"],
+        "examples": [
+          { "id": "eg-english-1", "en": "English? Yes!", "az": "İngiliscə? Bəli!", "highlight": "English", "cefr": "A0" },
+          { "id": "eg-english-2", "en": "Hello is an English word.", "az": "Hello ingilis sözüdür.", "highlight": "English", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["English word", "in English"],
+    "cognate": "partial",
+    "noteAz": "Başlanğıcdakı E «i» kimi oxunur: ˈiŋqliş. Həmişə böyük hərflə yazılır.",
+    "themes": ["study", "people"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ship", "kind": "word", "lemma": "ship", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ʃɪp/", "uk": "/ʃɪp/" },
+    "respellAz": { "us": "şip" },
+    "forms": { "plural": "ships" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gəmi"],
+        "examples": [
+          { "id": "eg-ship-1", "en": "The ship is in Baku.", "az": "Gəmi Bakıdadır.", "highlight": "ship", "cefr": "A0" },
+          { "id": "eg-ship-2", "en": "A ship, not a sheep!", "az": "Gəmi, qoyun yox!", "highlight": "ship", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["cargo ship", "by ship"],
+    "image": { "kind": "emoji", "value": "1f6a2", "altAz": "dənizdə gəmi" },
+    "confusableWith": ["w-sheep"],
+    "noteAz": "«ship» ilə sheep eyni deyil: qısa «i» şip, uzun «ii» şiip.",
+    "themes": ["travel", "study"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sheep", "kind": "word", "lemma": "sheep", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ʃiːp/", "uk": "/ʃiːp/" },
+    "respellAz": { "us": "şiip" },
+    "forms": { "plural": "sheep" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qoyun"],
+        "examples": [
+          { "id": "eg-sheep-1", "en": "The sheep eat.", "az": "Qoyunlar yeyir.", "highlight": "sheep", "cefr": "A0" },
+          { "id": "eg-sheep-2", "en": "One sheep, 2 sheep.", "az": "Bir qoyun, 2 qoyun.", "highlight": "sheep", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["a sheep", "2 sheep"],
+    "image": { "kind": "emoji", "value": "1f411", "altAz": "qoyun" },
+    "confusableWith": ["w-ship"],
+    "noteAz": "Cəmdə də dəyişmir: 1 sheep, 2 sheep. Uzun «ii»: şiip.",
+    "themes": ["nature", "study"],
+    "introducedIn": "u-a0-01",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cat",
+    "kind": "word",
+    "lemma": "cat",
+    "pos": "noun",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/kæt/",
+      "uk": "/kæt/"
+    },
+    "respellAz": {
+      "us": "kət"
+    },
+    "forms": {
+      "plural": "cats"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "pişik"
+        ],
+        "examples": [
+          {
+            "id": "eg-cat-1",
+            "en": "I have a cat.",
+            "az": "Mənim pişiyim var.",
+            "highlight": "cat",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-cat-2",
+            "en": "The cat is black.",
+            "az": "Pişik qaradır.",
+            "highlight": "cat",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f408",
+      "altAz": "pişik"
+    },
+    "mnemonic": {
+      "keywordAz": "get",
+      "sceneAz": "Pişik stolun üstünə çıxdı: «Get aşağı!»",
+      "highlight": "Get",
+      "score": 10
+    },
+    "noteAz": "«a» hərfi burada Azərbaycan «ə» səsinə çox yaxındır: kət.",
+    "themes": [
+      "nature",
+      "home",
+      "daily"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ],
+    "introducedIn": "u-a0-01"
+  },
+  {
+    "id": "w-eat",
+    "kind": "word",
+    "lemma": "eat",
+    "pos": "verb",
+    "cefr": "A0",
+    "ipa": {
+      "us": "/iːt/",
+      "uk": "/iːt/"
+    },
+    "respellAz": {
+      "us": "iit"
+    },
+    "forms": {
+      "past": "ate",
+      "pp": "eaten",
+      "third": "eats",
+      "ing": "eating"
+    },
+    "senses": [
+      {
+        "n": 1,
+        "meaningAz": [
+          "yemək"
+        ],
+        "examples": [
+          {
+            "id": "eg-eat-1",
+            "en": "I eat bread.",
+            "az": "Mən çörək yeyirəm.",
+            "highlight": "eat",
+            "cefr": "A0"
+          },
+          {
+            "id": "eg-eat-2",
+            "en": "Let's eat!",
+            "az": "Gəl yeyək!",
+            "highlight": "eat",
+            "cefr": "A0"
+          }
+        ]
+      }
+    ],
+    "image": {
+      "kind": "emoji",
+      "value": "1f37d",
+      "altAz": "boşqab, çəngəl və bıçaq"
+    },
+    "mnemonic": {
+      "keywordAz": "it",
+      "sceneAz": "Ac it qabındakı hər şeyi yeyir.",
+      "highlight": "it",
+      "score": 9
+    },
+    "noteAz": "Uzun «ii» səsi: iit. Qısa «it» desən, ingilis dilində «o» (it) əvəzliyi kimi eşidilir.",
+    "themes": [
+      "food",
+      "daily"
+    ],
+    "sources": [
+      {
+        "source": "NGSL"
+      },
+      {
+        "source": "CEFR-J"
+      },
+      {
+        "source": "AUTHORED"
+      }
+    ],
+    "introducedIn": "u-a0-01"
+  }
+]

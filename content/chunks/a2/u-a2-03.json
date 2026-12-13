@@ -1,0 +1,168 @@
+[
+  {
+    "id": "ch-excuse-me-im-lost", "kind": "chunk", "text": "Excuse me, I'm lost. Can you help me?", "meaningAz": "Bağışlayın, yolumu azmışam. Mənə kömək edə bilərsiniz?",
+    "function": "ask-help-lost", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "question", "examples": ["Can you help me?", "Where is the station?", "Is there a bank nearby?"] }],
+    "examples": [
+      { "id": "eg-excuse-me-im-lost-1", "en": "Excuse me, I'm lost. Where is the station?", "az": "Bağışlayın, yolumu azmışam. Stansiya haradadır?", "highlight": "I'm lost" },
+      { "id": "eg-excuse-me-im-lost-2", "en": "Excuse me, I'm lost. Is there a bank nearby?", "az": "Bağışlayın, yolumu azmışam. Yaxınlıqda bank var?", "highlight": "I'm lost" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-does-this-train-go-to", "kind": "chunk", "text": "Does this train go to Oxford Circus?", "meaningAz": "Bu qatar Oxford Circus stansiyasına gedir?",
+    "function": "check-route", "register": "neutral", "cefr": "A2",
+    "slots": [
+      { "name": "vehicle", "examples": ["train", "bus"] },
+      { "name": "place", "examples": ["Oxford Circus", "Victoria", "the airport"] }
+    ],
+    "examples": [
+      { "id": "eg-does-this-train-go-to-1", "en": "Does this bus go to Victoria?", "az": "Bu avtobus Victoria stansiyasına gedir?", "highlight": "Does this bus go to" },
+      { "id": "eg-does-this-train-go-to-2", "en": "Does this train go to the airport?", "az": "Bu qatar hava limanına gedir?", "highlight": "go to" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-is-this-the-right-train", "kind": "chunk", "text": "Is this the right train for Victoria?", "meaningAz": "Bu, Victoria stansiyası üçün düzgün qatardır?",
+    "function": "check-right-vehicle", "register": "neutral", "cefr": "A2",
+    "slots": [
+      { "name": "vehicle", "examples": ["train", "platform", "bus"] },
+      { "name": "place", "examples": ["Victoria", "Oxford Circus", "the airport"] }
+    ],
+    "examples": [
+      { "id": "eg-is-this-the-right-train-1", "en": "Is this the right platform for the Victoria line?", "az": "Bu, Victoria xətti üçün düzgün platformadır?", "highlight": "the right platform" },
+      { "id": "eg-is-this-the-right-train-2", "en": "Is this the right bus for the airport?", "az": "Bu, hava limanı üçün düzgün avtobusdur?", "highlight": "the right bus" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-which-line-do-i-take", "kind": "chunk", "text": "Which line do I take?", "meaningAz": "Hansı xəttə minim?",
+    "function": "ask-which-line", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "noun", "examples": ["line", "bus", "train"] }],
+    "examples": [
+      { "id": "eg-which-line-do-i-take-1", "en": "Which line do I take to Victoria?", "az": "Victoria stansiyasına hansı xəttə minim?", "highlight": "Which line do I take" },
+      { "id": "eg-which-line-do-i-take-2", "en": "Which bus do I take to the airport?", "az": "Hava limanına hansı avtobusa minim?", "highlight": "Which bus do I take" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-where-do-i-change", "kind": "chunk", "text": "Where do I change for the Victoria line?", "meaningAz": "Victoria xəttinə harada keçim?",
+    "function": "ask-where-change", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "line", "examples": ["the Victoria line", "the Central line", "the airport"] }],
+    "examples": [
+      { "id": "eg-where-do-i-change-1", "en": "Where do I change for the Central line?", "az": "Central xəttinə harada keçim?", "highlight": "change" },
+      { "id": "eg-where-do-i-change-2", "en": "Where do we change for the airport?", "az": "Hava limanına getmək üçün harada başqa qatara keçək?", "highlight": "change" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-how-many-stops", "kind": "chunk", "text": "How many stops is it to Oxford Circus?", "meaningAz": "Oxford Circus stansiyasına neçə dayanacaq var?",
+    "function": "ask-number-of-stops", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["Oxford Circus", "Victoria", "the airport"] }],
+    "examples": [
+      { "id": "eg-how-many-stops-1", "en": "How many stops is it to Victoria?", "az": "Victoria stansiyasına neçə dayanacaq var?", "highlight": "How many stops" },
+      { "id": "eg-how-many-stops-2", "en": "How many stops is it to the airport?", "az": "Hava limanına neçə dayanacaq var?", "highlight": "How many stops" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-where-do-i-get-off", "kind": "chunk", "text": "Where do I get off?", "meaningAz": "Harada düşüm?",
+    "function": "ask-where-get-off", "register": "neutral", "cefr": "A2",
+    "slots": [],
+    "examples": [
+      { "id": "eg-where-do-i-get-off-1", "en": "Where do I get off for the museum?", "az": "Muzeyə getmək üçün harada düşüm?", "highlight": "get off" },
+      { "id": "eg-where-do-i-get-off-2", "en": "Where do we get off?", "az": "Harada düşək?", "highlight": "get off" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-get-off-at-the-next-stop", "kind": "chunk", "text": "Get off at the next stop.", "meaningAz": "Növbəti dayanacaqda düş.",
+    "function": "tell-where-get-off", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "stop", "examples": ["the next stop", "Oxford Circus", "the bridge"] }],
+    "examples": [
+      { "id": "eg-get-off-at-the-next-stop-1", "en": "Get off at Oxford Circus.", "az": "Oxford Circus stansiyasında düş.", "highlight": "Get off" },
+      { "id": "eg-get-off-at-the-next-stop-2", "en": "Get off at the second stop.", "az": "İkinci dayanacaqda düş.", "highlight": "Get off" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-go-down-the-stairs", "kind": "chunk", "text": "Go down the stairs and along the platform.", "meaningAz": "Pilləkənlə aşağı düş və platforma boyu get.",
+    "function": "give-route-station", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "movement", "examples": ["down the stairs", "up the escalator", "through the tunnel"] }],
+    "examples": [
+      { "id": "eg-go-down-the-stairs-1", "en": "Go up the escalator and out of the station.", "az": "Eskalatorla yuxarı qalx və stansiyadan çıx.", "highlight": "up the escalator" },
+      { "id": "eg-go-down-the-stairs-2", "en": "Go through the tunnel and onto the platform.", "az": "Tunelin içindən keç və platformaya çıx.", "highlight": "through the tunnel" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-walk-across-the-road", "kind": "chunk", "text": "Walk across the road and past the bank.", "meaningAz": "Yolu keç və bankın yanından get.",
+    "function": "give-route-street", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "movement", "examples": ["across the road", "along the street", "over the bridge"] }],
+    "examples": [
+      { "id": "eg-walk-across-the-road-1", "en": "Walk along the street and over the bridge.", "az": "Küçə boyu get və körpünün üstündən keç.", "highlight": "along the street" },
+      { "id": "eg-walk-across-the-road-2", "en": "Walk past the school and around the corner.", "az": "Məktəbin yanından keç və döngəni dön.", "highlight": "around the corner" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-its-around-the-corner", "kind": "chunk", "text": "It's just around the corner.", "meaningAz": "Elə döngənin o tərəfindədir.",
+    "function": "say-very-near", "register": "neutral", "cefr": "A2",
+    "slots": [],
+    "examples": [
+      { "id": "eg-its-around-the-corner-1", "en": "The bank is just around the corner.", "az": "Bank elə döngənin o tərəfindədir.", "highlight": "just around the corner" },
+      { "id": "eg-its-around-the-corner-2", "en": "My hotel is just around the corner.", "az": "Mənim otelim elə döngənin o tərəfindədir.", "highlight": "just around the corner" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-mind-the-gap", "kind": "chunk", "text": "Mind the gap!", "meaningAz": "Qatarla platforma arasındakı boşluğa diqqət et!",
+    "function": "warn-gap", "register": "neutral", "cefr": "A2",
+    "slots": [],
+    "examples": [
+      { "id": "eg-mind-the-gap-1", "en": "Please mind the gap.", "az": "Zəhmət olmasa, boşluğa diqqət et.", "highlight": "mind the gap" },
+      { "id": "eg-mind-the-gap-2", "en": "Mind the gap when you get off.", "az": "Düşəndə boşluğa diqqət et.", "highlight": "Mind the gap" }
+    ],
+    "themes": ["travel"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-tap-your-card", "kind": "chunk", "text": "Tap your card here.", "meaningAz": "Kartını buraya toxundur.",
+    "function": "give-instruction-pay", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["card", "phone"] }],
+    "examples": [
+      { "id": "eg-tap-your-card-1", "en": "Tap your card here, please.", "az": "Zəhmət olmasa, kartını buraya toxundur.", "highlight": "Tap your card" },
+      { "id": "eg-tap-your-card-2", "en": "Tap your phone here.", "az": "Telefonunu buraya toxundur.", "highlight": "Tap your phone" }
+    ],
+    "themes": ["travel", "money"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-i-got-off-at-the-wrong-stop", "kind": "chunk", "text": "I got off at the wrong stop.", "meaningAz": "Yanlış dayanacaqda düşdüm.",
+    "function": "say-mistake-stop", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["stop", "station"] }],
+    "examples": [
+      { "id": "eg-i-got-off-at-the-wrong-stop-1", "en": "Kamran got off at the wrong stop.", "az": "Kamran yanlış dayanacaqda düşdü.", "highlight": "got off at the wrong stop" },
+      { "id": "eg-i-got-off-at-the-wrong-stop-2", "en": "We got off at the wrong station.", "az": "Biz yanlış stansiyada düşdük.", "highlight": "got off at the wrong station" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-youre-going-the-wrong-way", "kind": "chunk", "text": "You're going the wrong way.", "meaningAz": "Yanlış tərəfə gedirsən.",
+    "function": "tell-wrong-way", "register": "neutral", "cefr": "A2",
+    "slots": [],
+    "examples": [
+      { "id": "eg-youre-going-the-wrong-way-1", "en": "Stop! We're going the wrong way.", "az": "Dayan! Biz yanlış tərəfə gedirik.", "highlight": "the wrong way" },
+      { "id": "eg-youre-going-the-wrong-way-2", "en": "He's going the wrong way.", "az": "O, yanlış tərəfə gedir.", "highlight": "the wrong way" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-03"
+  },
+  {
+    "id": "ch-how-long-does-it-take", "kind": "chunk", "text": "How long does it take?", "meaningAz": "Bu nə qədər vaxt aparır?",
+    "function": "ask-duration", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["to Victoria", "to the airport", "to work"] }],
+    "examples": [
+      { "id": "eg-how-long-does-it-take-1", "en": "How long does it take to get to Victoria?", "az": "Victoria stansiyasına çatmaq nə qədər vaxt aparır?", "highlight": "How long does it take" },
+      { "id": "eg-how-long-does-it-take-2", "en": "It takes about ten minutes.", "az": "Təxminən on dəqiqə çəkir.", "highlight": "takes" }
+    ],
+    "themes": ["travel", "daily"], "introducedIn": "u-a2-03"
+  }
+]

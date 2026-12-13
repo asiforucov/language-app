@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ch-have-you-got-a-table-for-four", "kind": "chunk", "text": "Have you got a table for four?", "meaningAz": "Dörd nəfərlik boş masanız var?",
+    "function": "ask-table", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-have-you-got-a-table-for-four-1", "en": "Good evening. Have you got a table for four?", "az": "Axşamınız xeyir. Dörd nəfərlik boş masanız var?", "highlight": "Have you got a table for four" },
+      { "id": "eg-have-you-got-a-table-for-four-2", "en": "Have you got a table for two, please?", "az": "Zəhmət olmasa, iki nəfərlik boş masanız var?", "highlight": "a table for two" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-whats-todays-special", "kind": "chunk", "text": "What's today's special?", "meaningAz": "Günün yeməyi nədir?",
+    "function": "ask-special", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-whats-todays-special-1", "en": "Excuse me, what's today's special?", "az": "Bağışlayın, günün yeməyi nədir?", "highlight": "what's today's special" },
+      { "id": "eg-whats-todays-special-2", "en": "Hannah asks: What's today's special?", "az": "Hannah soruşur: Günün yeməyi nədir?", "highlight": "What's today's special" }
+    ],
+    "themes": ["food"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-are-you-ready-to-order", "kind": "chunk", "text": "Are you ready to order?", "meaningAz": "Sifariş verməyə hazırsınız?",
+    "function": "waiter-asks", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-are-you-ready-to-order-1", "en": "Good afternoon! Are you ready to order?", "az": "Gününüz xeyir! Sifariş verməyə hazırsınız?", "highlight": "Are you ready to order" },
+      { "id": "eg-are-you-ready-to-order-2", "en": "Are you ready to order? Just a minute, please.", "az": "Sifariş verməyə hazırsınız? Bir dəqiqə, zəhmət olmasa.", "highlight": "Are you ready to order" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-id-like-the-soup-as-a-starter", "kind": "chunk", "text": "I'd like the soup as a starter.", "meaningAz": "İlk yemək kimi şorba istərdim.",
+    "function": "order-course", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-id-like-the-soup-as-a-starter-1", "en": "I'd like the soup as a starter, please.", "az": "Zəhmət olmasa, ilk yemək kimi şorba istərdim.", "highlight": "as a starter" },
+      { "id": "eg-id-like-the-soup-as-a-starter-2", "en": "I'd like the pie as a main course.", "az": "Əsas yemək kimi piroq istərdim.", "highlight": "as a main course" }
+    ],
+    "themes": ["food"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-enjoy-your-meal", "kind": "chunk", "text": "Enjoy your meal!", "meaningAz": "Nuş olsun!",
+    "function": "wish-meal", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-enjoy-your-meal-1", "en": "Here is your pie. Enjoy your meal!", "az": "Piroqunuz buyurun. Nuş olsun!", "highlight": "Enjoy your meal" },
+      { "id": "eg-enjoy-your-meal-2", "en": "Thank you! Enjoy your meal too.", "az": "Sağ olun! Sizə də nuş olsun.", "highlight": "Enjoy your meal" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-what-do-you-recommend", "kind": "chunk", "text": "What do you recommend?", "meaningAz": "Nəyi tövsiyə edirsiniz?",
+    "function": "ask-recommendation", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-do-you-recommend-1", "en": "I'm vegetarian. What do you recommend?", "az": "Mən vegetarianam. Nəyi tövsiyə edirsiniz?", "highlight": "What do you recommend" },
+      { "id": "eg-what-do-you-recommend-2", "en": "What do you recommend for dessert?", "az": "Desert üçün nəyi tövsiyə edirsiniz?", "highlight": "What do you recommend" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-what-should-i-order", "kind": "chunk", "text": "What should I order?", "meaningAz": "Nə sifariş verim?",
+    "function": "ask-advice", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-should-i-order-1", "en": "Everything looks good. What should I order?", "az": "Hər şey yaxşı görünür. Nə sifariş verim?", "highlight": "What should I order" },
+      { "id": "eg-what-should-i-order-2", "en": "Emma, what should I order?", "az": "Emma, nə sifariş verim?", "highlight": "what should I order" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-you-should-try-the-fish-and-chips", "kind": "chunk", "text": "You should try the fish and chips.", "meaningAz": "Balıq və kartof fri yeməyini sınamalısan.",
+    "function": "give-advice", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-you-should-try-the-fish-and-chips-1", "en": "You should try the fish and chips, Kamran!", "az": "Balıq və kartof fri yeməyini sınamalısan, Kamran!", "highlight": "You should try" },
+      { "id": "eg-you-should-try-the-fish-and-chips-2", "en": "You should try the soup. It's very good.", "az": "Şorbanı sınamalısan. Çox dadlıdır.", "highlight": "You should try" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-should-i-leave-a-tip", "kind": "chunk", "text": "Should I leave a tip?", "meaningAz": "Çay pulu qoymalıyam?",
+    "function": "ask-tip", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-should-i-leave-a-tip-1", "en": "Emma, should I leave a tip?", "az": "Emma, çay pulu qoymalıyam?", "highlight": "Should I leave a tip" },
+      { "id": "eg-should-i-leave-a-tip-2", "en": "Should I leave a tip, or is service included?", "az": "Çay pulu qoymalıyam, yoxsa xidmət haqqı daxildir?", "highlight": "Should I leave a tip" }
+    ],
+    "themes": ["money", "food"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-is-it-spicy", "kind": "chunk", "text": "Is it spicy?", "meaningAz": "Bu yemək acıdır?",
+    "function": "ask-spicy", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-is-it-spicy-1", "en": "Is it spicy? I don't like spicy food.", "az": "Acıdır? Acı yemək xoşuma gəlmir.", "highlight": "Is it spicy" },
+      { "id": "eg-is-it-spicy-2", "en": "Is the soup spicy?", "az": "Şorba acıdır?", "highlight": "Is the soup spicy" }
+    ],
+    "themes": ["food"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-im-allergic-to-nuts", "kind": "chunk", "text": "I'm allergic to nuts.", "meaningAz": "Qoz-fındığa allergiyam var.",
+    "function": "say-allergy", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-im-allergic-to-nuts-1", "en": "I'm allergic to nuts. Is there any in the cake?", "az": "Qoz-fındığa allergiyam var. Tortun içində qoz-fındıq var?", "highlight": "I'm allergic to nuts" },
+      { "id": "eg-im-allergic-to-nuts-2", "en": "Marcus says: I'm allergic to nuts.", "az": "Marcus deyir: Qoz-fındığa allergiyam var.", "highlight": "I'm allergic to nuts" }
+    ],
+    "themes": ["food", "health"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-does-it-come-with-chips", "kind": "chunk", "text": "Does it come with chips?", "meaningAz": "Yanında kartof fri gəlir?",
+    "function": "ask-side", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-does-it-come-with-chips-1", "en": "Does it come with chips? Yes, it does.", "az": "Yanında kartof fri gəlir? Hə, gəlir.", "highlight": "Does it come with chips" },
+      { "id": "eg-does-it-come-with-chips-2", "en": "Does the pie come with vegetables?", "az": "Piroqun yanında tərəvəz gəlir?", "highlight": "come with vegetables" }
+    ],
+    "themes": ["food"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-could-we-have-the-bill", "kind": "chunk", "text": "Could we have the bill, please?", "meaningAz": "Zəhmət olmasa, hesabı gətirərsiniz?",
+    "function": "ask-bill", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-could-we-have-the-bill-1", "en": "Excuse me, could we have the bill, please?", "az": "Bağışlayın, zəhmət olmasa, hesabı gətirərsiniz?", "highlight": "could we have the bill" },
+      { "id": "eg-could-we-have-the-bill-2", "en": "Could we have the bill, please? We have a meeting at two.", "az": "Zəhmət olmasa, hesabı gətirərsiniz? Saat ikidə görüşümüz var.", "highlight": "Could we have the bill" }
+    ],
+    "themes": ["food", "money"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-can-we-split-the-bill", "kind": "chunk", "text": "Can we split the bill?", "meaningAz": "Hesabı bölüşə bilərik?",
+    "function": "ask-split", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-can-we-split-the-bill-1", "en": "Can we split the bill? Yes, of course.", "az": "Hesabı bölüşə bilərik? Hə, əlbəttə.", "highlight": "Can we split the bill" },
+      { "id": "eg-can-we-split-the-bill-2", "en": "Can we split the bill in four?", "az": "Hesabı dörd yerə bölə bilərik?", "highlight": "split the bill" }
+    ],
+    "themes": ["money", "food"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-is-service-included", "kind": "chunk", "text": "Is service included?", "meaningAz": "Xidmət haqqı daxildir?",
+    "function": "ask-service", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-is-service-included-1", "en": "Is service included? Yes, it's on the bill.", "az": "Xidmət haqqı daxildir? Hə, hesabdadır.", "highlight": "Is service included" },
+      { "id": "eg-is-service-included-2", "en": "Is service included in the price?", "az": "Xidmət haqqı qiymətə daxildir?", "highlight": "Is service included" }
+    ],
+    "themes": ["money", "food"], "introducedIn": "u-a2-06"
+  },
+  {
+    "id": "ch-lunch-is-on-me-today", "kind": "chunk", "text": "Lunch is on me today.", "meaningAz": "Bu gün nahar məndən.",
+    "function": "treat-someone", "register": "informal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-lunch-is-on-me-today-1", "en": "Don't pay. Lunch is on me today.", "az": "Ödəmə. Bu gün nahar məndən.", "highlight": "Lunch is on me" },
+      { "id": "eg-lunch-is-on-me-today-2", "en": "Olivia says: Lunch is on me today.", "az": "Olivia deyir: Bu gün nahar məndən.", "highlight": "Lunch is on me" }
+    ],
+    "themes": ["money", "food", "daily"], "introducedIn": "u-a2-06"
+  }
+]

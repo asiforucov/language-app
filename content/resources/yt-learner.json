@@ -1,0 +1,195 @@
+[
+  {
+    "id": "r-yt-voa-learning-english", "type": "youtube-channel", "title": "VOA Learning English", "creator": "VOA",
+    "searchUrl": "https://www.youtube.com/results?search_query=VOA+Learning+English",
+    "levels": ["A1", "A2", "B1", "B2"], "themes": ["culture", "study"], "accent": "us",
+    "descriptionAz": "Amerikanın VOA kanalı: xəbər, mədəniyyət və qrammatika videoları yavaş və aydın Amerika ingiliscəsi ilə. Yeni başlayanlar üçün «Let's Learn English» adlı ayrı kurs da var.",
+    "howToUseAz": {
+      "A1": "«Let's Learn English» dərslərindən başla, hər dəfə 5-10 dəqiqə. Əvvəl subtitrsiz, sonra ingilis subtitri ilə izlə, sonda 3 cümləni kölgə kimi təkrarla.",
+      "A2": "Yavaş xəbər videolarını ingilis subtitri ilə izlə, hər dəfə 10 dəqiqə. Hər videodan anlamadığın 3 sözü kartlarına əlavə et.",
+      "B1": "Gündə bir xəbər və ya mədəniyyət videosu izlə, ingilis subtitri açıq olsun. Dayanıb 5 sözü kartlarına əlavə et.",
+      "B2": "Tanış mövzularda subtitrsiz izlə, yeni mövzularda subtitri aç. Gündə 1 dəqiqə diktorun cümlələrini kölgə kimi təkrarla."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-easy-english", "type": "youtube-channel", "title": "Easy English (Easy Languages)", "creator": "Easy Languages",
+    "searchUrl": "https://www.youtube.com/results?search_query=Easy+English+Easy+Languages+street+interviews",
+    "levels": ["A2", "B1", "B2"], "themes": ["daily", "culture"], "accent": "mixed",
+    "descriptionAz": "Küçədə real insanlarla müsahibələr, videolarda subtitr var. Gündəlik həyat və mədəniyyət haqqında müxtəlif aksentlərdə canlı danışıq eşidirsən.",
+    "howToUseAz": {
+      "A2": "Hər dəfə bir müsahibə izlə, ingilis subtitri ilə. Cavablardan 3 sadə cümlə seç və ucadan təkrarla.",
+      "B1": "Gündə bir video izlə, ingilis subtitri açıq olsun. Dayanıb 5 yeni sözü kartlarına əlavə et.",
+      "B2": "Əvvəl subtitrsiz izlə, anlamadığın yerləri sonra subtitrlə yoxla. Müsahibədəki suallardan birinə 1 dəqiqə özün ingiliscə cavab ver."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-english-with-lucy", "type": "youtube-channel", "title": "English with Lucy", "creator": "Lucy Earl",
+    "searchUrl": "https://www.youtube.com/results?search_query=English+with+Lucy",
+    "levels": ["A2", "B1", "B2", "C1"], "themes": ["study"], "accent": "uk",
+    "descriptionAz": "Britaniyalı müəllim aydın və rahat anlaşılan ingiliscə ilə danışır. Söz ehtiyatı və tələffüz dərsləri üçün yaxşıdır.",
+    "howToUseAz": {
+      "A2": "10 dəqiqəyə qədər olan söz ehtiyatı videolarını seç və ingilis subtitri ilə izlə. Hər videodan 5 sözü kartlarına əlavə et.",
+      "B1": "Gündə bir video izlə, ingilis subtitri açıq olsun. Dayanıb 5 yeni ifadəni kartlarına əlavə et, hər biri ilə bir cümlə yaz.",
+      "B2": "Tələffüz videosunu subtitrsiz izlə. Hər gün müəllimin 1 dəqiqəlik hissəsini kölgə kimi təkrarla.",
+      "C1": "Videonu subtitrsiz izlə, sonra əsas fikri yazı studiyasında 3 cümlə ilə yaz."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-rachels-english", "type": "youtube-channel", "title": "Rachel's English", "creator": "Rachel Smith",
+    "searchUrl": "https://www.youtube.com/results?search_query=Rachel%27s+English",
+    "levels": ["B1", "B2", "C1"], "themes": ["study"], "accent": "us",
+    "descriptionAz": "Amerika tələffüzünün ətraflı izahı. Sözlərin axıcı danışıqda bir-birinə necə qoşulub dəyişdiyini göstərir.",
+    "howToUseAz": {
+      "B1": "Hər dəfə bir tələffüz videosu izlə, ingilis subtitri ilə. Hər cümlədə dayanıb ucadan təkrarla.",
+      "B2": "Videonu subtitrsiz izlə, sonra 1 dəqiqəlik hissəni kölgə kimi təkrarla. Öz səsini yazıb müəllimin səsi ilə müqayisə et.",
+      "C1": "Axıcı nitqdə sözlərin necə qoşulduğuna qulaq as. Cümləni əvvəl eşitdiyin kimi yaz, sonra subtitrlə yoxla."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-speak-english-with-vanessa", "type": "youtube-channel", "title": "Speak English With Vanessa",
+    "searchUrl": "https://www.youtube.com/results?search_query=Speak+English+With+Vanessa",
+    "levels": ["A2", "B1", "B2"], "themes": ["daily", "study"], "accent": "us",
+    "descriptionAz": "Amerikalı müəllim təbii və canlı danışır. Gündəlik ifadələri və «get up», «turn off» kimi frazal felləri öyrədir.",
+    "howToUseAz": {
+      "A2": "10 dəqiqəyə qədər video seç, ingilis subtitri ilə izlə. Hər videodan 3 ifadəni kartlarına əlavə et.",
+      "B1": "Gündə bir video izlə, ingilis subtitri açıq olsun. Öyrəndiyin ifadələrlə özün haqqında 3 cümlə yaz.",
+      "B2": "Videonu subtitrsiz izlə, sonra eyni mövzuda gündəlik həyatından 1 dəqiqə ucadan danış."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-english-with-jennifer", "type": "youtube-channel", "title": "English with Jennifer",
+    "searchUrl": "https://www.youtube.com/results?search_query=English+with+Jennifer",
+    "levels": ["A1", "A2", "B1"], "themes": ["study"], "accent": "us",
+    "descriptionAz": "Amerikalı müəllimin səbirli və ardıcıl qrammatika dərsləri. Yeni başlayanlar üçün yaxşı başlanğıcdır.",
+    "howToUseAz": {
+      "A1": "Tətbiqdə bir qrammatika mövzusunu keçəndən sonra eyni mövzunun videosunu izlə, hər dəfə 5-10 dəqiqə. Əvvəl subtitrsiz, sonra ingilis subtitri ilə izlə, sonda 3 nümunə cümləni kölgə kimi təkrarla.",
+      "A2": "Dərsi ingilis subtitri ilə izlə. Sonra eyni qrammatika ilə özün haqqında 3 cümlə qur.",
+      "B1": "İngilis subtitri açıq izlə. Dərsin sonunda mövzu üzrə 3 cümlə yaz və səhvlərini yoxla."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-bob-the-canadian", "type": "youtube-channel", "title": "Bob the Canadian",
+    "searchUrl": "https://www.youtube.com/results?search_query=Bob+the+Canadian",
+    "levels": ["A2", "B1"], "themes": ["daily", "study"], "accent": "other",
+    "descriptionAz": "Kanadalı müəllim çox aydın və sakit danışır. Mövzular real həyatdandır: gündəlik söhbətlər və faydalı sözlər.",
+    "howToUseAz": {
+      "A2": "10 dəqiqəyə qədər bir video seç, ingilis subtitri ilə izlə. Videodan 5 sözü kartlarına əlavə et.",
+      "B1": "İngilis subtitri açıq izlə, sonra videonun mövzusu haqqında 3 cümləlik rəy yaz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-speak-english-with-mr-duncan", "type": "youtube-channel", "title": "Speak English with Mr Duncan",
+    "searchUrl": "https://www.youtube.com/results?search_query=Speak+English+with+Mr+Duncan",
+    "levels": ["A2", "B1", "B2"], "themes": ["daily"], "accent": "uk",
+    "descriptionAz": "Britaniyalı müəllim illərdir videolar çəkir və canlı yayımlar edir. Üslubu mehribandır, mövzular gündəlik həyatdandır.",
+    "howToUseAz": {
+      "A2": "Qısa videoları ingilis subtitri ilə izlə. Sevdiyin bir videonu 3 dəfə təkrar izlə.",
+      "B1": "Gündə bir video izlə, ingilis subtitri açıq olsun. Müəllimin işlətdiyi 5 sözü kartlarına əlavə et.",
+      "B2": "Uzun yayımı bir dəfəyə yox, 10-15 dəqiqəlik hissələrlə subtitrsiz dinlə. Hər hissədən sonra nə eşitdiyini 2 cümlə ilə ucadan de."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-oxford-online-english", "type": "youtube-channel", "title": "Oxford Online English",
+    "searchUrl": "https://www.youtube.com/results?search_query=Oxford+Online+English",
+    "levels": ["A2", "B1", "B2", "C1"], "themes": ["business", "study"], "accent": "uk",
+    "descriptionAz": "Sistemli dərslər: danışıq, yazı, iş ingiliscəsi və imtahanlara hazırlıq. Britaniya ingiliscəsi ilə.",
+    "howToUseAz": {
+      "A2": "Başlanğıc səviyyəli bir dərs seç, ingilis subtitri ilə izlə. Dərsdən 5 faydalı ifadəni kartlarına əlavə et.",
+      "B1": "Danışıq dərsini ingilis subtitri açıq izlə. Sonra dərsin mövzusunda 1 dəqiqə ucadan danış.",
+      "B2": "İş ingiliscəsi dərsini subtitrsiz izlə. Öyrəndiyin 5 ifadə ilə öz işinə aid 3 cümlə yaz.",
+      "C1": "Yazı dərsini subtitrsiz izlə. Sonra öyrəndiyin quruluşla yazı studiyasında qısa e-poçt və ya esse yaz."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-mmmenglish", "type": "youtube-channel", "title": "mmmEnglish",
+    "searchUrl": "https://www.youtube.com/results?search_query=mmmEnglish",
+    "levels": ["A2", "B1", "B2"], "themes": ["study"], "accent": "other",
+    "descriptionAz": "Avstraliyalı müəllimin aydın izahları, danışıq və tələffüz dərsləri. Amerika və Britaniyadan başqa bir aksenti də eşidirsən.",
+    "howToUseAz": {
+      "A2": "Qısa danışıq videolarını ingilis subtitri ilə izlə. Müəllimin 3 cümləsini ucadan təkrarla.",
+      "B1": "İngilis subtitri açıq izlə. Müəllimin öyrətdiyi 5 ifadəni kartlarına əlavə et.",
+      "B2": "Videonu subtitrsiz izlə, sonra hər gün 1 dəqiqə kölgə kimi təkrarla. Avstraliya aksentini Amerika və Britaniya aksenti ilə müqayisə et."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-learn-english-with-tv-series", "type": "youtube-channel", "title": "Learn English with TV Series",
+    "searchUrl": "https://www.youtube.com/results?search_query=Learn+English+with+TV+Series",
+    "levels": ["B1", "B2", "C1"], "themes": ["film"], "accent": "mixed",
+    "descriptionAz": "Məşhur seriallardan səhnələr üzərində ingilis dili dərsləri. Serial dialoqlarından canlı ifadələr öyrənirsən.",
+    "howToUseAz": {
+      "B1": "Gündə bir səhnə izlə, ingilis subtitri açıq olsun. Dayanıb 5 sözü kartlarına əlavə et.",
+      "B2": "Sevdiyin serialın səhnəsini subtitrsiz izlə, sonra subtitrlə yoxla. Bir replikanı kölgə kimi təkrarla.",
+      "C1": "Səhnəni subtitrsiz izlə. Orada nə baş verdiyini yazı studiyasında 3 cümlə ilə yaz."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-englishclass101", "type": "youtube-channel", "title": "EnglishClass101", "creator": "Innovative Language Learning",
+    "searchUrl": "https://www.youtube.com/results?search_query=EnglishClass101",
+    "levels": ["A1", "A2", "B1"], "themes": ["study"], "accent": "us",
+    "descriptionAz": "Yeni başlayanlar üçün çoxlu qısa video. Az vaxtın olanda bir video izləmək kifayətdir.",
+    "howToUseAz": {
+      "A1": "Gündə 1-2 qısa video izlə. Hər birini əvvəl subtitrsiz, sonra ingilis subtitri ilə izlə, sonda 3 cümləni kölgə kimi təkrarla.",
+      "A2": "Videoları ingilis subtitri ilə izlə. Hər videodan 3 ifadəni kartlarına əlavə et.",
+      "B1": "İngilis subtitri açıq izlə. Videodakı ifadələrlə özün haqqında 3 cümlə yaz."
+    },
+    "minutes": 5
+  },
+  {
+    "id": "r-yt-learn-english-with-rebecca", "type": "youtube-channel", "title": "Learn English with Rebecca (engVid)",
+    "searchUrl": "https://www.youtube.com/results?search_query=Learn+English+with+Rebecca+engVid",
+    "levels": ["B1", "B2", "C1"], "themes": ["business", "study"], "accent": "uk",
+    "descriptionAz": "İş ingiliscəsi və yazı üzrə dərslər, Britaniya aksenti ilə. Biznes mövzularında lazım olan söz və ifadələri öyrənirsən.",
+    "howToUseAz": {
+      "B1": "İş ingiliscəsi dərsini ingilis subtitri açıq izlə. Dərsdən 5 ifadəni kartlarına əlavə et.",
+      "B2": "Dərsi subtitrsiz izlə. Öyrəndiyin ifadələrlə iş yerindən 3 cümlə yaz.",
+      "C1": "Yazı dərsini subtitrsiz izlə, sonra eyni quruluşla yazı studiyasında bir iş e-poçtu yaz."
+    },
+    "minutes": 15
+  },
+  {
+    "id": "r-yt-business-english-pod", "type": "youtube-channel", "title": "Business English Pod",
+    "searchUrl": "https://www.youtube.com/results?search_query=Business+English+Pod",
+    "levels": ["B1", "B2", "C1"], "themes": ["business"], "accent": "mixed",
+    "descriptionAz": "İş ingiliscəsi: iclaslar, razılaşma danışıqları, təqdimatlar və iş müsahibələri üçün hazır ifadələr.",
+    "howToUseAz": {
+      "B1": "Bir iş vəziyyəti seç, məsələn iclas. Videonu ingilis subtitri açıq izlə və 5 ifadəni kartlarına əlavə et.",
+      "B2": "Videonu subtitrsiz izlə. Eyni vəziyyətdə özün nə deyərdin, 1 dəqiqə ucadan de.",
+      "C1": "Təqdimat videosunu subtitrsiz izlə. Əsas fikirləri yazı studiyasında 3 cümlə ilə xülasə et."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-learn-english-with-lets-talk", "type": "youtube-channel", "title": "Learn English with Let's Talk",
+    "searchUrl": "https://www.youtube.com/results?search_query=Learn+English+with+Let%27s+Talk",
+    "levels": ["A2", "B1", "B2"], "themes": ["business", "study"], "accent": "other",
+    "descriptionAz": "İş yeri vəziyyətləri və danışıq dərsləri, Hindistan ingiliscəsi ilə. Dünyada geniş yayılmış bir aksenti eşidirsən.",
+    "howToUseAz": {
+      "A2": "İş yeri ifadələri olan qısa videoları ingilis subtitri ilə izlə. 3 ifadəni ucadan təkrarla.",
+      "B1": "İngilis subtitri açıq izlə. Videodakı vəziyyəti öz işinə uyğunlaşdırıb 3 cümlə yaz.",
+      "B2": "Subtitrsiz izlə. Aksenti Amerika və Britaniya aksenti ilə müqayisə et, fərqli eşitdiyin 3 sözü qeyd et."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-yt-simple-english-videos", "type": "youtube-channel", "title": "Simple English Videos",
+    "searchUrl": "https://www.youtube.com/results?search_query=Simple+English+Videos",
+    "levels": ["A2", "B1"], "themes": ["daily", "study"], "accent": "mixed",
+    "descriptionAz": "Qısa, sitkom üslubunda qrammatika səhnələri. Həm Amerika, həm Britaniya aksentini eşidirsən.",
+    "howToUseAz": {
+      "A2": "Hər dəfə bir qısa səhnə izlə: əvvəl subtitrsiz, sonra ingilis subtitri ilə. Sevdiyin səhnəni 3 dəfə təkrar izlə.",
+      "B1": "İngilis subtitri açıq izlə. Səhnədəki qrammatikadan istifadə edib 4 sətirlik öz dialoqunu yaz."
+    },
+    "minutes": 5
+  }
+]

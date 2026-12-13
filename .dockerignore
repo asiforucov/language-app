@@ -1,0 +1,11 @@
+.git
+node_modules
+dist
+dist-e2e
+coverage
+reports
+playwright-report
+test-results
+.shots
+.DS_Store
+*.log

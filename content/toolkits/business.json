@@ -1,0 +1,277 @@
+{
+  "id": "tk-business",
+  "theme": "business",
+  "titleAz": "Biznes ingiliscəsi",
+  "titleEn": "Business English",
+  "descriptionAz": "Xarici həmkarlar və müştərilərlə işləyəndə lazım olan ifadələr: tanışlıq, iclas, e-poçt, zəng, təqdimat, danışıqlar və müsahibə. Dinlə, məşq et və kartlarına əlavə et.",
+  "sections": [
+    {
+      "id": "tk-business-intro",
+      "titleAz": "Tanışlıq",
+      "titleEn": "Introductions",
+      "descriptionAz": "Yeni həmkarla, müştəri ilə və ya yeni komandada ilk dəfə tanış olanda lazım olur.",
+      "unitIds": ["u-a1-01", "u-a1-02"],
+      "phrases": [
+        { "id": "tk-business-intro-01", "en": "Hi, I'm Kamran.", "az": "Salam, mən Kamranam.", "level": "A1", "register": "informal" },
+        { "id": "tk-business-intro-02", "en": "Nice to meet you.", "az": "Tanış olmağıma şadam.", "level": "A1" },
+        { "id": "tk-business-intro-03", "en": "Welcome to the team!", "az": "Komandaya xoş gəlmisən!", "level": "A1" },
+        { "id": "tk-business-intro-04", "en": "You can call me Kamran.", "az": "Mənə Kamran deyə bilərsən.", "level": "A2" },
+        { "id": "tk-business-intro-05", "en": "I'm a software developer from Baku.", "az": "Mən proqramçıyam, Bakıdanam.", "level": "A2" },
+        { "id": "tk-business-intro-06", "en": "What do you do?", "az": "Nə işlə məşğulsan?", "level": "A2", "noteAz": "Bu sual peşəni soruşur; indi nə etdiyini soruşmaq üçün «What are you doing?» deyilir." },
+        { "id": "tk-business-intro-07", "en": "What's your role here?", "az": "Burada rolun nədir?", "level": "B1" },
+        { "id": "tk-business-intro-08", "en": "Where are you based?", "az": "Hansı şəhərdə işləyirsən?", "level": "B1" },
+        { "id": "tk-business-intro-09", "en": "How do you pronounce your name?", "az": "Adını necə tələffüz edirsən?", "level": "B1" },
+        { "id": "tk-business-intro-10", "en": "Let me introduce you to my colleague, Leyla.", "az": "Səni həmkarım Leyla ilə tanış edim.", "level": "B1" },
+        { "id": "tk-business-intro-11", "en": "I've heard a lot about you.", "az": "Sənin haqqında çox eşitmişəm.", "level": "B1" },
+        { "id": "tk-business-intro-12", "en": "It's a pleasure to meet you.", "az": "Sizinlə tanış olduğuma çox şadam.", "level": "B1", "register": "formal" }
+      ]
+    },
+    {
+      "id": "tk-business-smalltalk",
+      "titleAz": "Gündəlik söhbət",
+      "titleEn": "Small talk",
+      "descriptionAz": "İclasdan əvvəl, fasilədə və qonaq qarşılayanda qısa söhbət üçün lazım olur.",
+      "unitIds": ["u-a1-01"],
+      "phrases": [
+        { "id": "tk-business-smalltalk-01", "en": "How's it going?", "az": "İşlər necə gedir?", "level": "A2", "register": "informal" },
+        { "id": "tk-business-smalltalk-02", "en": "Not bad, thanks. How about you?", "az": "Pis deyil, sağ ol. Bəs sən?", "level": "A2" },
+        { "id": "tk-business-smalltalk-03", "en": "How was your weekend?", "az": "Həftə sonun necə keçdi?", "level": "A2" },
+        { "id": "tk-business-smalltalk-04", "en": "Do you have any plans this weekend?", "az": "Bu həftə sonu planın var?", "level": "A2" },
+        { "id": "tk-business-smalltalk-05", "en": "Is this your first time in Baku?", "az": "Bakıya ilk dəfə gəlirsiniz?", "level": "A2", "register": "formal" },
+        { "id": "tk-business-smalltalk-06", "en": "Did you have a good flight?", "az": "Uçuşunuz yaxşı keçdi?", "level": "A2", "register": "formal" },
+        { "id": "tk-business-smalltalk-07", "en": "Would you like some tea or coffee?", "az": "Çay, yoxsa qəhvə istərdiniz?", "level": "A2", "register": "formal" },
+        { "id": "tk-business-smalltalk-08", "en": "Nice weather today, isn't it?", "az": "Bu gün hava gözəldir, elə deyil?", "level": "B1" },
+        { "id": "tk-business-smalltalk-09", "en": "What are you working on right now?", "az": "Hazırda nə üzərində işləyirsən?", "level": "B1" },
+        { "id": "tk-business-smalltalk-10", "en": "It was nice chatting with you.", "az": "Səninlə söhbət xoş keçdi.", "level": "B1" },
+        { "id": "tk-business-smalltalk-11", "en": "Let's catch up soon.", "az": "Tezliklə görüşüb söhbət edək.", "level": "B1", "register": "informal" },
+        { "id": "tk-business-smalltalk-12", "en": "I'll let you get back to work.", "az": "Səni işindən yayındırmayım.", "level": "B2", "noteAz": "Söhbəti nəzakətlə bitirmək üçün deyilir, «icazə verirəm» mənası yoxdur." }
+      ]
+    },
+    {
+      "id": "tk-business-meetings-open",
+      "titleAz": "İclasın açılışı",
+      "titleEn": "Opening a meeting",
+      "descriptionAz": "İclasa başlayanda, gündəliyi təqdim edəndə və söz verəndə lazım olur.",
+      "phrases": [
+        { "id": "tk-business-meetings-open-01", "en": "Let's get started.", "az": "Gəlin başlayaq.", "level": "A2" },
+        { "id": "tk-business-meetings-open-02", "en": "Thank you all for coming.", "az": "İştirak edən hamıya təşəkkür edirəm.", "level": "A2" },
+        { "id": "tk-business-meetings-open-03", "en": "Let's look at the agenda.", "az": "Gəlin gündəliyə baxaq.", "level": "A2", "noteAz": "Vurğu ikinci hecadadır: a-GEN-da." },
+        { "id": "tk-business-meetings-open-04", "en": "The meeting will take about thirty minutes.", "az": "İclas təxminən otuz dəqiqə çəkəcək.", "level": "A2" },
+        { "id": "tk-business-meetings-open-05", "en": "Please keep your updates short.", "az": "Zəhmət olmasa, məlumatları qısa verək.", "level": "A2" },
+        { "id": "tk-business-meetings-open-06", "en": "Leyla, would you like to start?", "az": "Leyla, başlamaq istərdin?", "level": "A2" },
+        { "id": "tk-business-meetings-open-07", "en": "We have three items on the agenda today.", "az": "Bu gün gündəlikdə üç məsələ var.", "level": "B1" },
+        { "id": "tk-business-meetings-open-08", "en": "Let's wait a couple of minutes for the others.", "az": "Gəlin qalanları bir-iki dəqiqə gözləyək.", "level": "B1" },
+        { "id": "tk-business-meetings-open-09", "en": "Sorry I'm late. Have I missed anything?", "az": "Gecikdiyim üçün üzr istəyirəm. Nəyisə qaçırmışam?", "level": "B1" },
+        { "id": "tk-business-meetings-open-10", "en": "Kamran, could you give us a quick update?", "az": "Kamran, bizə qısaca məlumat verə bilərsən?", "level": "B1" },
+        { "id": "tk-business-meetings-open-11", "en": "Over to you, Kamran.", "az": "Söz sənindir, Kamran.", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-business-meetings-opinions",
+      "titleAz": "Müzakirədə iştirak",
+      "titleEn": "Joining the discussion",
+      "descriptionAz": "İclasda razılaşanda, nəzakətlə etiraz edəndə, sözünü kəsəndə və aydınlıq istəyəndə lazım olur.",
+      "unitIds": ["u-a0-08"],
+      "phrases": [
+        { "id": "tk-business-meetings-opinions-01", "en": "I agree.", "az": "Razıyam.", "level": "A2" },
+        { "id": "tk-business-meetings-opinions-02", "en": "I think so too.", "az": "Mən də belə düşünürəm.", "level": "A2" },
+        { "id": "tk-business-meetings-opinions-03", "en": "I'm not sure about that.", "az": "Bundan əmin deyiləm.", "level": "A2" },
+        { "id": "tk-business-meetings-opinions-04", "en": "Can you give an example?", "az": "Nümunə göstərə bilərsən?", "level": "A2" },
+        { "id": "tk-business-meetings-opinions-05", "en": "Sorry, could you say that again?", "az": "Bağışla, bir daha deyə bilərsən?", "level": "A2" },
+        { "id": "tk-business-meetings-opinions-06", "en": "What do you mean?", "az": "Yəni nə demək istəyirsən?", "level": "A2", "noteAz": "Tonla kəskin səslənə bilər; yumşaq variant «Could you explain what you mean?» sualıdır." },
+        { "id": "tk-business-meetings-opinions-07", "en": "Sorry to interrupt, but I have a question.", "az": "Bağışla, sözünü kəsirəm, amma sualım var.", "level": "B1" },
+        { "id": "tk-business-meetings-opinions-08", "en": "Can I just add something?", "az": "Bir şey əlavə edə bilərəm?", "level": "B1" },
+        { "id": "tk-business-meetings-opinions-09", "en": "I see your point, but I disagree.", "az": "Fikrini başa düşürəm, amma razı deyiləm.", "level": "B1" },
+        { "id": "tk-business-meetings-opinions-10", "en": "Just to be clear, are we moving the deadline?", "az": "Dəqiqləşdirmək üçün soruşuram: son tarixi dəyişirik?", "level": "B1" },
+        { "id": "tk-business-meetings-opinions-11", "en": "I couldn't agree more.", "az": "Tamamilə razıyam.", "level": "B2", "noteAz": "Cümlə mənfi görünür, amma mənası «tam razıyam» deməkdir." },
+        { "id": "tk-business-meetings-opinions-12", "en": "With respect, I think we should check the numbers first.", "az": "Bütün hörmətimlə, məncə, əvvəlcə rəqəmləri yoxlamalıyıq.", "level": "B2", "register": "formal" }
+      ]
+    },
+    {
+      "id": "tk-business-meetings-close",
+      "titleAz": "İclasın sonu",
+      "titleEn": "Closing a meeting",
+      "descriptionAz": "İclasın sonunda yekun vuranda, işləri bölüşdürəndə və iclası bağlayanda lazım olur.",
+      "unitIds": ["u-a0-07"],
+      "phrases": [
+        { "id": "tk-business-meetings-close-01", "en": "Is there anything else to discuss?", "az": "Müzakirə edəcəyimiz başqa məsələ var?", "level": "A2" },
+        { "id": "tk-business-meetings-close-02", "en": "The deadline is Friday.", "az": "Son tarix cümə günüdür.", "level": "A2" },
+        { "id": "tk-business-meetings-close-03", "en": "Can you send the notes after the meeting?", "az": "İclasdan sonra qeydləri göndərə bilərsən?", "level": "A2" },
+        { "id": "tk-business-meetings-close-04", "en": "Let's meet again next Tuesday.", "az": "Gələn çərşənbə axşamı yenə görüşək.", "level": "A2" },
+        { "id": "tk-business-meetings-close-05", "en": "Thanks, everyone. That's all for today.", "az": "Hamıya təşəkkür edirəm. Bu gün üçün bu qədər.", "level": "A2" },
+        { "id": "tk-business-meetings-close-06", "en": "We're out of time, so let's continue next week.", "az": "Vaxtımız bitdi, davamını gələn həftə edək.", "level": "B1" },
+        { "id": "tk-business-meetings-close-07", "en": "Let's park that for now.", "az": "Bunu hələlik kənara qoyaq.", "level": "B1", "noteAz": "ABŞ-da «table» təxirə salmaq, Britaniyada isə müzakirəyə çıxarmaq deməkdir, ona görə «park» demək daha təhlükəsizdir." },
+        { "id": "tk-business-meetings-close-08", "en": "Let's wrap up.", "az": "Gəlin yekunlaşdıraq.", "level": "B1" },
+        { "id": "tk-business-meetings-close-09", "en": "To summarize, we agreed to move the launch to May.", "az": "Yekunda belə razılaşdıq: buraxılışı may ayına keçiririk.", "level": "B1", "noteAz": "Britaniyada «summarise» yazılır." },
+        { "id": "tk-business-meetings-close-10", "en": "Let's go over the action items.", "az": "Gəlin görüləcək işlərə baxaq.", "level": "B1" },
+        { "id": "tk-business-meetings-close-11", "en": "Who is going to take care of this?", "az": "Bununla kim məşğul olacaq?", "level": "B1" },
+        { "id": "tk-business-meetings-close-12", "en": "I'll send everyone a short summary by email.", "az": "Hamıya e-poçtla qısa xülasə göndərəcəyəm.", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-business-email-request",
+      "titleAz": "E-poçt",
+      "titleEn": "Emails",
+      "descriptionAz": "İş e-poçtunu məqsədinə görə yazanda lazım olur: xahiş, xatırlatma, cavab, təşəkkür, üzr və əlavə fayl.",
+      "phrases": [
+        { "id": "tk-business-email-request-01", "en": "Could you send me the latest version?", "az": "Ən son versiyanı mənə göndərə bilərsən?", "level": "A2" },
+        { "id": "tk-business-email-request-02", "en": "Thank you for your help with this.", "az": "Bu işdə köməyin üçün təşəkkür edirəm.", "level": "A2" },
+        { "id": "tk-business-email-request-03", "en": "Sorry for the late reply.", "az": "Gec cavab verdiyim üçün üzr istəyirəm.", "level": "A2" },
+        { "id": "tk-business-email-request-04", "en": "Let me know if you have any questions.", "az": "Sualın olsa, mənə bildir.", "level": "A2" },
+        { "id": "tk-business-email-request-05", "en": "Best regards,", "az": "Hörmətlə,", "level": "A2", "noteAz": "Britaniyada çox vaxt «Kind regards», ABŞ-da isə sadəcə «Best» yazırlar." },
+        { "id": "tk-business-email-request-06", "en": "I'm writing to follow up on my email from Monday.", "az": "Bazar ertəsi göndərdiyim e-poçtla bağlı yenidən yazıram.", "level": "B1" },
+        { "id": "tk-business-email-request-07", "en": "Just a quick reminder about the invoice.", "az": "Faktura ilə bağlı qısa xatırlatma.", "level": "B1" },
+        { "id": "tk-business-email-request-08", "en": "Thanks for getting back to me.", "az": "Cavab verdiyin üçün sağ ol.", "level": "B1" },
+        { "id": "tk-business-email-request-09", "en": "I'll get back to you by Thursday.", "az": "Cümə axşamına qədər sənə cavab verəcəyəm.", "level": "B1" },
+        { "id": "tk-business-email-request-10", "en": "I've attached the report.", "az": "Hesabatı əlavə etmişəm.", "level": "B1", "noteAz": "Daha rəsmi variant «Please find the report attached.» cümləsidir." },
+        { "id": "tk-business-email-request-11", "en": "Looking forward to hearing from you.", "az": "Cavabını gözləyirəm.", "level": "B1", "noteAz": "«Looking forward to» ifadəsindən sonra feil -ing ilə gəlir: hearing, hear yox." },
+        { "id": "tk-business-email-request-12", "en": "I would be grateful if you could confirm the date.", "az": "Tarixi təsdiqləsəniz, minnətdar olaram.", "level": "B2", "register": "formal" }
+      ]
+    },
+    {
+      "id": "tk-business-calls",
+      "titleAz": "Zənglər",
+      "titleEn": "Phone and video calls",
+      "descriptionAz": "Telefon və video zəngə başlayanda, adı hərf-hərf deyəndə, səs problemi olanda və mikrofon barədə danışanda lazım olur.",
+      "unitIds": ["u-a0-02", "u-a0-05", "u-a1-12"],
+      "phrases": [
+        { "id": "tk-business-calls-01", "en": "You're on mute.", "az": "Mikrofonun bağlıdır.", "level": "A1" },
+        { "id": "tk-business-calls-02", "en": "Hello, this is Kamran speaking.", "az": "Salam, Kamran danışır.", "level": "A2", "noteAz": "Britaniyada «this is Kamran speaking» deyirlər, ABŞ-da isə çox vaxt sadəcə «this is Kamran»." },
+        { "id": "tk-business-calls-03", "en": "I'm calling about the invoice.", "az": "Faktura barədə zəng edirəm.", "level": "A2" },
+        { "id": "tk-business-calls-04", "en": "Could I speak to Ms Taylor, please?", "az": "Teylor xanımla danışa bilərəm, zəhmət olmasa?", "level": "A2", "register": "formal", "noteAz": "ABŞ-da «speak with» da deyilir və «Ms.» nöqtə ilə yazılır." },
+        { "id": "tk-business-calls-05", "en": "Can you hear me?", "az": "Məni eşidirsən?", "level": "A2" },
+        { "id": "tk-business-calls-06", "en": "I can't hear you very well.", "az": "Səni yaxşı eşitmirəm.", "level": "A2" },
+        { "id": "tk-business-calls-07", "en": "Could you speak a bit more slowly?", "az": "Bir az yavaş danışa bilərsən?", "level": "A2" },
+        { "id": "tk-business-calls-08", "en": "Could you spell your last name, please?", "az": "Soyadınızı hərf-hərf deyə bilərsiniz?", "level": "A2", "register": "formal", "noteAz": "ABŞ-da «last name», Britaniyada «surname» daha çox işlənir." },
+        { "id": "tk-business-calls-09", "en": "K as in Kilo, A as in Alpha, M as in Mike.", "az": "K, «Kilo» sözündəki K; A, «Alpha» sözündəki A; M, «Mike» sözündəki M.", "level": "A2", "noteAz": "Z hərfi ABŞ-da «zi», Britaniyada «zed» oxunur." },
+        { "id": "tk-business-calls-10", "en": "You're breaking up.", "az": "Səsin kəsilir.", "level": "B1" },
+        { "id": "tk-business-calls-11", "en": "One moment, please. I'll put you through.", "az": "Bir dəqiqə, zəhmət olmasa. Sizi birləşdirirəm.", "level": "B1", "register": "formal" },
+        { "id": "tk-business-calls-12", "en": "I'll call you back on my mobile.", "az": "Sənə mobildən geri zəng edəcəyəm.", "level": "B1", "noteAz": "ABŞ-da «cell phone» və ya «cell», Britaniyada «mobile» deyirlər." }
+      ]
+    },
+    {
+      "id": "tk-business-presentations",
+      "titleAz": "Təqdimat",
+      "titleEn": "Presentations",
+      "descriptionAz": "Təqdimata başlayanda, hissələr arasında keçid edəndə və suallara cavab verəndə lazım olur.",
+      "phrases": [
+        { "id": "tk-business-presentations-01", "en": "Can everyone see my screen?", "az": "Ekranımı hamı görür?", "level": "A2" },
+        { "id": "tk-business-presentations-02", "en": "Today I'm going to talk about our new app.", "az": "Bu gün yeni tətbiqimiz haqqında danışacağam.", "level": "A2" },
+        { "id": "tk-business-presentations-03", "en": "First, I'll show you the problem.", "az": "Əvvəlcə problemi göstərəcəyəm.", "level": "A2" },
+        { "id": "tk-business-presentations-04", "en": "Let's move on to the next slide.", "az": "Gəlin növbəti slayda keçək.", "level": "A2" },
+        { "id": "tk-business-presentations-05", "en": "That's the end of my presentation. Thank you for listening.", "az": "Təqdimatım bitdi. Diqqətinizə görə təşəkkür edirəm.", "level": "A2", "register": "formal" },
+        { "id": "tk-business-presentations-06", "en": "Does anyone have any questions?", "az": "Sualı olan var?", "level": "A2" },
+        { "id": "tk-business-presentations-07", "en": "I've divided my presentation into three parts.", "az": "Təqdimatı üç hissəyə böldüm.", "level": "B1" },
+        { "id": "tk-business-presentations-08", "en": "As you can see on this slide, sales are growing.", "az": "Slayddan göründüyü kimi, satış artır.", "level": "B1" },
+        { "id": "tk-business-presentations-09", "en": "That brings me to my next point.", "az": "Bununla növbəti məqama keçirəm.", "level": "B1" },
+        { "id": "tk-business-presentations-10", "en": "To sum up, there are three main points to remember.", "az": "Yekun olaraq, yadda saxlamalı üç əsas məqam var.", "level": "B1" },
+        { "id": "tk-business-presentations-11", "en": "Good question. I'll check and get back to you.", "az": "Yaxşı sualdır. Yoxlayıb cavab verəcəyəm.", "level": "B1" },
+        { "id": "tk-business-presentations-12", "en": "I'd like to focus on three key areas.", "az": "Üç əsas istiqamətə diqqət yetirmək istəyirəm.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-business-negotiation",
+      "titleAz": "Danışıqlar",
+      "titleEn": "Negotiation",
+      "descriptionAz": "Qiymət, müddət və şərtlər barədə razılaşmağa çalışanda lazım olur.",
+      "unitIds": ["u-a1-10"],
+      "phrases": [
+        { "id": "tk-business-negotiation-01", "en": "That's too expensive for us.", "az": "Bu, bizim üçün çox bahadır.", "level": "A2" },
+        { "id": "tk-business-negotiation-02", "en": "My rate is fifty dollars an hour.", "az": "Saatlıq qiymətim əlli dollardır.", "level": "A2" },
+        { "id": "tk-business-negotiation-03", "en": "Can you give us a discount?", "az": "Bizə endirim edə bilərsiniz?", "level": "A2", "register": "formal" },
+        { "id": "tk-business-negotiation-04", "en": "Do we have a deal?", "az": "Razılaşdıq?", "level": "A2" },
+        { "id": "tk-business-negotiation-05", "en": "Is that the best price you can offer?", "az": "Bu, təklif edə biləcəyiniz ən yaxşı qiymətdir?", "level": "B1", "register": "formal" },
+        { "id": "tk-business-negotiation-06", "en": "Let's meet in the middle.", "az": "Gəlin orta yol tapaq.", "level": "B1" },
+        { "id": "tk-business-negotiation-07", "en": "We could offer a ten percent discount.", "az": "On faiz endirim təklif edə bilərik.", "level": "B1" },
+        { "id": "tk-business-negotiation-08", "en": "If we sign for a year, can you lower the price?", "az": "Bir illik müqavilə bağlasaq, qiyməti endirə bilərsiniz?", "level": "B1", "register": "formal" },
+        { "id": "tk-business-negotiation-09", "en": "Would you be able to extend the deadline?", "az": "Son tarixi uzada bilərsiniz?", "level": "B1", "register": "formal" },
+        { "id": "tk-business-negotiation-10", "en": "I need to check with my manager first.", "az": "Əvvəlcə rəhbərimlə məsləhətləşməliyəm.", "level": "B1" },
+        { "id": "tk-business-negotiation-11", "en": "Let's put that in writing.", "az": "Bunu yazılı şəkildə təsdiqləyək.", "level": "B1" },
+        { "id": "tk-business-negotiation-12", "en": "We can be flexible on the price, but not on the deadline.", "az": "Qiymətdə güzəştə gedə bilərik, amma son tarixdə yox.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-business-feedback",
+      "titleAz": "Rəy bildirmək və almaq",
+      "titleEn": "Giving and receiving feedback",
+      "descriptionAz": "Həmkarın işi barədə rəy bildirəndə və öz işin barədə rəy alanda lazım olur.",
+      "phrases": [
+        { "id": "tk-business-feedback-01", "en": "Great job!", "az": "Əla iş!", "level": "A2", "register": "informal" },
+        { "id": "tk-business-feedback-02", "en": "I really like your design.", "az": "Dizaynını çox bəyəndim.", "level": "A2" },
+        { "id": "tk-business-feedback-03", "en": "This part is a bit confusing.", "az": "Bu hissə bir az qarışıqdır.", "level": "A2", "noteAz": "Confusing nəyinsə qarışıq olduğunu, confused isə adamın çaşdığını bildirir." },
+        { "id": "tk-business-feedback-04", "en": "Thanks for the feedback.", "az": "Rəyin üçün sağ ol.", "level": "A2", "noteAz": "Feedback sayılmayan isimdir: «a feedback» və «feedbacks» deyilmir." },
+        { "id": "tk-business-feedback-05", "en": "Good point. I'll fix that.", "az": "Düz deyirsən. Bunu düzəldəcəyəm.", "level": "A2" },
+        { "id": "tk-business-feedback-06", "en": "Can I give you some feedback?", "az": "Sənə rəy bildirə bilərəm?", "level": "B1" },
+        { "id": "tk-business-feedback-07", "en": "Your code is clean and easy to read.", "az": "Kodun səliqəlidir və oxumaq asandır.", "level": "B1" },
+        { "id": "tk-business-feedback-08", "en": "One suggestion: let's add more tests.", "az": "Bir təklifim var: gəl daha çox test əlavə edək.", "level": "B1" },
+        { "id": "tk-business-feedback-09", "en": "Could you be more specific?", "az": "Bir az daha konkret deyə bilərsən?", "level": "B1" },
+        { "id": "tk-business-feedback-10", "en": "I'd suggest simplifying this section.", "az": "Bu bölməni sadələşdirməyi məsləhət görürəm.", "level": "B1" },
+        { "id": "tk-business-feedback-11", "en": "It might be worth checking the numbers again.", "az": "Rəqəmləri bir daha yoxlamağa dəyər.", "level": "B2" },
+        { "id": "tk-business-feedback-12", "en": "Overall, it's strong work, but a few things need attention.", "az": "Ümumilikdə, iş güclüdür, amma bir neçə məqama baxmaq lazımdır.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-business-interviews",
+      "titleAz": "İş müsahibəsi",
+      "titleEn": "Job interviews",
+      "descriptionAz": "Müsahibədə özün haqqında danışanda, təcrübəni izah edəndə və sual verəndə lazım olur.",
+      "unitIds": ["u-a1-02", "u-a1-11"],
+      "phrases": [
+        { "id": "tk-business-interviews-01", "en": "Thank you for your time.", "az": "Vaxt ayırdığınız üçün təşəkkür edirəm.", "level": "A2", "register": "formal" },
+        { "id": "tk-business-interviews-02", "en": "Could you repeat the question, please?", "az": "Zəhmət olmasa, sualı təkrar edə bilərsiniz?", "level": "A2", "register": "formal" },
+        { "id": "tk-business-interviews-03", "en": "I have five years of experience as a developer.", "az": "Proqramçı kimi beş illik təcrübəm var.", "level": "A2" },
+        { "id": "tk-business-interviews-04", "en": "I enjoy working in a team.", "az": "Komandada işləməyi sevirəm.", "level": "A2", "noteAz": "ABŞ-da çox vaxt «on a team» deyirlər." },
+        { "id": "tk-business-interviews-05", "en": "Let me tell you a little about myself.", "az": "Özüm haqqında qısaca danışım.", "level": "B1" },
+        { "id": "tk-business-interviews-06", "en": "As you can see on my CV, I've worked on several mobile apps.", "az": "CV-də gördüyünüz kimi, bir neçə mobil tətbiq üzərində işləmişəm.", "level": "B1", "register": "formal", "noteAz": "ABŞ-da CV əvəzinə çox vaxt «résumé» deyirlər." },
+        { "id": "tk-business-interviews-07", "en": "My biggest strength is solving problems.", "az": "Ən güclü tərəfim problemləri həll etməkdir.", "level": "B1" },
+        { "id": "tk-business-interviews-08", "en": "That's a good question. Let me think for a moment.", "az": "Yaxşı sualdır. Bir az düşünüm.", "level": "B1" },
+        { "id": "tk-business-interviews-09", "en": "Sorry, my English isn't perfect, but I'll do my best.", "az": "Bağışlayın, ingilis dilim mükəmməl deyil, amma əlimdən gələni edəcəyəm.", "level": "B1", "register": "formal" },
+        { "id": "tk-business-interviews-10", "en": "Could you tell me more about the team?", "az": "Komanda haqqında bir az daha danışa bilərsiniz?", "level": "B1", "register": "formal" },
+        { "id": "tk-business-interviews-11", "en": "When can I expect to hear from you?", "az": "Cavabı nə vaxt gözləyə bilərəm?", "level": "B1", "register": "formal" },
+        { "id": "tk-business-interviews-12", "en": "I'm looking for a role where I can grow and take on more responsibility.", "az": "İnkişaf edə və daha çox məsuliyyət daşıya biləcəyim vəzifə axtarıram.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-business-trends",
+      "titleAz": "Rəqəmlər və tendensiyalar",
+      "titleEn": "Numbers and trends",
+      "descriptionAz": "Satışı, istifadəçi sayını və qrafiki izah edəndə lazım olur: artım, azalma, faiz və müqayisə.",
+      "unitIds": ["u-a0-05", "u-a1-10"],
+      "phrases": [
+        { "id": "tk-business-trends-01", "en": "Sales went up in March.", "az": "Satış mart ayında artdı.", "level": "A2" },
+        { "id": "tk-business-trends-02", "en": "Prices stayed the same this year.", "az": "Qiymətlər bu il dəyişmədi.", "level": "A2" },
+        { "id": "tk-business-trends-03", "en": "We have about two thousand users.", "az": "Təxminən iki min istifadəçimiz var.", "level": "A2", "noteAz": "Rəqəmdən sonra thousand, hundred və million -s almır: two thousand." },
+        { "id": "tk-business-trends-04", "en": "Sales are up by ten percent.", "az": "Satış on faiz artıb.", "level": "A2" },
+        { "id": "tk-business-trends-05", "en": "Revenue grew by twenty percent last year.", "az": "Gəlir keçən il iyirmi faiz artdı.", "level": "B1" },
+        { "id": "tk-business-trends-06", "en": "Sales fell from eighty thousand to sixty thousand.", "az": "Satış səksən mindən altmış minə düşdü.", "level": "B1" },
+        { "id": "tk-business-trends-07", "en": "Costs dropped by about five percent.", "az": "Xərclər təxminən beş faiz azaldı.", "level": "B1" },
+        { "id": "tk-business-trends-08", "en": "The number of users doubled in six months.", "az": "İstifadəçilərin sayı altı ayda iki qat artdı.", "level": "B1" },
+        { "id": "tk-business-trends-09", "en": "About half of our users are on mobile.", "az": "İstifadəçilərimizin təxminən yarısı mobil cihazdan istifadə edir.", "level": "B1" },
+        { "id": "tk-business-trends-10", "en": "Compared to last year, we've grown by fifteen percent.", "az": "Keçən illə müqayisədə on beş faiz böyümüşük.", "level": "B1", "noteAz": "Fifteen və fifty qarışdırılır: fifTEEN-də vurğu sondadır, FIFty-də əvvəldə." },
+        { "id": "tk-business-trends-11", "en": "Sales peaked in December and then dropped sharply.", "az": "Satış dekabr ayında ən yüksək həddə çatdı, sonra kəskin düşdü.", "level": "B2" },
+        { "id": "tk-business-trends-12", "en": "Sales are expected to rise slightly next quarter.", "az": "Gələn rübdə satışın bir qədər artması gözlənilir.", "level": "B2" }
+      ]
+    },
+    {
+      "id": "tk-business-refusals",
+      "titleAz": "Nəzakətli imtina",
+      "titleEn": "Polite refusals",
+      "descriptionAz": "Dəvəti, xahişi və ya təklifi nəzakətlə rədd edəndə lazım olur.",
+      "unitIds": ["u-a1-09", "u-a1-11"],
+      "phrases": [
+        { "id": "tk-business-refusals-01", "en": "Sorry, I can't make it.", "az": "Bağışla, gələ bilməyəcəyəm.", "level": "A2" },
+        { "id": "tk-business-refusals-02", "en": "I'm busy on Friday.", "az": "Cümə günü məşğulam.", "level": "A2" },
+        { "id": "tk-business-refusals-03", "en": "I'm sorry, but that's not possible.", "az": "Bağışla, amma bu mümkün deyil.", "level": "A2", "noteAz": "Çılpaq «No» və ya «I don't want to» kobud səslənə bilər; qısa üzr və səbəb əlavə et." },
+        { "id": "tk-business-refusals-04", "en": "Let me think about it.", "az": "Bir fikirləşim.", "level": "A2" },
+        { "id": "tk-business-refusals-05", "en": "Can we do it next week instead?", "az": "Bunun əvəzinə gələn həftə edək?", "level": "A2" },
+        { "id": "tk-business-refusals-06", "en": "Unfortunately, I don't have time this week.", "az": "Təəssüf ki, bu həftə vaxtım yoxdur.", "level": "B1" },
+        { "id": "tk-business-refusals-07", "en": "I'd love to, but I already have plans.", "az": "İstərdim, amma artıq planım var.", "level": "B1" },
+        { "id": "tk-business-refusals-08", "en": "I'm afraid I can't help with that.", "az": "Təəssüf ki, bu məsələdə kömək edə bilmərəm.", "level": "B1", "noteAz": "Burada «afraid» qorxu yox, nəzakətli təəssüf bildirir." },
+        { "id": "tk-business-refusals-09", "en": "I don't think that's a good idea.", "az": "Məncə, bu yaxşı fikir deyil.", "level": "B1" },
+        { "id": "tk-business-refusals-10", "en": "Thank you for the offer, but I have to say no.", "az": "Təklifə görə təşəkkür edirəm, amma imtina etməliyəm.", "level": "B1" },
+        { "id": "tk-business-refusals-11", "en": "I'm not able to take on any more work right now.", "az": "Hazırda daha artıq iş götürə bilmirəm.", "level": "B2" },
+        { "id": "tk-business-refusals-12", "en": "Unfortunately, that's outside the scope of this project.", "az": "Təəssüf ki, bu, layihənin çərçivəsindən kənardır.", "level": "B2" }
+      ]
+    }
+  ]
+}

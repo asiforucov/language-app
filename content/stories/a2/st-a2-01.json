@@ -1,0 +1,59 @@
+{
+  "id": "st-a2-01", "level": "A2", "unitId": "u-a2-01", "episode": 1,
+  "titleEn": "Flight to London", "titleAz": "Londona uçuş",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Baku airport, six in the morning; Kamran stands in the check-in hall next to a big suitcase and pats his empty pockets; Leyla smiles at him; Nene stands calmly with her handbag", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Səhər saat altıdır. Bakı hava limanında Kamran böyük çamadanın yanında dayanıb və boş cibini yoxlayır. Leyla ona gülümsəyir, Nənə isə əlində çantası ilə sakitcə dayanıb." },
+      "paragraphs": [
+        { "id": "st-a2-01-p1", "speaker": "narrator", "en": "It was six in the morning. Kamran, Leyla and Nene were at the airport.", "az": "Səhər saat altı idi. Kamran, Leyla və Nənə hava limanında idilər." },
+        { "id": "st-a2-01-p2", "speaker": "kamran", "en": "No! Where is my passport?", "az": "Yox! Pasportum haradadır?" },
+        { "id": "st-a2-01-p3", "speaker": "leyla", "en": "Be polite, Kamran! Say: Could you tell me where my passport is?", "az": "Nəzakətli ol, Kamran! De: «Pasportumun harada olduğunu deyə bilərsən?»" },
+        { "id": "st-a2-01-p4", "speaker": "kamran", "en": "Nene, could you tell me where my passport is?", "az": "Nənə, pasportumun harada olduğunu deyə bilərsən?" },
+        { "id": "st-a2-01-p5", "speaker": "narrator", "en": "Nene smiled. It was in her bag!", "az": "Nənə gülümsədi. Pasport onun çantasında idi!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The check-in desk with a long queue behind Kamran; a big scale next to the desk; Leyla holds the open suitcase with jars of honey on top of the clothes; Nene frowns", "characters": ["kamran", "leyla", "nene"], "mood": "playful", "altAz": "Qeydiyyat masasının arxasında uzun növbə var. Leyla açıq çamadanı tutub: paltarların üstündə bal qabları görünür. Nənə qaşqabaqla baxır." },
+      "paragraphs": [
+        { "id": "st-a2-01-p6", "speaker": "narrator", "en": "The queue at the check-in desk was long.", "az": "Qeydiyyat masasında növbə uzun idi." },
+        { "id": "st-a2-01-p7", "speaker": "kamran", "en": "Good morning! Could I have a window seat, please?", "az": "Sabahınız xeyir! Zəhmət olmasa, pəncərənin yanında yer ala bilərəm?" },
+        { "id": "st-a2-01-p8", "speaker": "narrator", "en": "Then came bad news. The suitcase was three kilos too heavy!", "az": "Sonra pis xəbər gəldi. Çamadan üç kiloqram artıq idi!" },
+        { "id": "st-a2-01-p9", "speaker": "leyla", "en": "Nene packed too much honey!", "az": "Nənə çamadana həddindən çox bal qoyub!" },
+        { "id": "st-a2-01-p10", "speaker": "narrator", "en": "Leyla took the honey. Nene was not happy.", "az": "Leyla balı götürdü. Nənə narazı idi." }
+      ]
+    },
+    {
+      "scene": { "setting": "Next to the desk; Kamran holds his boarding pass; Nene waves a white handkerchief; Leyla holds the honey", "characters": ["kamran", "leyla", "nene"], "mood": "warm", "altAz": "Masanın yanında Kamran minik talonunu tutub. Nənə ağ dəsmalla əl yelləyir, Leyla isə balı saxlayıb." },
+      "paragraphs": [
+        { "id": "st-a2-01-p11", "speaker": "kamran", "en": "Excuse me, could you tell me what time boarding starts?", "az": "Bağışlayın, təyyarəyə minmənin saat neçədə başladığını deyə bilərsiniz?" },
+        { "id": "st-a2-01-p12", "speaker": "narrator", "en": "Kamran got his boarding pass. Boarding was at half past seven, at gate twelve.", "az": "Kamran minik talonunu aldı. Minmə saat yeddi yarımda, 12 nömrəli qapıda idi." },
+        { "id": "st-a2-01-p13", "speaker": "narrator", "en": "It was time to say goodbye. Nene waved and waved.", "az": "Sağollaşmaq vaxtı gəldi. Nənə dayanmadan əl yellədi." },
+        { "id": "st-a2-01-p14", "speaker": "leyla", "en": "Nene says: Call us from London!", "az": "Nənə deyir: Londondan bizə zəng et!" },
+        { "id": "st-a2-01-p15", "speaker": "kamran", "en": "I'm going to call every day!", "az": "Hər gün zəng edəcəyəm!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Security: Kamran stands in his socks and his bag is in a grey tray; later, a big departures screen in the hall; Kamran faces it with his hands together, very politely", "characters": ["kamran"], "mood": "funny", "altAz": "Təhlükəsizlik yoxlamasında Kamran corabla dayanıb, çantası məcməyidədir. Sonra o, böyük gediş tablosunun qarşısında əllərini birləşdirib çox nəzakətlə danışır." },
+      "paragraphs": [
+        { "id": "st-a2-01-p16", "speaker": "narrator", "en": "At security, Kamran took off his jacket and shoes. His bag went in a tray.", "az": "Təhlükəsizlik yoxlamasında Kamran gödəkçəsini və ayaqqabılarını çıxardı. Çantası məcməyiyə qoyuldu." },
+        { "id": "st-a2-01-p17", "speaker": "narrator", "en": "After security, Kamran looked for gate twelve. He stood in front of the departures screen.", "az": "Yoxlamadan sonra Kamran 12 nömrəli qapını axtardı. O, gediş tablosunun qarşısında dayandı." },
+        { "id": "st-a2-01-p18", "speaker": "kamran", "en": "Excuse me, could you tell me where gate twelve is?", "az": "Bağışlayın, 12 nömrəli qapının harada olduğunu deyə bilərsiniz?" },
+        { "id": "st-a2-01-p19", "speaker": "narrator", "en": "The screen did not answer. Then he saw a big sign: Gate 12.", "az": "Tablo cavab vermədi. Sonra böyük bir lövhə gördü: Qapı 12." },
+        { "id": "st-a2-01-p20", "speaker": "narrator", "en": "An announcement said: Passengers for London, please go to gate twelve.", "az": "Elanda deyildi: London reysinin sərnişinləri, zəhmət olmasa, 12 nömrəli qapıya gəlin." }
+      ]
+    },
+    {
+      "scene": { "setting": "On the plane Kamran sits by the window and smiles at the clouds; then the passport control desk in London where a calm officer looks at his passport", "characters": ["kamran"], "mood": "triumphant", "altAz": "Kamran təyyarədə pəncərənin yanında oturub buludlara gülümsəyir. Sonra Londonda pasport nəzarətindədir və sakit əməkdaş onun pasportuna baxır." },
+      "paragraphs": [
+        { "id": "st-a2-01-p21", "speaker": "narrator", "en": "The plane took off. Kamran sat by the window and smiled.", "az": "Təyyarə qalxdı. Kamran pəncərənin yanında oturub gülümsədi." },
+        { "id": "st-a2-01-p22", "speaker": "narrator", "en": "Later, it landed in London. At passport control, the officer asked: Why are you visiting London? How long are you staying?", "az": "Sonra təyyarə Londona endi. Pasport nəzarətində əməkdaş soruşdu: «Londona niyə gəlmisiniz? Nə qədər qalacaqsınız?»" },
+        { "id": "st-a2-01-p23", "speaker": "kamran", "en": "I'm here for work. I'm staying for three months.", "az": "İş üçün gəlmişəm. Üç ay qalacağam." },
+        { "id": "st-a2-01-p24", "speaker": "narrator", "en": "The officer smiled. Kamran was in London!", "az": "Əməkdaş gülümsədi. Kamran Londonda idi!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-01-001", "ex-a2-01-030", "ex-a2-01-031"],
+  "newWordIds": ["w-queue", "w-check-in", "w-seat", "w-heavy", "w-kilo", "w-boarding-pass", "w-gate", "w-security", "w-take-off", "w-tray", "w-departure", "w-board", "w-sign", "w-announcement", "w-passenger", "w-land", "w-passport-control", "w-officer"],
+  "targetForms": ["Could you tell me where my passport is", "Could I have a window seat", "Could you tell me what time boarding starts", "Could you tell me where gate twelve is", "Why are you visiting London", "How long are you staying"]
+}

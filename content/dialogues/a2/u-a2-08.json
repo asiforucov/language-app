@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-08-1", "level": "A2", "unitId": "u-a2-08",
+    "scenarioAz": "Cümə axşamı günortadan sonradır, Orbit Labs ofisidir. Emma sprint hesabatını yazır və Kamrandan tapşırıqların vəziyyətini soruşur.",
+    "scenarioEn": "Thursday afternoon at Orbit Labs. Emma is writing the sprint report and asks Kamran about his tasks.",
+    "setting": "Emma's desk",
+    "lines": [
+      { "id": "dl-a2-08-1-l1", "speaker": "emma", "en": "Kamran, I'm writing the sprint report. Can I ask about your tasks?", "az": "Kamran, sprint hesabatını yazıram. Tapşırıqların barədə soruşa bilərəm?" },
+      { "id": "dl-a2-08-1-l2", "speaker": "kamran", "en": "Sure! Go ahead.", "az": "Əlbəttə! Soruş." },
+      { "id": "dl-a2-08-1-l3", "speaker": "emma", "en": "Have you uploaded the home page yet?", "az": "Ana səhifəni artıq serverə yükləmisən?", "chunkIds": ["ch-have-you-finished-it-yet"] },
+      { "id": "dl-a2-08-1-l4", "speaker": "kamran", "en": "Yes, I've just uploaded it.", "az": "Hə, indicə yükləmişəm.", "chunkIds": ["ch-ive-just-sent-it"] },
+      { "id": "dl-a2-08-1-l5", "speaker": "emma", "en": "And the play button? Is it ready yet?", "az": "Bəs «play» düyməsi? Artıq hazırdır?", "chunkIds": ["ch-is-it-ready-yet"] },
+      { "id": "dl-a2-08-1-l6", "speaker": "kamran", "en": "Not yet. I'm still working on it, but it's almost done.", "az": "Hələ yox. Hələ də üstündə işləyirəm, amma demək olar ki, hazırdır.", "chunkIds": ["ch-not-yet", "ch-im-still-working-on-it", "ch-its-almost-done"] },
+      { "id": "dl-a2-08-1-l7", "speaker": "emma", "en": "Has Marcus reviewed your code yet?", "az": "Marcus kodunu artıq nəzərdən keçirib?" },
+      { "id": "dl-a2-08-1-l8", "speaker": "kamran", "en": "Yes, he has. He's already approved the home page.", "az": "Hə, keçirib. Ana səhifəni artıq təsdiq edib." },
+      { "id": "dl-a2-08-1-l9", "speaker": "emma", "en": "Already? That was fast! I need your update by five o'clock.", "az": "Artıq? Çox tez oldu! Qısa məlumatın saat beşə qədər mənə lazımdır.", "chunkIds": ["ch-already-that-was-fast"] },
+      { "id": "dl-a2-08-1-l10", "speaker": "kamran", "en": "I've already sent it. Check your email!", "az": "Artıq göndərmişəm. E-poçtunu yoxla!", "chunkIds": ["ch-ive-already-finished-it"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-08-2", "level": "A2", "unitId": "u-a2-08",
+    "scenarioAz": "Cümə axşamı səhərdir, ofisin dəhlizidir. Olivia Kamranı saxlayıb gedişatını soruşur. Olivia ilə «siz» deyə danışırıq.",
+    "scenarioEn": "Thursday morning in the office corridor. Olivia stops Kamran and asks about his progress.",
+    "setting": "office corridor",
+    "lines": [
+      { "id": "dl-a2-08-2-l1", "speaker": "olivia", "en": "Good morning, Kamran. Do you have a minute?", "az": "Sabahınız xeyir, Kamran. Bir dəqiqəniz var?" },
+      { "id": "dl-a2-08-2-l2", "speaker": "kamran", "en": "Of course, Olivia. How can I help?", "az": "Əlbəttə, Olivia. Sizə necə kömək edə bilərəm?" },
+      { "id": "dl-a2-08-2-l3", "speaker": "olivia", "en": "I would like to hear about your progress. Have you finished the home page yet?", "az": "Gedişatınız barədə eşitmək istərdim. Ana səhifəni artıq bitirmisiniz?", "chunkIds": ["ch-have-you-finished-it-yet"] },
+      { "id": "dl-a2-08-2-l4", "speaker": "kamran", "en": "Yes, I have. I finished it on Tuesday, and Marcus has already reviewed it.", "az": "Hə, bitirmişəm. Çərşənbə axşamı bitirdim, Marcus da artıq nəzərdən keçirib." },
+      { "id": "dl-a2-08-2-l5", "speaker": "olivia", "en": "Very good. And the play button?", "az": "Çox yaxşı. Bəs «play» düyməsi?" },
+      { "id": "dl-a2-08-2-l6", "speaker": "kamran", "en": "It's almost done. I haven't uploaded it yet.", "az": "Demək olar ki, hazırdır. Hələ serverə yükləməmişəm.", "chunkIds": ["ch-its-almost-done"] },
+      { "id": "dl-a2-08-2-l7", "speaker": "olivia", "en": "Are you stuck, Kamran?", "az": "İlişib qalmısınız, Kamran?", "chunkIds": ["ch-im-stuck-on-this-bug"] },
+      { "id": "dl-a2-08-2-l8", "speaker": "kamran", "en": "No, thank you. I'm on schedule. The deadline is on Friday.", "az": "Yox, sağ olun. Qrafikdən geri qalmamışam. Son tarix cümə günüdür.", "chunkIds": ["ch-the-deadline-is-on-friday"] },
+      { "id": "dl-a2-08-2-l9", "speaker": "olivia", "en": "I am pleased with your progress.", "az": "Gedişatınızdan məmnunam." },
+      { "id": "dl-a2-08-2-l10", "speaker": "kamran", "en": "Thank you very much, Olivia.", "az": "Çox sağ olun, Olivia." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

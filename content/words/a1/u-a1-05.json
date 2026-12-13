@@ -1,0 +1,414 @@
+[
+  {
+    "id": "w-wake-up", "kind": "word", "lemma": "wake up", "pos": "phrasal-verb", "cefr": "A1",
+    "ipa": { "us": "/ˌweɪk ˈʌp/", "uk": "/ˌweɪk ˈʌp/" },
+    "respellAz": { "us": "weyk ˈap" },
+    "forms": { "third": "wakes up", "ing": "waking up", "past": "woke up", "pp": "woken up" },
+    "senses": [
+      { "n": 1, "meaningAz": ["oyanmaq"],
+        "examples": [
+          { "id": "eg-wake-up-1", "en": "I wake up at seven.", "az": "Saat yeddidə oyanıram.", "highlight": "wake up", "cefr": "A1" },
+          { "id": "eg-wake-up-2", "en": "You wake up early, Kamran!", "az": "Sən tezdən oyanırsan, Kamran!", "highlight": "wake up", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["wake up early", "wake up at seven"],
+    "family": ["get up"],
+    "confusableWith": ["w-get-up"],
+    "noteAz": "wake up: gözünü açmaq, hələ yataqda ola bilərsən. Yataqdan qalxmaq isə get up-dır. w «v» deyil: weyk.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-get-up", "kind": "word", "lemma": "get up", "pos": "phrasal-verb", "cefr": "A1",
+    "ipa": { "us": "/ˌɡet ˈʌp/", "uk": "/ˌɡet ˈʌp/" },
+    "respellAz": { "us": "get ˈap" },
+    "forms": { "third": "gets up", "ing": "getting up", "past": "got up", "pp": "got up" },
+    "senses": [
+      { "n": 1, "meaningAz": ["durmaq", "yataqdan qalxmaq"],
+        "examples": [
+          { "id": "eg-get-up-1", "en": "I get up at eight.", "az": "Saat səkkizdə dururam.", "highlight": "get up", "cefr": "A1" },
+          { "id": "eg-get-up-2", "en": "We get up late on Sunday.", "az": "Bazar günü gec dururuq.", "highlight": "get up", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["get up early", "get up late", "get up at seven"],
+    "family": ["wake up"],
+    "confusableWith": ["w-wake-up"],
+    "falseFriend": { "trapAz": "get", "noteAz": "Azərbaycanca «get!» ingiliscə go deməkdir. İngiliscə get başqa sözdür: get up = yataqdan durmaq." },
+    "noteAz": "get up iki sözdən ibarətdir, amma bir feil kimi öyrən: yataqdan durmaq.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-go", "kind": "word", "lemma": "go", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ɡoʊ/", "uk": "/ɡəʊ/" },
+    "respellAz": { "us": "qou" },
+    "forms": { "third": "goes", "ing": "going", "past": "went", "pp": "gone" },
+    "senses": [
+      { "n": 1, "meaningAz": ["getmək"],
+        "examples": [
+          { "id": "eg-go-1", "en": "I go home at six.", "az": "Saat altıda evə gedirəm.", "highlight": "go", "cefr": "A1" },
+          { "id": "eg-go-2", "en": "We go to the park on Sunday.", "az": "Bazar günü parka gedirik.", "highlight": "go", "cefr": "A1" },
+          { "id": "eg-go-3", "en": "I go to bed at ten.", "az": "Saat onda yatıram.", "highlight": "go to bed", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["go home", "go to bed", "go to the office"],
+    "noteAz": "go = getmək. Bir yerə getmək üçün to işlənir: go to bed, go to the park. Ev istisnadır: go home.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-leave", "kind": "word", "lemma": "leave", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/liːv/", "uk": "/liːv/" },
+    "respellAz": { "us": "liiv" },
+    "forms": { "third": "leaves", "ing": "leaving", "past": "left", "pp": "left" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çıxmaq", "tərk etmək"],
+        "examples": [
+          { "id": "eg-leave-1", "en": "I leave home at eight.", "az": "Saat səkkizdə evdən çıxıram.", "highlight": "leave", "cefr": "A1" },
+          { "id": "eg-leave-2", "en": "We leave the office at six.", "az": "Saat altıda ofisdən çıxırıq.", "highlight": "leave", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["leave home", "leave the office", "leave at eight"],
+    "noteAz": "leave «liiv» oxunur (uzun ii). «Evdən çıxıram» = I leave home. from yazılmır.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-arrive", "kind": "word", "lemma": "arrive", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/əˈraɪv/", "uk": "/əˈraɪv/" },
+    "respellAz": { "us": "ıˈrayv" },
+    "forms": { "third": "arrives", "ing": "arriving", "past": "arrived", "pp": "arrived" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çatmaq", "gəlib çatmaq"],
+        "examples": [
+          { "id": "eg-arrive-1", "en": "I arrive at the office at nine.", "az": "Saat doqquzda ofisə çatıram.", "highlight": "arrive", "cefr": "A1" },
+          { "id": "eg-arrive-2", "en": "We arrive at the airport at ten.", "az": "Saat onda hava limanına çatırıq.", "highlight": "arrive", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["arrive at the office", "arrive at nine", "arrive at the airport"],
+    "noteAz": "«Ofisə çatıram» = I arrive at the office. arrive to deyilmir: at işlənir.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-start", "kind": "word", "lemma": "start", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/stɑːrt/", "uk": "/stɑːt/" },
+    "respellAz": { "us": "staart", "uk": "staat" },
+    "forms": { "third": "starts", "ing": "starting", "past": "started", "pp": "started" },
+    "senses": [
+      { "n": 1, "meaningAz": ["başlamaq"],
+        "examples": [
+          { "id": "eg-start-1", "en": "I start at nine.", "az": "Saat doqquzda başlayıram.", "highlight": "start", "cefr": "A1" },
+          { "id": "eg-start-2", "en": "We start at half past nine.", "az": "Doqquz yarımda başlayırıq.", "highlight": "start", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["start at nine", "start early"],
+    "antonyms": ["finish"],
+    "cognate": "true",
+    "noteAz": "Azərbaycanca «start» sözü ilə eynidir, oxunuşu staart. Əksi finish.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-finish", "kind": "word", "lemma": "finish", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈfɪnɪʃ/", "uk": "/ˈfɪnɪʃ/" },
+    "respellAz": { "us": "ˈfiniş" },
+    "forms": { "third": "finishes", "ing": "finishing", "past": "finished", "pp": "finished" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bitirmək", "bitmək"],
+        "examples": [
+          { "id": "eg-finish-1", "en": "I finish at six.", "az": "Saat altıda bitirirəm.", "highlight": "finish", "cefr": "A1" },
+          { "id": "eg-finish-2", "en": "We finish at five on Friday.", "az": "Cümə günü beşdə bitiririk.", "highlight": "finish", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["finish at six", "finish early"],
+    "antonyms": ["start"],
+    "cognate": "partial",
+    "noteAz": "«finiş» idmanda xəttə çatmaqdır. İngiliscə finish ümumiyyətlə bitirmək deməkdir: I finish at six.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sleep", "kind": "word", "lemma": "sleep", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/sliːp/", "uk": "/sliːp/" },
+    "respellAz": { "us": "sliip" },
+    "forms": { "third": "sleeps", "ing": "sleeping", "past": "slept", "pp": "slept" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yatmaq", "yuxulamaq"],
+        "examples": [
+          { "id": "eg-sleep-1", "en": "I sleep at night.", "az": "Gecələr yatıram.", "highlight": "sleep", "cefr": "A1" },
+          { "id": "eg-sleep-2", "en": "I don't sleep in the afternoon.", "az": "Günortadan sonra yatmıram.", "highlight": "sleep", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["sleep at night", "sleep late"],
+    "noteAz": "sleep uzun ii ilə deyilir: sliip. Qısa «slip» başqa sözdür.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-then", "kind": "word", "lemma": "then", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ðen/", "uk": "/ðen/" },
+    "respellAz": { "us": "ðen" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sonra", "daha sonra"],
+        "examples": [
+          { "id": "eg-then-1", "en": "I get up, then I have breakfast.", "az": "Dururam, sonra səhər yeməyi yeyirəm.", "highlight": "then", "cefr": "A1" },
+          { "id": "eg-then-2", "en": "I finish at six. Then I go home.", "az": "Saat altıda bitirirəm. Sonra evə gedirəm.", "highlight": "Then", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["and then", "then I go"],
+    "noteAz": "then «sonra» deməkdir. İlk səs ð-dir: dil dişlərin arasındadır və səs titrəyir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-breakfast", "kind": "word", "lemma": "breakfast", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈbrekfəst/", "uk": "/ˈbrekfəst/" },
+    "respellAz": { "us": "ˈbrekfıst" },
+    "forms": { "plural": "breakfasts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səhər yeməyi"],
+        "examples": [
+          { "id": "eg-breakfast-1", "en": "I have breakfast at eight.", "az": "Saat səkkizdə səhər yeməyi yeyirəm.", "highlight": "breakfast", "cefr": "A1" },
+          { "id": "eg-breakfast-2", "en": "Breakfast is in the kitchen.", "az": "Səhər yeməyi mətbəxdədir.", "highlight": "Breakfast", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["have breakfast", "breakfast at eight"],
+    "family": ["lunch", "dinner"],
+    "noteAz": "break-fast «breyk» kimi deyil, ˈbrekfıst oxunur: e qısadır. have breakfast = səhər yeməyi yemək.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lunch", "kind": "word", "lemma": "lunch", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/lʌntʃ/", "uk": "/lʌntʃ/" },
+    "respellAz": { "us": "lanç" },
+    "forms": { "plural": "lunches" },
+    "senses": [
+      { "n": 1, "meaningAz": ["nahar", "günorta yeməyi"],
+        "examples": [
+          { "id": "eg-lunch-1", "en": "I have lunch at one.", "az": "Saat birdə nahar edirəm.", "highlight": "lunch", "cefr": "A1" },
+          { "id": "eg-lunch-2", "en": "We have lunch at home on Sunday.", "az": "Bazar günü evdə nahar edirik.", "highlight": "lunch", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["have lunch", "lunch at one", "time for lunch"],
+    "family": ["breakfast", "dinner"],
+    "noteAz": "lunch «lanç» oxunur: u səsi «a» kimidir. have lunch = nahar etmək.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dinner", "kind": "word", "lemma": "dinner", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈdɪnər/", "uk": "/ˈdɪnə/" },
+    "respellAz": { "us": "ˈdinır", "uk": "ˈdinı" },
+    "forms": { "plural": "dinners" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şam yeməyi"],
+        "examples": [
+          { "id": "eg-dinner-1", "en": "We have dinner at seven.", "az": "Saat yeddidə şam yeməyi yeyirik.", "highlight": "dinner", "cefr": "A1" },
+          { "id": "eg-dinner-2", "en": "Dinner is on the table.", "az": "Şam yeməyi masanın üstündədir.", "highlight": "Dinner", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["have dinner", "dinner at seven", "time for dinner"],
+    "family": ["breakfast", "lunch"],
+    "noteAz": "dinner axşamın əsas yeməyidir. İki n var: dinner. have dinner = şam yeməyi yemək.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-drink", "kind": "word", "lemma": "drink", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/drɪŋk/", "uk": "/drɪŋk/" },
+    "respellAz": { "us": "driŋk" },
+    "forms": { "third": "drinks", "ing": "drinking", "past": "drank", "pp": "drunk" },
+    "senses": [
+      { "n": 1, "meaningAz": ["içmək"],
+        "examples": [
+          { "id": "eg-drink-1", "en": "I drink coffee every morning.", "az": "Hər səhər qəhvə içirəm.", "highlight": "drink", "cefr": "A1" },
+          { "id": "eg-drink-2", "en": "You drink coffee at night!", "az": "Sən gecələr qəhvə içirsən!", "highlight": "drink", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["drink coffee", "drink water"],
+    "noteAz": "drink: sondakı nk «ŋk» kimi oxunur: driŋk. I drink coffee = qəhvə içirəm.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wash", "kind": "word", "lemma": "wash", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/wɑːʃ/", "uk": "/wɒʃ/" },
+    "respellAz": { "us": "waaş", "uk": "woş" },
+    "forms": { "third": "washes", "ing": "washing", "past": "washed", "pp": "washed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yumaq"],
+        "examples": [
+          { "id": "eg-wash-1", "en": "I wash the cups after dinner.", "az": "Şam yeməyindən sonra fincanları yuyuram.", "highlight": "wash", "cefr": "A1" },
+          { "id": "eg-wash-2", "en": "I wash my glasses.", "az": "Eynəyimi yuyuram.", "highlight": "wash", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["wash the cups", "wash my glasses"],
+    "noteAz": "w «v» deyil: dodaqları yuvarla, waaş de. Sondakı sh «ş» səsidir.",
+    "themes": ["daily", "home"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-shower", "kind": "word", "lemma": "shower", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈʃaʊər/", "uk": "/ˈʃaʊə/" },
+    "respellAz": { "us": "ˈşauır", "uk": "ˈşauı" },
+    "forms": { "plural": "showers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["duş"],
+        "usukNote": "Britaniyada çox vaxt have a shower deyilir.",
+        "examples": [
+          { "id": "eg-shower-1", "en": "I take a shower before breakfast.", "az": "Səhər yeməyindən əvvəl duş qəbul edirəm.", "highlight": "shower", "cefr": "A1" },
+          { "id": "eg-shower-2", "en": "There is a shower in the bathroom.", "az": "Hamamda duş var.", "highlight": "shower", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["take a shower", "have a shower"],
+    "image": { "kind": "emoji", "value": "1f6bf", "altAz": "duş" },
+    "noteAz": "«Duş qəbul etmək» = take a shower. Burada «qəbul etmək» ingiliscə take olur.",
+    "themes": ["daily", "home"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-routine", "kind": "word", "lemma": "routine", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ruːˈtiːn/", "uk": "/ruːˈtiːn/" },
+    "respellAz": { "us": "ruuˈtiin" },
+    "forms": { "plural": "routines" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gündəlik rejim", "rutin"],
+        "examples": [
+          { "id": "eg-routine-1", "en": "This is my morning routine.", "az": "Bu, mənim səhər rejimimdir.", "highlight": "routine", "cefr": "A1" },
+          { "id": "eg-routine-2", "en": "We have a good routine.", "az": "Bizim yaxşı rejimimiz var.", "highlight": "routine", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["morning routine", "daily routine", "good routine"],
+    "cognate": "true",
+    "noteAz": "«rutin» kimidir, amma vurğu ikinci hecadadır: ru-TIIN. Hər gün təkrarlanan qayda deməkdir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-alarm", "kind": "word", "lemma": "alarm", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/əˈlɑːrm/", "uk": "/əˈlɑːm/" },
+    "respellAz": { "us": "ıˈlaarm", "uk": "ıˈlaam" },
+    "forms": { "plural": "alarms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["zəngli saat", "siqnal"],
+        "examples": [
+          { "id": "eg-alarm-1", "en": "My alarm is at seven.", "az": "Zəngli saatım yeddiyə qurulub.", "highlight": "alarm", "cefr": "A1" },
+          { "id": "eg-alarm-2", "en": "The alarm is next to the bed.", "az": "Zəngli saat çarpayının yanındadır.", "highlight": "alarm", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["my alarm", "alarm at seven"],
+    "image": { "kind": "emoji", "value": "23f0", "altAz": "zəngli saat" },
+    "cognate": "partial",
+    "noteAz": "Vurğu ikinci hecadadır: a-LARM. Telefondakı oyatma siqnalı da alarm-dır.",
+    "themes": ["daily", "home"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-afternoon", "kind": "word", "lemma": "afternoon", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˌæftərˈnuːn/", "uk": "/ˌɑːftəˈnuːn/" },
+    "respellAz": { "us": "əftırˈnuun", "uk": "aaftıˈnuun" },
+    "forms": { "plural": "afternoons" },
+    "senses": [
+      { "n": 1, "meaningAz": ["günortadan sonra"],
+        "examples": [
+          { "id": "eg-afternoon-1", "en": "I have coffee in the afternoon.", "az": "Günortadan sonra qəhvə içirəm.", "highlight": "afternoon", "cefr": "A1" },
+          { "id": "eg-afternoon-2", "en": "It's three o'clock in the afternoon.", "az": "Günortadan sonra saat üçdür.", "highlight": "afternoon", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the afternoon", "good afternoon"],
+    "family": ["morning", "evening", "night"],
+    "noteAz": "Səhər, günortadan sonra, axşam: in the morning / afternoon / evening. Gecə üçün isə at night deyilir.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-early", "kind": "word", "lemma": "early", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈɜːrli/", "uk": "/ˈɜːli/" },
+    "respellAz": { "us": "ˈörli", "uk": "ˈöli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tez", "tezdən"],
+        "examples": [
+          { "id": "eg-early-1", "en": "I get up early.", "az": "Tezdən dururam.", "highlight": "early", "cefr": "A1" },
+          { "id": "eg-early-2", "en": "It's too early!", "az": "Çox tezdir!", "highlight": "early", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["get up early", "too early", "early in the morning"],
+    "antonyms": ["late"],
+    "noteAz": "early: ˈörli oxunur. «ea» burada «ö» səsidir. Əksi late.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-late", "kind": "word", "lemma": "late", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/leɪt/", "uk": "/leɪt/" },
+    "respellAz": { "us": "leyt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gec", "gecikmiş"],
+        "examples": [
+          { "id": "eg-late-1", "en": "I go to bed late.", "az": "Gec yatıram.", "highlight": "late", "cefr": "A1" },
+          { "id": "eg-late-2", "en": "Sorry, I'm late!", "az": "Bağışla, gecikdim!", "highlight": "late", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["go to bed late", "I'm late", "too late"],
+    "antonyms": ["early"],
+    "noteAz": "late «gec» və «gecikmiş» deməkdir: I'm late = gecikmişəm. Əksi early.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tired", "kind": "word", "lemma": "tired", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈtaɪərd/", "uk": "/ˈtaɪəd/" },
+    "respellAz": { "us": "ˈtayırd", "uk": "ˈtayıd" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yorğun"],
+        "examples": [
+          { "id": "eg-tired-1", "en": "I'm tired.", "az": "Yorğunam.", "highlight": "tired", "cefr": "A1" },
+          { "id": "eg-tired-2", "en": "You are tired. Go to bed!", "az": "Yorğunsan. Get yat!", "highlight": "tired", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["I'm tired", "very tired"],
+    "noteAz": "tired: ˈtayırd, iki hecalıdır. «Yorğunam» = I'm tired. I tired deyilmir, am lazımdır.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hungry", "kind": "word", "lemma": "hungry", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ˈhʌŋɡri/", "uk": "/ˈhʌŋɡri/" },
+    "respellAz": { "us": "ˈhaŋqri" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ac"],
+        "examples": [
+          { "id": "eg-hungry-1", "en": "I'm hungry!", "az": "Acam!", "highlight": "hungry", "cefr": "A1" },
+          { "id": "eg-hungry-2", "en": "We are hungry. It's time for lunch!", "az": "Acıq. Nahar vaxtıdır!", "highlight": "hungry", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["I'm hungry", "very hungry"],
+    "noteAz": "hungry: ˈhaŋqri. «Acam» = I'm hungry. I hungry deyilmir, am lazımdır.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-05",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  }
+]

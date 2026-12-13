@@ -1,0 +1,64 @@
+{
+  "id": "st-a2-10", "level": "A2", "unitId": "u-a2-10", "episode": 10,
+  "titleEn": "Leave It to Me", "titleAz": "Bunu mənə burax",
+  "characters": ["narrator", "kamran", "marcus", "emma", "olivia"],
+  "pages": [
+    {
+      "scene": { "setting": "The Orbit Labs office at six o'clock on Wednesday evening; gray clouds outside the big window; Kamran puts on his jacket, Marcus holds his headphones, and Emma sits at her desk with a very long list on her screen", "characters": ["kamran", "marcus", "emma"], "mood": "calm", "altAz": "Çərşənbə günü axşam saat altıda Orbit Labs ofisidir. Böyük pəncərənin arxasında boz buludlar var. Kamran gödəkçəsini geyinir, Marcus qulaqlığını əlində tutub, Emma isə ekranında çox uzun siyahı olan masasının arxasında oturub." },
+      "paragraphs": [
+        { "id": "st-a2-10-p1", "speaker": "narrator", "en": "It's six o'clock on Wednesday. The office is quiet.", "az": "Çərşənbə günü, saat altıdır. Ofis sakitdir." },
+        { "id": "st-a2-10-p2", "speaker": "kamran", "en": "I'm going to call Leyla at seven.", "az": "Saat yeddidə Leylaya zəng edəcəyəm." },
+        { "id": "st-a2-10-p3", "speaker": "marcus", "en": "And I'm going to play a new game tonight.", "az": "Mən isə bu axşam yeni oyun oynayacağam." },
+        { "id": "st-a2-10-p4", "speaker": "marcus", "en": "Look at those clouds. It's going to rain!", "az": "Bu buludlara bax. Yağış yağacaq!" },
+        { "id": "st-a2-10-p5", "speaker": "kamran", "en": "Then I'll take my umbrella.", "az": "Onda çətirimi götürərəm." },
+        { "id": "st-a2-10-p6", "speaker": "narrator", "en": "But Emma is at her desk. Her list is very long.", "az": "Emma isə masasının arxasındadır. Siyahısı çox uzundur." }
+      ]
+    },
+    {
+      "scene": { "setting": "Emma's desk: the screen shows the new Tempo feature and a long list; Emma rubs her eyes; Kamran and Marcus stand behind her with their jackets on; a calendar on the wall has tomorrow circled in red", "characters": ["emma", "kamran", "marcus"], "mood": "serious", "altAz": "Emmanın masasıdır. Ekranda Tempo tətbiqinin yeni funksiyası və uzun siyahı görünür. Emma gözlərini ovuşdurur. Kamran və Marcus gödəkçələrini geyinmiş halda onun arxasında dayanıblar. Divardakı təqvimdə sabahın tarixi qırmızı ilə dairəyə alınıb." },
+      "paragraphs": [
+        { "id": "st-a2-10-p7", "speaker": "emma", "en": "Tomorrow at nine, Olivia is going to see the new feature.", "az": "Sabah saat doqquzda Olivia yeni funksiyaya baxacaq." },
+        { "id": "st-a2-10-p8", "speaker": "emma", "en": "But it has three bugs, and I have one evening.", "az": "Amma onda üç xəta var, mənim isə bir axşamım var." },
+        { "id": "st-a2-10-p9", "speaker": "marcus", "en": "Three bugs? You're going to be here all night, Emma.", "az": "Üç xəta? Emma, bütün gecəni burada olacaqsan." },
+        { "id": "st-a2-10-p10", "speaker": "kamran", "en": "I'll help you, Emma.", "az": "Emma, sənə kömək edərəm." },
+        { "id": "st-a2-10-p11", "speaker": "emma", "en": "But you have a plan. You're going to call Leyla.", "az": "Amma sənin planın var. Leylaya zəng edəcəksən." },
+        { "id": "st-a2-10-p12", "speaker": "kamran", "en": "I'll call her later. She'll understand.", "az": "Ona sonra zəng edərəm. O, başa düşər." },
+        { "id": "st-a2-10-p13", "speaker": "marcus", "en": "OK, I'll stay too. And I'll order pizza!", "az": "Yaxşı, mən də qalaram. Pitsa da sifariş verərəm!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Eight o'clock: three laptops open on one long desk, a pizza box with one slice left, and a big screen that is completely white; Marcus eats pizza, Kamran types fast, and Emma checks her list", "characters": ["marcus", "emma", "kamran"], "mood": "tense", "altAz": "Saat səkkizdir. Uzun masanın üstündə üç noutbuk açıqdır, pitsa qutusunda bir dilim qalıb. Böyük ekran tamamilə ağdır. Marcus pitsa yeyir, Kamran sürətlə yazır, Emma isə siyahısını yoxlayır." },
+      "paragraphs": [
+        { "id": "st-a2-10-p14", "speaker": "narrator", "en": "The pizza comes at eight. Marcus eats two slices.", "az": "Pitsa saat səkkizdə gəlir. Marcus iki dilim yeyir." },
+        { "id": "st-a2-10-p15", "speaker": "marcus", "en": "This bug is easy. It won't take long.", "az": "Bu xəta asandır. Çox çəkməz." },
+        { "id": "st-a2-10-p16", "speaker": "emma", "en": "It will probably take two hours.", "az": "Çox güman ki, iki saat çəkəcək." },
+        { "id": "st-a2-10-p17", "speaker": "narrator", "en": "Then the app crashes. The screen is white.", "az": "Sonra tətbiq çökür. Ekran ağdır." },
+        { "id": "st-a2-10-p18", "speaker": "kamran", "en": "Leave it to me. I'll fix it.", "az": "Bunu mənə burax. Mən düzəldərəm." }
+      ]
+    },
+    {
+      "scene": { "setting": "Ten o'clock: the big screen shows the finished feature; the pizza box is empty; Emma holds her notebook and smiles, Marcus laughs, and Kamran leans back in his chair, very tired", "characters": ["emma", "marcus", "kamran"], "mood": "warm", "altAz": "Saat onadır. Böyük ekranda hazır funksiya görünür, pitsa qutusu boşdur. Emma dəftərini tutub gülümsəyir, Marcus gülür, Kamran isə çox yorğun halda kresloya söykənib." },
+      "paragraphs": [
+        { "id": "st-a2-10-p19", "speaker": "narrator", "en": "At ten o'clock, the feature works. There are no bugs!", "az": "Saat onda funksiya işləyir. Heç bir xəta yoxdur!" },
+        { "id": "st-a2-10-p20", "speaker": "emma", "en": "Thank you both. I promise I won't forget this.", "az": "İkinizə də təşəkkür edirəm. Söz verirəm, bunu unutmayacağam." },
+        { "id": "st-a2-10-p21", "speaker": "marcus", "en": "Will you write a list about it?", "az": "Bu barədə siyahı yazacaqsan?" },
+        { "id": "st-a2-10-p22", "speaker": "emma", "en": "Of course. One: Kamran. Two: Marcus. Three: pizza.", "az": "Əlbəttə. Bir: Kamran. İki: Marcus. Üç: pitsa." },
+        { "id": "st-a2-10-p23", "speaker": "narrator", "en": "Kamran laughs. He is tired, but he is happy.", "az": "Kamran gülür. O, yorğundur, amma xoşbəxtdir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Thursday, nine o'clock, a glass meeting room; Olivia in a dark suit stands in front of the big screen with the new feature on it; Emma, Marcus and Kamran stand behind her with tired faces, and Marcus already has his coat on", "characters": ["olivia", "emma", "marcus", "kamran"], "mood": "funny", "altAz": "Cümə axşamı səhər saat doqquzdur, şüşə iclas otağıdır. Tünd kostyumlu Olivia böyük ekranın qarşısında dayanıb, ekranda yeni funksiya görünür. Emma, Marcus və Kamran yorğun üzlə onun arxasındadırlar, Marcusun isə artıq paltosu əynindədir." },
+      "paragraphs": [
+        { "id": "st-a2-10-p24", "speaker": "narrator", "en": "It's Thursday, nine o'clock. Olivia looks at the new feature.", "az": "Cümə axşamıdır, saat doqquzdur. Olivia yeni funksiyaya baxır." },
+        { "id": "st-a2-10-p25", "speaker": "olivia", "en": "It works. I think this will be our best work.", "az": "İşləyir. Məncə, bu bizim ən yaxşı işimiz olacaq." },
+        { "id": "st-a2-10-p26", "speaker": "olivia", "en": "Thank you. You will all go home early today.", "az": "Təşəkkür edirəm. Bu gün hamınız evə tez gedəcəksiniz." },
+        { "id": "st-a2-10-p27", "speaker": "marcus", "en": "Great! I'll go home now.", "az": "Əla! Onda mən indi evə gedirəm." },
+        { "id": "st-a2-10-p28", "speaker": "olivia", "en": "It is nine o'clock in the morning, Marcus.", "az": "Marcus, indi səhər saat doqquzdur." },
+        { "id": "st-a2-10-p29", "speaker": "narrator", "en": "Everyone laughs. Olivia smiles too.", "az": "Hamı gülür. Olivia da gülümsəyir." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-10-001", "ex-a2-10-031"],
+  "newWordIds": ["w-cloud", "w-slice", "w-probably", "w-crash", "w-promise"],
+  "targetForms": ["I'm going to call Leyla at seven", "It's going to rain", "Then I'll take my umbrella", "I'll help you", "You're going to be here all night", "I'll order pizza", "It won't take long", "It will probably take two hours", "Leave it to me. I'll fix it", "I promise I won't forget this", "I think this will be our best work", "You will all go home early today"]
+}

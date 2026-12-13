@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-12-1", "level": "A2", "unitId": "u-a2-12",
+    "scenarioAz": "Çərşənbə axşamı səhər, Kamranın otağıdır. Kamran hələ də xəstədir və Oliviaya zəng edir. Olivia ilə «siz» deyə danışırıq.",
+    "scenarioEn": "Tuesday morning in Kamran's room. Kamran is still ill and calls Olivia.",
+    "setting": "phone call",
+    "lines": [
+      { "id": "dl-a2-12-1-l1", "speaker": "kamran", "en": "Good morning, Olivia. I'm sorry, but I'm still ill.", "az": "Sabahınız xeyir, Olivia. Bağışlayın, amma hələ də xəstəyəm." },
+      { "id": "dl-a2-12-1-l2", "speaker": "olivia", "en": "I am sorry to hear that. What is the matter?", "az": "Bunu eşitdiyimə təəssüf edirəm. Nə olub?" },
+      { "id": "dl-a2-12-1-l3", "speaker": "kamran", "en": "I've got a fever and a sore throat. I can't come to work today.", "az": "Qızdırmam var, boğazım da ağrıyır. Bu gün işə gələ bilmirəm.", "chunkIds": ["ch-i-cant-come-to-work-today"] },
+      { "id": "dl-a2-12-1-l4", "speaker": "olivia", "en": "I understand. Do you need a doctor?", "az": "Başa düşürəm. Sizə həkim lazımdır?" },
+      { "id": "dl-a2-12-1-l5", "speaker": "kamran", "en": "No, thank you. I went to the pharmacy yesterday.", "az": "Yox, sağ olun. Dünən aptekə getdim." },
+      { "id": "dl-a2-12-1-l6", "speaker": "olivia", "en": "Good. You should rest and drink water.", "az": "Yaxşı. Dincəlməli və su içməlisiniz." },
+      { "id": "dl-a2-12-1-l7", "speaker": "kamran", "en": "Thank you. I'll send Emma a message about my tasks.", "az": "Sağ olun. Tapşırıqlarım barədə Emmaya mesaj göndərərəm." },
+      { "id": "dl-a2-12-1-l8", "speaker": "olivia", "en": "Thank you. The sprint can wait. You should not work today.", "az": "Təşəkkür edirəm. Sprint gözləyə bilər. Bu gün işləməməlisiniz." },
+      { "id": "dl-a2-12-1-l9", "speaker": "kamran", "en": "That's very kind of you, Olivia.", "az": "Çox mehribansınız, Olivia.", "chunkIds": ["ch-thats-very-kind-of-you"] },
+      { "id": "dl-a2-12-1-l10", "speaker": "olivia", "en": "Get well soon, Kamran.", "az": "Tez sağalın, Kamran.", "chunkIds": ["ch-get-well-soon"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-12-2", "level": "A2", "unitId": "u-a2-12",
+    "scenarioAz": "Bazar ertəsi saat on birdir, telefon zəngidir. Kamran aptekə getməzdən əvvəl Hannahla məşq edir. Hannah əczaçının rolunu oynayır, ona görə «siz» deyirik.",
+    "scenarioEn": "Monday at eleven, on the phone. Before going to the pharmacy, Kamran practices with Hannah. She plays the pharmacist.",
+    "setting": "pharmacy role-play",
+    "lines": [
+      { "id": "dl-a2-12-2-l1", "speaker": "hannah", "en": "Good morning! How can I help you?", "az": "Sabahınız xeyir! Sizə necə kömək edə bilərəm?" },
+      { "id": "dl-a2-12-2-l2", "speaker": "kamran", "en": "Good morning. I've got a sore throat and a cough.", "az": "Sabahınız xeyir. Boğazım ağrıyır, öskürəyim də var.", "chunkIds": ["ch-ive-got-a-headache"] },
+      { "id": "dl-a2-12-2-l3", "speaker": "hannah", "en": "I'm sorry to hear that. Do you have a fever?", "az": "Bunu eşitdiyimə üzüldüm. Qızdırmanız var?" },
+      { "id": "dl-a2-12-2-l4", "speaker": "kamran", "en": "Yes, I do. Do you have anything for a cough?", "az": "Hə, var. Öskürək üçün dərmanınız var?", "chunkIds": ["ch-do-you-have-anything-for-a-cough"] },
+      { "id": "dl-a2-12-2-l5", "speaker": "hannah", "en": "Yes. This is good for a cough. Are you allergic to any medicine?", "az": "Hə. Bu, öskürək üçün yaxşıdır. Hər hansı bir dərmana allergiyanız var?" },
+      { "id": "dl-a2-12-2-l6", "speaker": "kamran", "en": "No, I'm not. How many times a day should I take it?", "az": "Yox, yoxdur. Bunu gündə neçə dəfə içməliyəm?", "chunkIds": ["ch-how-many-times-a-day-should-i-take-it"] },
+      { "id": "dl-a2-12-2-l7", "speaker": "hannah", "en": "Take one tablet three times a day, after meals.", "az": "Gündə üç dəfə, yeməkdən sonra bir həb qəbul edin.", "chunkIds": ["ch-take-one-tablet-three-times-a-day"] },
+      { "id": "dl-a2-12-2-l8", "speaker": "kamran", "en": "Should I stay at home?", "az": "Evdə qalmalıyam?" },
+      { "id": "dl-a2-12-2-l9", "speaker": "hannah", "en": "Yes, you should rest and drink water.", "az": "Hə, dincəlməli və su içməlisiniz." },
+      { "id": "dl-a2-12-2-l10", "speaker": "kamran", "en": "Thank you very much. That's very helpful.", "az": "Çox sağ olun. Bu, çox faydalıdır." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-20-1", "level": "A1", "unitId": "u-a1-20",
+    "scenarioAz": "Video zəng. Hannah Kamrana qısa suallar verir.",
+    "scenarioEn": "Video call. Hannah asks Kamran a few quick questions.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-20-1-l1", "speaker": "hannah", "en": "Hi, Kamran! Tell me about yourself.", "az": "Salam, Kamran! Mənə özün haqqında danış.", "chunkIds": ["ch-tell-me-about-yourself"] },
+      { "id": "dl-a1-20-1-l2", "speaker": "kamran", "en": "I'm Kamran. I'm twenty-four, and I'm a developer.", "az": "Mən Kamranam. İyirmi dörd yaşındayam və proqramçıyam." },
+      { "id": "dl-a1-20-1-l3", "speaker": "hannah", "en": "Where do you live?", "az": "Harada yaşayırsan?", "chunkIds": ["ch-where-do-you-live"] },
+      { "id": "dl-a1-20-1-l4", "speaker": "kamran", "en": "I live in Baku with my family.", "az": "Ailəmlə Bakıda yaşayıram.", "chunkIds": ["ch-i-live-in-baku"] },
+      { "id": "dl-a1-20-1-l5", "speaker": "hannah", "en": "Why do you want to work with us?", "az": "Niyə bizimlə işləmək istəyirsən?", "chunkIds": ["ch-why-do-you-want-to-work-with-us"] },
+      { "id": "dl-a1-20-1-l6", "speaker": "kamran", "en": "Because I love music. And Tempo is a great idea!", "az": "Çünki musiqini sevirəm. Həm də Tempo əla ideyadır!" },
+      { "id": "dl-a1-20-1-l7", "speaker": "hannah", "en": "When can you start?", "az": "Nə vaxt başlaya bilərsən?", "chunkIds": ["ch-when-can-you-start"] },
+      { "id": "dl-a1-20-1-l8", "speaker": "kamran", "en": "Next month! But Nene is going to pack tonight!", "az": "Gələn ay! Amma Nənə bu axşam çamadanı yığacaq!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-20-2", "level": "A1", "unitId": "u-a1-20",
+    "scenarioAz": "Axşam, evdə. Leyla Kamranın hisslərini soruşur.",
+    "scenarioEn": "Evening at home. Leyla asks Kamran how he feels.",
+    "setting": "living room",
+    "lines": [
+      { "id": "dl-a1-20-2-l1", "speaker": "leyla", "en": "Kamran, are you happy or nervous?", "az": "Kamran, sevinirsən, yoxsa həyəcanlanırsan?" },
+      { "id": "dl-a1-20-2-l2", "speaker": "kamran", "en": "I'm happy and nervous!", "az": "Həm sevinirəm, həm də həyəcanlanıram!" },
+      { "id": "dl-a1-20-2-l3", "speaker": "leyla", "en": "Why are you nervous?", "az": "Niyə həyəcanlanırsan?" },
+      { "id": "dl-a1-20-2-l4", "speaker": "kamran", "en": "Because my English isn't very good.", "az": "Çünki ingiliscəm çox yaxşı deyil.", "chunkIds": ["ch-im-learning-english-because"] },
+      { "id": "dl-a1-20-2-l5", "speaker": "leyla", "en": "You learn fast, so you can do it!", "az": "Sən tez öyrənirsən, ona görə də bacararsan!", "chunkIds": ["ch-so-i-play-the-guitar"] },
+      { "id": "dl-a1-20-2-l6", "speaker": "kamran", "en": "Thanks, Leyla. I'm nervous, but I'm ready!", "az": "Sağ ol, Leyla. Həyəcanlıyam, amma hazıram!", "chunkIds": ["ch-my-english-isnt-very-good"] },
+      { "id": "dl-a1-20-2-l7", "speaker": "leyla", "en": "Good! When are you going to tell Nene?", "az": "Yaxşı! Nənəyə nə vaxt deyəcəksən?" },
+      { "id": "dl-a1-20-2-l8", "speaker": "kamran", "en": "Nene knows! She has the suitcase!", "az": "Nənə bilir! Çamadan onun əlindədir!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

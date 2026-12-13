@@ -1,0 +1,42 @@
+{
+  "id": "st-a0-06", "level": "A0", "unitId": "u-a0-06", "episode": 6,
+  "titleEn": "Labels at home", "titleAz": "Evdə etiketlər",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's living room in Baku, evening; Kamran holds a pen and a pile of paper labels, the first label is already on the door", "characters": ["kamran"], "mood": "playful", "altAz": "Axşam, Kamranın qonaq otağı. Kamranın əlində qələm və bir dəstə kağız etiket var. İlk etiket artıq qapıdadır." },
+      "paragraphs": [
+        { "id": "st-a0-06-p1", "speaker": "kamran", "en": "I have a pen.", "az": "Mənim qələmim var." },
+        { "id": "st-a0-06-p2", "speaker": "kamran", "en": "This is a door.", "az": "Bu, qapıdır." },
+        { "id": "st-a0-06-p3", "speaker": "kamran", "en": "This is a window.", "az": "Bu, pəncərədir." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Leyla walks in with her phone and points at the sofa; Kamran grins and holds up a new label", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Leyla telefonla içəri girir və divanı göstərir. Kamran gülümsəyir və yeni etiketi qaldırır." },
+      "paragraphs": [
+        { "id": "st-a0-06-p4", "speaker": "leyla", "en": "What is it?", "az": "Bu nədir?" },
+        { "id": "st-a0-06-p5", "speaker": "kamran", "en": "It's a sofa!", "az": "Bu, divandır!" },
+        { "id": "st-a0-06-p6", "speaker": "leyla", "en": "And that?", "az": "Bəs o?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran sticks a label on the table; two chairs stand beside it and Leyla counts them with her finger", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Kamran masaya etiket yapışdırır. Masanın yanında iki stul var. Leyla onları barmağı ilə sayır." },
+      "paragraphs": [
+        { "id": "st-a0-06-p7", "speaker": "kamran", "en": "That is a table.", "az": "O, masadır." },
+        { "id": "st-a0-06-p8", "speaker": "leyla", "en": "One chair. Two chairs.", "az": "Bir stul. İki stul." },
+        { "id": "st-a0-06-p9", "speaker": "kamran", "en": "Two chairs!", "az": "İki stul!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room, labels on everything; Nene brings tea on a tray, looks at the labels and smiles; Kamran stands proud, Leyla laughs", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Evdə hər şeyin üstündə etiket var. Nənə çay gətirir, etiketlərə baxır və gülümsəyir. Kamran qürurla dayanıb, Leyla gülür." },
+      "paragraphs": [
+        { "id": "st-a0-06-p10", "speaker": "kamran", "en": "I know ten words!", "az": "Mən on söz bilirəm!" },
+        { "id": "st-a0-06-p11", "speaker": "leyla", "en": "Very good!", "az": "Çox yaxşı!" },
+        { "id": "st-a0-06-p12", "speaker": "narrator", "en": "Door. Window. Sofa. Two chairs.", "az": "Qapı. Pəncərə. Divan. İki stul." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a0-06-001", "ex-a0-06-026", "ex-a0-06-027"],
+  "newWordIds": ["w-pen", "w-door", "w-window", "w-sofa", "w-table", "w-chair"],
+  "targetForms": ["This is a …", "It's a …", "What is it?", "Two chairs", "I have …"]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "g-a1-there-is-are",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "There is / There are: «var» və «yoxdur»",
+  "titleEn": "There is / There are",
+  "summaryAz": "Azərbaycanca «var» və «yoxdur» nəyinsə harada olduğunu deyir. İngiliscədə bunun üçün There is / There are işlənir və cümlə There ilə başlayır.",
+  "discovery": {
+    "examples": [
+      { "en": "There is a phone on the desk.", "az": "İş masasının üstündə telefon var.", "highlight": ["There is"] },
+      { "en": "There are two chairs in the room.", "az": "Otaqda iki stul var.", "highlight": ["There are"] },
+      { "en": "There isn't a key in the bag.", "az": "Çantada açar yoxdur.", "highlight": ["There isn't"] },
+      { "en": "Is there a sofa in the living room?", "az": "Qonaq otağında divan varmı?", "highlight": ["Is there"] }
+    ],
+    "questionAz": "Azərbaycanca «var», «yoxdur», «varmı?» cümlənin sonundadır. İngiliscə cümlələrdə bu mənanı verən sözlər haradadır və nə ilə dəyişir?",
+    "answerAz": "Cümlənin əvvəlində: There is (bir əşya), There are (iki və çox), There isn't (yoxdur). Sualda is, there-dən əvvələ keçir: Is there…? Azərbaycanca «var» dəyişmir, ingiliscədə is / are dəyişir."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "**There is** və **There are** nəyinsə harada olduğunu deyir. Azərbaycanca «var» sondadır: «Otaqda stul var». İngiliscədə cümlə **There** ilə başlayır: **There is a chair in the room.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Bir əşya: **There is** a sofa. (is + a / an)",
+        "İki və ya çox əşya: **There are** two sofas. (are + -s)",
+        "Yoxdur: **There isn't** a sofa. Çoxluqda: **There are no** sofas."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Sual: **is** / **are** cümlənin əvvəlinə keçir. **Is there** a sofa? **Are there** two sofas? Qısa cavab: **Yes, there is.** / **No, there isn't.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Danışıqda **There's** deyirik: **There's a phone on the desk.** Çoxluqda isə adətən **There are** deyilir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «var» həm sahib olmaq, həm də harada olduğunu deyir. «Məndə telefon var» = **I have a phone.** «Masanın üstündə telefon var» = **There is a phone on the table.** İkincidə have işlətmə."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Sayı yoxla: **There is two chairs** deyilmir. İki stul çoxluqdur: **There are two chairs.** Azərbaycanca «iki stul» tək qalır, ingiliscədə isə are və -s lazımdır."
+    },
+    {
+      "kind": "example",
+      "en": "Is there a sofa in the living room? Yes, there is.",
+      "az": "Qonaq otağında divan varmı? Bəli, var.",
+      "highlight": "Yes, there is"
+    }
+  ],
+  "forms": {
+    "caption": "There is / There are",
+    "columns": ["", "Təsdiq", "İnkar", "Sual", "Qısa cavab"],
+    "rows": [
+      ["bir əşya", "There is a sofa.", "There isn't a sofa.", "Is there a sofa?", "Yes, there is. / No, there isn't."],
+      ["iki və çox", "There are two sofas.", "There are no sofas.", "Are there two sofas?", "Yes, there are. / No, there aren't."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Masanın üstündə telefon var.",
+      "en": "There is a phone on the table.",
+      "noteAz": "«var» sondadır, ingiliscədə There is əvvələ keçir. Yer isə sonda gəlir: on the table."
+    },
+    {
+      "az": "Otaqda iki stul var.",
+      "en": "There are two chairs in the room.",
+      "noteAz": "Azərbaycanca «var» sayından asılı deyil. İngiliscədə iki stul ilə are lazımdır."
+    },
+    {
+      "az": "Çantada açar yoxdur.",
+      "en": "There isn't a key in the bag.",
+      "noteAz": "«yoxdur» → There isn't. İsim yenə a ilə gəlir: a key."
+    },
+    {
+      "az": "Məndə telefon var.",
+      "en": "I have a phone.",
+      "noteAz": "Sahib olmaq üçün I have işlənir, There is yox. There is yalnız yerdən danışanda işlənir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Is a phone on the table?",
+      "right": "Is there a phone on the table?",
+      "whyAz": "there buraxılıb. «Varmı?» sualı ingiliscədə Is there ilə başlayır.",
+      "tag": "have-there"
+    },
+    {
+      "wrong": "There is two chairs.",
+      "right": "There are two chairs.",
+      "whyAz": "İki stul çoxluqdur, ona görə are lazımdır.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "In the room have a sofa.",
+      "right": "There is a sofa in the room.",
+      "whyAz": "Azərbaycanca «var» həmişə have deyil. Nəyinsə harada olduğunu There is deyir.",
+      "tag": "have-there"
+    },
+    {
+      "wrong": "There not a key in the bag.",
+      "right": "There isn't a key in the bag.",
+      "whyAz": "İnkar üçün is-dən sonra not lazımdır: There isn't.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "There are two chair in the room.",
+      "right": "There are two chairs in the room.",
+      "whyAz": "Rəqəmdən sonra isim çoxluqda yazılır. Azərbaycanca «iki stul» tək qalır, ingiliscədə isə -s lazımdır.",
+      "tag": "plural"
+    },
+    {
+      "wrong": "Are there a sofa?",
+      "right": "Is there a sofa?",
+      "whyAz": "Bir əşya üçün is işlənir.",
+      "tag": "agreement"
+    }
+  ],
+  "related": ["g-a1-prepositions-place", "g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a1-04-013",
+    "ex-a1-04-014",
+    "ex-a1-04-015",
+    "ex-a1-04-017",
+    "ex-a1-04-018"
+  ],
+  "taughtIn": ["u-a1-04"]
+}

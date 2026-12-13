@@ -1,0 +1,433 @@
+[
+  {
+    "id": "w-plan", "kind": "word", "lemma": "plan", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/plæn/", "uk": "/plæn/" },
+    "respellAz": { "us": "plən" },
+    "forms": { "plural": "plans" },
+    "senses": [
+      { "n": 1, "meaningAz": ["plan"],
+        "examples": [
+          { "id": "eg-plan-1", "en": "Do you have a plan for tomorrow?", "az": "Sabah üçün planın var?", "highlight": "plan", "cefr": "A1" },
+          { "id": "eg-plan-2", "en": "Leyla has a big plan for the summer.", "az": "Leylanın yay üçün böyük planı var.", "highlight": "plan", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good plan", "a big plan", "plans for the weekend"],
+    "cognate": "true",
+    "noteAz": "Azərbaycanca da «plan» deyirik. İngiliscədə cəm forması çox işlənir: What are your plans?",
+    "themes": ["daily", "travel"],
+    "confusableWith": ["w-plane"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-idea", "kind": "word", "lemma": "idea", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/aɪˈdiːə/", "uk": "/aɪˈdɪə/" },
+    "respellAz": { "us": "ayˈdiiı", "uk": "ayˈdiə" },
+    "forms": { "plural": "ideas" },
+    "senses": [
+      { "n": 1, "meaningAz": ["fikir", "ideya"],
+        "examples": [
+          { "id": "eg-idea-1", "en": "That's a good idea!", "az": "Yaxşı fikirdir!", "highlight": "idea", "cefr": "A1" },
+          { "id": "eg-idea-2", "en": "I have an idea for the weekend.", "az": "Həftə sonu üçün bir fikrim var.", "highlight": "idea", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a good idea", "a great idea", "an idea for the weekend"],
+    "cognate": "partial",
+    "noteAz": "«an idea» yazırıq, «a idea» yox: söz saitlə başlayır. Vurğu ikinci hecadadır: ai-DI-ə.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tomorrow", "kind": "word", "lemma": "tomorrow", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/təˈmɑːroʊ/", "uk": "/təˈmɒrəʊ/" },
+    "respellAz": { "us": "tıˈmaarou", "uk": "tıˈmorou" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sabah"],
+        "examples": [
+          { "id": "eg-tomorrow-1", "en": "See you tomorrow!", "az": "Sabah görüşərik!", "highlight": "tomorrow", "cefr": "A1" },
+          { "id": "eg-tomorrow-2", "en": "We have a meeting tomorrow at ten.", "az": "Sabah saat onda iclasımız var.", "highlight": "tomorrow", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["see you tomorrow", "tomorrow morning", "tomorrow night"],
+    "cognate": "false",
+    "noteAz": "Yazılış: bir m, iki r. Azərbaycanca «sabah» = tomorrow, «səhər» = morning.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tonight", "kind": "word", "lemma": "tonight", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/təˈnaɪt/", "uk": "/təˈnaɪt/" },
+    "respellAz": { "us": "tıˈnayt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bu axşam", "bu gecə"],
+        "examples": [
+          { "id": "eg-tonight-1", "en": "We have a concert tonight.", "az": "Bu axşam konsertimiz var.", "highlight": "tonight", "cefr": "A1" },
+          { "id": "eg-tonight-2", "en": "Are you free tonight?", "az": "Bu axşam vaxtın var?", "highlight": "tonight", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["tonight at eight", "free tonight", "see you tonight"],
+    "cognate": "false",
+    "noteAz": "tonight sözündən əvvəl in, on, at yazılmır. Vurğu ikinci hecadadır: to-NIGHT.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-soon", "kind": "word", "lemma": "soon", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/suːn/", "uk": "/suːn/" },
+    "respellAz": { "us": "suun" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tezliklə", "bir azdan"],
+        "examples": [
+          { "id": "eg-soon-1", "en": "See you soon!", "az": "Tezliklə görüşərik!", "highlight": "soon", "cefr": "A1" },
+          { "id": "eg-soon-2", "en": "The meeting starts soon.", "az": "İclas tezliklə başlayır.", "highlight": "soon", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["see you soon", "very soon", "start soon"],
+    "cognate": "false",
+    "noteAz": "soon çox keçmədən deməkdir. Sürət üçün isə fast deyilir: a fast train.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-maybe", "kind": "word", "lemma": "maybe", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/ˈmeɪbi/", "uk": "/ˈmeɪbi/" },
+    "respellAz": { "us": "ˈmeybi" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bəlkə"],
+        "examples": [
+          { "id": "eg-maybe-1", "en": "Maybe Leyla is at the studio.", "az": "Bəlkə Leyla studiyadadır.", "highlight": "Maybe", "cefr": "A1" },
+          { "id": "eg-maybe-2", "en": "Maybe tomorrow, maybe next week.", "az": "Bəlkə sabah, bəlkə gələn həftə.", "highlight": "Maybe", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["maybe tomorrow", "maybe next week", "maybe not"],
+    "cognate": "false",
+    "noteAz": "maybe bir sözdür və «bəlkə» deməkdir. Əmin olmadığın planı göstərir: Maybe next week.",
+    "themes": ["daily"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-prepare", "kind": "word", "lemma": "prepare", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/prɪˈpɛr/", "uk": "/prɪˈpeə/" },
+    "respellAz": { "us": "priˈper", "uk": "priˈpeə" },
+    "forms": { "third": "prepares", "ing": "preparing", "past": "prepared", "pp": "prepared" },
+    "senses": [
+      { "n": 1, "meaningAz": ["hazırlaşmaq", "hazırlamaq"],
+        "examples": [
+          { "id": "eg-prepare-1", "en": "Kamran prepares for the interview.", "az": "Kamran müsahibəyə hazırlaşır.", "highlight": "prepares", "cefr": "A1" },
+          { "id": "eg-prepare-2", "en": "Nene prepares tea and bread.", "az": "Nənə çay və çörək hazırlayır.", "highlight": "prepares", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["prepare for an interview", "prepare for the trip", "prepare dinner"],
+    "cognate": "false",
+    "noteAz": "prepare for + isim: prepare for the interview. Vurğu ikinci hecadadır: pre-PARE.",
+    "themes": ["daily", "business"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-practice", "kind": "word", "lemma": "practice", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈpræktɪs/", "uk": "/ˈpræktɪs/" },
+    "respellAz": { "us": "ˈprəktis" },
+    "forms": { "third": "practices", "ing": "practicing", "past": "practiced", "pp": "practiced" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məşq etmək"],
+        "examples": [
+          { "id": "eg-practice-1", "en": "I practice English every day.", "az": "Hər gün ingiliscə məşq edirəm.", "highlight": "practice", "cefr": "A1" },
+          { "id": "eg-practice-2", "en": "Leyla practices the piano at night.", "az": "Leyla gecələr pianoda məşq edir.", "highlight": "practices", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["practice English", "practice the piano", "practice every day"],
+    "cognate": "partial",
+    "noteAz": "Amerikada feil də, isim də «practice» yazılır. Britaniyada feil «practise» olur.",
+    "themes": ["daily", "study"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-save", "kind": "word", "lemma": "save", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/seɪv/", "uk": "/seɪv/" },
+    "respellAz": { "us": "seyv" },
+    "forms": { "third": "saves", "ing": "saving", "past": "saved", "pp": "saved" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pul yığmaq", "qənaət etmək"],
+        "examples": [
+          { "id": "eg-save-1", "en": "I save money every month.", "az": "Hər ay pul yığıram.", "highlight": "save", "cefr": "A1" },
+          { "id": "eg-save-2", "en": "Kamran saves ten manat a week.", "az": "Kamran həftədə on manat yığır.", "highlight": "saves", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["yadda saxlamaq"],
+        "examples": [
+          { "id": "eg-save-3", "en": "Save the file, please.", "az": "Faylı yadda saxla, zəhmət olmasa.", "highlight": "Save", "cefr": "A1" },
+          { "id": "eg-save-4", "en": "Please save your work.", "az": "Zəhmət olmasa, işini yadda saxla.", "highlight": "save", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["save money", "save a file", "save your work"],
+    "cognate": "false",
+    "noteAz": "save pulu da, faylı da «saxlayır»: save money, save a file. Sonda e var: save, saved.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-excited", "kind": "word", "lemma": "excited", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/ɪkˈsaɪtɪd/", "uk": "/ɪkˈsaɪtɪd/" },
+    "respellAz": { "us": "ikˈsaytid" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həvəsli", "sevincək"],
+        "examples": [
+          { "id": "eg-excited-1", "en": "I'm excited about the concert.", "az": "Konsertə çox həvəsliyəm.", "highlight": "excited", "cefr": "A1" },
+          { "id": "eg-excited-2", "en": "Leyla is very excited today.", "az": "Leyla bu gün çox sevincəkdir.", "highlight": "excited", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["excited about the trip", "very excited", "really excited"],
+    "cognate": "false",
+    "noteAz": "excited xoş həyəcandır, nervous isə narahatlıqdır. Vurğu ikinci hecadadır: ex-CI-ted.",
+    "themes": ["people", "daily"],
+    "confusableWith": ["w-nervous"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pack", "kind": "word", "lemma": "pack", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/pæk/", "uk": "/pæk/" },
+    "respellAz": { "us": "pək" },
+    "forms": { "third": "packs", "ing": "packing", "past": "packed", "pp": "packed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çamadanı yığmaq", "çantaya yığmaq"],
+        "examples": [
+          { "id": "eg-pack-1", "en": "I pack my bag at night.", "az": "Çantamı gecə yığıram.", "highlight": "pack", "cefr": "A1" },
+          { "id": "eg-pack-2", "en": "Nene packs tea and bread for Kamran.", "az": "Nənə Kamran üçün çay və çörək yığır.", "highlight": "packs", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["pack a suitcase", "pack a bag", "pack tonight"],
+    "cognate": "false",
+    "noteAz": "pack a suitcase = çamadanı yığmaq. Sonda -ck yazılır: pack, packed.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-suitcase", "kind": "word", "lemma": "suitcase", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈsuːtkeɪs/", "uk": "/ˈsuːtkeɪs/" },
+    "respellAz": { "us": "ˈsuutkeys" },
+    "forms": { "plural": "suitcases" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çamadan"],
+        "examples": [
+          { "id": "eg-suitcase-1", "en": "Nene has a big suitcase.", "az": "Nənənin böyük çamadanı var.", "highlight": "suitcase", "cefr": "A1" },
+          { "id": "eg-suitcase-2", "en": "My suitcase is red.", "az": "Çamadanım qırmızıdır.", "highlight": "suitcase", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a big suitcase", "a small suitcase", "pack a suitcase"],
+    "image": { "kind": "emoji", "value": "1f9f3", "altAz": "çamadan" },
+    "cognate": "false",
+    "noteAz": "suit (kostyum) + case (qutu): əvvəl kostyum daşımaq üçün olub. Vurğu birinci hecadadır: SUIT-case.",
+    "themes": ["travel"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-plane", "kind": "word", "lemma": "plane", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/pleɪn/", "uk": "/pleɪn/" },
+    "respellAz": { "us": "pleyn" },
+    "forms": { "plural": "planes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təyyarə"],
+        "examples": [
+          { "id": "eg-plane-1", "en": "The plane is big.", "az": "Təyyarə böyükdür.", "highlight": "plane", "cefr": "A1" },
+          { "id": "eg-plane-2", "en": "The plane is late today.", "az": "Təyyarə bu gün gecikir.", "highlight": "plane", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["by plane", "a small plane", "the plane is late"],
+    "image": { "kind": "emoji", "value": "2708", "altAz": "təyyarə" },
+    "cognate": "false",
+    "noteAz": "plane «pleyn», plan isə «plən» səslənir. Uzun «ey» ilə qısa «ə» fərqini dinlə.",
+    "themes": ["travel"],
+    "confusableWith": ["w-plan"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-train", "kind": "word", "lemma": "train", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/treɪn/", "uk": "/treɪn/" },
+    "respellAz": { "us": "treyn" },
+    "forms": { "plural": "trains" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qatar"],
+        "examples": [
+          { "id": "eg-train-1", "en": "I take the train to work.", "az": "İşə qatarla gedirəm.", "highlight": "train", "cefr": "A1" },
+          { "id": "eg-train-2", "en": "The train is very fast.", "az": "Qatar çox sürətlidir.", "highlight": "train", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["take the train", "by train", "a fast train"],
+    "image": { "kind": "emoji", "value": "1f686", "altAz": "qatar" },
+    "cognate": "false",
+    "noteAz": "by train, by bus: «by» sözündən sonra the yazmırıq. take the train isə the ilə işlənir.",
+    "themes": ["travel"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-mountain", "kind": "word", "lemma": "mountain", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmaʊntən/", "uk": "/ˈmaʊntɪn/" },
+    "respellAz": { "us": "ˈmauntın", "uk": "ˈmauntin" },
+    "forms": { "plural": "mountains" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dağ"],
+        "examples": [
+          { "id": "eg-mountain-1", "en": "It is cold in the mountains.", "az": "Dağlarda soyuqdur.", "highlight": "mountains", "cefr": "A1" },
+          { "id": "eg-mountain-2", "en": "Kamran loves the mountains in summer.", "az": "Kamran yayda dağları sevir.", "highlight": "mountains", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["in the mountains", "a high mountain", "mountain air"],
+    "image": { "kind": "emoji", "value": "26f0", "altAz": "dağ" },
+    "cognate": "false",
+    "noteAz": "mountain sonda «tın» kimi oxunur: «ˈmauntın». Yazılışda sonluq -ain qalır.",
+    "themes": ["nature", "travel"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-island", "kind": "word", "lemma": "island", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈaɪlənd/", "uk": "/ˈaɪlənd/" },
+    "respellAz": { "us": "ˈaylınd" },
+    "forms": { "plural": "islands" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ada"],
+        "examples": [
+          { "id": "eg-island-1", "en": "The island is small.", "az": "Ada kiçikdir.", "highlight": "island", "cefr": "A1" },
+          { "id": "eg-island-2", "en": "We stay on an island in summer.", "az": "Yayda adada qalırıq.", "highlight": "island", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a small island", "on an island", "an island in the sea"],
+    "image": { "kind": "emoji", "value": "1f3dd", "altAz": "ada: palma ağacı və qum" },
+    "cognate": "false",
+    "noteAz": "island sözündə s yazılır, amma oxunmur: «ˈaylınd». «ilend» demə.",
+    "themes": ["nature", "travel"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-trip", "kind": "word", "lemma": "trip", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/trɪp/", "uk": "/trɪp/" },
+    "respellAz": { "us": "trip" },
+    "forms": { "plural": "trips" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səfər", "gəzinti"],
+        "examples": [
+          { "id": "eg-trip-1", "en": "Kamran has a trip to Ganja.", "az": "Kamranın Gəncəyə səfəri var.", "highlight": "trip", "cefr": "A1" },
+          { "id": "eg-trip-2", "en": "The trip is three days long.", "az": "Səfər üç gün çəkir.", "highlight": "trip", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a short trip", "a trip to Ganja", "a good trip"],
+    "cognate": "false",
+    "noteAz": "trip isimdir: a trip. travel isə əsasən feildir. «a travel» demirik.",
+    "themes": ["travel"],
+    "confusableWith": ["w-travel"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-travel", "kind": "word", "lemma": "travel", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/ˈtrævəl/", "uk": "/ˈtrævəl/" },
+    "respellAz": { "us": "ˈtrəvıl" },
+    "forms": { "third": "travels", "ing": "traveling", "past": "traveled", "pp": "traveled" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səyahət etmək"],
+        "examples": [
+          { "id": "eg-travel-1", "en": "I love traveling in summer.", "az": "Yayda səyahət etməyi sevirəm.", "highlight": "traveling", "cefr": "A1" },
+          { "id": "eg-travel-2", "en": "Leyla travels with her guitar.", "az": "Leyla gitarası ilə səyahət edir.", "highlight": "travels", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["travel by train", "travel abroad", "travel alone"],
+    "cognate": "false",
+    "noteAz": "Amerikada traveling, traveled (bir l) yazılır. Britaniyada travelling (iki l).",
+    "themes": ["travel"],
+    "confusableWith": ["w-trip"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-vacation", "kind": "word", "lemma": "vacation", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/veɪˈkeɪʃən/", "uk": "/vəˈkeɪʃən/" },
+    "respellAz": { "us": "veyˈkeyşın", "uk": "vıˈkeyşın" },
+    "forms": { "plural": "vacations" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tətil", "məzuniyyət"],
+        "examples": [
+          { "id": "eg-vacation-1", "en": "Kamran is on vacation.", "az": "Kamran tətildədir.", "highlight": "vacation", "cefr": "A1" },
+          { "id": "eg-vacation-2", "en": "We have a vacation in July.", "az": "İyulda tətilimiz var.", "highlight": "vacation", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["on vacation", "a summer vacation", "a long vacation"],
+    "cognate": "false",
+    "noteAz": "Amerikada vacation, Britaniyada holiday deyirlər. on vacation = tətildə.",
+    "themes": ["travel"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-flight", "kind": "word", "lemma": "flight", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/flaɪt/", "uk": "/flaɪt/" },
+    "respellAz": { "us": "flayt" },
+    "forms": { "plural": "flights" },
+    "senses": [
+      { "n": 1, "meaningAz": ["uçuş", "reys"],
+        "examples": [
+          { "id": "eg-flight-1", "en": "The flight is at nine.", "az": "Uçuş saat doqquzdadır.", "highlight": "flight", "cefr": "A1" },
+          { "id": "eg-flight-2", "en": "Kamran has a flight to London.", "az": "Kamranın Londona uçuşu var.", "highlight": "flight", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a flight to London", "a long flight", "a good flight"],
+    "cognate": "false",
+    "noteAz": "flight uçuşdur: a flight to Baku. «Uçmaq» feili isə fly sözüdür.",
+    "themes": ["travel"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-abroad", "kind": "word", "lemma": "abroad", "pos": "adv", "cefr": "A1",
+    "ipa": { "us": "/əˈbrɔːd/", "uk": "/əˈbrɔːd/" },
+    "respellAz": { "us": "ıˈbrood" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xaricdə", "xaricə"],
+        "examples": [
+          { "id": "eg-abroad-1", "en": "My uncle works abroad.", "az": "Dayım xaricdə işləyir.", "highlight": "abroad", "cefr": "A1" },
+          { "id": "eg-abroad-2", "en": "Is Leyla going abroad next year?", "az": "Leyla gələn il xaricə gedəcək?", "highlight": "abroad", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["go abroad", "work abroad", "study abroad"],
+    "cognate": "false",
+    "noteAz": "abroad sözündən əvvəl to yazılmır: go abroad, «go to abroad» yox.",
+    "themes": ["travel"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-market", "kind": "word", "lemma": "market", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmɑːrkɪt/", "uk": "/ˈmɑːkɪt/" },
+    "respellAz": { "us": "ˈmaarkit", "uk": "ˈmaakit" },
+    "forms": { "plural": "markets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bazar", "açıq bazar"],
+        "examples": [
+          { "id": "eg-market-1", "en": "We visit a market on Saturday.", "az": "Şənbə günü bazara gedirik.", "highlight": "market", "cefr": "A1" },
+          { "id": "eg-market-2", "en": "The market is open today.", "az": "Bazar bu gün açıqdır.", "highlight": "market", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a market in the city", "an open market", "go to the market"],
+    "cognate": "partial",
+    "falseFriend": {
+      "trapAz": "Azərbaycanca «market» ərzaq mağazasıdır.",
+      "noteAz": "İngiliscə market açıq bazar və ya alış-veriş yeridir: Camden Market kimi. Ərzaq mağazasına başqa söz deyilir."
+    },
+    "noteAz": "market açıq bazardır, ərzaq mağazası deyil. Camden Market buna bir nümunədir.",
+    "themes": ["travel", "money"],
+    "introducedIn": "u-a1-19",
+    "sources": [{ "source": "NGSL" }, { "source": "AUTHORED" }]
+  }
+]

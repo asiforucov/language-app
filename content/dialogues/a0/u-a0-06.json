@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a0-06-1", "level": "A0", "unitId": "u-a0-06",
+    "scenarioAz": "Səhər, evdən çıxmazdan əvvəl. Leyla Kamranın əşyalarını yoxlayır.",
+    "scenarioEn": "Morning, before leaving the house. Leyla checks Kamran's things.",
+    "setting": "hall at home, morning",
+    "lines": [
+      { "id": "dl-a0-06-1-l1", "speaker": "leyla", "en": "Is this your bag?", "az": "Bu sənin çantandır?", "chunkIds": ["ch-is-this-your"] },
+      { "id": "dl-a0-06-1-l2", "speaker": "kamran", "en": "Yes, it is!", "az": "Bəli!", "chunkIds": ["ch-yes-it-is"] },
+      { "id": "dl-a0-06-1-l3", "speaker": "leyla", "en": "And your keys?", "az": "Bəs açarların?" },
+      { "id": "dl-a0-06-1-l4", "speaker": "kamran", "en": "I have two keys.", "az": "Mənim iki açarım var.", "chunkIds": ["ch-i-have-two-keys"] },
+      { "id": "dl-a0-06-1-l5", "speaker": "leyla", "en": "Is this your umbrella?", "az": "Bu sənin çətirindir?", "chunkIds": ["ch-is-this-your"] },
+      { "id": "dl-a0-06-1-l6", "speaker": "kamran", "en": "No, it isn't.", "az": "Xeyr, deyil.", "chunkIds": ["ch-no-it-isnt"] },
+      { "id": "dl-a0-06-1-l7", "speaker": "leyla", "en": "It's my umbrella!", "az": "Bu, mənim çətirimdir!" },
+      { "id": "dl-a0-06-1-l8", "speaker": "kamran", "en": "Open the door, please.", "az": "Zəhmət olmasa, qapını aç.", "chunkIds": ["ch-open-the-door"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a0-06-2", "level": "A0", "unitId": "u-a0-06",
+    "scenarioAz": "Səhər, ofisdə. Kamran Leylaya iş masasını göstərir.",
+    "scenarioEn": "Morning at the office. Kamran shows Leyla his desk.",
+    "setting": "office, morning",
+    "lines": [
+      { "id": "dl-a0-06-2-l1", "speaker": "leyla", "en": "Is this your desk?", "az": "Bu sənin iş masandır?", "chunkIds": ["ch-is-this-your"] },
+      { "id": "dl-a0-06-2-l2", "speaker": "kamran", "en": "Yes, it is! This is my desk.", "az": "Bəli! Bu, mənim iş masamdır.", "chunkIds": ["ch-yes-it-is", "ch-this-is-my"] },
+      { "id": "dl-a0-06-2-l3", "speaker": "leyla", "en": "What is it?", "az": "Bu nədir?", "chunkIds": ["ch-what-is-it"] },
+      { "id": "dl-a0-06-2-l4", "speaker": "kamran", "en": "It's a printer.", "az": "Bu, printerdir.", "chunkIds": ["ch-its-a"] },
+      { "id": "dl-a0-06-2-l5", "speaker": "leyla", "en": "And that?", "az": "Bəs o?" },
+      { "id": "dl-a0-06-2-l6", "speaker": "kamran", "en": "That is my keyboard. I have two keyboards.", "az": "O, mənim klaviaturamdır. Mənim iki klaviaturam var.", "chunkIds": ["ch-i-have-two-keys"] },
+      { "id": "dl-a0-06-2-l7", "speaker": "leyla", "en": "Two keyboards?", "az": "İki klaviatura?" },
+      { "id": "dl-a0-06-2-l8", "speaker": "kamran", "en": "Yes! Two keyboards!", "az": "Bəli! İki klaviatura!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

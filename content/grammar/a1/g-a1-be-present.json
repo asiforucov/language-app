@@ -1,0 +1,177 @@
+{
+  "id": "g-a1-be-present",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "to be feili: am / is / are",
+  "titleEn": "The verb to be (present)",
+  "summaryAz": "Azərbaycan dilindəki «-am, -san, -dır, -ıq» şəkilçilərinin yerinə ingiliscədə ayrıca sözlər işlənir: am, is, are.",
+  "discovery": {
+    "examples": [
+      {
+        "en": "I am a developer.",
+        "az": "Mən proqramçıyam.",
+        "highlight": [
+          "am"
+        ]
+      },
+      {
+        "en": "Leyla is a student.",
+        "az": "Leyla tələbədir.",
+        "highlight": [
+          "is"
+        ]
+      },
+      {
+        "en": "We are a team.",
+        "az": "Biz komandayıq.",
+        "highlight": [
+          "are"
+        ]
+      },
+      {
+        "en": "You are very nice.",
+        "az": "Sən çox mehribansan.",
+        "highlight": [
+          "are"
+        ]
+      }
+    ],
+    "questionAz": "Azərbaycanca cümlələrdə «-yam», «-dir», «-yıq», «-san» şəkilçiləri var. İngiliscə cümlələrdə onların yerini hansı sözlər tutur?",
+    "answerAz": "«-yam» → am, «-dir» → is, «-yıq» və «-san» → are. İngiliscədə bu, ayrıca sözdür və cümlədə mütləq olmalıdır."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İngilis cümləsində feil **mütləq** olmalıdır. Azərbaycanca «Mən tələbəyəm» deyirik: feil yoxdur, yalnız şəkilçi var. İngiliscədə isə **to be** feili lazımdır: **I am a student.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "I ilə: **am**",
+        "he / she / it ilə: **is**",
+        "you / we / they ilə: **are**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Danışıqda qısa formalar işlənir: **I'm, he's, she's, it's, you're, we're, they're.**"
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkar: am / is / are + **not** → I'm not, he isn't, they aren't."
+    },
+    {
+      "kind": "p",
+      "textAz": "Sual: am / is / are cümlənin **əvvəlinə** keçir → **Are you** a student? **Is she** from London?"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Qısa cavabın sonunda qısa forma işlənmir: Yes, I am. («Yes, I'm» olmaz.)"
+    },
+    {
+      "kind": "example",
+      "en": "Is Kamran a student? No, he isn't. He's a developer.",
+      "az": "Kamran tələbədir? Xeyr, deyil. O, proqramçıdır.",
+      "highlight": "isn't"
+    }
+  ],
+  "forms": {
+    "caption": "to be: indiki zaman",
+    "columns": [
+      "",
+      "Təsdiq",
+      "İnkar",
+      "Sual"
+    ],
+    "rows": [
+      [
+        "I",
+        "I am (I'm)",
+        "I am not (I'm not)",
+        "Am I …?"
+      ],
+      [
+        "he / she / it",
+        "he is (he's)",
+        "he is not (he isn't)",
+        "Is he …?"
+      ],
+      [
+        "you / we / they",
+        "you are (you're)",
+        "you are not (you aren't)",
+        "Are you …?"
+      ]
+    ]
+  },
+  "diagram": {
+    "kind": "svo-rails",
+    "params": {
+      "subject": "I",
+      "verb": "am",
+      "rest": "a developer"
+    }
+  },
+  "azContrast": [
+    {
+      "az": "Mən proqramçıyam.",
+      "en": "I am a developer.",
+      "noteAz": "«-yam» şəkilçisi ingiliscədə ayrıca söz olur: am."
+    },
+    {
+      "az": "O, çox mehribandır.",
+      "en": "She is very nice.",
+      "noteAz": "«-dır» → is. Sifətdən əvvəl də is lazımdır."
+    },
+    {
+      "az": "Sən tələbəsən?",
+      "en": "Are you a student?",
+      "noteAz": "Sualda şəkilçi yoxdur, feil cümlənin əvvəlinə keçir: Are you…?"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I developer.",
+      "right": "I am a developer.",
+      "whyAz": "to be feili buraxılıb. İngilis cümləsi feilsiz olmur.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "She very nice.",
+      "right": "She is very nice.",
+      "whyAz": "Sifətdən əvvəl də is lazımdır.",
+      "tag": "be-missing"
+    },
+    {
+      "wrong": "He are a student.",
+      "right": "He is a student.",
+      "whyAz": "he / she / it ilə həmişə is işlənir.",
+      "tag": "agreement"
+    },
+    {
+      "wrong": "You are a student?",
+      "right": "Are you a student?",
+      "whyAz": "Sual cümləsində are əvvələ keçir.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "Yes, I'm.",
+      "right": "Yes, I am.",
+      "whyAz": "Qısa cavabın sonunda qısa forma işlənmir.",
+      "tag": "other"
+    }
+  ],
+  "related": [
+    "g-a1-subject-pronouns"
+  ],
+  "testYourselfIds": [
+    "ex-a1-01-007",
+    "ex-a1-01-008",
+    "ex-a1-01-009",
+    "ex-a1-01-010",
+    "ex-a1-01-011"
+  ],
+  "taughtIn": [
+    "u-a1-01"
+  ]
+}

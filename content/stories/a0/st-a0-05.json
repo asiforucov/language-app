@@ -1,0 +1,39 @@
+{
+  "id": "st-a0-05", "level": "A0", "unitId": "u-a0-05", "episode": 5,
+  "titleEn": "How much is it?", "titleAz": "Bu neçəyədir?",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "A flea market in Baku, Saturday morning; tables full of old things; Leyla points at an old camera, Kamran steps closer", "characters": ["kamran", "leyla"], "mood": "curious", "altAz": "Bakıda bazar. Masaların üstündə köhnə əşyalar var. Leyla köhnə kameranı göstərir, Kamran yaxınlaşır." },
+      "paragraphs": [
+        { "id": "st-a0-05-p1", "speaker": "leyla", "en": "Look! An old camera!", "az": "Bax! Köhnə kamera!" },
+        { "id": "st-a0-05-p2", "speaker": "kamran", "en": "How much is it?", "az": "Bu neçəyədir?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same table; a small paper price tag says 13; Kamran squints at it, Leyla watches him with a smile", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Kiçik qiymət etiketində 13 yazılıb. Kamran onu səhv oxuyur. Leyla gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a0-05-p3", "speaker": "kamran", "en": "Thirty manat?", "az": "Otuz manat?" },
+        { "id": "st-a0-05-p4", "speaker": "kamran", "en": "That's too expensive!", "az": "Bu çox bahadır!" },
+        { "id": "st-a0-05-p5", "speaker": "leyla", "en": "No, Kamran. Thirteen!", "az": "Yox, Kamran. On üç!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Leyla taps the price tag with one finger; Kamran leans in, reads it again and starts to laugh", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Leyla qiymət etiketinə toxunur. Kamran yenidən oxuyur və gülür." },
+      "paragraphs": [
+        { "id": "st-a0-05-p6", "speaker": "leyla", "en": "Look again. Thirteen manat.", "az": "Yenə bax. On üç manat." },
+        { "id": "st-a0-05-p7", "speaker": "kamran", "en": "Thirteen? That's cheap!", "az": "On üç? Bu ucuzdur!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Evening in the flat in Baku; Nene sits at the table with a glass of tea; Kamran takes her photo with the old camera; Leyla laughs", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Axşam, evdə. Nənə stəkanda çay içir. Kamran köhnə kamera ilə onun şəklini çəkir. Leyla gülür." },
+      "paragraphs": [
+        { "id": "st-a0-05-p8", "speaker": "kamran", "en": "Nene! Photo!", "az": "Nənə! Şəkil!" },
+        { "id": "st-a0-05-p9", "speaker": "narrator", "en": "One old camera. Thirteen manat.", "az": "Bir köhnə kamera. On üç manat." }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a0-05-001", "ex-a0-05-028"],
+  "newWordIds": ["w-old", "w-thirty", "w-thirteen", "w-manat", "w-expensive", "w-cheap"],
+  "targetForms": ["How much is it?", "That's too expensive!", "That's cheap!", "Thirteen manat."]
+}

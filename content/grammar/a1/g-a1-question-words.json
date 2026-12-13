@@ -1,0 +1,193 @@
+{
+  "id": "g-a1-question-words",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Sual sözləri",
+  "titleEn": "Question words",
+  "summaryAz": "Azərbaycanca sual sözü feilin yanında qalır: «Sən harada yaşayırsan?» İngiliscədə sual sözü cümlənin ən əvvəlinə keçir, ondan sonra köməkçi söz (do, does, are, can), şəxs və əsas feil gəlir: Where do you live?",
+  "discovery": {
+    "examples": [
+      { "en": "Where do you live?", "az": "Harada yaşayırsan?", "highlight": ["Where do you"] },
+      { "en": "When does she start?", "az": "O, nə vaxt başlayır?", "highlight": ["When does she"] },
+      { "en": "Why are you learning English?", "az": "Niyə ingiliscə öyrənirsən?", "highlight": ["Why are you"] },
+      { "en": "What can you do?", "az": "Nə bacarırsan?", "highlight": ["What can you"] }
+    ],
+    "questionAz": "Hər sualın birinci sözü hansıdır? Ondan sonra hansı kiçik söz gəlir və şəxs (you, she) harada dayanır?",
+    "answerAz": "Birinci söz həmişə sual sözüdür: where, when, why, what. Ondan sonra köməkçi söz gəlir: do, does, are, can. Şəxs köməkçi sözün arxasında dayanır, əsas feil isə axırda əsas formada qalır: Where do you live? When does she start?"
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Sual sözü olan sualı belə qururuq: **sual sözü + köməkçi söz + şəxs + feil**. **Where do you** live? **What does she** want? **Why are you** learning English? **What can you** do?"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**what** (nə): What do you want?",
+        "**who** (kim): Who is Hannah?",
+        "**where** (harada, hara): Where do you live? Where are you going?",
+        "**when** (nə vaxt): When can you start?",
+        "**why** (niyə): Why do you want to work with us?",
+        "**which** (hansı): Which one do you like?",
+        "**whose** (kimin): Whose bag is this?",
+        "**how** (necə): How are you? How old are you?"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca sual sözü feilin yanında qalır: «Sən harada yaşayırsan?» İngiliscədə isə sual sözü cümlənin ən əvvəlinə keçir və ondan sonra köməkçi söz lazımdır: **Where do you live?** do özü məna daşımır, sadəcə sualı qurur."
+    },
+    {
+      "kind": "p",
+      "textAz": "Üçüncü şəxsdə **does** yazırıq və feil əsas formada qalır: **Where does she live?** (lives yox). Keçmişdə **did** işlənir: **When did you start?**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**how old**: yaşı soruşur. How old are you?",
+        "**how many**: sayılan şeyləri soruşur. How many sisters do you have?",
+        "**how much**: qiyməti və sayılmayan şeyləri soruşur. How much is it?"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**How many** sözündən sonra isim cəmdə olur: sisters, books. Azərbaycanca «neçə qardaş» tək qalır, ingiliscədə isə **brothers** yazılır."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual sözü özü işi görən şəxsi soruşursa, köməkçi söz lazım deyil: **Who works** at Orbit Labs? **Who lives** here? Burada who üçüncü şəxs sayılır, ona görə feil -s alır."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**which** seçim üçündür: Which one do you like? (iki-üç şeydən hansı). **what** isə açıq sualdır: What music do you like?"
+    },
+    {
+      "kind": "tip",
+      "textAz": "**whose** («kimin») və **who's** («who is») eyni səslənir, amma yazılışı fərqlidir: **Whose** bag is this? **Who's** that? (O kimdir?)"
+    },
+    {
+      "kind": "p",
+      "textAz": "Sual sözü olan suala «bəli» və ya «xeyr» ilə cavab vermirik, məlumat veririk: **Where do you live? In Baku.** **Why** sualına isə **because** ilə cavab veririk: **Why? Because I love music.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual sözü olan sualın sonunda səs enir: Where do you live? Bəli-xeyr sualının sonunda isə səs qalxır: Do you live in Baku?"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Where you live?** və **What she wants?** deyilmir. Azərbaycanca belə köməkçi söz yoxdur, ingiliscədə isə sual sözündən sonra **do / does / are / can** lazımdır: **Where do you live? What does she want?**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Where does she lives?** deyilmir. **does** artıq üçüncü şəxsin -s şəkilçisini daşıyır, ona görə feil əsas formada qalır: **Where does she live?**"
+    },
+    {
+      "kind": "example",
+      "en": "Where do you live? I live in Baku with my family.",
+      "az": "Sən harada yaşayırsan? Ailəmlə Bakıda yaşayıram.",
+      "highlight": "Where do you live"
+    },
+    {
+      "kind": "example",
+      "en": "Why do you want to learn English? Because I want a new job.",
+      "az": "Niyə ingiliscə öyrənmək istəyirsən? Çünki yeni iş istəyirəm.",
+      "highlight": "Why do you want"
+    }
+  ],
+  "forms": {
+    "caption": "Sual sözləri və nümunələr",
+    "columns": ["Sual sözü", "Azərbaycanca", "Nümunə"],
+    "rows": [
+      ["what", "nə", "What do you want?"],
+      ["who", "kim", "Who is Hannah?"],
+      ["where", "harada, hara", "Where do you live?"],
+      ["when", "nə vaxt", "When can you start?"],
+      ["why", "niyə", "Why are you happy?"],
+      ["which", "hansı", "Which one do you like?"],
+      ["whose", "kimin", "Whose bag is this?"],
+      ["how", "necə", "How are you?"],
+      ["how many", "neçə", "How many sisters do you have?"],
+      ["how much", "nə qədər", "How much is it?"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Sən harada yaşayırsan?",
+      "en": "Where do you live?",
+      "noteAz": "Azərbaycanca sual sözü feilin yanında qalır. İngiliscədə Where cümlənin əvvəlinə keçir, ondan sonra do you və feil gəlir."
+    },
+    {
+      "az": "O, nə vaxt başlayır?",
+      "en": "When does she start?",
+      "noteAz": "Azərbaycanca feilin sonu şəxsi göstərir. İngiliscədə does gəlir, feil isə əsas formada qalır: start, starts yox."
+    },
+    {
+      "az": "Niyə ingiliscə öyrənirsən?",
+      "en": "Why are you learning English?",
+      "noteAz": "Burada köməkçi söz «are» sözüdür: Why + are + you + learning."
+    },
+    {
+      "az": "Neçə qardaşın var?",
+      "en": "How many brothers do you have?",
+      "noteAz": "Azərbaycanca «var» sözü işlənir, ingiliscədə isə have lazımdır. How many sözündən sonra isim cəmdə olur: brothers."
+    },
+    {
+      "az": "Bu kimin çantasıdır?",
+      "en": "Whose bag is this?",
+      "noteAz": "Azərbaycanca «kimin» isimdən əvvəl durur, ingiliscədə də belədir: Whose bag. Ondan sonra is this gəlir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Where you live?",
+      "right": "Where do you live?",
+      "whyAz": "«do» buraxılıb. Azərbaycanca belə köməkçi söz yoxdur, ingiliscədə isə sual sözündən sonra do lazımdır.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "What she wants?",
+      "right": "What does she want?",
+      "whyAz": "Sual sözündən sonra does gəlir, şəxs onun arxasında dayanır.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "Where does she lives?",
+      "right": "Where does she live?",
+      "whyAz": "does artıq üçüncü şəxsin -s şəkilçisini daşıyır, ona görə feil əsas formada qalır.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "Why you are learning English?",
+      "right": "Why are you learning English?",
+      "whyAz": "Sual sözündən sonra are gəlir, sonra you. Şəxs və are yerlərini dəyişir.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "How old you are?",
+      "right": "How old are you?",
+      "whyAz": "How old sözündən sonra are gəlir, sonra you.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "How many brother do you have?",
+      "right": "How many brothers do you have?",
+      "whyAz": "How many sözündən sonra isim cəmdə olur. Azərbaycanca «neçə qardaş» tək qalır, ingiliscədə isə yox.",
+      "tag": "plural"
+    },
+    {
+      "wrong": "Who's bag is this?",
+      "right": "Whose bag is this?",
+      "whyAz": "Who's «who is» deməkdir. «Kimin» demək üçün whose yaz.",
+      "tag": "possessive"
+    }
+  ],
+  "related": ["g-a1-present-simple-questions", "g-a1-be-present", "g-a1-past-simple-regular", "g-a1-word-order-svo"],
+  "testYourselfIds": [
+    "ex-a1-20-007",
+    "ex-a1-20-008",
+    "ex-a1-20-009",
+    "ex-a1-20-010",
+    "ex-a1-20-011"
+  ],
+  "taughtIn": ["u-a1-20"]
+}

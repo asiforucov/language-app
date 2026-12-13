@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dl-a1-08-1", "level": "A1", "unitId": "u-a1-08",
+    "scenarioAz": "Cümə günü, axşam. Kamran və Leyla kinoteatrdadır.",
+    "scenarioEn": "Friday evening. Kamran and Leyla are at the cinema.",
+    "setting": "cinema",
+    "lines": [
+      { "id": "dl-a1-08-1-l1", "speaker": "kamran", "en": "Look! There is a new movie today.", "az": "Bax! Bu gün yeni film var." },
+      { "id": "dl-a1-08-1-l2", "speaker": "leyla", "en": "Yes! I often watch a movie on Friday.", "az": "Hə! Cümə günləri tez-tez filmə baxıram." },
+      { "id": "dl-a1-08-1-l3", "speaker": "kamran", "en": "I usually play games on Friday.", "az": "Mən cümə günləri adətən oyun oynayıram." },
+      { "id": "dl-a1-08-1-l4", "speaker": "leyla", "en": "How often are you at the cinema?", "az": "Kinoya nə qədər tez-tez gedirsən?", "chunkIds": ["ch-how-often"] },
+      { "id": "dl-a1-08-1-l5", "speaker": "kamran", "en": "Not often. Sometimes. And you?", "az": "Tez-tez yox. Bəzən. Bəs sən?", "chunkIds": ["ch-not-often"] },
+      { "id": "dl-a1-08-1-l6", "speaker": "leyla", "en": "Often! And I always eat popcorn.", "az": "Tez-tez! Həm də həmişə popkorn yeyirəm." },
+      { "id": "dl-a1-08-1-l7", "speaker": "kamran", "en": "Popcorn? Me too! Always!", "az": "Popkorn? Mən də! Həmişə!" },
+      { "id": "dl-a1-08-1-l8", "speaker": "leyla", "en": "Two tickets and popcorn, please!", "az": "İki bilet və popkorn, zəhmət olmasa!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a1-08-2", "level": "A1", "unitId": "u-a1-08",
+    "scenarioAz": "Onlayn English Club. Hannah Kamrandan həftə sonu və hobbisi haqqında soruşur.",
+    "scenarioEn": "Online English Club. Hannah asks Kamran about his weekend and his hobby.",
+    "setting": "video call",
+    "lines": [
+      { "id": "dl-a1-08-2-l1", "speaker": "hannah", "en": "Hi, Kamran! Are you at home today?", "az": "Salam, Kamran! Bu gün evdəsən?" },
+      { "id": "dl-a1-08-2-l2", "speaker": "kamran", "en": "Yes, I'm always at home on Saturday.", "az": "Hə, şənbə günləri həmişə evdəyəm.", "chunkIds": ["ch-im-always-at-home"] },
+      { "id": "dl-a1-08-2-l3", "speaker": "hannah", "en": "What is your hobby?", "az": "Hobbin nədir?", "chunkIds": ["ch-whats-your-hobby"] },
+      { "id": "dl-a1-08-2-l4", "speaker": "kamran", "en": "I play games. I sometimes play chess with Nene.", "az": "Oyun oynayıram. Bəzən Nənə ilə şahmat oynayıram." },
+      { "id": "dl-a1-08-2-l5", "speaker": "hannah", "en": "Nice! I usually watch a film on Sunday.", "az": "Əla! Bazar günləri adətən filmə baxıram." },
+      { "id": "dl-a1-08-2-l6", "speaker": "kamran", "en": "Film? I say movie. And I always eat popcorn!", "az": "Film? Mən «movie» deyirəm. Üstəlik, həmişə popkorn yeyirəm!" },
+      { "id": "dl-a1-08-2-l7", "speaker": "hannah", "en": "Popcorn? Always? That's very good!", "az": "Popkorn? Həmişə? Bu, çox yaxşıdır!" },
+      { "id": "dl-a1-08-2-l8", "speaker": "kamran", "en": "Always!", "az": "Həmişə!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

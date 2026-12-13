@@ -1,0 +1,141 @@
+{
+  "id": "g-a1-would-like",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Would like: «istərdim»",
+  "titleEn": "Would like (polite orders and offers)",
+  "summaryAz": "Kafedə «I want a coffee» deməyin əvəzinə «I'd like a coffee, please» deyirik: «I'd» = «I would», yəni «istərdim». Təklif və sual da «would» ilə qurulur: «Would you like some tea?» «What would you like?» «would» bütün şəxslərlə eyni qalır.",
+  "discovery": {
+    "examples": [
+      { "en": "I'd like a coffee, please.", "az": "Bir qəhvə istərdim, zəhmət olmasa.", "highlight": ["I'd like"] },
+      { "en": "What would you like?", "az": "Nə istərdiniz?", "highlight": ["would you like"] },
+      { "en": "Would you like some tea?", "az": "Bir az çay istəyirsən?", "highlight": ["Would you like"] },
+      { "en": "Yes, please. No, thanks.", "az": "Hə, olar. Yox, sağ ol.", "highlight": ["Yes, please", "No, thanks"] }
+    ],
+    "questionAz": "Bu cümlələrdə «istərdim» və «istərdiniz» hansı sözlərlə deyilir? Sual necə qurulur?",
+    "answerAz": "«İstərdim» «I'd like» (I would like) ilə deyilir. Sualı «Would» açır: «Would you like some tea?» Cavab «Yes, please.» və ya «No, thanks.» olur."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Artıq **I'd like a coffee, please.** cümləsini bilirsən. **I'd** = **I would**. Bu, «istərdim» deməkdir və sifarişi nəzakətli edir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Sifariş:** **I'd like** + isim. **I'd like a tea, please.** **I'd like some water, please.**",
+        "**Sifarişə başlamaq:** **I'd like to** + feil. **I'd like to order.**",
+        "**Təklif:** **Would you like** + isim? **Would you like some cake?**",
+        "**Sual sözü ilə:** **What would you like?**"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "**would** bütün şəxslərlə eyni qalır, **like** isə əsas formada olur: **She would like a coffee.** (likes yox). Sualda **Would** əvvələ keçir: **Would** you like a coffee?"
+    },
+    {
+      "kind": "p",
+      "textAz": "Təklifə **Yes, please.** (hə, olar) və ya **No, thanks.** (yox, sağ ol) deyə cavab veririk. **Yes, please.** təklifi qəbul etməyin ən sadə nəzakətli yoludur."
+    },
+    {
+      "kind": "tip",
+      "textAz": "**I like** ilə **I'd like** eyni deyil. **I like tea** = «çayı sevirəm» (ümumiyyətlə), **I'd like a tea** = «bir çay istərdim» (indi)."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sifarişin sonuna **please** əlavə et: **I'd like a coffee, please.** Bu, bir sözlə səsi yumşaldır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I want a coffee.** kafedə kobud səslənə bilər, çünki tələb kimi eşidilir. **I'd like a coffee, please.** de."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**Do you would like some tea?** deyilmir. **Would** özü sualı açır: **Would you like some tea?**"
+    },
+    {
+      "kind": "example",
+      "en": "What would you like? I'd like a tea, please.",
+      "az": "Nə istərdiniz? Bir çay istərdim, zəhmət olmasa.",
+      "highlight": "I'd like"
+    }
+  ],
+  "forms": {
+    "caption": "Would like: sifariş, təklif və cavab",
+    "columns": ["Nə üçün", "Cümlə", "Cavab"],
+    "rows": [
+      ["Sifariş vermək", "I'd like a tea, please.", "Here you are."],
+      ["Təklif etmək", "Would you like some cake?", "Yes, please. / No, thanks."],
+      ["Soruşmaq", "What would you like?", "I'd like a coffee, please."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Bir qəhvə istərdim.",
+      "en": "I'd like a coffee.",
+      "noteAz": "Azərbaycanca «istərdim» tək feildir. İngiliscədə «I'd» + «like» lazımdır."
+    },
+    {
+      "az": "Bir qəhvə istəyirəm.",
+      "en": "I want a coffee.",
+      "noteAz": "Bu, qrammatik cəhətdən düzdür, amma kafedə kobud səslənə bilər. Nəzakət üçün «I'd like» de."
+    },
+    {
+      "az": "Çayı sevirsən?",
+      "en": "Do you like tea?",
+      "noteAz": "Bu, çayı ümumiyyətlə sevib-sevmədiyini soruşur. Təklif üçün «Would you like some tea?» deyirik."
+    },
+    {
+      "az": "Sifariş vermək istərdim.",
+      "en": "I'd like to order.",
+      "noteAz": "Azərbaycanca feil -maq / -mək alır. İngiliscədə «I'd like» + «to» + feil işlənir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I want a coffee.",
+      "right": "I'd like a coffee, please.",
+      "whyAz": "Kafedə «I want» kobud səslənir. «I'd like» nəzakətlidir.",
+      "tag": "politeness"
+    },
+    {
+      "wrong": "Do you would like some tea?",
+      "right": "Would you like some tea?",
+      "whyAz": "«Would» özü sualı açır, «Do» lazım deyil.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "What you would like?",
+      "right": "What would you like?",
+      "whyAz": "«would» sual sözündən sonra, «you»-dan əvvəl gəlir.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "She would likes a tea.",
+      "right": "She would like a tea.",
+      "whyAz": "«would»-dan sonra «like» əsas formada qalır.",
+      "tag": "third-person-s"
+    },
+    {
+      "wrong": "I'd like order.",
+      "right": "I'd like to order.",
+      "whyAz": "«like»-dan sonra feil «to» ilə gəlir.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "I like a tea, please.",
+      "right": "I'd like a tea, please.",
+      "whyAz": "«I like» «sevirəm» deməkdir. Sifariş üçün «I'd like» lazımdır.",
+      "tag": "politeness"
+    }
+  ],
+  "related": ["g-a1-present-simple-questions", "g-a1-like-ing", "g-a1-countable-some-any"],
+  "testYourselfIds": [
+    "ex-a1-09-014",
+    "ex-a1-09-015",
+    "ex-a1-09-016",
+    "ex-a1-09-017",
+    "ex-a1-09-029"
+  ],
+  "taughtIn": ["u-a1-09"]
+}

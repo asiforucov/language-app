@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-09-1", "level": "A2", "unitId": "u-a2-09",
+    "scenarioAz": "Orbit Labs ofisinin mətbəxi, cümə səhəri. Emma yaş köynəklə gəlir. Kamran onun başına nə gəldiyini soruşur.",
+    "scenarioEn": "The Orbit Labs office kitchen on Friday morning. Emma arrives in a wet shirt, and Kamran asks what happened.",
+    "setting": "office kitchen",
+    "lines": [
+      { "id": "dl-a2-09-1-l1", "speaker": "kamran", "en": "Emma, your shirt is wet! What happened?", "az": "Emma, köynəyin yaşdır! Nə oldu?", "chunkIds": ["ch-what-happened"] },
+      { "id": "dl-a2-09-1-l2", "speaker": "emma", "en": "A coffee accident. I was carrying two coffees to the office.", "az": "Qəhvə qəzası. İki qəhvəni ofisə aparırdım." },
+      { "id": "dl-a2-09-1-l3", "speaker": "kamran", "en": "Two coffees? Who was the other one for?", "az": "İki qəhvə? O biri kimin üçün idi?" },
+      { "id": "dl-a2-09-1-l4", "speaker": "emma", "en": "For you! But while I was walking, I slipped on the wet pavement.", "az": "Sənin üçün! Amma yeriyərkən yaş səkidə sürüşdüm.", "chunkIds": ["ch-while-i-was-walking"] },
+      { "id": "dl-a2-09-1-l5", "speaker": "kamran", "en": "Oh no! What were you doing when you slipped?", "az": "Of, yox! Sürüşəndə nə edirdin?", "chunkIds": ["ch-what-were-you-doing-when-it-happened"] },
+      { "id": "dl-a2-09-1-l6", "speaker": "emma", "en": "I was reading a message. I wasn't looking at the road.", "az": "Mesaj oxuyurdum. Yola baxmırdım.", "chunkIds": ["ch-i-wasnt-looking-at-my-bag"] },
+      { "id": "dl-a2-09-1-l7", "speaker": "kamran", "en": "And the coffees?", "az": "Bəs qəhvələr?" },
+      { "id": "dl-a2-09-1-l8", "speaker": "emma", "en": "Both fell. My shirt drank one, and the pavement drank the other!", "az": "İkisi də düşdü. Birini köynəyim içdi, o birini səki!" },
+      { "id": "dl-a2-09-1-l9", "speaker": "kamran", "en": "Are you OK?", "az": "Özün yaxşısan?" },
+      { "id": "dl-a2-09-1-l10", "speaker": "emma", "en": "I'm fine. The coffee isn't!", "az": "Yaxşıyam. Qəhvə isə yox!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-09-2", "level": "A2", "unitId": "u-a2-09",
+    "scenarioAz": "Onlayn English Club. Hannah bank əməkdaşını, Kamran isə kartını itirmiş müştərini oynayır.",
+    "scenarioEn": "Online English Club. Hannah plays a bank assistant, and Kamran plays a customer who lost his card.",
+    "setting": "phone call",
+    "lines": [
+      { "id": "dl-a2-09-2-l1", "speaker": "hannah", "en": "Good morning. How can I help you?", "az": "Sabahınız xeyir. Sizə necə kömək edə bilərəm?" },
+      { "id": "dl-a2-09-2-l2", "speaker": "kamran", "en": "Good morning. I lost my bank card last night.", "az": "Sabahınız xeyir. Dünən gecə bank kartımı itirdim." },
+      { "id": "dl-a2-09-2-l3", "speaker": "hannah", "en": "I'm sorry to hear that. What happened?", "az": "Eşitdiyimə çox təəssüf edirəm. Nə baş verdi?", "chunkIds": ["ch-what-happened"] },
+      { "id": "dl-a2-09-2-l4", "speaker": "kamran", "en": "I was walking when my phone rang.", "az": "Yeriyirdim ki, telefonum zəng çaldı.", "chunkIds": ["ch-i-was-walking-when-my-phone-rang"] },
+      { "id": "dl-a2-09-2-l5", "speaker": "hannah", "en": "Where were you going?", "az": "Hara gedirdiniz?", "chunkIds": ["ch-where-were-you-going"] },
+      { "id": "dl-a2-09-2-l6", "speaker": "kamran", "en": "To the station. I wasn't looking at my pocket.", "az": "Stansiyaya. Cibimə baxmırdım.", "chunkIds": ["ch-i-wasnt-looking-at-my-bag"] },
+      { "id": "dl-a2-09-2-l7", "speaker": "hannah", "en": "Did someone steal it, or did you lose it?", "az": "Kartı kimsə oğurladı, yoxsa siz itirdiniz?" },
+      { "id": "dl-a2-09-2-l8", "speaker": "kamran", "en": "I think I lost it. Can you cancel my card, please?", "az": "Deyəsən, itirdim. Kartımı bloklaya bilərsiniz, zəhmət olmasa?", "chunkIds": ["ch-i-think-i-lost-it", "ch-can-you-cancel-my-card"] },
+      { "id": "dl-a2-09-2-l9", "speaker": "hannah", "en": "Sure. I'm canceling the card now. Nobody can use it.", "az": "Əlbəttə. Kartı indi bloklayıram. Heç kim ondan istifadə edə bilməz." },
+      { "id": "dl-a2-09-2-l10", "speaker": "kamran", "en": "Thank you. You're very helpful!", "az": "Sağ olun. Çox köməksevərsiniz!" }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

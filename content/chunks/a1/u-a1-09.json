@@ -1,0 +1,115 @@
+[
+  {
+    "id": "ch-id-like-a-coffee", "kind": "chunk", "text": "I'd like a coffee, please.", "meaningAz": "Bir qəhvə istərdim, zəhmət olmasa.",
+    "function": "order-polite", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "drink", "examples": ["a coffee", "a tea", "some water"] }],
+    "examples": [
+      { "id": "eg-id-like-a-coffee-1", "en": "I'd like a tea, please.", "az": "Bir çay istərdim, zəhmət olmasa.", "highlight": "I'd like" },
+      { "id": "eg-id-like-a-coffee-2", "en": "I'd like some water, please.", "az": "Bir az su istərdim, zəhmət olmasa.", "highlight": "I'd like" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "aɪd laɪk ə ˈkɔːfi pliːz"
+  },
+  {
+    "id": "ch-id-like-to-order", "kind": "chunk", "text": "I'd like to order.", "meaningAz": "Sifariş vermək istərdim.",
+    "function": "start-order", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-id-like-to-order-1", "en": "Excuse me, I'd like to order.", "az": "Bağışlayın, sifariş vermək istərdim.", "highlight": "I'd like to order" },
+      { "id": "eg-id-like-to-order-2", "en": "Hello! I'd like to order, please.", "az": "Salam! Sifariş vermək istərdim, zəhmət olmasa.", "highlight": "I'd like to order" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "aɪd laɪk tu ˈɔːrdər"
+  },
+  {
+    "id": "ch-what-would-you-like", "kind": "chunk", "text": "What would you like?", "meaningAz": "Nə istərdiniz?",
+    "function": "ask-order", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-what-would-you-like-1", "en": "Hello! What would you like?", "az": "Salam! Nə istərdiniz?", "highlight": "What would you like" },
+      { "id": "eg-what-would-you-like-2", "en": "What would you like, Leyla?", "az": "Leyla, nə istərdin?", "highlight": "What would you like" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "wʌt wʊd ju laɪk"
+  },
+  {
+    "id": "ch-would-you-like-some-tea", "kind": "chunk", "text": "Would you like some tea?", "meaningAz": "Bir az çay istəyirsən?",
+    "function": "offer", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["tea", "cake", "water"] }],
+    "examples": [
+      { "id": "eg-would-you-like-some-tea-1", "en": "Would you like some cake?", "az": "Bir az tort istəyirsən?", "highlight": "Would you like some" },
+      { "id": "eg-would-you-like-some-tea-2", "en": "Would you like some water, Hannah?", "az": "Hannah, bir az su istəyirsən?", "highlight": "Would you like some" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "wʊd ju laɪk sʌm tiː"
+  },
+  {
+    "id": "ch-yes-please", "kind": "chunk", "text": "Yes, please.", "meaningAz": "Hə, olar.",
+    "function": "accept-offer", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-yes-please-1", "en": "Would you like some tea? Yes, please.", "az": "Bir az çay istəyirsən? Hə, olar.", "highlight": "Yes, please." },
+      { "id": "eg-yes-please-2", "en": "Some cake? Yes, please!", "az": "Bir az tort? Hə, olar!", "highlight": "Yes, please!" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09"
+  },
+  {
+    "id": "ch-no-thanks", "kind": "chunk", "text": "No, thanks.", "meaningAz": "Yox, sağ ol.",
+    "function": "refuse-offer", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-no-thanks-1", "en": "Would you like some milk? No, thanks.", "az": "Bir az süd istəyirsən? Yox, sağ ol.", "highlight": "No, thanks." },
+      { "id": "eg-no-thanks-2", "en": "Anything else? No, thanks.", "az": "Başqa nəsə? Yox, sağ ol.", "highlight": "No, thanks." }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09"
+  },
+  {
+    "id": "ch-can-i-have-the-menu", "kind": "chunk", "text": "Can I have the menu, please?", "meaningAz": "Menyunu verərsiniz, zəhmət olmasa?",
+    "function": "ask-for-thing", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["the menu", "the bill", "some water"] }],
+    "examples": [
+      { "id": "eg-can-i-have-the-menu-1", "en": "Can I have the bill, please?", "az": "Hesabı gətirərsiniz, zəhmət olmasa?", "highlight": "Can I have" },
+      { "id": "eg-can-i-have-the-menu-2", "en": "Can I have some water, please?", "az": "Bir az su verərsiniz, zəhmət olmasa?", "highlight": "Can I have" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "kæn aɪ hæv ðə ˈmenjuː pliːz"
+  },
+  {
+    "id": "ch-do-you-have-any-juice", "kind": "chunk", "text": "Do you have any juice?", "meaningAz": "Şirəniz var?",
+    "function": "ask-stock", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["juice", "milk", "cake"] }],
+    "examples": [
+      { "id": "eg-do-you-have-any-juice-1", "en": "Do you have any milk?", "az": "Südünüz var?", "highlight": "Do you have any" },
+      { "id": "eg-do-you-have-any-juice-2", "en": "Do you have any apple cake?", "az": "Alma tortunuz var?", "highlight": "Do you have any" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "du ju hæv ˈeni dʒuːs"
+  },
+  {
+    "id": "ch-we-dont-have-any-cake", "kind": "chunk", "text": "Sorry, we don't have any cake.", "meaningAz": "Bağışlayın, tortumuz yoxdur.",
+    "function": "say-no-stock", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["cake", "tea", "juice"] }],
+    "examples": [
+      { "id": "eg-we-dont-have-any-cake-1", "en": "Sorry, we don't have any tea.", "az": "Bağışlayın, çayımız yoxdur.", "highlight": "don't have any" },
+      { "id": "eg-we-dont-have-any-cake-2", "en": "We don't have any apple cake.", "az": "Alma tortumuz yoxdur.", "highlight": "don't have any" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "ˈsɑːri wi doʊnt hæv ˈeni keɪk"
+  },
+  {
+    "id": "ch-anything-else", "kind": "chunk", "text": "Anything else?", "meaningAz": "Başqa nəsə?",
+    "function": "ask-more", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-anything-else-1", "en": "Anything else? No, thanks.", "az": "Başqa nəsə? Yox, sağ ol.", "highlight": "Anything else?" },
+      { "id": "eg-anything-else-2", "en": "Would you like anything else?", "az": "Başqa nəsə istəyirsən?", "highlight": "anything else" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "ˈeniθɪŋ els"
+  },
+  {
+    "id": "ch-here-you-are", "kind": "chunk", "text": "Here you are.", "meaningAz": "Buyurun.",
+    "function": "give-thing", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-here-you-are-1", "en": "Here you are. Two teas.", "az": "Buyurun. İki çay.", "highlight": "Here you are." },
+      { "id": "eg-here-you-are-2", "en": "Here you are, Leyla.", "az": "Buyur, Leyla.", "highlight": "Here you are" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "hɪr ju ɑːr"
+  },
+  {
+    "id": "ch-the-bill-please", "kind": "chunk", "text": "The bill, please.", "meaningAz": "Hesab, zəhmət olmasa.",
+    "function": "ask-bill", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-the-bill-please-1", "en": "Thank you. The bill, please.", "az": "Təşəkkür edirəm. Hesab, zəhmət olmasa.", "highlight": "The bill, please." },
+      { "id": "eg-the-bill-please-2", "en": "Excuse me, the bill, please.", "az": "Bağışlayın, hesab, zəhmət olmasa.", "highlight": "the bill, please" }
+    ],
+    "themes": ["food", "daily"], "introducedIn": "u-a1-09", "ipaHint": "ðə bɪl pliːz"
+  }
+]

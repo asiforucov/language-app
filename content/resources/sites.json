@@ -1,0 +1,678 @@
+[
+  {
+    "id": "r-site-voa-learning-english",
+    "type": "website",
+    "title": "VOA Learning English",
+    "creator": "Voice of America",
+    "searchUrl": "https://learningenglish.voanews.com",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "themes": [
+      "study",
+      "culture"
+    ],
+    "accent": "us",
+    "descriptionAz": "Amerikanın Səsi (VOA) xəbər xidmətinin ingilis dili saytı. Xəbərlər yavaş və aydın oxunur, yeni başlayanlar üçün «Let's Learn English» kursu var.",
+    "howToUseAz": {
+      "A1": "«Let's Learn English» kursundan başla: gündə bir dərs, 10 dəqiqəyə qədər. Əvvəl subtitrsiz, sonra ingilis subtitri ilə izlə.",
+      "A2": "Ən sadə xəbərləri seç. Mətni oxu, sonra səsini dinlə və 3 yeni sözü kartlarına əlavə et.",
+      "B1": "Gündə bir xəbər: əvvəl səsi dinlə, sonra mətni oxu və 5 sözü kartlarına əlavə et.",
+      "B2": "Xəbəri yalnız dinlə, sonra mətnlə yoxla. Əsas fikri 3 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-site-bbc-learning-english",
+    "type": "website",
+    "title": "BBC Learning English",
+    "creator": "BBC",
+    "searchUrl": "https://www.bbc.co.uk/learningenglish",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study",
+      "daily"
+    ],
+    "accent": "uk",
+    "descriptionAz": "Britaniyanın BBC şirkətinin ingilis dili saytı. Kurslar, «6 Minute English» və qrammatika dərsləri bir yerdədir.",
+    "howToUseAz": {
+      "A1": "Qısa video dərsləri seç, hər biri 5-10 dəqiqə. İki dəfə izlə: əvvəl subtitrsiz, sonra ingilis subtitri ilə.",
+      "A2": "«6 Minute English» epizodunu transkriptlə dinlə. Hər epizoddan 3 yeni ifadəni kartlarına əlavə et.",
+      "B1": "Gündə bir epizod: əvvəl transkriptsiz dinlə, sonra transkriptlə yoxla. Başa düşmədiyin 5 sözü kartlarına əlavə et.",
+      "B2": "Maraqlandığın mövzuda həftədə 3 epizod dinlə. Hər dinləmədən sonra mövzu haqqında 1 dəqiqə ucadan danış.",
+      "C1": "Mövzunu özün seç və subtitrsiz izlə. Sonra 5 cümləlik xülasə yaz."
+    }
+  },
+  {
+    "id": "r-site-british-council-learnenglish",
+    "type": "website",
+    "title": "British Council LearnEnglish",
+    "creator": "British Council",
+    "searchUrl": "https://learnenglish.britishcouncil.org",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study",
+      "business"
+    ],
+    "accent": "uk",
+    "descriptionAz": "Pulsuz ingilis dili saytı (British Council). Qrammatika, dinləmə, oxu və iş ingiliscəsi üzrə tapşırıqlar var.",
+    "howToUseAz": {
+      "A1": "A1 səviyyəsini seç və gündə bir qısa dinləmə və ya oxu tapşırığı həll et.",
+      "A2": "Qrammatika bölməsində hazırda keçdiyin mövzunu tap və qısa tapşırıqları həll et.",
+      "B1": "Dinləmə bölməsindən bir audio seç. Əvvəl transkriptsiz dinlə, sonra transkriptlə yoxla.",
+      "B2": "İş ingiliscəsi materiallarını seç. E-poçt və görüş üçün 5 ifadəni kartlarına əlavə et.",
+      "C1": "Oxu və yazı tapşırıqlarını yerinə yetir. Bir mətnin xülasəsini 5 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-site-breaking-news-english",
+    "type": "website",
+    "title": "Breaking News English",
+    "searchUrl": "https://breakingnewsenglish.com",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "culture",
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Eyni xəbər 7 səviyyədə yazılıb və səsi də var. Öz səviyyəni seçib oxuyursan.",
+    "howToUseAz": {
+      "A1": "Ən aşağı səviyyəni seç. Xəbəri dinlə, sonra oxu və 3 yeni sözü kartlarına əlavə et.",
+      "A2": "Eyni xəbəri əvvəl aşağı səviyyədə, sonra öz səviyyəndə oxu və fərqi tap.",
+      "B1": "Xəbəri dinlə, sonra mətnlə yoxla. Başa düşmədiyin 5 sözü kartlarına əlavə et.",
+      "B2": "Bir səviyyə yuxarı seç və xəbəri əvvəl yalnız dinlə. Sonra əsas fikri 3 cümlə ilə yaz.",
+      "C1": "Ən yuxarı səviyyəni oxu və xəbər haqqında rəyini 5 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-site-news-in-levels",
+    "type": "website",
+    "title": "News in Levels",
+    "searchUrl": "https://www.newsinlevels.com",
+    "levels": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "themes": [
+      "culture",
+      "study"
+    ],
+    "accent": "other",
+    "descriptionAz": "Xəbərlər qısa mətnlərlə, 3 səviyyədə yazılıb: ən asandan çətinə.",
+    "howToUseAz": {
+      "A1": "Birinci (ən asan) səviyyəni seç. Hər gün bir xəbər oxu və 3 yeni sözü kartlarına əlavə et.",
+      "A2": "Eyni xəbəri əvvəl birinci, sonra ikinci səviyyədə oxu və fərqi tap.",
+      "B1": "Üçüncü səviyyəyə keç. Xəbəri oxu, sonra səhifəni bağla və 2 cümlə ilə xülasə yaz."
+    }
+  },
+  {
+    "id": "r-tool-lyricstraining",
+    "type": "tool",
+    "title": "LyricsTraining",
+    "searchUrl": "https://lyricstraining.com",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "music",
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Mahnını dinləyib sözlərdəki boşluqları doldurduğun oyun. Çətinliyi rejimlə seçirsən.",
+    "howToUseAz": {
+      "A2": "Tanıdığın bir mahnını seç və ən asan rejimdə oyna. Bir neçə boşluğu doldurmaq kifayətdir.",
+      "B1": "«Beginner» rejimində gündə bir mahnı oyna. Səhv yazdığın sözləri kartlarına əlavə et.",
+      "B2": "Daha çətin rejimi sına. Mahnını bitirəndə səhvlərini say və ertəsi gün eyni mahnını təkrarla.",
+      "C1": "Ən çətin rejimdə sürətli mahnılarla oyna. Eşidə bilmədiyin sözləri qeyd et və kartlarına əlavə et."
+    }
+  },
+  {
+    "id": "r-tool-cambridge-dictionary",
+    "type": "tool",
+    "title": "Cambridge Dictionary",
+    "creator": "Cambridge University Press & Assessment",
+    "searchUrl": "https://dictionary.cambridge.org",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Öyrənənlər üçün lüğət: sadə izahlar, nümunə cümlələr və iki tələffüzün (Amerika, Britaniya) səs yazısı.",
+    "howToUseAz": {
+      "A1": "Yeni sözü axtar, sadə nümunəni oxu və səsini dinləyib təkrarla.",
+      "A2": "Bütün mənaları oxumağa ehtiyac yoxdur: cümlənə uyğun olanı seç. Bir nümunə cümləni kartlarına əlavə et.",
+      "B1": "Sözün Britaniya və Amerika tələffüzünü dinlə və fərqi ucadan təkrarla.",
+      "B2": "Nümunələrdə sözün hansı sözlərlə işləndiyinə bax və 2 belə söz birləşməsini kartlarına əlavə et.",
+      "C1": "İzahı ingiliscə oxu, tərcüməyə baxma. İki yaxın mənalı sözün fərqini öz sözlərinlə yaz."
+    }
+  },
+  {
+    "id": "r-tool-oxford-learners-dictionaries",
+    "type": "tool",
+    "title": "Oxford Learner's Dictionaries",
+    "creator": "Oxford University Press",
+    "searchUrl": "https://www.oxfordlearnersdictionaries.com",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Öyrənənlər üçün lüğət: sadə izahlar və nümunələr. Sözlərin yanında səviyyə işarəsi (A1-C1) görünür.",
+    "howToUseAz": {
+      "A1": "Sözü yaz, qısa izahı oxu və səsini dinlə. Gündə 3 söz axtarmaq kifayətdir.",
+      "A2": "İzahdakı sözlər çətindirsə, əvvəl onları axtar. Hər yeni söz üçün 1 nümunə cümləni kartlarına əlavə et.",
+      "B1": "Sözün yanındakı səviyyə işarəsinə bax. Əvvəlcə A1-B1 sözlərini kartlarına əlavə et.",
+      "B2": "İki yaxın mənalı sözün izahlarını müqayisə et və fərqi öz cümlələrinlə yaz.",
+      "C1": "İngiliscə izahı oxu, sonra sözü öz sözlərinlə ingiliscə izah et."
+    }
+  },
+  {
+    "id": "r-tool-longman-dictionary",
+    "type": "tool",
+    "title": "Longman Dictionary",
+    "searchUrl": "https://www.ldoceonline.com",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Öyrənənlər üçün lüğət. Hər sözün çoxlu nümunə cümləsi və iki tələffüzü (Britaniya, Amerika) var.",
+    "howToUseAz": {
+      "A2": "Nümunə cümlələri oxu və birini kartlarına əlavə et.",
+      "B1": "3 nümunə cümləni ucadan oxu. Sonra eyni quruluşla öz cümləni qur.",
+      "B2": "Sözün tez-tez işləndiyi söz birləşmələrinə (collocations) bax və 3 birləşməni kartlarına əlavə et.",
+      "C1": "Sözün eyni kökdən olan formalarına (isim, feil, sifət) bax və hər birini bir cümlədə işlət."
+    }
+  },
+  {
+    "id": "r-tool-tatoeba",
+    "type": "tool",
+    "title": "Tatoeba",
+    "searchUrl": "https://tatoeba.org",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Çoxlu nümunə cümlə və onların tərcümələri. Söz axtarırsan və real cümlələrdə necə işləndiyini görürsən.",
+    "howToUseAz": {
+      "A1": "Öyrəndiyin sözü axtar və ən qısa 3 cümləni oxu.",
+      "A2": "Sözü axtar, qısa cümlələrdən birini seç və kartlarına əlavə et.",
+      "B1": "«used to» kimi bir quruluşu axtar, 5 nümunə oxu və öz cümləni yaz.",
+      "B2": "Eyni sözün müxtəlif mənalarını fərqli cümlələrdə tap və 3 cümləni müqayisə et.",
+      "C1": "Bir ifadənin 10 nümunəsini oxu və hansı vəziyyətlərdə işləndiyini 3 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-site-simple-english-wikipedia",
+    "type": "website",
+    "title": "Simple English Wikipedia",
+    "searchUrl": "https://simple.wikipedia.org",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "themes": [
+      "study",
+      "culture"
+    ],
+    "accent": "other",
+    "descriptionAz": "Sadə ingiliscə yazılmış ensiklopediya: qısa cümlələr və asan sözlər.",
+    "howToUseAz": {
+      "A2": "Bildiyin bir mövzunu seç, məsələn, bir şəhər və ya heyvan. İlk abzası oxu və 3 yeni sözü kartlarına əlavə et.",
+      "B1": "Mövzunu əvvəl Azərbaycan dilində oxu, sonra sadə ingiliscə məqaləni oxu. Əsas fikri 3 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-site-project-gutenberg",
+    "type": "website",
+    "title": "Project Gutenberg",
+    "searchUrl": "https://www.gutenberg.org",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "culture",
+      "study"
+    ],
+    "accent": "other",
+    "descriptionAz": "Müəllif hüququ bitmiş minlərlə kitabı pulsuz oxumaq olar. Klassik ədəbiyyat ingilis dilinin zəngin tərəfini göstərir.",
+    "howToUseAz": {
+      "B2": "Qısa hekayələrdən başla, çünki köhnə əsərlərdə köhnəlmiş sözlər çoxdur. Gündə 1 səhifə oxu və 5 yeni sözü kartlarına əlavə et.",
+      "C1": "Bir fəsil seç və onun bir abzasını ucadan oxu. Sonra fəslin xülasəsini 5 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-tool-languagetool",
+    "type": "tool",
+    "title": "LanguageTool",
+    "searchUrl": "https://languagetool.org",
+    "levels": [
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "other",
+    "descriptionAz": "Yazdığın ingiliscə mətndə qrammatika və orfoqrafiya səhvlərini göstərən alət. Öz yazını yoxlamaq üçün əlverişlidir.",
+    "howToUseAz": {
+      "B1": "Yazdığın qısa mətni (3-5 cümlə) bura yapışdır. Hər düzəlişin səbəbini oxu və mətni özün yenidən yaz.",
+      "B2": "Esse və ya e-poçt mətnini yoxla. Təkrarlanan səhv növünü qeyd et və növbəti mətndə ondan qaç.",
+      "C1": "Bir abzas yaz və yoxla. Yalnız səbəbini başa düşdüyün təklifləri qəbul et, qalanını lüğətdə yoxla."
+    }
+  },
+  {
+    "id": "r-tool-anki",
+    "type": "tool",
+    "title": "Anki",
+    "searchUrl": "https://apps.ankiweb.net",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "other",
+    "descriptionAz": "Kartları artan fasilələrlə təkrarlamağa kömək edən proqram. İstəsən, NarEnglish kartlarını eksport edib burada da təkrarlaya bilərsən.",
+    "howToUseAz": {
+      "A1": "Əvvəlcə NarEnglish kartları ilə çalış. Anki-ni yalnız istəsən, 10 sözlə sına.",
+      "A2": "Gündə 10 yeni kart əlavə et, çox yox. Hər gün əvvəl köhnə kartları təkrarla.",
+      "B1": "Kartın arxasına tərcümə deyil, ingiliscə izahı və nümunə cümləni yaz.",
+      "B2": "Bir kart bir söz birləşməsi olsun, tək söz yox. Həftədə bir dəfə lazımsız kartları sil.",
+      "C1": "Kartları mövzuya görə qruplaşdır. Çətin kartları ucadan cümlədə işlət."
+    }
+  },
+  {
+    "id": "r-site-ted",
+    "type": "website",
+    "title": "TED",
+    "creator": "TED",
+    "searchUrl": "https://www.ted.com",
+    "levels": [
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "culture",
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Müxtəlif mövzularda, müxtəlif aksentli natiqlərin çıxışları. Hər çıxışın transkripti var.",
+    "howToUseAz": {
+      "B1": "10 dəqiqəyə qədər olan qısa çıxışı seç. İngilis subtitri ilə izlə və 5 sözü kartlarına əlavə et.",
+      "B2": "Çıxışı əvvəl subtitrsiz izlə, sonra transkriptlə yoxla. Əsas fikri 3 cümlə ilə yaz.",
+      "C1": "Mövzusunu bildiyin çıxışı subtitrsiz izlə. Natiqlə razılaşdığın və ya razılaşmadığın yeri 5 cümlə ilə yaz."
+    }
+  },
+  {
+    "id": "r-site-business-english-pod",
+    "type": "website",
+    "title": "Business English Pod",
+    "searchUrl": "https://www.businessenglishpod.com",
+    "levels": [
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "business",
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "İş ingiliscəsi dərsləri və transkriptlər: görüşlər, danışıqlar kimi iş vəziyyətləri.",
+    "howToUseAz": {
+      "B1": "Bir dərs seç, transkriptlə birlikdə dinlə və 5 iş ifadəsini kartlarına əlavə et.",
+      "B2": "Dərsi əvvəl transkriptsiz dinlə, sonra transkriptlə yoxla. İfadələrdən birini öz iş vəziyyətində işlət: 3 cümlə yaz.",
+      "C1": "Danışıqlar və ya təqdimat dərsini dinlədikdən sonra eyni mövzuda 2 dəqiqə ucadan danış."
+    }
+  },
+  {
+    "id": "r-site-engvid",
+    "type": "website",
+    "title": "engVid",
+    "searchUrl": "https://www.engvid.com",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Müxtəlif müəllimlərin qısa video dərsləri. Qrammatika, söz ehtiyatı, tələffüz və yazı üzrə dərslər var.",
+    "howToUseAz": {
+      "A2": "Bir müəllim seç və onun qısa dərslərini ardıcıl izlə, hər dəfə 10 dəqiqə. İngilis subtitrini aç.",
+      "B1": "Dərsi izlə, sonra müəllimin nümunələrini ucadan təkrarla və öz 3 cümləni yaz.",
+      "B2": "Qrammatika dərsini subtitrsiz izlə, sonra eyni qaydaya uyğun öz cümlələrini yaz.",
+      "C1": "Yazı dərsini izlə, sonra bir abzas yaz və dərsdəki 2 məsləhəti tətbiq et."
+    }
+  },
+  {
+    "id": "r-site-elllo",
+    "type": "website",
+    "title": "ELLLO",
+    "creator": "Todd Beuckens",
+    "searchUrl": "https://elllo.org",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "daily",
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Müxtəlif ölkələrdən olan insanların danışdığı pulsuz dinləmə dərsləri. Hər audionun mətni və sualları var.",
+    "howToUseAz": {
+      "A2": "Ən qısa söhbəti seç. Əvvəl mətnsiz dinlə, sonra mətnlə yoxla.",
+      "B1": "Gündə bir söhbət dinlə və suallara cavab ver. Fərqli ləhcələri tanımağa çalış.",
+      "B2": "Mətnə baxmadan dinlə, əsas fikri öz sözlərinlə 2 cümlə ilə yaz.",
+      "C1": "Sürətli və ləhcəli söhbətləri seç. Mətni yalnız sonda, yoxlamaq üçün aç."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-site-esl-lab",
+    "type": "website",
+    "title": "ESL Lab",
+    "creator": "Randall Davis",
+    "searchUrl": "https://www.esl-lab.com",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "themes": [
+      "daily",
+      "study"
+    ],
+    "accent": "us",
+    "descriptionAz": "Səviyyəyə görə ayrılmış dinləmə məşqləri. Hər audionun ardınca test sualları gəlir.",
+    "howToUseAz": {
+      "A1": "«Easy» bölməsindən başla. Hər audionu 2 dəfə dinlə, sonra sualları cavabla.",
+      "A2": "Gündə bir məşq: əvvəl sualları oxu, sonra dinlə.",
+      "B1": "«Medium» bölməsinə keç. Səhv cavablarının səbəbini mətndə tap.",
+      "B2": "Çətin bölmədə zaman limiti ilə işlə. Başa düşmədiyin sözləri kartlarına əlavə et."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-site-rachels-english",
+    "type": "website",
+    "title": "Rachel's English",
+    "creator": "Rachel Smith",
+    "searchUrl": "https://rachelsenglish.com",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "us",
+    "descriptionAz": "Amerika tələffüzü, vurğu və intonasiya haqqında geniş video və məqalə kitabxanası.",
+    "howToUseAz": {
+      "A2": "«American English Pronunciation» videolarından səslər üzrə olanları seç və təkrarla.",
+      "B1": "Bir videonu izlə, sonra eyni cümlələri səsi ilə birlikdə de (kölgə texnikası).",
+      "B2": "Cümlə intonasiyası dərslərini izlə və öz səsini yazıb müqayisə et.",
+      "C1": "Danışıq dilində birləşmələr və qısaltmalar üzərində işlə."
+    },
+    "minutes": 10
+  },
+  {
+    "id": "r-tool-forvo",
+    "type": "tool",
+    "title": "Forvo",
+    "creator": "Forvo Media",
+    "searchUrl": "https://forvo.com",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Sözlərin ana dilli danışanlar tərəfindən səsləndirilmiş tələffüzü. Azərbaycan dilində izahlı axtarış da var.",
+    "howToUseAz": {
+      "A1": "Tələffüzü çətin gələn sözü yaz və səsi dinlə. Sonra ucadan təkrarla.",
+      "A2": "Adları və yer adlarını yoxla.",
+      "B1": "Eyni sözün Amerika və Britaniya tələffüzünü müqayisə et.",
+      "B2": "Nadir sözləri dinləməzdən əvvəl özün tələffüz et, sonra yoxla."
+    }
+  },
+  {
+    "id": "r-tool-language-reactor",
+    "type": "tool",
+    "title": "Language Reactor",
+    "creator": "Language Reactor",
+    "searchUrl": "https://www.languagereactor.com",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "film",
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Netflix və YouTube üçün brauzer əlavəsi: iki dilli subtitr, söz üzərinə klikləyəndə tərcümə və cümləni təkrarlama.",
+    "howToUseAz": {
+      "A2": "Tanıdığın bir seriyanı seç. İngilis subtitrini aç, bilmədiyin sözə klik et.",
+      "B1": "Hər epizodda 5 yeni ifadəni yadda saxla və kartlarına əlavə et.",
+      "B2": "Subtitri gizlədib dinlə, anlamadığın yerdə cümləni təkrarla.",
+      "C1": "Yalnız ingilis subtitri ilə izlə, danışıq ifadələrinə diqqət et."
+    }
+  },
+  {
+    "id": "r-tool-reverso-context",
+    "type": "tool",
+    "title": "Reverso Context",
+    "creator": "Reverso",
+    "searchUrl": "https://context.reverso.net",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study",
+      "daily"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Söz və ifadələrin real mətnlərdən götürülmüş cütdilli nümunələrini göstərir.",
+    "howToUseAz": {
+      "A2": "Yeni sözü yaz və 3 nümunə cümləyə bax.",
+      "B1": "İfadənin başqa dildə necə deyildiyini real cümlələrdə yoxla.",
+      "B2": "Tərcümədən əmin olmadığın ifadələri bu saytla yoxla.",
+      "C1": "Sözün hansı sözlərlə birlikdə işləndiyini nümunələrdən çıxar."
+    }
+  },
+  {
+    "id": "r-tool-vocabulary-com",
+    "type": "tool",
+    "title": "Vocabulary.com",
+    "creator": "Vocabulary.com",
+    "searchUrl": "https://www.vocabulary.com",
+    "levels": [
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study"
+    ],
+    "accent": "us",
+    "descriptionAz": "Sözlər üzrə lüğət və uyğunlaşan məşqlər. Səviyyənə görə sual çətinliyini dəyişir.",
+    "howToUseAz": {
+      "B1": "Gündə 10 dəqiqə məşq et və səhv etdiyin sözləri kartlarına əlavə et.",
+      "B2": "Mövzu siyahılarından birini seç və tamamla.",
+      "C1": "Akademik söz siyahıları ilə işlə."
+    }
+  },
+  {
+    "id": "r-tool-hinative",
+    "type": "tool",
+    "title": "HiNative",
+    "creator": "Lang-8 Inc.",
+    "searchUrl": "https://hinative.com",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "study",
+      "daily"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Ana dilli danışanlardan sual verib cavab aldığın platforma: «Bu cümlə təbii səslənirmi?» kimi suallar üçün.",
+    "howToUseAz": {
+      "A2": "Qısa bir cümlə yaz və təbii olub-olmadığını soruş.",
+      "B1": "Fərqli iki ifadənin nə vaxt işləndiyini soruş.",
+      "B2": "Öz yazdığın bir abzası yoxlatdır.",
+      "C1": "Danışıq dilindəki ifadələrin tonunu soruş."
+    }
+  },
+  {
+    "id": "r-site-tandem",
+    "type": "website",
+    "title": "Tandem",
+    "creator": "Tandem Mobile",
+    "searchUrl": "https://www.tandem.net",
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "daily",
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Dil mübadiləsi tətbiqi: sən azərbaycanca, partnyorun ingiliscə öyrədir. Mətn, səs və video söhbət.",
+    "howToUseAz": {
+      "A2": "Əvvəl yazılı mesajlaşma ilə başla. 5 cümləlik tanışlıq kifayətdir.",
+      "B1": "Həftədə iki səsli söhbət et, hər dəfə bir mövzu seç.",
+      "B2": "Video söhbətdə fikir bildir və səhvlərini düzəltməyi xahiş et.",
+      "C1": "Mübahisəli mövzuda müzakirə apar."
+    }
+  },
+  {
+    "id": "r-site-librivox",
+    "type": "website",
+    "title": "LibriVox",
+    "creator": "LibriVox",
+    "searchUrl": "https://librivox.org",
+    "levels": [
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "themes": [
+      "culture",
+      "study"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "İctimai mülkiyyətdəki kitabların könüllülər tərəfindən oxunmuş pulsuz audio versiyaları.",
+    "howToUseAz": {
+      "B1": "Qısa hekayə seç. Eyni kitabın mətnini Project Gutenberg saytında aç və oxuyarkən dinlə.",
+      "B2": "Bir fəsli dinlə, sonra mətnlə yoxla və 5 yeni sözü kartlarına əlavə et.",
+      "C1": "Klassik əsərləri mətnsiz dinlə və əsas fikri yaz."
+    }
+  },
+  {
+    "id": "r-site-voscreen",
+    "type": "website",
+    "title": "Voscreen",
+    "creator": "Voscreen",
+    "searchUrl": "https://www.voscreen.com",
+    "levels": [
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "themes": [
+      "film",
+      "daily"
+    ],
+    "accent": "mixed",
+    "descriptionAz": "Film və seriallardan qısa kəsimlər izləyib cümləni başa düşdüyünü yoxladığın dinləmə oyunu.",
+    "howToUseAz": {
+      "A2": "Hər gün 10 kəsim izlə, subtitrlə.",
+      "B1": "Əvvəl subtitrsiz izlə, sonra seçimi et.",
+      "B2": "Çətin səviyyədə sürətli danışıqla işlə."
+    },
+    "minutes": 10
+  }
+]

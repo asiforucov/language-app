@@ -1,0 +1,179 @@
+{
+  "id": "g-a1-past-simple-regular",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Keçmiş zaman: -ed, didn't və Did",
+  "titleEn": "Past simple (regular verbs)",
+  "summaryAz": "Azərbaycanca keçmişi feilin sonundakı «-dı» şəkilçisi göstərir: «oynadım, izlədim». İngiliscədə qaydalı feillər də belədir: sonuna -ed əlavə olunur (played, watched) və bu forma bütün şəxslər üçün eyni qalır. İnkarda didn't + əsas forma, sualda isə Did + şəxs + əsas forma işlənir: I didn't play. Did you play?",
+  "discovery": {
+    "examples": [
+      { "en": "I watched a movie.", "az": "Mən film izlədim.", "highlight": ["watched"] },
+      { "en": "She cooked dinner.", "az": "O, şam yeməyi hazırladı.", "highlight": ["cooked"] },
+      { "en": "We didn't stay at home.", "az": "Biz evdə qalmadıq.", "highlight": ["didn't stay"] },
+      { "en": "Did you play chess?", "az": "Şahmat oynadın?", "highlight": ["Did you play"] }
+    ],
+    "questionAz": "Təsdiq cümlələrdə feilin sonuna nə əlavə olunub? Şəxs dəyişəndə (I, she, we) forma dəyişirmi? İnkarda və sualda əsas feil necə yazılıb?",
+    "answerAz": "Təsdiq cümlədə feilin sonuna -ed əlavə olunub: watched, cooked. Bütün şəxslərdə forma eynidir. İnkarda didn't, sualda isə Did gəlir və keçmişi onlar göstərir, ona görə əsas feil dəyişmir: didn't stay, Did you play?"
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Azərbaycanca keçmişi feilin sonundakı «-dı» şəkilçisi göstərir: «oynadım, oynadın, oynadı». İngiliscədə qaydalı feillərdə bunu **-ed** edir: **play → played**, **watch → watched**. Üstəlik bu forma hamı üçün eynidir: **I played**, **you played**, **she played**, **we played**."
+    },
+    {
+      "kind": "p",
+      "textAz": "İndiki zamanda he, she, it ilə feilə **-s** yazırdın: **She plays chess.** Keçmişdə -s yoxdur: **She played chess.** was / were kimi şəxsə görə seçmək də lazım deyil: hamı üçün bir forma var."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Çox feil: sadəcə **-ed**. walk → **walked**, visit → **visited**, play → **played**, stay → **stayed**. Saitdən sonra -y qalır.",
+        "**-e** ilə bitən feil: yalnız **-d**. dance → **danced**, invite → **invited**, bake → **baked**.",
+        "Samitdən sonra **-y**: y düşür, **-ied** gəlir. study → **studied**, try → **tried**.",
+        "Bir hecalı feil bir sait + bir samitlə bitirsə, son samit ikilənir: stop → **stopped**, chat → **chatted**, jog → **jogged**."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Oxunuş: -ed üç cür səslənir. **walked**, **watched**, **relaxed** sonunda «t» eşidilir («wookt»). **played**, **called**, **cleaned** sonunda «d» eşidilir («pleyd»). **visited**, **painted**, **chatted** sonunda isə ayrıca hece var: «id» («ˈvizitid»). Yalnız t və d ilə bitən feildə -ed ayrıca hece olur."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**walked** iki hecalı deyil: «wookt». «wal-ked» demə. Sondakı «d» səsini də «t» səsinə çevirmə: **played** «pleyd» kimi oxunur, «pleyt» kimi yox."
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkarda **didn't** + əsas forma işlənir. Keçmişi artıq didn't göstərir, ona görə feil dəyişmir: **I didn't watch** TV. **She didn't cook.** **We didn't stay** at home. Azərbaycanca «izləmədim» tək sözdür, ingiliscədə isə didn't ayrıca yazılır."
+    },
+    {
+      "kind": "p",
+      "textAz": "Sualda **Did** cümlənin əvvəlinə keçir, feil isə yenə əsas formada qalır: **Did you watch** the movie? **Did she cook?** Qısa cavabda did təkrarlanır: **Yes, I did.** **No, I didn't.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Sual sözü olanda onu əvvələ qoyuruq, sonra did gəlir: **What did you do** last weekend? **Where did you stay?** Burada do «etmək» feilidir və əsas formadadır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I didn't watched** və **Did you watched?** deyilmir. didn't və Did sözlərindən sonra feil əsas formada qalır: **I didn't watch.** **Did you watch?** -ed yalnız təsdiq cümlədə yazılır."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Keçmişi göstərən sözlər: **yesterday** (dünən), **last weekend** (keçən həftə sonu), **last night** (dünən gecə), **two days ago** (iki gün əvvəl). Bunları görəndə feilə -ed əlavə et: **Yesterday I played chess.** («Yesterday I play» deyilmir.)"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Bəzi feillər -ed almır, tam başqa cür dəyişir (is → was kimi). Bunlar qaydasız feillərdir və növbəti bölmədə gələcək. Bu bölmədə yalnız qaydalı feillərlə işləyirik."
+    },
+    {
+      "kind": "example",
+      "en": "What did you do last weekend? I stayed at home and relaxed.",
+      "az": "Keçən həftə sonu nə etdin? Evdə qaldım və dincəldim.",
+      "highlight": "stayed"
+    },
+    {
+      "kind": "example",
+      "en": "Did you stay at home? No, I didn't. I visited my uncle.",
+      "az": "Evdə qaldın? Yox, qalmadım. Dayıma baş çəkdim.",
+      "highlight": "didn't"
+    }
+  ],
+  "forms": {
+    "caption": "Keçmiş zaman: təsdiq, inkar, sual",
+    "columns": ["", "Təsdiq", "İnkar", "Sual"],
+    "rows": [
+      ["I", "I played chess.", "I didn't play chess.", "Did I play chess?"],
+      ["you", "You played chess.", "You didn't play chess.", "Did you play chess?"],
+      ["he / she / it", "She played chess.", "She didn't play chess.", "Did she play chess?"],
+      ["we / they", "They played chess.", "They didn't play chess.", "Did they play chess?"],
+      ["-e ilə bitən", "We danced.", "We didn't dance.", "Did we dance?"],
+      ["samit + y", "He studied.", "He didn't study.", "Did he study?"],
+      ["ikilənən samit", "I stopped.", "I didn't stop.", "Did I stop?"]
+    ]
+  },
+  "diagram": {
+    "kind": "tense-timeline",
+    "params": { "marks": [{ "at": -1, "label": "I played chess" }, { "at": 0, "label": "I play chess" }] }
+  },
+  "azContrast": [
+    {
+      "az": "Mən film izlədim.",
+      "en": "I watched a movie.",
+      "noteAz": "«izlədim» tək sözdür: kök + keçmiş şəkilçisi + şəxs sonluğu. İngiliscədə kök + -ed yazılır, şəxs sonluğu yoxdur: watched."
+    },
+    {
+      "az": "Biz şahmat oynadıq.",
+      "en": "We played chess.",
+      "noteAz": "«oynadıq» sözündəki «-q» «biz» deməkdir. İngiliscədə şəxsi ayrıca söz (we) göstərir, feil isə dəyişmir: played."
+    },
+    {
+      "az": "O, evdə qalmadı.",
+      "en": "She didn't stay at home.",
+      "noteAz": "«qalmadı» tək sözdür: inkar «-ma» və keçmiş «-dı» eyni feildədir. İngiliscədə inkarı və keçmişi didn't göstərir, feil isə əsas formada qalır: stay."
+    },
+    {
+      "az": "Filmə baxdın?",
+      "en": "Did you watch the movie?",
+      "noteAz": "«baxdın?» sualı intonasiya ilə deyilir. İngiliscədə sual üçün Did lazımdır və feil əsas formada qalır: watch."
+    },
+    {
+      "az": "Nə etdin?",
+      "en": "What did you do?",
+      "noteAz": "«etdin» tək sözdür. İngiliscədə keçmişi did göstərir, «etmək» feili isə əsas formada qalır: do."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Yesterday I play chess.",
+      "right": "Yesterday I played chess.",
+      "whyAz": "yesterday keçmişi göstərir. Feilə -ed əlavə etmək lazımdır: played.",
+      "tag": "tense-past"
+    },
+    {
+      "wrong": "I didn't watched TV.",
+      "right": "I didn't watch TV.",
+      "whyAz": "didn't artıq keçmişi göstərir. Ondan sonra feil əsas formada qalır: watch.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Did you watched the movie?",
+      "right": "Did you watch the movie?",
+      "whyAz": "Did olanda feil əsas formada qalır. -ed yalnız təsdiq cümlədə yazılır.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "What you did last weekend?",
+      "right": "What did you do last weekend?",
+      "whyAz": "Sual sözündən sonra did gəlir, sonra you, sonra əsas feil: do.",
+      "tag": "question-form"
+    },
+    {
+      "wrong": "She danceed.",
+      "right": "She danced.",
+      "whyAz": "e ilə bitən feilə yalnız -d əlavə olunur.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "We studyed.",
+      "right": "We studied.",
+      "whyAz": "Samitdən sonra y düşür və -ied yazılır.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "He stoped.",
+      "right": "He stopped.",
+      "whyAz": "Bir hecalı qısa feildə son samit ikilənir: stopped.",
+      "tag": "spelling"
+    }
+  ],
+  "related": ["g-a1-past-be", "g-a1-present-simple", "g-a1-present-simple-questions", "g-a1-third-person-s"],
+  "testYourselfIds": [
+    "ex-a1-16-008",
+    "ex-a1-16-009",
+    "ex-a1-16-012",
+    "ex-a1-16-013",
+    "ex-a1-16-014",
+    "ex-a1-16-017"
+  ],
+  "taughtIn": ["u-a1-16"]
+}

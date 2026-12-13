@@ -1,0 +1,42 @@
+{
+  "id": "st-a0-07", "level": "A0", "unitId": "u-a0-07", "episode": 7,
+  "titleEn": "Saturday at eight", "titleAz": "Şənbə, saat səkkiz",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening; Kamran at his laptop, Leyla in the doorway with a red guitar", "characters": ["kamran", "leyla"], "mood": "playful", "altAz": "Axşam, Kamranın otağı. Kamran noutbukun arxasındadır. Leyla qapıda dayanıb, əlində qırmızı gitara var." },
+      "paragraphs": [
+        { "id": "st-a0-07-p1", "speaker": "narrator", "en": "Leyla. A red guitar.", "az": "Leyla. Qırmızı gitara." },
+        { "id": "st-a0-07-p2", "speaker": "leyla", "en": "The concert is on Saturday.", "az": "Konsert şənbə günüdür." },
+        { "id": "st-a0-07-p3", "speaker": "kamran", "en": "Saturday? Very good!", "az": "Şənbə? Əla!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; a wall calendar with a red circle on Saturday; Nene stands behind Kamran with a tea tray and looks at the calendar; Leyla leans in", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Divardakı təqvimdə şənbə günü qırmızı dairə ilə qeyd olunub. Nənə çay gətirib təqvimə baxır. Leyla Kamrana yaxınlaşır." },
+      "paragraphs": [
+        { "id": "st-a0-07-p4", "speaker": "leyla", "en": "What day is it today?", "az": "Bu gün həftənin hansı günüdür?" },
+        { "id": "st-a0-07-p5", "speaker": "kamran", "en": "Today is Friday.", "az": "Bu gün cümədir." },
+        { "id": "st-a0-07-p6", "speaker": "leyla", "en": "No, no, no! Today is Saturday!", "az": "Xeyr, xeyr, xeyr! Bu gün şənbədir!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran jumps up from his chair; Leyla laughs; the wall clock is behind them; Nene stays calm with the tea", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Kamran stuldan sıçrayır. Leyla gülür. Arxada divar saatı var. Nənə çayla birlikdə sakit dayanıb." },
+      "paragraphs": [
+        { "id": "st-a0-07-p7", "speaker": "kamran", "en": "The concert is today?!", "az": "Konsert bu gündür?!" },
+        { "id": "st-a0-07-p8", "speaker": "leyla", "en": "Yes! It's at eight o'clock.", "az": "Hə! Saat səkkizdə." },
+        { "id": "st-a0-07-p9", "speaker": "kamran", "en": "What time is it?", "az": "Saat neçədir?" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Nene points at the wall clock; Kamran puts on his jacket; Leyla at the door with her guitar, smiling", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Nənə divar saatını göstərir: saat yeddi yarımdır. Kamran gödəkçəsini geyinir. Leyla gitara ilə qapıda gülümsəyir." },
+      "paragraphs": [
+        { "id": "st-a0-07-p10", "speaker": "leyla", "en": "It's half past seven.", "az": "Saat yeddi yarımdır." },
+        { "id": "st-a0-07-p11", "speaker": "kamran", "en": "Bye, Leyla! See you at eight!", "az": "Hələlik, Leyla! Səkkizdə görüşərik!" },
+        { "id": "st-a0-07-p12", "speaker": "narrator", "en": "Saturday. Eight o'clock. The concert!", "az": "Şənbə. Saat səkkiz. Konsert!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a0-07-001", "ex-a0-07-029"],
+  "newWordIds": ["w-red", "w-saturday", "w-friday", "w-today", "w-time"],
+  "targetForms": ["The concert is on Saturday.", "Today is Saturday.", "What time is it?", "It's half past seven.", "See you at eight!"]
+}

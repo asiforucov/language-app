@@ -1,0 +1,60 @@
+{
+  "id": "st-a2-09", "level": "A2", "unitId": "u-a2-09", "episode": 9,
+  "titleEn": "The Lost Card", "titleAz": "İtirilmiş kart",
+  "characters": ["narrator", "kamran", "leyla", "marcus", "emma", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "A London street at dusk in heavy rain; red buses drive past and people hurry under umbrellas; Kamran in a grey jacket walks with headphones on and a heavy bag on his shoulder", "characters": ["kamran"], "mood": "calm", "altAz": "Londonda küçədə qaranlıq düşür, güclü yağış yağır. Qırmızı avtobuslar keçir, adamlar çətirlərin altında tələsir. Boz gödəkçəli Kamran qulaqlıq taxıb, çiynində ağır çanta ilə yeriyir." },
+      "paragraphs": [
+        { "id": "st-a2-09-p1", "speaker": "narrator", "en": "It was a cold, wet evening in London.", "az": "Londonda soyuq, yağışlı axşam idi." },
+        { "id": "st-a2-09-p2", "speaker": "narrator", "en": "It was raining hard, and the streets were busy.", "az": "Yağış bərk yağırdı və küçələrdə adam çox idi." },
+        { "id": "st-a2-09-p3", "speaker": "narrator", "en": "People were hurrying home under their umbrellas.", "az": "Adamlar çətirlərinin altında evlərinə tələsirdi." },
+        { "id": "st-a2-09-p4", "speaker": "narrator", "en": "Kamran was walking to the Tube station.", "az": "Kamran metro stansiyasına doğru yeriyirdi." },
+        { "id": "st-a2-09-p5", "speaker": "narrator", "en": "He was listening to music, and he was carrying a heavy bag.", "az": "O, musiqiyə qulaq asırdı və ağır çanta daşıyırdı." }
+      ]
+    },
+    {
+      "scene": { "setting": "A pedestrian crossing in the rain; a red bus waits at the lights; Kamran holds his phone to his ear and smiles, with Leyla's name glowing on the screen; behind him a small bank card lies on the wet road", "characters": ["kamran", "leyla"], "mood": "lively", "altAz": "Yağışlı axşam Kamran yolu keçir, qırmızı avtobus işıqforun qarşısında gözləyir. O, telefonu qulağına tutub gülümsəyir, ekranda Leylanın adı yanır. Arxasında yaş yolda kiçik bir kart qalıb." },
+      "paragraphs": [
+        { "id": "st-a2-09-p6", "speaker": "narrator", "en": "While Kamran was crossing the road, his phone rang.", "az": "Kamran yolu keçərkən telefonu zəng çaldı." },
+        { "id": "st-a2-09-p7", "speaker": "narrator", "en": "It was Leyla. He took the phone out of his pocket and answered.", "az": "Zəng edən Leyla idi. O, telefonu cibindən çıxarıb cavab verdi." },
+        { "id": "st-a2-09-p8", "speaker": "leyla", "en": "Kamran! Listen to my new song. It's amazing!", "az": "Kamran! Yeni mahnıma qulaq as. Möhtəşəmdir!" },
+        { "id": "st-a2-09-p9", "speaker": "narrator", "en": "Kamran was listening and smiling. He wasn't looking at his pocket.", "az": "Kamran qulaq asıb gülümsəyirdi. Cibinə baxmırdı." },
+        { "id": "st-a2-09-p10", "speaker": "narrator", "en": "Something small fell out of his pocket. He didn't see it.", "az": "Cibindən kiçik bir şey düşdü. O, bunu görmədi." }
+      ]
+    },
+    {
+      "scene": { "setting": "The ticket gates of a Tube station; Kamran pats his jacket pockets in a hurry; a queue of tired people waits behind him and the card reader blinks red", "characters": ["kamran"], "mood": "tense", "altAz": "Metro stansiyasında bilet qapılarının qarşısıdır. Kamran tələsik cibini yoxlayır. Arxasında yorğun adamlar növbə gözləyir, oxuyucu qırmızı yanıb-sönür." },
+      "paragraphs": [
+        { "id": "st-a2-09-p11", "speaker": "narrator", "en": "At the station, Kamran wanted to tap his card.", "az": "Stansiyada Kamran kartını toxundurmaq istədi." },
+        { "id": "st-a2-09-p12", "speaker": "narrator", "en": "People were waiting behind him. His card wasn't in his pocket!", "az": "Arxasında adamlar gözləyirdi. Kartı isə cibində yox idi!" },
+        { "id": "st-a2-09-p13", "speaker": "kamran", "en": "My card! Where is my card?", "az": "Kartım! Kartım haradadır?" },
+        { "id": "st-a2-09-p14", "speaker": "narrator", "en": "He looked everywhere, but he didn't find it.", "az": "O, hər yerə baxdı, amma tapmadı." },
+        { "id": "st-a2-09-p15", "speaker": "narrator", "en": "Suddenly, he understood.", "az": "Birdən başa düşdü." },
+        { "id": "st-a2-09-p16", "speaker": "kamran", "en": "I was talking to Leyla when I lost it!", "az": "Leylayla danışanda itirmişəm!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Next to the station under a street lamp, the rain still falling; Kamran leans against the wall with the phone at his ear and looks calmer; a small bubble above him shows a card with a red cross", "characters": ["kamran"], "mood": "relieved", "altAz": "Stansiyanın yanında küçə fənərinin işığındadır, yağış hələ də yağır. Kamran divara söykənib telefonla danışır və daha sakit görünür. Başının üstündəki kiçik qabarcıqda üstündən qırmızı xətt çəkilmiş kart var." },
+      "paragraphs": [
+        { "id": "st-a2-09-p17", "speaker": "narrator", "en": "He stopped and called his bank in Baku.", "az": "O, dayanıb Bakıdakı bankına zəng etdi." },
+        { "id": "st-a2-09-p18", "speaker": "narrator", "en": "A kind person answered the phone. She was calm, and she spoke slowly and politely.", "az": "Zəngə mehriban bir adam cavab verdi. O, sakit idi, yavaş və nəzakətlə danışdı." },
+        { "id": "st-a2-09-p19", "speaker": "narrator", "en": "She canceled the card quickly. Now nobody can use it.", "az": "O, kartı tez blokladı. İndi heç kim ondan istifadə edə bilməz." },
+        { "id": "st-a2-09-p20", "speaker": "narrator", "en": "Kamran felt calmer.", "az": "Kamran bir az sakitləşdi." }
+      ]
+    },
+    {
+      "scene": { "setting": "The Orbit Labs kitchen on Friday morning; Emma in a coffee-stained shirt stands with her notebook; Marcus laughs and holds a clean mug; Kamran's phone on the table shows Leyla, and behind her Nene points a wooden spoon at the screen", "characters": ["kamran", "marcus", "emma", "leyla", "nene"], "mood": "funny", "altAz": "Cümə səhəri Orbit Labs ofisinin mətbəxidir. Qəhvə ləkəli köynəkdə Emma əlində dəftərlə dayanıb, Marcus isə təmiz fincan tutub gülür. Masanın üstündəki telefonun ekranında Leyla görünür, onun arxasında Nənə taxta qaşığı ekrana tərəf uzadıb." },
+      "paragraphs": [
+        { "id": "st-a2-09-p21", "speaker": "marcus", "en": "What were you doing when you lost it?", "az": "Onu itirəndə nə edirdin?" },
+        { "id": "st-a2-09-p22", "speaker": "kamran", "en": "I was walking and talking at the same time!", "az": "Həm yeriyirdim, həm də danışırdım!" },
+        { "id": "st-a2-09-p23", "speaker": "emma", "en": "One: when your phone rings, stop. Two: look at the road.", "az": "Bir: telefon zəng çalanda dayan. İki: yola bax." },
+        { "id": "st-a2-09-p24", "speaker": "leyla", "en": "Nene says: In her day, nobody lost a bank card. Nobody had one!", "az": "Nənə deyir: onun vaxtında heç kim bank kartını itirmirdi. Heç kimin kartı yox idi!" },
+        { "id": "st-a2-09-p25", "speaker": "narrator", "en": "Now Kamran keeps his card in his wallet. And he never answers the phone in the rain!", "az": "İndi Kamran kartını pulqabısında saxlayır. Yağışda isə telefona heç vaxt cavab vermir!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a2-09-001", "ex-a2-09-032", "ex-a2-09-033"],
+  "newWordIds": ["w-wet", "w-hard", "w-carry", "w-fall", "w-ring", "w-suddenly", "w-everywhere", "w-calm", "w-politely", "w-quickly", "w-cancel"],
+  "targetForms": ["While Kamran was crossing the road, his phone rang", "Kamran was listening and smiling", "He wasn't looking at his pocket", "I was talking to Leyla when I lost it", "What were you doing when you lost it?", "I was walking and talking at the same time", "She spoke slowly and politely", "She canceled the card quickly"]
+}

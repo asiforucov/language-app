@@ -1,0 +1,592 @@
+[
+  {
+    "id": "w-account", "kind": "word", "lemma": "account", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/əˈkaʊnt/", "uk": "/əˈkaʊnt/" },
+    "respellAz": { "us": "ıˈkaunt" },
+    "forms": { "plural": "accounts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bank hesabı", "hesab"],
+        "examples": [
+          { "id": "eg-account-1", "en": "Kamran wants to open a bank account in London.", "az": "Kamran Londonda bank hesabı açmaq istəyir.", "highlight": "account", "cefr": "A2" },
+          { "id": "eg-account-2", "en": "I don't have much money in my account.", "az": "Hesabımda çox pul yoxdur.", "highlight": "account", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["hesab (saytda, tətbiqdə)"],
+        "examples": [
+          { "id": "eg-account-3", "en": "Do I need an account to use the app?", "az": "Tətbiqdən istifadə etmək üçün mənə hesab lazımdır?", "highlight": "account", "cefr": "A2" },
+          { "id": "eg-account-4", "en": "You need an email and a password for the account.", "az": "Hesab üçün e-poçt və parol lazımdır.", "highlight": "account", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["open an account", "close an account", "a bank account"],
+    "cognate": "false",
+    "noteAz": "Hesab açanda «open an account» deyirik. Saytda və tətbiqdə də «account» «hesab» deməkdir.",
+    "themes": ["money", "business", "it"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-current-account", "kind": "word", "lemma": "current account", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkɜːrənt əˌkaʊnt/", "uk": "/ˈkʌrənt əˌkaʊnt/" },
+    "respellAz": { "us": "ˈkörınt ıkaunt", "uk": "ˈkarınt ıkaunt" },
+    "forms": { "plural": "current accounts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cari hesab"],
+        "usukNote": "Amerikada buna «checking account» deyirlər.",
+        "examples": [
+          { "id": "eg-current-account-1", "en": "A current account is for the money you use every day.", "az": "Cari hesab hər gün işlətdiyin pul üçündür.", "highlight": "current account", "cefr": "A2" },
+          { "id": "eg-current-account-2", "en": "Kamran opens a current account at a London branch.", "az": "Kamran Londondakı filialda cari hesab açır.", "highlight": "current account", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["open a current account", "a free current account", "checking account (US)"],
+    "cognate": "false",
+    "noteAz": "Britaniyada «current account», Amerikada «checking account» deyirlər. İkisi də gündəlik hesabdır.",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-branch", "kind": "word", "lemma": "branch", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/bræntʃ/", "uk": "/brɑːntʃ/" },
+    "respellAz": { "us": "brənç", "uk": "braanç" },
+    "forms": { "plural": "branches" },
+    "senses": [
+      { "n": 1, "meaningAz": ["filial", "bank filialı"],
+        "examples": [
+          { "id": "eg-branch-1", "en": "There is a bank branch near our office.", "az": "Ofisimizin yanında bank filialı var.", "highlight": "branch", "cefr": "A2" },
+          { "id": "eg-branch-2", "en": "The branch opens at nine.", "az": "Filial saat doqquzda açılır.", "highlight": "branch", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["ağac budağı", "kodun ayrı xətti (Git)"],
+        "examples": [
+          { "id": "eg-branch-3", "en": "The cat sleeps on a branch in the park.", "az": "Pişik parkda bir budağın üstündə yatır.", "highlight": "branch", "cefr": "A2" },
+          { "id": "eg-branch-4", "en": "Marcus makes a new branch for the bug.", "az": "Marcus xəta üçün yeni «branch» açır.", "highlight": "branch", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a bank branch", "the local branch", "a new branch"],
+    "cognate": "false",
+    "noteAz": "Bankda «branch» filialdır, ağacda budaqdır. Proqramçılar bu sözü Git proqramından da tanıyır.",
+    "themes": ["money", "business", "it"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-document", "kind": "word", "lemma": "document", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdɑːkjumənt/", "uk": "/ˈdɒkjʊmənt/" },
+    "respellAz": { "us": "ˈdaakyumınt", "uk": "ˈdokyumınt" },
+    "forms": { "plural": "documents" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sənəd"],
+        "examples": [
+          { "id": "eg-document-1", "en": "The bank needs two documents.", "az": "Bank iki sənəd istəyir.", "highlight": "documents", "cefr": "A2" },
+          { "id": "eg-document-2", "en": "Open the document and read the first page.", "az": "Sənədi aç və birinci səhifəni oxu.", "highlight": "document", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a Word document", "an important document", "two documents"],
+    "image": { "kind": "emoji", "value": "1f4c4", "altAz": "bir vərəq sənəd" },
+    "cognate": "false",
+    "noteAz": "Vurğu birinci hecadadır: DOC-u-ment. «Document» həm kağız sənəd, həm kompüter faylıdır.",
+    "themes": ["business", "it"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-form", "kind": "word", "lemma": "form", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/fɔːrm/", "uk": "/fɔːm/" },
+    "respellAz": { "us": "foorm", "uk": "foom" },
+    "forms": { "plural": "forms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["anket", "ərizə forması"],
+        "examples": [
+          { "id": "eg-form-1", "en": "Please write your name on the form.", "az": "Zəhmət olmasa, adını anketə yaz.", "highlight": "form", "cefr": "A2" },
+          { "id": "eg-form-2", "en": "The form has five questions.", "az": "Anketdə beş sual var.", "highlight": "form", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a bank form", "fill in a form", "an online form"],
+    "image": { "kind": "emoji", "value": "1f4cb", "altAz": "doldurulan anket" },
+    "cognate": "partial",
+    "noteAz": "Bankda «form» doldurulan anketdir. Saytda da olur: «a contact form».",
+    "themes": ["business", "daily", "it"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-debit-card", "kind": "word", "lemma": "debit card", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdebɪt ˌkɑːrd/", "uk": "/ˈdebɪt ˌkɑːd/" },
+    "respellAz": { "us": "ˈdebit kaard", "uk": "ˈdebit kaad" },
+    "forms": { "plural": "debit cards" },
+    "senses": [
+      { "n": 1, "meaningAz": ["debet kart"],
+        "examples": [
+          { "id": "eg-debit-card-1", "en": "The debit card comes with the account.", "az": "Debet kart hesabla birlikdə verilir.", "highlight": "debit card", "cefr": "A2" },
+          { "id": "eg-debit-card-2", "en": "I pay with my debit card every day.", "az": "Hər gün debet kartımla ödəyirəm.", "highlight": "debit card", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["pay by debit card", "a new debit card", "lose a debit card"],
+    "image": { "kind": "emoji", "value": "1f4b3", "altAz": "bank kartı" },
+    "cognate": "true",
+    "noteAz": "«Debit card» ilə yalnız hesabındakı pulu xərcləyirsən. Borc pulla ödəmək üçün «credit card» var.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cash-machine", "kind": "word", "lemma": "cash machine", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkæʃ məˌʃiːn/", "uk": "/ˈkæʃ məˌʃiːn/" },
+    "respellAz": { "us": "ˈkəş mışiin" },
+    "forms": { "plural": "cash machines" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bankomat"],
+        "examples": [
+          { "id": "eg-cash-machine-1", "en": "Is there a cash machine near here?", "az": "Buralarda bankomat var?", "highlight": "cash machine", "cefr": "A2" },
+          { "id": "eg-cash-machine-2", "en": "The cash machine is outside the branch.", "az": "Bankomat filialın çölündədir.", "highlight": "cash machine", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["use a cash machine", "a cash machine near here", "the nearest cash machine"],
+    "image": { "kind": "emoji", "value": "1f3e7", "altAz": "bankomat işarəsi" },
+    "cognate": "false",
+    "noteAz": "Britaniyada çox vaxt «cash machine» deyirlər. Amerikada isə «ATM» işlənir.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-receipt", "kind": "word", "lemma": "receipt", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/rɪˈsiːt/", "uk": "/rɪˈsiːt/" },
+    "respellAz": { "us": "riˈsiit" },
+    "forms": { "plural": "receipts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qəbz", "kassa çeki"],
+        "examples": [
+          { "id": "eg-receipt-1", "en": "Keep the receipt in your wallet.", "az": "Qəbzi pulqabında saxla.", "highlight": "receipt", "cefr": "A2" },
+          { "id": "eg-receipt-2", "en": "The receipt says twelve pounds.", "az": "Qəbzdə on iki funt yazılıb.", "highlight": "receipt", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["keep the receipt", "a receipt for the coffee", "ask for a receipt"],
+    "image": { "kind": "emoji", "value": "1f9fe", "altAz": "qəbz" },
+    "cognate": "false",
+    "noteAz": "«Receipt» sözündə «p» yazılır, amma oxunmur: «riˈsiit». «C» hərfindən sonra «ei» yazılır.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fee", "kind": "word", "lemma": "fee", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/fiː/", "uk": "/fiː/" },
+    "respellAz": { "us": "fii" },
+    "forms": { "plural": "fees" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xidmət haqqı", "haqq"],
+        "examples": [
+          { "id": "eg-fee-1", "en": "There is no fee for this account.", "az": "Bu hesab üçün xidmət haqqı yoxdur.", "highlight": "fee", "cefr": "A2" },
+          { "id": "eg-fee-2", "en": "The fee is ten pounds a year.", "az": "Xidmət haqqı ildə on funtdur.", "highlight": "fee", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a monthly fee", "no fee", "a small fee"],
+    "cognate": "false",
+    "noteAz": "«Fee» bank, klub və ya məktəbə ödənilən xidmət haqqıdır. Əşyanın qiymətinə isə «price» deyirik.",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-monthly", "kind": "word", "lemma": "monthly", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈmʌnθli/", "uk": "/ˈmʌnθli/" },
+    "respellAz": { "us": "ˈmanθli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["aylıq"],
+        "examples": [
+          { "id": "eg-monthly-1", "en": "The monthly fee is five pounds.", "az": "Aylıq xidmət haqqı beş funtdur.", "highlight": "monthly", "cefr": "A2" },
+          { "id": "eg-monthly-2", "en": "Emma has a monthly meeting with Olivia.", "az": "Emmanın Olivia ilə aylıq görüşü var.", "highlight": "monthly", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a monthly fee", "a monthly salary", "a monthly meeting"],
+    "cognate": "false",
+    "noteAz": "«Monthly» «month» sözündən yaranıb: aylıq. «Weekly» həftəlik, «daily» gündəlik deməkdir.",
+    "themes": ["money", "business", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pin", "kind": "word", "lemma": "PIN", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/pɪn/", "uk": "/pɪn/" },
+    "respellAz": { "us": "pin" },
+    "forms": { "plural": "PINs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["PİN kod"],
+        "examples": [
+          { "id": "eg-pin-1", "en": "A PIN has four digits.", "az": "PİN kodunda dörd rəqəm olur.", "highlight": "PIN", "cefr": "A2" },
+          { "id": "eg-pin-2", "en": "Do not tell anyone your PIN.", "az": "PİN kodunu heç kimə demə.", "highlight": "PIN", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a four-digit PIN", "keep your PIN safe", "your PIN"],
+    "cognate": "true",
+    "noteAz": "«PIN» kartın gizli kodudur. Ən çox dörd rəqəmdən ibarət olur. Onu heç kimə demə.",
+    "themes": ["money", "it"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-digit", "kind": "word", "lemma": "digit", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈdɪdʒɪt/", "uk": "/ˈdɪdʒɪt/" },
+    "respellAz": { "us": "ˈdicit" },
+    "forms": { "plural": "digits" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rəqəm"],
+        "examples": [
+          { "id": "eg-digit-1", "en": "How many digits are in your phone number?", "az": "Telefon nömrəndə neçə rəqəm var?", "highlight": "digits", "cefr": "A2" },
+          { "id": "eg-digit-2", "en": "The number 25 has two digits.", "az": "25 ədədində iki rəqəm var.", "highlight": "digits", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a four-digit PIN", "an eight-digit number", "the last digit"],
+    "cognate": "false",
+    "noteAz": "«Digit» tək rəqəmdir: 0, 1, 2, 3, 4, 5, 6, 7, 8 və ya 9. «Number» bir neçə rəqəmdən ibarət ola bilər.",
+    "themes": ["money", "it", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sort-code", "kind": "word", "lemma": "sort code", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈsɔːrt ˌkoʊd/", "uk": "/ˈsɔːt ˌkəʊd/" },
+    "respellAz": { "us": "ˈsoort koud", "uk": "ˈsoot koud" },
+    "forms": { "plural": "sort codes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bank filialının kodu"],
+        "usukNote": "Amerikada buna «routing number» deyirlər.",
+        "examples": [
+          { "id": "eg-sort-code-1", "en": "What is your sort code and account number?", "az": "«Sort code» və hesab nömrən nədir?", "highlight": "sort code", "cefr": "A2" },
+          { "id": "eg-sort-code-2", "en": "A sort code has six digits.", "az": "«Sort code» altı rəqəmdən ibarətdir.", "highlight": "sort code", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["sort code and account number", "a six-digit sort code"],
+    "cognate": "false",
+    "noteAz": "Britaniya banklarında filialı göstərən altı rəqəmli koddur: 12-34-56 kimi yazılır.",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-transfer", "kind": "word", "lemma": "transfer", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/trænsˈfɜːr/", "uk": "/trænsˈfɜː/" },
+    "respellAz": { "us": "trənsˈför", "uk": "trənsˈfö" },
+    "forms": { "third": "transfers", "ing": "transferring", "past": "transferred", "pp": "transferred" },
+    "senses": [
+      { "n": 1, "meaningAz": ["köçürmək (pul)"],
+        "examples": [
+          { "id": "eg-transfer-1", "en": "I want to transfer money to my family in Baku.", "az": "Bakıdakı ailəmə pul köçürmək istəyirəm.", "highlight": "transfer", "cefr": "A2" },
+          { "id": "eg-transfer-2", "en": "The bank transfers your salary on payday.", "az": "Bank maaşını maaş günü köçürür.", "highlight": "transfers", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["transfer money", "a bank transfer", "transfer to my account"],
+    "cognate": "true",
+    "noteAz": "Feil kimi vurğu ikinci hecadadır: trans-FER. İsim kimi isə birinci hecadadır: «a bank TRANS-fer».",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-salary", "kind": "word", "lemma": "salary", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈsæləri/", "uk": "/ˈsæləri/" },
+    "respellAz": { "us": "ˈsəlıri" },
+    "forms": { "plural": "salaries" },
+    "senses": [
+      { "n": 1, "meaningAz": ["maaş"],
+        "examples": [
+          { "id": "eg-salary-1", "en": "Orbit Labs pays my salary every month.", "az": "Orbit Labs maaşımı hər ay ödəyir.", "highlight": "salary", "cefr": "A2" },
+          { "id": "eg-salary-2", "en": "Emma has a good salary, but she works a lot.", "az": "Emmanın maaşı yaxşıdır, amma çox işləyir.", "highlight": "salary", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a good salary", "a monthly salary", "pay a salary"],
+    "cognate": "false",
+    "noteAz": "«Salary» adətən ayda bir dəfə ödənir. Maaşın ödəndiyi günə «payday» deyirik.",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-payday", "kind": "word", "lemma": "payday", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpeɪdeɪ/", "uk": "/ˈpeɪdeɪ/" },
+    "respellAz": { "us": "ˈpeydey" },
+    "forms": { "plural": "paydays" },
+    "senses": [
+      { "n": 1, "meaningAz": ["maaş günü"],
+        "examples": [
+          { "id": "eg-payday-1", "en": "At Orbit Labs, payday is at the end of the month.", "az": "Orbit Labs şirkətində maaş günü ayın sonundadır.", "highlight": "payday", "cefr": "A2" },
+          { "id": "eg-payday-2", "en": "Everyone is happy on payday.", "az": "Maaş günü hamı şaddır.", "highlight": "payday", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["on payday", "before payday", "payday is soon"],
+    "cognate": "false",
+    "noteAz": "«Payday» maaşın ödəndiyi gündür. Söz «pay» (ödəmək) və «day» (gün) sözlərindən yaranıb.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-coin", "kind": "word", "lemma": "coin", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/kɔɪn/", "uk": "/kɔɪn/" },
+    "respellAz": { "us": "koyn" },
+    "forms": { "plural": "coins" },
+    "senses": [
+      { "n": 1, "meaningAz": ["metal pul", "sikkə"],
+        "examples": [
+          { "id": "eg-coin-1", "en": "I have three coins in my pocket.", "az": "Cibimdə üç metal pul var.", "highlight": "coins", "cefr": "A2" },
+          { "id": "eg-coin-2", "en": "Do you have a coin for the machine?", "az": "Avtomat üçün sikkən var?", "highlight": "coin", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a pound coin", "a one-euro coin", "count the coins"],
+    "image": { "kind": "emoji", "value": "1fa99", "altAz": "sikkə" },
+    "cognate": "false",
+    "noteAz": "«Coin» metal puldur. Kağız pul isə «banknote» adlanır. Britaniyada bir funtluq sikkə var.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-banknote", "kind": "word", "lemma": "banknote", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈbæŋknoʊt/", "uk": "/ˈbæŋknəʊt/" },
+    "respellAz": { "us": "ˈbəŋknout" },
+    "forms": { "plural": "banknotes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kağız pul", "əskinas"],
+        "usukNote": "Britaniyada danışıqda çox vaxt qısaca «note» deyirlər. Amerikada kağız pula «bill» deyirlər: «a ten-dollar bill».",
+        "examples": [
+          { "id": "eg-banknote-1", "en": "I have a ten-pound banknote in my wallet.", "az": "Pulqabımda on funtluq kağız pul var.", "highlight": "banknote", "cefr": "A2" },
+          { "id": "eg-banknote-2", "en": "Kamran has one ten-pound banknote and two coins.", "az": "Kamranın bir on funtluq kağız pulu və iki sikkəsi var.", "highlight": "banknote", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a ten-pound banknote", "banknotes and coins", "a new banknote"],
+    "image": { "kind": "emoji", "value": "1f4b7", "altAz": "funtluq kağız pul" },
+    "cognate": "partial",
+    "noteAz": "«Banknote» kağız puldur. Britaniyada danışıqda qısaca «note» da deyirlər: «a ten-pound note».",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-penny", "kind": "word", "lemma": "penny", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpeni/", "uk": "/ˈpeni/" },
+    "respellAz": { "us": "ˈpeni" },
+    "forms": { "plural": "pence" },
+    "senses": [
+      { "n": 1, "meaningAz": ["penni (funtun yüzdə biri)"],
+        "examples": [
+          { "id": "eg-penny-1", "en": "One pound has one hundred pence.", "az": "Bir funt yüz penni edir.", "highlight": "pence", "cefr": "A2" },
+          { "id": "eg-penny-2", "en": "The coffee costs three pounds and fifty pence.", "az": "Qəhvə üç funt əlli penniyə başa gəlir.", "highlight": "pence", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["fifty pence", "50p", "one penny"],
+    "cognate": "false",
+    "noteAz": "Bir penni «penny», bir neçə penni isə «pence» olur. Qiymətdə «p» yazılır: 50p, «fifty pee» kimi deyilir.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-spend", "kind": "word", "lemma": "spend", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/spend/", "uk": "/spend/" },
+    "respellAz": { "us": "spend" },
+    "forms": { "third": "spends", "ing": "spending", "past": "spent", "pp": "spent" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xərcləmək (pul)", "sərf etmək", "keçirmək (vaxt)"],
+        "examples": [
+          { "id": "eg-spend-1", "en": "Kamran spends a lot of money on coffee.", "az": "Kamran qəhvəyə çox pul xərcləyir.", "highlight": "spends", "cefr": "A2" },
+          { "id": "eg-spend-2", "en": "How much money do you spend every week?", "az": "Hər həftə nə qədər pul xərcləyirsən?", "highlight": "spend", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["spend money", "spend time", "spend a lot"],
+    "cognate": "false",
+    "noteAz": "Keçmiş forma «spent» olur: «I spent ten pounds.» Söz həm pul, həm vaxt üçün işlənir.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-earn", "kind": "word", "lemma": "earn", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ɜːrn/", "uk": "/ɜːn/" },
+    "respellAz": { "us": "örn" },
+    "forms": { "third": "earns", "ing": "earning", "past": "earned", "pp": "earned" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qazanmaq"],
+        "examples": [
+          { "id": "eg-earn-1", "en": "Kamran earns a good salary at Orbit Labs.", "az": "Kamran Orbit Labs şirkətində yaxşı maaş qazanır.", "highlight": "earns", "cefr": "A2" },
+          { "id": "eg-earn-2", "en": "Marcus doesn't earn much money with his band.", "az": "Marcus qrupu ilə çox pul qazanmır.", "highlight": "earn", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["earn money", "earn a salary", "earn a lot"],
+    "cognate": "false",
+    "noteAz": "«Earn» işləyib pul qazanmaqdır. «Win» isə oyunda və ya yarışda udmaqdır.",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-rich", "kind": "word", "lemma": "rich", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/rɪtʃ/", "uk": "/rɪtʃ/" },
+    "respellAz": { "us": "riç" },
+    "forms": { "comp": "richer", "sup": "richest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["varlı", "zəngin"],
+        "examples": [
+          { "id": "eg-rich-1", "en": "Marcus wants to be rich, but he spends a lot on games.", "az": "Marcus varlı olmaq istəyir, amma oyunlara çox pul xərcləyir.", "highlight": "rich", "cefr": "A2" },
+          { "id": "eg-rich-2", "en": "We are not rich, but we are happy.", "az": "Biz varlı deyilik, amma xoşbəxtik.", "highlight": "rich", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["poor"],
+    "collocations": ["get rich", "a rich person", "rich and famous"],
+    "cognate": "false",
+    "noteAz": "«Rich» pulu çox olan adamdır. Əks mənalısı «poor» sözüdür.",
+    "themes": ["money", "people"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-poor", "kind": "word", "lemma": "poor", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/pʊr/", "uk": "/pɔː/" },
+    "respellAz": { "us": "pur", "uk": "poo" },
+    "forms": { "comp": "poorer", "sup": "poorest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kasıb", "yoxsul"],
+        "examples": [
+          { "id": "eg-poor-1", "en": "Everyone feels poor before payday.", "az": "Maaş günündən əvvəl hamı özünü kasıb hiss edir.", "highlight": "poor", "cefr": "A2" },
+          { "id": "eg-poor-2", "en": "He was poor, but now he has a good job.", "az": "O, kasıb idi, indi isə yaxşı işi var.", "highlight": "poor", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["rich"],
+    "collocations": ["feel poor", "a poor student", "poor and happy"],
+    "cognate": "false",
+    "noteAz": "«Poor» pulu az olan adamdır. Əks mənalısı «rich» sözüdür.",
+    "themes": ["money", "people"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-afford", "kind": "word", "lemma": "afford", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/əˈfɔːrd/", "uk": "/əˈfɔːd/" },
+    "respellAz": { "us": "ıˈfoord", "uk": "ıˈfood" },
+    "forms": { "third": "affords", "ing": "affording", "past": "afforded", "pp": "afforded" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pulu çatmaq", "maddi imkanı olmaq"],
+        "examples": [
+          { "id": "eg-afford-1", "en": "Can you afford a taxi to the airport?", "az": "Hava limanına taksi tutmağa pulun çatır?", "highlight": "afford", "cefr": "A2" },
+          { "id": "eg-afford-2", "en": "A new phone is nice, but I can't afford it.", "az": "Yeni telefon yaxşıdır, amma pulum çatmır.", "highlight": "afford", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["can't afford it", "afford a taxi", "can you afford it"],
+    "cognate": "false",
+    "noteAz": "«Afford» çox vaxt «can» və «can't» ilə işlənir: «I can't afford it.» Azərbaycanca «pulum çatmır» deyirik.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-amount", "kind": "word", "lemma": "amount", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/əˈmaʊnt/", "uk": "/əˈmaʊnt/" },
+    "respellAz": { "us": "ıˈmaunt" },
+    "forms": { "plural": "amounts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["miqdar", "məbləğ"],
+        "examples": [
+          { "id": "eg-amount-1", "en": "What is the amount on the receipt?", "az": "Qəbzdə məbləğ nə qədərdir?", "highlight": "amount", "cefr": "A2" },
+          { "id": "eg-amount-2", "en": "A large amount of money is in the account.", "az": "Hesabda böyük məbləğdə pul var.", "highlight": "amount", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a large amount", "a small amount of money", "the total amount"],
+    "cognate": "false",
+    "noteAz": "«Amount» sayılmayan şeyin miqdarıdır: «an amount of money». Sayılan şey üçün «number» deyirik.",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-count", "kind": "word", "lemma": "count", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/kaʊnt/", "uk": "/kaʊnt/" },
+    "respellAz": { "us": "kaunt" },
+    "forms": { "third": "counts", "ing": "counting", "past": "counted", "pp": "counted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["saymaq"],
+        "examples": [
+          { "id": "eg-count-1", "en": "Emma counts the coins on the table.", "az": "Emma masanın üstündəki sikkələri sayır.", "highlight": "counts", "cefr": "A2" },
+          { "id": "eg-count-2", "en": "Can you count from one to twenty?", "az": "Birdən iyirmiyə qədər saya bilirsən?", "highlight": "count", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["count money", "count to ten", "count the coins"],
+    "cognate": "false",
+    "noteAz": "«Count» saymaqdır. «Countable» sayıla bilən deməkdir: «coins» sayılır, «money» isə yox.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-total", "kind": "word", "lemma": "total", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtoʊtl/", "uk": "/ˈtəʊtl/" },
+    "respellAz": { "us": "ˈtoutl" },
+    "forms": { "plural": "totals" },
+    "senses": [
+      { "n": 1, "meaningAz": ["cəmi", "yekun məbləğ"],
+        "examples": [
+          { "id": "eg-total-1", "en": "The total is fourteen pounds.", "az": "Cəmi on dörd funt edir.", "highlight": "total", "cefr": "A2" },
+          { "id": "eg-total-2", "en": "What is the total for four coffees?", "az": "Dörd qəhvənin cəmi nə qədərdir?", "highlight": "total", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the total", "the total amount", "a total of ten pounds"],
+    "cognate": "false",
+    "noteAz": "«Total» qəbzdə və ya hesabda axırıncı rəqəmdir: bütün qiymətlərin cəmi.",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-thousand", "kind": "word", "lemma": "thousand", "pos": "num", "cefr": "A2",
+    "ipa": { "us": "/ˈθaʊznd/", "uk": "/ˈθaʊznd/" },
+    "respellAz": { "us": "ˈθauznd" },
+    "forms": { "plural": "thousands" },
+    "senses": [
+      { "n": 1, "meaningAz": ["min"],
+        "examples": [
+          { "id": "eg-thousand-1", "en": "Kamran's new laptop costs one thousand pounds.", "az": "Kamranın yeni noutbuku min funta başa gəlir.", "highlight": "thousand", "cefr": "A2" },
+          { "id": "eg-thousand-2", "en": "There are three thousand people at the concert.", "az": "Konsertdə üç min adam var.", "highlight": "thousand", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["one thousand pounds", "two thousand", "thousands of people"],
+    "cognate": "false",
+    "noteAz": "«Thousand» rəqəmdən sonra -s almır: «three thousand». Amma «thousands of people» deyirik.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-million", "kind": "word", "lemma": "million", "pos": "num", "cefr": "A2",
+    "ipa": { "us": "/ˈmɪljən/", "uk": "/ˈmɪljən/" },
+    "respellAz": { "us": "ˈmilyın" },
+    "forms": { "plural": "millions" },
+    "senses": [
+      { "n": 1, "meaningAz": ["milyon"],
+        "examples": [
+          { "id": "eg-million-1", "en": "Marcus dreams of a million pounds.", "az": "Marcus bir milyon funt arzulayır.", "highlight": "million", "cefr": "A2" },
+          { "id": "eg-million-2", "en": "One million has six zeros.", "az": "Bir milyonda altı sıfır var.", "highlight": "million", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a million pounds", "two million", "millions of people"],
+    "cognate": "true",
+    "noteAz": "«Million» rəqəmdən sonra -s almır: «two million». Azərbaycanca «milyon» sözünə çox bənzəyir.",
+    "themes": ["money", "daily"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-percent", "kind": "word", "lemma": "percent", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/pərˈsent/", "uk": "/pəˈsent/" },
+    "respellAz": { "us": "pırˈsent", "uk": "pıˈsent" },
+    "senses": [
+      { "n": 1, "meaningAz": ["faiz"],
+        "examples": [
+          { "id": "eg-percent-1", "en": "Ten percent of fifty is five.", "az": "Əllinin on faizi beşdir.", "highlight": "percent", "cefr": "A2" },
+          { "id": "eg-percent-2", "en": "The phone is thirty percent cheaper this week.", "az": "Telefon bu həftə otuz faiz ucuzdur.", "highlight": "percent", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["ten percent", "one hundred percent", "fifty percent"],
+    "cognate": "false",
+    "noteAz": "«Percent» faizdir: 50% yazılır, «fifty percent» deyilir. Sözün sonuna -s əlavə olunmur.",
+    "themes": ["money", "business"],
+    "introducedIn": "u-a2-13",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

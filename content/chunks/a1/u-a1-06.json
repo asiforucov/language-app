@@ -1,0 +1,105 @@
+[
+  {
+    "id": "ch-she-works-from-home", "kind": "chunk", "text": "She works from home.", "meaningAz": "O evdən işləyir.",
+    "function": "describe-work-place", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["She", "He", "Leyla"] }],
+    "examples": [
+      { "id": "eg-she-works-from-home-1", "en": "He works from home on Friday.", "az": "O, cümə günü evdən işləyir.", "highlight": "works from home" },
+      { "id": "eg-she-works-from-home-2", "en": "Rauf works from home.", "az": "Rauf evdən işləyir.", "highlight": "works from home" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-06", "ipaHint": "ʃi wɜrks frəm hoʊm"
+  },
+  {
+    "id": "ch-he-works-in-an-office", "kind": "chunk", "text": "He works in an office.", "meaningAz": "O ofisdə işləyir.",
+    "function": "describe-work-place", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["He", "She", "Aysel"] }],
+    "examples": [
+      { "id": "eg-he-works-in-an-office-1", "en": "Aysel works in an office in Baku.", "az": "Aysel Bakıda ofisdə işləyir.", "highlight": "works in an office" },
+      { "id": "eg-he-works-in-an-office-2", "en": "Her brother works in an office.", "az": "Onun qardaşı ofisdə işləyir.", "highlight": "works in an office" }
+    ],
+    "themes": ["business"], "introducedIn": "u-a1-06"
+  },
+  {
+    "id": "ch-she-studies-music", "kind": "chunk", "text": "She studies music.", "meaningAz": "O musiqi üzrə təhsil alır.",
+    "function": "say-what-someone-studies", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "subject", "examples": ["music", "English", "film"] }],
+    "examples": [
+      { "id": "eg-she-studies-music-1", "en": "He studies English on Monday.", "az": "O, bazar ertəsi ingilis dili oxuyur.", "highlight": "studies" },
+      { "id": "eg-she-studies-music-2", "en": "My brother studies English.", "az": "Qardaşım ingilis dili oxuyur.", "highlight": "studies" }
+    ],
+    "themes": ["study", "music"], "introducedIn": "u-a1-06", "ipaHint": "ʃi ˈstʌdiz ˈmjuːzɪk"
+  },
+  {
+    "id": "ch-she-has-a-meeting", "kind": "chunk", "text": "She has a meeting at ten.", "meaningAz": "Onun saat onda iclası var.",
+    "function": "say-schedule", "register": "neutral", "cefr": "A1",
+    "slots": [
+      { "name": "thing", "examples": ["a meeting", "a video call", "an interview"] },
+      { "name": "time", "examples": ["at ten", "at nine", "on Monday"] }
+    ],
+    "examples": [
+      { "id": "eg-she-has-a-meeting-1", "en": "He has an interview on Monday.", "az": "Onun bazar ertəsi müsahibəsi var.", "highlight": "has an interview" },
+      { "id": "eg-she-has-a-meeting-2", "en": "Leyla has a video call at eleven.", "az": "Leylanın saat on birdə video zəngi var.", "highlight": "has a video call" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-06"
+  },
+  {
+    "id": "ch-she-uses-a-laptop", "kind": "chunk", "text": "She uses a laptop.", "meaningAz": "O, noutbukdan istifadə edir.",
+    "function": "say-what-someone-uses", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["a laptop", "a computer", "a printer"] }],
+    "examples": [
+      { "id": "eg-she-uses-a-laptop-1", "en": "Aysel uses a computer at the office.", "az": "Aysel ofisdə kompüterdən istifadə edir.", "highlight": "uses" },
+      { "id": "eg-she-uses-a-laptop-2", "en": "He uses a printer.", "az": "O, printerdən istifadə edir.", "highlight": "uses" }
+    ],
+    "themes": ["it", "business"], "introducedIn": "u-a1-06"
+  },
+  {
+    "id": "ch-he-checks-his-email", "kind": "chunk", "text": "He checks his email.", "meaningAz": "O, e-poçtuna baxır.",
+    "function": "say-work-habit", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "time", "examples": ["at nine", "at ten", "on Monday"] }],
+    "examples": [
+      { "id": "eg-he-checks-his-email-1", "en": "My boss checks his email at ten.", "az": "Müdirim saat onda e-poçtuna baxır.", "highlight": "checks his email" },
+      { "id": "eg-he-checks-his-email-2", "en": "She checks her email at nine.", "az": "O, saat doqquzda e-poçtuna baxır.", "highlight": "checks her email" }
+    ],
+    "themes": ["business", "it"], "introducedIn": "u-a1-06"
+  },
+  {
+    "id": "ch-she-calls-her-grandmother", "kind": "chunk", "text": "She calls her grandmother on Sunday.", "meaningAz": "O, bazar günü nənəsinə zəng edir.",
+    "function": "say-family-habit", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["her grandmother", "her team", "the client"] }],
+    "examples": [
+      { "id": "eg-she-calls-her-grandmother-1", "en": "He calls his team at nine.", "az": "O, saat doqquzda komandasına zəng edir.", "highlight": "calls" },
+      { "id": "eg-she-calls-her-grandmother-2", "en": "Kamran calls the client on Monday.", "az": "Kamran bazar ertəsi müştəriyə zəng edir.", "highlight": "calls" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a1-06"
+  },
+  {
+    "id": "ch-she-doesnt-work-on-sunday", "kind": "chunk", "text": "She doesn't work on Sunday.", "meaningAz": "O, bazar günü işləmir.",
+    "function": "say-not-working-day", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "day", "examples": ["Sunday", "Saturday", "Friday"] }],
+    "examples": [
+      { "id": "eg-she-doesnt-work-on-sunday-1", "en": "He doesn't work on Saturday.", "az": "O, şənbə günü işləmir.", "highlight": "doesn't work" },
+      { "id": "eg-she-doesnt-work-on-sunday-2", "en": "Leyla doesn't have a meeting on Friday.", "az": "Leylanın cümə günü iclası yoxdur.", "highlight": "doesn't have" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-06", "ipaHint": "ʃi ˈdʌzənt wɜrk ɑn ˈsʌndeɪ"
+  },
+  {
+    "id": "ch-he-doesnt-have-a-laptop", "kind": "chunk", "text": "He doesn't have a laptop.", "meaningAz": "Onun noutbuku yoxdur.",
+    "function": "say-not-have", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "thing", "examples": ["a laptop", "a printer", "a meeting"] }],
+    "examples": [
+      { "id": "eg-he-doesnt-have-a-laptop-1", "en": "Nene doesn't have a laptop.", "az": "Nənənin noutbuku yoxdur.", "highlight": "doesn't have" },
+      { "id": "eg-he-doesnt-have-a-laptop-2", "en": "She doesn't have a meeting today.", "az": "Onun bu gün iclası yoxdur.", "highlight": "doesn't have" }
+    ],
+    "themes": ["it", "daily"], "introducedIn": "u-a1-06"
+  },
+  {
+    "id": "ch-she-is-very-busy", "kind": "chunk", "text": "She is very busy.", "meaningAz": "O çox məşğuldur.",
+    "function": "comment-on-someone-day", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "person", "examples": ["She", "He", "Kamran"] }],
+    "examples": [
+      { "id": "eg-she-is-very-busy-1", "en": "Kamran is very busy today.", "az": "Kamran bu gün çox məşğuldur.", "highlight": "is very busy" },
+      { "id": "eg-she-is-very-busy-2", "en": "Hannah is busy on Friday.", "az": "Hannah cümə günü məşğuldur.", "highlight": "is busy" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a1-06"
+  }
+]

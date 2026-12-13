@@ -1,0 +1,131 @@
+[
+  {
+    "id": "ch-its-my-first-day", "kind": "chunk", "text": "It's my first day here.", "meaningAz": "Bu, mənim burada ilk günümdür.",
+    "function": "say-first-day", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-its-my-first-day-1", "en": "Hello! It's my first day here.", "az": "Salam! Bu, mənim burada ilk günümdür.", "highlight": "my first day" },
+      { "id": "eg-its-my-first-day-2", "en": "It's Kamran's first day at Orbit Labs.", "az": "Bu, Kamranın Orbit Labs şirkətində ilk günüdür.", "highlight": "first day" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-let-me-introduce-myself", "kind": "chunk", "text": "Let me introduce myself.", "meaningAz": "Özümü təqdim edim.",
+    "function": "introduce-self", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-let-me-introduce-myself-1", "en": "Hello, everyone. Let me introduce myself.", "az": "Hamıya salam. Özümü təqdim edim.", "highlight": "Let me introduce myself" },
+      { "id": "eg-let-me-introduce-myself-2", "en": "Let me introduce myself. I'm Leyla.", "az": "Özümü təqdim edim. Mən Leylayam.", "highlight": "Let me introduce myself" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-its-a-pleasure-to-meet-you", "kind": "chunk", "text": "It's a pleasure to meet you.", "meaningAz": "Tanış olduğumuza şadam.",
+    "function": "meet-formal", "register": "formal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-its-a-pleasure-to-meet-you-1", "en": "Good afternoon. It's a pleasure to meet you.", "az": "Gününüz xeyir. Tanış olduğumuza şadam.", "highlight": "a pleasure to meet you" },
+      { "id": "eg-its-a-pleasure-to-meet-you-2", "en": "It's a pleasure to meet you too.", "az": "Mən də sizinlə tanış olduğuma şadam.", "highlight": "a pleasure to meet you" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-what-do-you-do", "kind": "chunk", "text": "What do you do?", "meaningAz": "Nə iş görürsən?",
+    "function": "ask-job", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-do-you-do-1", "en": "What do you do? I'm a designer.", "az": "Nə iş görürsən? Mən dizaynerəm.", "highlight": "What do you do" },
+      { "id": "eg-what-do-you-do-2", "en": "What does Marcus do? He's an engineer.", "az": "Marcus nə iş görür? O, mühəndisdir.", "highlight": "What does Marcus do" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-whats-your-role-here", "kind": "chunk", "text": "What's your role here?", "meaningAz": "Burada vəzifən nədir?",
+    "function": "ask-role", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-whats-your-role-here-1", "en": "Hi, I'm new. What's your role here?", "az": "Salam, mən yeniyəm. Burada vəzifən nədir?", "highlight": "What's your role here" },
+      { "id": "eg-whats-your-role-here-2", "en": "What's Emma's role here? She manages the product.", "az": "Emmanın burada vəzifəsi nədir? O, məhsulu idarə edir.", "highlight": "What's Emma's role here" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-i-work-in-the-product-team", "kind": "chunk", "text": "I work in the product team.", "meaningAz": "Mən məhsul komandasında işləyirəm.",
+    "function": "say-team", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "team", "examples": ["product", "design", "music"] }],
+    "examples": [
+      { "id": "eg-i-work-in-the-product-team-1", "en": "Emma works in the product team.", "az": "Emma məhsul komandasında işləyir.", "highlight": "works in the product team" },
+      { "id": "eg-i-work-in-the-product-team-2", "en": "I work in the design team.", "az": "Mən dizayn komandasında işləyirəm.", "highlight": "work in the design team" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-who-do-you-work-with", "kind": "chunk", "text": "Who do you work with?", "meaningAz": "Kimlə işləyirsən?",
+    "function": "ask-colleagues", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-who-do-you-work-with-1", "en": "Who do you work with? I work with Emma.", "az": "Kimlə işləyirsən? Emma ilə işləyirəm.", "highlight": "Who do you work with" },
+      { "id": "eg-who-do-you-work-with-2", "en": "Who does Kamran work with? He works with Marcus.", "az": "Kamran kimlə işləyir? O, Marcusla işləyir.", "highlight": "Who does Kamran work with" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-what-are-you-working-on", "kind": "chunk", "text": "What are you working on?", "meaningAz": "Nə üzərində işləyirsən?",
+    "function": "ask-current-work", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-are-you-working-on-1", "en": "Hi, Marcus! What are you working on?", "az": "Salam, Marcus! Nə üzərində işləyirsən?", "highlight": "What are you working on" },
+      { "id": "eg-what-are-you-working-on-2", "en": "What is Emma working on? She's writing a plan.", "az": "Emma nə üzərində işləyir? O, plan yazır.", "highlight": "What is Emma working on" }
+    ],
+    "themes": ["business", "it"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-this-week-im-learning-the-code", "kind": "chunk", "text": "This week I'm learning the code.", "meaningAz": "Bu həftə kodu öyrənirəm.",
+    "function": "say-this-week", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "thing", "examples": ["the code", "the app", "the plan"] }],
+    "examples": [
+      { "id": "eg-this-week-im-learning-the-code-1", "en": "This week I'm learning the Tempo code.", "az": "Bu həftə Tempo kodunu öyrənirəm.", "highlight": "This week I'm learning" },
+      { "id": "eg-this-week-im-learning-the-code-2", "en": "This week Emma is writing a new plan.", "az": "Bu həftə Emma yeni plan yazır.", "highlight": "This week Emma is writing" }
+    ],
+    "themes": ["business", "it"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-im-busy-at-the-moment", "kind": "chunk", "text": "I'm busy at the moment.", "meaningAz": "Hazırda məşğulam.",
+    "function": "say-busy-now", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-im-busy-at-the-moment-1", "en": "I'm busy at the moment. Can I call you later?", "az": "Hazırda məşğulam. Sənə sonra zəng edə bilərəm?", "highlight": "at the moment" },
+      { "id": "eg-im-busy-at-the-moment-2", "en": "Marcus is in a meeting at the moment.", "az": "Marcus hazırda iclasdadır.", "highlight": "at the moment" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-no-worries", "kind": "chunk", "text": "No worries!", "meaningAz": "Problem deyil!",
+    "function": "reassure-casual", "register": "informal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-no-worries-1", "en": "Sorry, I'm late! No worries!", "az": "Gecikdim, bağışla! Problem deyil!", "highlight": "No worries" },
+      { "id": "eg-no-worries-2", "en": "Can you help me? No worries, I'm here.", "az": "Mənə kömək edə bilərsən? Problem deyil, buradayam.", "highlight": "No worries" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-ask-me-anything", "kind": "chunk", "text": "Ask me anything.", "meaningAz": "Nə istəsən soruş.",
+    "function": "offer-help", "register": "informal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-ask-me-anything-1", "en": "I'm your mentor. Ask me anything.", "az": "Mən sənin mentorunam. Nə istəsən soruş.", "highlight": "Ask me anything" },
+      { "id": "eg-ask-me-anything-2", "en": "Ask me anything about the code.", "az": "Kodla bağlı nə istəsən soruş.", "highlight": "Ask me anything" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-can-i-ask-a-quick-question", "kind": "chunk", "text": "Can I ask a quick question?", "meaningAz": "Qısa bir sual verə bilərəm?",
+    "function": "ask-permission-question", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-can-i-ask-a-quick-question-1", "en": "Emma, can I ask a quick question?", "az": "Emma, qısa bir sual verə bilərəm?", "highlight": "can I ask a quick question" },
+      { "id": "eg-can-i-ask-a-quick-question-2", "en": "Can I ask a quick question about the plan?", "az": "Plan haqqında qısa bir sual verə bilərəm?", "highlight": "Can I ask a quick question" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  },
+  {
+    "id": "ch-let-me-show-you-the-office", "kind": "chunk", "text": "Let me show you the office.", "meaningAz": "Ofisi sənə göstərim.",
+    "function": "offer-tour", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "place", "examples": ["the office", "my desk", "the kitchen"] }],
+    "examples": [
+      { "id": "eg-let-me-show-you-the-office-1", "en": "Welcome! Let me show you the office.", "az": "Xoş gəlmisən! Ofisi sənə göstərim.", "highlight": "Let me show you the office" },
+      { "id": "eg-let-me-show-you-the-office-2", "en": "Let me show you my desk.", "az": "Masamı sənə göstərim.", "highlight": "Let me show you" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-04"
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "id": "g-a0-imperatives-classroom",
+  "kind": "grammar",
+  "cefr": "A0",
+  "titleAz": "Əmr cümlələri: Listen. Repeat. Don't look.",
+  "titleEn": "Classroom commands",
+  "summaryAz": "Azərbaycanca «yaz», «yazın», «yazma» feilin forması dəyişir. İngiliscədə əmr üçün feilin özü kifayətdir: Write. İnkar üçün Don't əlavə olunur.",
+  "discovery": {
+    "examples": [
+      { "en": "Listen and repeat.", "az": "Dinlə və təkrar et.", "highlight": ["Listen", "repeat"] },
+      { "en": "Open your book.", "az": "Kitabını aç.", "highlight": ["Open"] },
+      { "en": "Write your name, please.", "az": "Adını yaz, zəhmət olmasa.", "highlight": ["Write", "please"] },
+      { "en": "Don't look!", "az": "Baxma!", "highlight": ["Don't look"] }
+    ],
+    "questionAz": "Azərbaycanca «yaz», «yazın», «yazma» feilin forması dəyişir. İngiliscədə «yaz» və «yazın» necə olur?",
+    "answerAz": "Eyni olur: Write. Əmrdə feil olduğu kimi qalır, you yazılmır. Yalnız inkarda Don't əlavə olunur: Don't write."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Əmr cümləsi feillə başlayır. Feilə heç nə əlavə etmirik və you yazmırıq: **Listen.** **Repeat.** **Read.** **Write.** **Speak.** **Look.**"
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Listen.** Dinlə.",
+        "**Repeat.** Təkrar et.",
+        "**Read.** Oxu.",
+        "**Write.** Yaz.",
+        "**Speak.** Danış.",
+        "**Look.** Bax.",
+        "**Open your book.** Kitabını aç."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Bir nəfərə də, bütün sinfə də eyni cümləni deyirik. Azərbaycanca «yaz» və «yazın» fərqi ingiliscədə yoxdur."
+    },
+    {
+      "kind": "p",
+      "textAz": "Nəzakətli olmaq üçün **please** əlavə et. Əvvəldə də, sonda da ola bilər: **Please listen.** **Listen, please.** Sonda vergül qoy."
+    },
+    {
+      "kind": "p",
+      "textAz": "İnkar üçün feilin əvvəlinə **Don't** qoy: **Don't look.** **Don't write.** Don't sözü do not deməkdir."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Azərbaycanca inkar feilin sonundadır: «baxma». İngiliscədə isə ayrıca söz lazımdır və cümlənin əvvəlində gəlir: Don't look."
+    },
+    {
+      "kind": "warning",
+      "textAz": "Azərbaycanca «Kitabını aç» iki sözdür. İngiliscədə üç söz lazımdır: Open your book. «Open book» deyilmir: your və ya the lazımdır."
+    },
+    {
+      "kind": "example",
+      "en": "Look at the word. Don't write.",
+      "az": "Sözə bax. Yazma.",
+      "highlight": "Don't write"
+    }
+  ],
+  "forms": {
+    "caption": "Əmr formaları",
+    "columns": ["", "Əmr", "Nəzakətli", "İnkar"],
+    "rows": [
+      ["look", "Look.", "Look, please.", "Don't look."],
+      ["write", "Write.", "Write, please.", "Don't write."],
+      ["open", "Open your book.", "Open your book, please.", "Don't open your book."]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Kitabını aç.",
+      "en": "Open your book.",
+      "noteAz": "Feil əmrdə olduğu kimi qalır. Fərq: «kitabını» bir sözdür, your book isə iki söz."
+    },
+    {
+      "az": "Baxma.",
+      "en": "Don't look.",
+      "noteAz": "«-ma» şəkilçisi ingiliscədə ayrıca söz olur: Don't."
+    },
+    {
+      "az": "Yaz. Yazın.",
+      "en": "Write.",
+      "noteAz": "Azərbaycanca tək və çox üçün iki forma var. İngiliscədə ikisi üçün də eyni forma işlənir: Write."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "No open the book.",
+      "right": "Don't open the book.",
+      "whyAz": "Əmri inkar etmək üçün feilin əvvəlinə Don't qoyulur.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Not look!",
+      "right": "Don't look!",
+      "whyAz": "Not feildən əvvəl tək işlənmir, Don't lazımdır.",
+      "tag": "do-support"
+    },
+    {
+      "wrong": "Open book.",
+      "right": "Open your book.",
+      "whyAz": "Azərbaycanca «kitabını» bir sözdür, ingiliscədə your və ya the lazımdır.",
+      "tag": "article"
+    },
+    {
+      "wrong": "Speak slow, please.",
+      "right": "Speak slowly, please.",
+      "whyAz": "«Necə danışmaq?» sualına zərf cavab verir: slowly.",
+      "tag": "other"
+    }
+  ],
+  "related": ["g-a0-be-i-you"],
+  "testYourselfIds": [
+    "ex-a0-08-001",
+    "ex-a0-08-012",
+    "ex-a0-08-013",
+    "ex-a0-08-014",
+    "ex-a0-08-015"
+  ],
+  "taughtIn": ["u-a0-08"]
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ch-hows-the-weather", "kind": "chunk", "text": "How's the weather?", "meaningAz": "Hava necədir?",
+    "function": "ask-weather", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "place", "examples": ["in Baku", "in London", "today"] }],
+    "examples": [
+      { "id": "eg-hows-the-weather-1", "en": "How's the weather in London?", "az": "Londonda hava necədir?", "highlight": "How's the weather" },
+      { "id": "eg-hows-the-weather-2", "en": "Hi, Leyla! How's the weather?", "az": "Salam, Leyla! Hava necədir?", "highlight": "How's the weather" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a1-14", "ipaHint": "haʊz ðə ˈweðər"
+  },
+  {
+    "id": "ch-whats-the-weather-like", "kind": "chunk", "text": "What's the weather like?", "meaningAz": "Hava necədir? (başqa sözlərlə)",
+    "function": "ask-weather-like", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "city", "examples": ["in Baku", "in London", "in Paris"] }],
+    "examples": [
+      { "id": "eg-whats-the-weather-like-1", "en": "What's the weather like in Baku?", "az": "Bakıda hava necədir?", "highlight": "What's the weather like" },
+      { "id": "eg-whats-the-weather-like-2", "en": "What's the weather like today?", "az": "Bu gün hava necədir?", "highlight": "What's the weather like" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a1-14", "ipaHint": "wʌts ðə ˈweðər laɪk"
+  },
+  {
+    "id": "ch-its-sunny-today", "kind": "chunk", "text": "It's sunny today.", "meaningAz": "Bu gün hava günəşlidir.",
+    "function": "say-weather", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "weather", "examples": ["sunny", "cloudy", "windy"] }],
+    "examples": [
+      { "id": "eg-its-sunny-today-1", "en": "It's cloudy today.", "az": "Bu gün hava buludludur.", "highlight": "It's cloudy" },
+      { "id": "eg-its-sunny-today-2", "en": "It's windy in Baku.", "az": "Bakıda hava küləklidir.", "highlight": "It's windy" }
+    ],
+    "themes": ["daily", "nature"], "introducedIn": "u-a1-14"
+  },
+  {
+    "id": "ch-its-cold-and-rainy", "kind": "chunk", "text": "It's cold and rainy.", "meaningAz": "Hava soyuq və yağışlıdır.",
+    "function": "say-two-weather", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "adjectives", "examples": ["cold and rainy", "warm and sunny", "cool and windy"] }],
+    "examples": [
+      { "id": "eg-its-cold-and-rainy-1", "en": "It's warm and sunny.", "az": "Hava ilıq və günəşlidir.", "highlight": "warm and sunny" },
+      { "id": "eg-its-cold-and-rainy-2", "en": "It's cool and windy today.", "az": "Bu gün hava sərin və küləklidir.", "highlight": "cool and windy" }
+    ],
+    "themes": ["daily", "nature"], "introducedIn": "u-a1-14"
+  },
+  {
+    "id": "ch-its-25-degrees", "kind": "chunk", "text": "It's 25 degrees.", "meaningAz": "Hava 25 dərəcədir.",
+    "function": "say-temperature", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "number", "examples": ["10", "25", "30"] }],
+    "examples": [
+      { "id": "eg-its-25-degrees-1", "en": "It's 10 degrees in London.", "az": "Londonda hava 10 dərəcədir.", "highlight": "10 degrees" },
+      { "id": "eg-its-25-degrees-2", "en": "It's 30 degrees in Baku today.", "az": "Bu gün Bakıda hava 30 dərəcədir.", "highlight": "30 degrees" }
+    ],
+    "themes": ["daily", "nature"], "introducedIn": "u-a1-14", "ipaHint": "ɪts ˈtwenti faɪv dɪˈɡriːz"
+  },
+  {
+    "id": "ch-is-it-cold-outside", "kind": "chunk", "text": "Is it cold outside?", "meaningAz": "Çöldə hava soyuqdur?",
+    "function": "ask-yes-no-weather", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "adjective", "examples": ["cold", "hot", "sunny"] }],
+    "examples": [
+      { "id": "eg-is-it-cold-outside-1", "en": "Is it sunny outside?", "az": "Çöldə hava günəşlidir?", "highlight": "Is it sunny" },
+      { "id": "eg-is-it-cold-outside-2", "en": "Is it cold in London? Yes, it is.", "az": "Londonda hava soyuqdur? Hə, soyuqdur.", "highlight": "Is it cold" }
+    ],
+    "themes": ["daily", "nature"], "introducedIn": "u-a1-14"
+  },
+  {
+    "id": "ch-it-isnt-very-cold", "kind": "chunk", "text": "It isn't very cold.", "meaningAz": "Hava çox soyuq deyil.",
+    "function": "say-not-weather", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "adjective", "examples": ["cold", "hot", "windy"] }],
+    "examples": [
+      { "id": "eg-it-isnt-very-cold-1", "en": "It isn't very hot today.", "az": "Bu gün hava çox isti deyil.", "highlight": "It isn't very hot" },
+      { "id": "eg-it-isnt-very-cold-2", "en": "It's sunny, but it isn't warm.", "az": "Hava günəşlidir, amma ilıq deyil.", "highlight": "it isn't warm" }
+    ],
+    "themes": ["daily", "nature"], "introducedIn": "u-a1-14"
+  },
+  {
+    "id": "ch-im-cold", "kind": "chunk", "text": "I'm cold.", "meaningAz": "Üşüyürəm. (Mənə soyuqdur.)",
+    "function": "say-feeling-temp", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "feeling", "examples": ["cold", "hot", "warm"] }],
+    "examples": [
+      { "id": "eg-im-cold-1", "en": "I'm cold. Where is my coat?", "az": "Üşüyürəm. Paltom haradadır?", "highlight": "I'm cold" },
+      { "id": "eg-im-cold-2", "en": "I'm hot. Open the window, please.", "az": "Mənə istidir. Pəncərəni aç, zəhmət olmasa.", "highlight": "I'm hot" }
+    ],
+    "themes": ["daily", "health"], "introducedIn": "u-a1-14", "ipaHint": "aɪm koʊld"
+  },
+  {
+    "id": "ch-its-very-hot-in-summer", "kind": "chunk", "text": "It's very hot in summer.", "meaningAz": "Yayda hava çox istidir.",
+    "function": "say-season-weather", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "season", "examples": ["in summer", "in winter", "in autumn"] }],
+    "examples": [
+      { "id": "eg-its-very-hot-in-summer-1", "en": "It's very hot in Baku in summer.", "az": "Bakıda yayda hava çox istidir.", "highlight": "in summer" },
+      { "id": "eg-its-very-hot-in-summer-2", "en": "It's cool and rainy in autumn.", "az": "Payızda hava sərin və yağışlı olur.", "highlight": "in autumn" }
+    ],
+    "themes": ["daily", "nature"], "introducedIn": "u-a1-14"
+  },
+  {
+    "id": "ch-wear-a-coat", "kind": "chunk", "text": "Wear a coat. It's cold!", "meaningAz": "Palto gey. Hava soyuqdur!",
+    "function": "advise-clothes", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "clothes", "examples": ["a coat", "boots", "a hat"] }],
+    "examples": [
+      { "id": "eg-wear-a-coat-1", "en": "Wear boots. It's rainy!", "az": "Çəkmə gey. Hava yağışlıdır!", "highlight": "Wear boots" },
+      { "id": "eg-wear-a-coat-2", "en": "Wear sunglasses. It's very sunny!", "az": "Günəş eynəyi tax. Hava çox günəşlidir!", "highlight": "Wear sunglasses" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a1-14"
+  },
+  {
+    "id": "ch-whats-your-favorite-season", "kind": "chunk", "text": "What's your favorite season?", "meaningAz": "Sevimli fəslin hansıdır?",
+    "function": "ask-favorite-season", "register": "neutral", "cefr": "A1",
+    "examples": [
+      { "id": "eg-whats-your-favorite-season-1", "en": "What's your favorite season, Leyla?", "az": "Leyla, sevimli fəslin hansıdır?", "highlight": "favorite season" },
+      { "id": "eg-whats-your-favorite-season-2", "en": "Is summer your favorite season?", "az": "Yay sevimli fəslindir?", "highlight": "favorite season" }
+    ],
+    "themes": ["daily", "culture"], "introducedIn": "u-a1-14", "ipaHint": "wʌts jɔːr ˈfeɪvərɪt ˈsiːzən"
+  },
+  {
+    "id": "ch-my-favorite-season-is", "kind": "chunk", "text": "My favorite season is summer.", "meaningAz": "Sevimli fəslim yaydır.",
+    "function": "say-favorite-season", "register": "neutral", "cefr": "A1",
+    "slots": [{ "name": "season", "examples": ["spring", "summer", "autumn"] }],
+    "examples": [
+      { "id": "eg-my-favorite-season-is-1", "en": "My favorite season is autumn.", "az": "Sevimli fəslim payızdır.", "highlight": "My favorite season is" },
+      { "id": "eg-my-favorite-season-is-2", "en": "My favorite season is winter. I love snow!", "az": "Sevimli fəslim qışdır. Qarı sevirəm!", "highlight": "My favorite season is" }
+    ],
+    "themes": ["daily", "culture"], "introducedIn": "u-a1-14"
+  }
+]

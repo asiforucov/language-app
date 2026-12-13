@@ -1,0 +1,41 @@
+{
+  "id": "st-a0-08", "level": "A0", "unitId": "u-a0-08", "episode": 8,
+  "titleEn": "Slowly, please!", "titleAz": "Yavaş, zəhmət olmasa!",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening; the laptop shows the sign-up page of an English course; Leyla stands behind Kamran holding a pen like a microphone; Nene waits at the door with a tea tray", "characters": ["kamran", "leyla", "nene"], "mood": "playful", "altAz": "Axşam, Kamranın otağı. Noutbukda ingilis dili kursuna yazılma səhifəsi açıqdır. Leyla qələmi mikrofon kimi tutub, Nənə isə qapıda çay nimçəsi ilə dayanıb." },
+      "paragraphs": [
+        { "id": "st-a0-08-p1", "speaker": "narrator", "en": "Kamran. A computer. English!", "az": "Kamran. Kompüter. İngilis dili!" },
+        { "id": "st-a0-08-p2", "speaker": "leyla", "en": "Hello! I'm a robot.", "az": "Salam! Mən robotam." },
+        { "id": "st-a0-08-p3", "speaker": "leyla", "en": "Write your name! Write your number!", "az": "Adını yaz! Nömrəni yaz!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Leyla talks faster and faster in a stiff robot voice; Kamran's eyes go wide; Nene's tea tray tilts", "characters": ["kamran", "leyla", "nene"], "mood": "funny", "altAz": "Leyla robot kimi get-gedə daha tez danışır. Kamranın gözləri iriləşir, Nənənin çay nimçəsi əyilir." },
+      "paragraphs": [
+        { "id": "st-a0-08-p4", "speaker": "kamran", "en": "Excuse me! I don't understand.", "az": "Bağışlayın! Başa düşmürəm." },
+        { "id": "st-a0-08-p5", "speaker": "kamran", "en": "Slowly, please!", "az": "Yavaş, zəhmət olmasa!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Leyla laughs and puts the pen down; she speaks slowly now, one word at a time; Kamran types", "characters": ["kamran", "leyla"], "mood": "warm", "altAz": "Leyla gülüb qələmi yerə qoyur. İndi yavaş danışır, hər sözü ayrıca deyir. Kamran klaviaturada yazır." },
+      "paragraphs": [
+        { "id": "st-a0-08-p6", "speaker": "leyla", "en": "Sorry! Don't worry, Kamran.", "az": "Bağışla! Narahat olma, Kamran." },
+        { "id": "st-a0-08-p7", "speaker": "leyla", "en": "Write… your… name.", "az": "Adını… yaz." },
+        { "id": "st-a0-08-p8", "speaker": "kamran", "en": "I'm Kamran! K-A-M-R-A-N.", "az": "Mən Kamranam! K-A-M-R-A-N." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; the screen shows a big Welcome message; Leyla gives a thumbs up; Nene claps with the tea tray on her arm; Kamran stands tall and proud", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Ekranda iri hərflərlə «Welcome» yazılıb: Kamran kursa yazılıb. Leyla baş barmağını qaldırır, Nənə əl çalır, Kamran qürurla dik durur." },
+      "paragraphs": [
+        { "id": "st-a0-08-p9", "speaker": "kamran", "en": "Thank you, Leyla!", "az": "Sağ ol, Leyla!" },
+        { "id": "st-a0-08-p10", "speaker": "leyla", "en": "You're welcome! Very good!", "az": "Dəyməz! Çox yaxşı!" },
+        { "id": "st-a0-08-p11", "speaker": "kamran", "en": "I speak English!", "az": "Mən ingiliscə danışıram!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a0-08-027"],
+  "newWordIds": ["w-excuse", "w-understand", "w-slowly", "w-please", "w-sorry", "w-write", "w-speak"],
+  "targetForms": ["Excuse me.", "I don't understand.", "Slowly, please.", "Don't worry.", "Thank you.", "You're welcome."]
+}

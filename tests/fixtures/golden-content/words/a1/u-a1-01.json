@@ -1,0 +1,298 @@
+[
+  {
+    "id": "w-name", "kind": "word", "lemma": "name", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/neɪm/", "uk": "/neɪm/" },
+    "respellAz": { "us": "neym" },
+    "forms": { "plural": "names" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ad"],
+        "examples": [
+          { "id": "eg-name-1", "en": "My name is Kamran.", "az": "Mənim adım Kamrandır.", "highlight": "name", "cefr": "A1" },
+          { "id": "eg-name-2", "en": "What's your name?", "az": "Sənin adın nədir?", "highlight": "name", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["first name", "last name", "my name is"],
+    "family": ["surname"],
+    "image": { "kind": "emoji", "value": "1f3f7", "altAz": "üstündə ad yazılmış etiket" },
+    "themes": ["people"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-friend", "kind": "word", "lemma": "friend", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/frend/", "uk": "/frend/" },
+    "respellAz": { "us": "frend" },
+    "forms": { "plural": "friends" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dost", "rəfiq"],
+        "examples": [
+          { "id": "eg-friend-1", "en": "Ali is my friend.", "az": "Əli mənim dostumdur.", "highlight": "friend", "cefr": "A1" },
+          { "id": "eg-friend-2", "en": "We are good friends.", "az": "Biz yaxşı dostuq.", "highlight": "friends", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["best friend", "good friend", "make friends"],
+    "family": ["friendly", "friendship"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f91d-200d-1f9d1", "altAz": "əl-ələ tutmuş iki dost" },
+    "noteAz": "Yazılışa diqqət: friend (i, sonra e). «Frend» kimi oxunur, amma «freind» yazılmır.",
+    "themes": ["people"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-student", "kind": "word", "lemma": "student", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈstuːdənt/", "uk": "/ˈstjuːdənt/" },
+    "respellAz": { "us": "ˈstuudınt", "uk": "ˈstyuudınt" },
+    "forms": { "plural": "students" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tələbə", "şagird"],
+        "examples": [
+          { "id": "eg-student-1", "en": "Leyla is a student.", "az": "Leyla tələbədir.", "highlight": "student", "cefr": "A1" },
+          { "id": "eg-student-2", "en": "Are you a student?", "az": "Sən tələbəsən?", "highlight": "student", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["university student", "student card", "a good student"],
+    "family": ["study"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f393", "altAz": "məzun papağında tələbə" },
+    "cognate": "partial",
+    "noteAz": "Başlanğıcda «i» əlavə etmə: «istudent» yox, düz «st» ilə başla: ˈstuudınt.",
+    "themes": ["people", "study"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-teacher", "kind": "word", "lemma": "teacher", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈtiːtʃər/", "uk": "/ˈtiːtʃə/" },
+    "respellAz": { "us": "ˈtiiçır", "uk": "ˈtiiçı" },
+    "forms": { "plural": "teachers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müəllim"],
+        "examples": [
+          { "id": "eg-teacher-1", "en": "She is an English teacher.", "az": "O, ingilis dili müəllimidir.", "highlight": "teacher", "cefr": "A1" },
+          { "id": "eg-teacher-2", "en": "My teacher is from London.", "az": "Müəllimim Londondandır.", "highlight": "teacher", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["English teacher", "music teacher", "a good teacher"],
+    "family": ["teach"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f3eb", "altAz": "lövhənin qarşısında müəllim" },
+    "themes": ["people", "study"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-colleague", "kind": "word", "lemma": "colleague", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈkɑːliːɡ/", "uk": "/ˈkɒliːɡ/" },
+    "respellAz": { "us": "ˈkaaliiq", "uk": "ˈkoliiq" },
+    "forms": { "plural": "colleagues" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iş yoldaşı", "həmkar"],
+        "examples": [
+          { "id": "eg-colleague-1", "en": "Ali is my colleague.", "az": "Əli mənim iş yoldaşımdır.", "highlight": "colleague", "cefr": "A1" },
+          { "id": "eg-colleague-2", "en": "My colleagues are very nice.", "az": "İş yoldaşlarım çox mehribandır.", "highlight": "colleagues", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new colleague", "work colleague"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f4bc", "altAz": "ofis geyimində insan" },
+    "mnemonic": { "keywordAz": "kollec", "sceneAz": "Kollecdə bir partada oturan iki dost sonra eyni ofisdə iş yoldaşı olur.", "highlight": "Kollec", "score": 8 },
+    "noteAz": "Sonundakı «-gue» oxunmur: ˈkaaliiq. Vurğu birinci hecadadır.",
+    "themes": ["business", "people"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-country", "kind": "word", "lemma": "country", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈkʌntri/", "uk": "/ˈkʌntri/" },
+    "respellAz": { "us": "ˈkantri" },
+    "forms": { "plural": "countries" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ölkə"],
+        "examples": [
+          { "id": "eg-country-1", "en": "Azerbaijan is my country.", "az": "Azərbaycan mənim ölkəmdir.", "highlight": "country", "cefr": "A1" },
+          { "id": "eg-country-2", "en": "What country are you from?", "az": "Hansı ölkədənsən?", "highlight": "country", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["kənd yeri", "şəhərdən kənar ərazi"],
+        "examples": [
+          { "id": "eg-country-3", "en": "They live in the country.", "az": "Onlar kənd yerində yaşayırlar.", "highlight": "the country", "cefr": "A2" },
+          { "id": "eg-country-4", "en": "I love country music.", "az": "Kantri musiqisini sevirəm.", "highlight": "country", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["home country", "foreign country", "country music"],
+    "image": { "kind": "emoji", "value": "1f5fa", "altAz": "dünya xəritəsi" },
+    "themes": ["travel", "culture"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-city", "kind": "word", "lemma": "city", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈsɪti/", "uk": "/ˈsɪti/" },
+    "respellAz": { "us": "ˈsiti" },
+    "forms": { "plural": "cities" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şəhər"],
+        "usukNote": "Amerikalılar iki sait arasındakı t-ni yumşaq deyir: ˈsiɾi, qulağa «sidi» kimi gəlir. Britaniyada aydın t eşidilir.",
+        "examples": [
+          { "id": "eg-city-1", "en": "Baku is a big city.", "az": "Bakı böyük şəhərdir.", "highlight": "city", "cefr": "A1" },
+          { "id": "eg-city-2", "en": "London is a city in England.", "az": "London İngiltərədə bir şəhərdir.", "highlight": "city", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["big city", "capital city", "city centre"],
+    "image": { "kind": "emoji", "value": "1f3d9", "altAz": "hündür binaları olan şəhər" },
+    "themes": ["travel"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-language", "kind": "word", "lemma": "language", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈlæŋɡwɪdʒ/", "uk": "/ˈlæŋɡwɪdʒ/" },
+    "respellAz": { "us": "ˈləŋqwic" },
+    "forms": { "plural": "languages" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dil"],
+        "examples": [
+          { "id": "eg-language-1", "en": "English is an international language.", "az": "İngilis dili beynəlxalq dildir.", "highlight": "language", "cefr": "A1" },
+          { "id": "eg-language-2", "en": "I speak two languages.", "az": "Mən iki dildə danışıram.", "highlight": "languages", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["foreign language", "first language", "body language", "programming language"],
+    "image": { "kind": "emoji", "value": "1f5e3", "altAz": "danışan insan siması" },
+    "noteAz": "«Dil» orqan mənasında ingiliscə tongue-dur. Language yalnız danışılan dil deməkdir.",
+    "themes": ["study", "it"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-job", "kind": "word", "lemma": "job", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/dʒɑːb/", "uk": "/dʒɒb/" },
+    "respellAz": { "us": "caab", "uk": "cob" },
+    "forms": { "plural": "jobs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["iş", "vəzifə"],
+        "examples": [
+          { "id": "eg-job-1", "en": "What's your job?", "az": "Sənin işin nədir?", "highlight": "job", "cefr": "A1" },
+          { "id": "eg-job-2", "en": "I have a new job.", "az": "Mənim yeni işim var.", "highlight": "job", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["a new job", "a good job", "get a job", "full-time job"],
+    "image": { "kind": "emoji", "value": "1f4bc", "altAz": "iş çantası" },
+    "mnemonic": { "keywordAz": "cib", "sceneAz": "Yeni işim ilk gündən cibimi pulla doldurdu.", "highlight": "cib", "score": 8 },
+    "themes": ["business"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-team", "kind": "word", "lemma": "team", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/tiːm/", "uk": "/tiːm/" },
+    "respellAz": { "us": "tiim" },
+    "forms": { "plural": "teams" },
+    "senses": [
+      { "n": 1, "meaningAz": ["komanda"],
+        "examples": [
+          { "id": "eg-team-1", "en": "We are a team.", "az": "Biz komandayıq.", "highlight": "team", "cefr": "A1" },
+          { "id": "eg-team-2", "en": "Our team is very good.", "az": "Bizim komandamız çox yaxşıdır.", "highlight": "team", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["football team", "team leader", "team member", "join a team"],
+    "image": { "kind": "emoji", "value": "1f465", "altAz": "bir yerdə dayanan insanlar" },
+    "themes": ["business", "it"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "BSL" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-new", "kind": "word", "lemma": "new", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/nuː/", "uk": "/njuː/" },
+    "respellAz": { "us": "nuu", "uk": "nyuu" },
+    "forms": { "comp": "newer", "sup": "newest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yeni"],
+        "examples": [
+          { "id": "eg-new-1", "en": "I'm new here.", "az": "Mən burada yeniyəm.", "highlight": "new", "cefr": "A1" },
+          { "id": "eg-new-2", "en": "This is my new laptop.", "az": "Bu, mənim yeni noutbukumdur.", "highlight": "new", "cefr": "A1" }
+        ] }
+    ],
+    "antonyms": ["old"],
+    "collocations": ["new job", "new colleague", "brand new"],
+    "image": { "kind": "emoji", "value": "1f195", "altAz": "NEW yazısı" },
+    "themes": ["daily"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-nice", "kind": "word", "lemma": "nice", "pos": "adj", "cefr": "A1",
+    "ipa": { "us": "/naɪs/", "uk": "/naɪs/" },
+    "respellAz": { "us": "nays" },
+    "forms": { "comp": "nicer", "sup": "nicest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xoş", "gözəl", "mehriban"],
+        "examples": [
+          { "id": "eg-nice-1", "en": "She is very nice.", "az": "O, çox mehribandır.", "highlight": "nice", "cefr": "A1" },
+          { "id": "eg-nice-2", "en": "What a nice city!", "az": "Nə gözəl şəhərdir!", "highlight": "nice", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["nice to meet you", "a nice day", "very nice"],
+    "image": { "kind": "emoji", "value": "1f642", "altAz": "gülümsəyən üz" },
+    "noteAz": "İnsan haqqında nice: mehriban, xoş. Əşya və yer haqqında: gözəl, xoş.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-meet", "kind": "word", "lemma": "meet", "pos": "verb", "cefr": "A1",
+    "ipa": { "us": "/miːt/", "uk": "/miːt/" },
+    "respellAz": { "us": "miit" },
+    "forms": { "past": "met", "pp": "met", "third": "meets", "ing": "meeting" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tanış olmaq", "görüşmək"],
+        "examples": [
+          { "id": "eg-meet-1", "en": "Let's meet at ten.", "az": "Saat onda görüşək.", "highlight": "meet", "cefr": "A1" },
+          { "id": "eg-meet-2", "en": "I meet my friends on Friday.", "az": "Cümə günü dostlarımla görüşürəm.", "highlight": "meet", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["nice to meet you", "meet a friend", "meet for coffee"],
+    "family": ["meeting"],
+    "image": { "kind": "emoji", "value": "1f91d", "altAz": "əl sıxan iki insan" },
+    "noteAz": "meet və meat (ət) eyni oxunur, amma mənaları fərqlidir.",
+    "themes": ["people", "business"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-welcome", "kind": "word", "lemma": "welcome", "pos": "interj", "cefr": "A1",
+    "ipa": { "us": "/ˈwelkəm/", "uk": "/ˈwelkəm/" },
+    "respellAz": { "us": "ˈwelkım" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xoş gəlmisən", "xoş gəlmisiniz"],
+        "examples": [
+          { "id": "eg-welcome-1", "en": "Welcome to Baku!", "az": "Bakıya xoş gəlmisən!", "highlight": "Welcome", "cefr": "A1" },
+          { "id": "eg-welcome-2", "en": "Welcome to the team, Kamran!", "az": "Komandaya xoş gəlmisən, Kamran!", "highlight": "Welcome", "cefr": "A1" }
+        ] },
+      { "n": 2, "meaningAz": ["dəyməz (təşəkkürə cavab)"],
+        "examples": [
+          { "id": "eg-welcome-3", "en": "Thank you! You're welcome.", "az": "Təşəkkür edirəm! Dəyməz.", "highlight": "You're welcome", "cefr": "A1" },
+          { "id": "eg-welcome-4", "en": "Thanks for the coffee! You're welcome.", "az": "Qəhvə üçün sağ ol! Dəyməz.", "highlight": "You're welcome", "cefr": "A1" }
+        ] }
+    ],
+    "image": { "kind": "emoji", "value": "1f44b", "altAz": "əl yelləyən insan" },
+    "noteAz": "w səsi: dodaqları «u» kimi yumru et, dişlərini dodağa toxundurma. «velkım» yox, «welkım».",
+    "themes": ["people", "travel"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-morning", "kind": "word", "lemma": "morning", "pos": "noun", "cefr": "A1",
+    "ipa": { "us": "/ˈmɔːrnɪŋ/", "uk": "/ˈmɔːnɪŋ/" },
+    "respellAz": { "us": "ˈmoorniŋ", "uk": "ˈmooniŋ" },
+    "forms": { "plural": "mornings" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səhər"],
+        "examples": [
+          { "id": "eg-morning-1", "en": "Good morning, Leyla!", "az": "Sabahın xeyir, Leyla!", "highlight": "morning", "cefr": "A1" },
+          { "id": "eg-morning-2", "en": "I drink tea in the morning.", "az": "Səhərlər çay içirəm.", "highlight": "in the morning", "cefr": "A1" }
+        ] }
+    ],
+    "collocations": ["good morning", "in the morning", "this morning", "every morning"],
+    "image": { "kind": "emoji", "value": "1f305", "altAz": "günəşin doğuşu" },
+    "mnemonic": { "keywordAz": "mor", "sceneAz": "Səhər tezdən Xəzərin üstündə göy mor rəngə boyanır.", "highlight": "mor", "score": 8 },
+    "themes": ["daily"],
+    "introducedIn": "u-a1-01",
+    "sources": [{ "source": "NGSL" }, { "source": "CEFR-J" }, { "source": "AUTHORED" }]
+  }
+]

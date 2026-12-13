@@ -1,0 +1,147 @@
+{
+  "id": "g-a1-countable-some-any",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Sayılan və sayılmayan isimlər, some / any",
+  "titleEn": "Countable and uncountable nouns, some / any",
+  "summaryAz": "İngiliscədə bəzi isimləri sayırıq: «an egg», «two eggs». Bəzilərini isə saymırıq: «some milk», «some bread». Sayılmayan isimdən əvvəl «a / an» yoxdur və sonuna -s əlavə olunmur. Təsdiqdə və təkliflərdə «some», sualda və inkarda «any» işlənir.",
+  "discovery": {
+    "examples": [
+      { "en": "I'd like an egg.", "az": "Bir yumurta istərdim.", "highlight": ["an egg"] },
+      { "en": "Two eggs, please.", "az": "İki yumurta, zəhmət olmasa.", "highlight": ["Two eggs"] },
+      { "en": "I'd like some milk.", "az": "Bir az süd istərdim.", "highlight": ["some milk"] },
+      { "en": "Do you have any milk?", "az": "Südünüz var?", "highlight": ["any milk"] },
+      { "en": "We don't have any milk.", "az": "Südümüz yoxdur.", "highlight": ["any milk"] }
+    ],
+    "questionAz": "Bu cümlələrə bax. «egg» ilə «milk» arasında nə fərq var? «some» və «any» nə vaxt işlənir?",
+    "answerAz": "«egg» sayılır: «an egg», «two eggs». «milk» sayılmır, ona görə «a milk» və «two milks» olmur: «some milk». Təsdiqdə «some», sualda və inkarda «any» deyirik."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İngiliscədə isimlər iki cür olur. **Sayılan** isimləri bir-bir sayırıq: **an egg**, **two eggs**, **an apple**. **Sayılmayan** isimləri saymırıq: **milk**, **bread**, **rice**, **cheese**, **honey**."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Sayılan, tək:** **a / an** işlənir: **a cake**, **an egg**, **an apple**.",
+        "**Sayılan, çox:** sona **-s** əlavə olunur: **two eggs**, **three apples**.",
+        "**Sayılmayan:** nə **a / an**, nə də **-s** olur: **some milk**, **some bread**."
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Sayılmayan şeyi fincan və ya stəkanla saymaq olar: **a cup of tea**, **a glass of water**, **two cups of tea**. Kafedə içki sifariş edəndə **a coffee**, **two teas** kimi də deyirik. Bu, «bir fincan qəhvə», «iki fincan çay» deməkdir."
+    },
+    {
+      "kind": "p",
+      "textAz": "**some** və **any** miqdarı bildirir: «bir az» və ya «bir neçə». Onlar həm sayılmayan isimlərlə (**some milk**), həm də cəm sayılan isimlərlə (**some eggs**) işlənir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**Təsdiq cümlədə some:** We have **some** milk.",
+        "**Təklif və xahişdə some:** Would you like **some** tea? Can I have **some** water?",
+        "**Sualda any:** Do you have **any** juice?",
+        "**İnkarda any:** We don't have **any** cake."
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "Azərbaycanca «some» və «any» üçün ayrıca söz yoxdur. «Südünüz var?» deyirik, ingiliscədə isə sualda **any** əlavə olunur: Do you have **any** milk?"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**a bread**, **two breads** və **a milk** deyilmir. Azərbaycanca «bir çörək» deyirik, ingiliscədə isə **some bread** lazımdır."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**We don't have some cake.** deyilmir. İnkarda **any** işlənir: We don't have **any** cake."
+    },
+    {
+      "kind": "example",
+      "en": "Do you have any milk? Sorry, we don't have any milk.",
+      "az": "Südünüz var? Bağışlayın, südümüz yoxdur.",
+      "highlight": "any milk"
+    }
+  ],
+  "forms": {
+    "caption": "Sayılan və sayılmayan isimlər",
+    "columns": ["", "a / an", "-s", "some / any", "Nümunə"],
+    "rows": [
+      ["Sayılan, tək", "a / an", "yox", "yox", "an egg"],
+      ["Sayılan, çox", "yox", "-s", "some / any", "two eggs, some eggs"],
+      ["Sayılmayan", "yox", "yox", "some / any", "some milk"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "bir çörək",
+      "en": "some bread",
+      "noteAz": "Azərbaycanca «bir çörək» deyirik. İngiliscədə «bread» sayılmır, ona görə «a bread» yox, «some bread»."
+    },
+    {
+      "az": "iki yumurta",
+      "en": "two eggs",
+      "noteAz": "Rəqəmdən sonra Azərbaycanca isim tək qalır. İngiliscədə sayılan isim cəm olur: «two eggs»."
+    },
+    {
+      "az": "Südünüz var?",
+      "en": "Do you have any milk?",
+      "noteAz": "Azərbaycanca ayrıca söz lazım deyil. İngiliscədə sualda «any» əlavə edirik."
+    },
+    {
+      "az": "Südümüz yoxdur.",
+      "en": "We don't have any milk.",
+      "noteAz": "«Yoxdur» sözü inkar bildirir. İngiliscədə inkarda «some» yox, «any» işlənir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I'd like a bread.",
+      "right": "I'd like some bread.",
+      "whyAz": "«bread» sayılmır, ona görə «a» işlənmir.",
+      "tag": "countability"
+    },
+    {
+      "wrong": "We have two breads.",
+      "right": "We have some bread.",
+      "whyAz": "Sayılmayan isimə -s əlavə olunmur.",
+      "tag": "countability"
+    },
+    {
+      "wrong": "I'd like two egg.",
+      "right": "I'd like two eggs.",
+      "whyAz": "Rəqəmdən sonra sayılan isim cəm olur. Azərbaycanca isə tək qalır.",
+      "tag": "plural"
+    },
+    {
+      "wrong": "We don't have some cake.",
+      "right": "We don't have any cake.",
+      "whyAz": "İnkarda «any» işlənir.",
+      "tag": "countability"
+    },
+    {
+      "wrong": "Do you have a milk?",
+      "right": "Do you have any milk?",
+      "whyAz": "«milk» sayılmır, ona görə «a» olmur. Sualda «any» deyirik.",
+      "tag": "countability"
+    },
+    {
+      "wrong": "I'd like a egg.",
+      "right": "I'd like an egg.",
+      "whyAz": "«egg» saitlə başlayır, ona görə «an egg».",
+      "tag": "article"
+    }
+  ],
+  "related": ["g-a0-plural-s", "g-a1-articles-basic", "g-a1-would-like"],
+  "testYourselfIds": [
+    "ex-a1-09-007",
+    "ex-a1-09-008",
+    "ex-a1-09-009",
+    "ex-a1-09-010",
+    "ex-a1-09-011",
+    "ex-a1-09-012"
+  ],
+  "taughtIn": ["u-a1-09"]
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "id": "fact-alphabet-alifba",
+    "kind": "english",
+    "titleAz": "Alphabet və əlifba",
+    "textAz": "«Alphabet» sözü yunan əlifbasının ilk iki hərfindən, alfa ilə betadan yaranıb. Azərbaycanca «əlifba» da belə düzəlib: əlif və bə ərəb əlifbasının ilk iki hərfidir.",
+    "en": "Can you say the alphabet?",
+    "level": "A1"
+  },
+  {
+    "id": "fact-tea-chay",
+    "kind": "english",
+    "titleAz": "Tea və çay",
+    "textAz": "Çində çaya bir yerdə «cha», başqa yerdə «te» deyirlər. İngiliscə «tea» sözü «te» variantından, Azərbaycanca «çay» isə «cha» variantından gəlir.",
+    "en": "Would you like a cup of tea?",
+    "level": "A1"
+  },
+  {
+    "id": "fact-pyjamas-india",
+    "kind": "english",
+    "titleAz": "Pyjamas Hindistandan gəlib",
+    "textAz": "«Pyjamas» sözü Hindistandan ingilis dilinə keçib. Əslində fars sözlərindən düzəlib: «pay» ayaq, «jama» geyim deməkdir. Amerikada «pajamas» yazırlar.",
+    "en": "I am still in my pyjamas.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-sandwich-earl",
+    "kind": "english",
+    "titleAz": "Sandwich adını haradan alıb",
+    "textAz": "«Sandwich» sözü İngiltərədə yaşamış bir zadəganın titulundan gəlir: «Earl of Sandwich». Bu titul isə Sandwich adlı kiçik şəhərin adından götürülüb.",
+    "en": "I want a cheese sandwich.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-nice-foolish",
+    "kind": "english",
+    "titleAz": "Nice əvvəl başqa mənada idi",
+    "textAz": "«Nice» sözü çox əvvəllər «axmaq, nadan» mənasında işlənirdi. Əsrlər boyu mənası dəyişib, indi «xoş, mehriban» deməkdir.",
+    "en": "Have a nice day!",
+    "level": "A1"
+  },
+  {
+    "id": "fact-breakfast-fast",
+    "kind": "english",
+    "titleAz": "Breakfast: iki sözün birləşməsi",
+    "textAz": "«Breakfast» sözü «break» (pozmaq) və «fast» (ac qalmaq) sözlərindən yaranıb. Yəni səhər yeməyi gecə boyu davam edən aclığa son qoyur.",
+    "en": "I have breakfast at eight.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-silent-k",
+    "kind": "english",
+    "titleAz": "Niyə knife sözündə k oxunmur?",
+    "textAz": "Qədim ingilis dilində «knife» və «know» sözlərində k səsi də oxunurdu. Sonralar danışıqda bu səs itdi, yazıda isə hərf qaldı.",
+    "en": "I know how to use a knife.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-ough-spelling",
+    "kind": "english",
+    "titleAz": "Ough: eyni hərflər, fərqli səslər",
+    "textAz": "İngiliscədə «ough» hərf birləşməsi bir neçə cür oxunur: though, through, tough, cough, thought. Bunun sabit qaydası yoxdur, ona görə hər sözü ayrıca öyrənmək lazımdır.",
+    "en": "Though it was tough, I got through it.",
+    "level": "B1"
+  },
+  {
+    "id": "fact-queue-spelling",
+    "kind": "english",
+    "titleAz": "Queue: dörd hərf səssizdir",
+    "textAz": "«Queue» sözü ingilis əlifbasındakı Q hərfinin adı kimi oxunur. Qalan dörd hərf səssizdir. Söz növbə deməkdir.",
+    "en": "We stood in a long queue.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-robot-czech",
+    "kind": "english",
+    "titleAz": "Robot sözü çex dilindəndir",
+    "textAz": "«Robot» sözü çex dilindəki «robota» sözündən gəlir. Bu söz «məcburi əmək» deməkdir. Onu dünyaya çex yazıçısının bir pyesi yayıb.",
+    "en": "The robot can clean the house.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-algebra-aljabr",
+    "kind": "english",
+    "titleAz": "Algebra və cəbr eyni sözdür",
+    "textAz": "«Algebra» sözü ərəbcə «əl-cəbr» sözündən gəlir. Azərbaycanca riyaziyyatın bu bölməsinə «cəbr» deyirik, bu da həmin ərəb sözüdür.",
+    "en": "I was never good at algebra.",
+    "level": "B1"
+  },
+  {
+    "id": "fact-quarantine-forty",
+    "kind": "english",
+    "titleAz": "Quarantine və qırx gün",
+    "textAz": "«Quarantine» sözü italyanca «quaranta», yəni «qırx» sözündən gəlir. Əvvəllər xəstəlik yayılmasın deyə gələn gəmiləri qırx gün ayrıca saxlayırdılar.",
+    "en": "Ships were kept in quarantine for forty days.",
+    "level": "B2"
+  },
+  {
+    "id": "fact-company-bread",
+    "kind": "english",
+    "titleAz": "Company və çörək",
+    "textAz": "«Company» və «companion» sözləri latınca «com» (birlikdə) və «panis» (çörək) sözlərindən yaranıb. Əvvəlcə «çörəyini bölüşən adam» mənasını verirdi.",
+    "en": "We work for the same company.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-muscle-mouse",
+    "kind": "english",
+    "titleAz": "Muscle sözündə kiçik siçan",
+    "textAz": "«Muscle» sözü latınca «musculus» sözündən gəlir. Bu söz «kiçik siçan» deməkdir. Deyilənə görə, gərilən əzələ dəri altında siçana oxşadığı üçün belə adlanıb.",
+    "en": "I hurt a muscle in my back.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-emoji-japanese",
+    "kind": "english",
+    "titleAz": "Emoji sözü yapon dilindəndir",
+    "textAz": "«Emoji» yapon sözüdür: «e» şəkil, «moji» isə hərf, işarə deməkdir. «Emotion» (hiss) sözü ilə əlaqəsi yoxdur, sadəcə oxşayır.",
+    "en": "She sent me a heart emoji.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-colour-color",
+    "kind": "usuk",
+    "titleAz": "Rəng, colour və color",
+    "textAz": "Britaniyada rəng «colour», Amerikada «color» yazılır. Eyni fərq «favourite» və «favorite» sözlərində də var.",
+    "en": "My favourite colour is blue.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-organise-organize",
+    "kind": "usuk",
+    "titleAz": "Organise və organize",
+    "textAz": "Britaniyada çox vaxt «organise», Amerikada isə «organize» yazırlar. Eyni fərq «realise» və «realize» sözlərində də var.",
+    "en": "I need to organise my day.",
+    "level": "B1"
+  },
+  {
+    "id": "fact-centre-center",
+    "kind": "usuk",
+    "titleAz": "Centre və center",
+    "textAz": "Britaniyada «centre», «litre», «fibre» yazılır, Amerikada isə «center», «liter», «fiber». Fərq sondadır: «re» əvəzinə «er» yazılır, oxunuş demək olar ki, eyni qalır.",
+    "en": "The shop is in the city centre.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-program-programme",
+    "kind": "usuk",
+    "titleAz": "Program və programme",
+    "textAz": "Britaniyada televiziya verilişi «programme» yazılır, kompüter proqramı isə «program». Amerikada hər iki mənada «program» yazırlar.",
+    "en": "I write programs and watch TV programmes.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-lift-elevator",
+    "kind": "usuk",
+    "titleAz": "Lift və elevator",
+    "textAz": "Binada yuxarı-aşağı gedən kabinaya Britaniyada «lift», Amerikada «elevator» deyirlər. Azərbaycanca da «lift» deyirik, yəni Britaniya variantı ilə eynidir.",
+    "en": "Take the lift to the third floor.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-flat-apartment",
+    "kind": "usuk",
+    "titleAz": "Flat və apartment",
+    "textAz": "Binada bir ailənin yaşadığı mənzilə Britaniyada «flat», Amerikada «apartment» deyirlər. Amerikada «flat» sözü az işlənir.",
+    "en": "We live in a small flat.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-chips-crisps",
+    "kind": "usuk",
+    "titleAz": "Chips Britaniyada və Amerikada",
+    "textAz": "Britaniyada «chips» qızardılmış kartofdur, kartof çipsinə isə «crisps» deyirlər. Amerikada isə kartof çipsinə «chips», qızardılmış kartofa «fries» deyirlər.",
+    "en": "Fish and chips is a British meal.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-pants-trousers",
+    "kind": "usuk",
+    "titleAz": "Pants Amerikada və Britaniyada",
+    "textAz": "Amerikada «pants» şalvar deməkdir. Britaniyada isə «pants» alt paltarıdır, şalvara «trousers» deyirlər.",
+    "en": "In the US, pants are trousers.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-football-soccer",
+    "kind": "usuk",
+    "titleAz": "Football və soccer",
+    "textAz": "Britaniyada futbola «football» deyirlər. Amerikada «football» başqa oyundur, bildiyimiz futbola isə «soccer» deyirlər. «Soccer» sözü əslində Britaniyada yaranıb: «association football» ifadəsindən qısaldılıb.",
+    "en": "In America, football is a different game.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-autumn-fall",
+    "kind": "usuk",
+    "titleAz": "Autumn və fall",
+    "textAz": "Payız fəslinə Britaniyada «autumn», Amerikada isə daha çox «fall» deyirlər. «Fall» ağacdan yarpaq düşməsinə işarədir.",
+    "en": "My favourite season is autumn.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-schedule-sound",
+    "kind": "usuk",
+    "titleAz": "Schedule sözünün oxunuşu",
+    "textAz": "Britaniyada «schedule» sözünün əvvəli çox vaxt «ş» kimi, Amerikada isə «sk» kimi oxunur. Hər ikisi düzgündür.",
+    "en": "What is on your schedule today?",
+    "level": "B1"
+  },
+  {
+    "id": "fact-tomato-sound",
+    "kind": "usuk",
+    "titleAz": "Tomato iki cür oxunur",
+    "textAz": "Britaniyada «tomato» sözünü «tomaato», Amerikada isə «tomeyto» kimi oxuyurlar. Fərq ortadakı saitdədir.",
+    "en": "I put a tomato in my salad.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-zed-zee",
+    "kind": "usuk",
+    "titleAz": "Z hərfinin adı",
+    "textAz": "Z hərfini Britaniyada «zed», Amerikada isə «zee» adlandırırlar. Kanada və Avstraliya da «zed» deyir.",
+    "en": "In Britain it's zed, in America it's zee.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-date-format",
+    "kind": "usuk",
+    "titleAz": "Tarix necə yazılır",
+    "textAz": "Britaniyada tarix bizdəki kimi gün, ay, il sırası ilə yazılır. Amerikada isə əvvəl ay yazılır. Ona görə 03/04 Britaniyada 3 aprel, Amerikada 4 mart deməkdir.",
+    "en": "Is that April third or March fourth?",
+    "level": "A2"
+  },
+  {
+    "id": "fact-floor-numbering",
+    "kind": "usuk",
+    "titleAz": "Mərtəbələr necə sayılır",
+    "textAz": "Britaniyada küçə səviyyəsindəki mərtəbəyə «ground floor» deyirlər, «first floor» isə onun üstündəki mərtəbədir. Amerikada və bizdə küçə səviyyəsindəki mərtəbə birinci sayılır.",
+    "en": "My office is on the second floor.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-notes-letters",
+    "kind": "music",
+    "titleAz": "Notlar hərflərlə adlanır",
+    "textAz": "İngiliscə danışanlar notları adətən «do, re, mi» ilə yox, hərflərlə adlandırır: C, D, E, F, G, A, B. Məsələn, «do» notu C hərfinə, «la» notu isə A hərfinə uyğun gəlir.",
+    "en": "Play a C, then a G.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-piano-pianoforte",
+    "kind": "music",
+    "titleAz": "Piano sözünün tam adı",
+    "textAz": "«Piano» əslində «pianoforte» sözünün qısaldılmış formasıdır. İtalyanca «piano» yumşaq, «forte» isə güclü deməkdir: bu alətdə həm yumşaq, həm güclü səslə çalmaq olur.",
+    "en": "She plays the piano every evening.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-blues-feel-blue",
+    "kind": "music",
+    "titleAz": "Blues və kefsizlik",
+    "textAz": "İngiliscə «blue» həm göy rəngdir, həm də kefsiz, qəmli deməkdir. «Blues» musiqisi adını bu mənadan alıb: mahnılar çox vaxt kədərdən danışır.",
+    "en": "I feel blue today.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-karaoke-japanese",
+    "kind": "music",
+    "titleAz": "Karaoke sözü yapon dilindəndir",
+    "textAz": "«Karaoke» yapon sözüdür: «kara» boş, «oke» isə orkestr sözünün qısaldılmış formasıdır. Yəni «boş orkestr»: musiqi hazırdır, mahnını isə sən oxuyursan.",
+    "en": "We sang karaoke all night.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-bass-sound",
+    "kind": "music",
+    "titleAz": "Bass iki cür oxunur",
+    "textAz": "Musiqidə «bass» bas səsi və ya bas gitara deməkdir və «beys» kimi oxunur. Eyni cür yazılan «bass» balığı isə «bəs» kimi oxunur.",
+    "en": "He plays bass in a band.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-sharp-flat",
+    "kind": "music",
+    "titleAz": "Sharp və flat",
+    "textAz": "«Sharp» notu yarım ton qaldırır (diyez), «flat» isə yarım ton endirir (bemol). Oxuyanda səs notdan bir az aşağı düşsə, buna «flat», bir az yuxarı çıxsa, «sharp» deyirlər.",
+    "en": "That note is a bit sharp.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-italian-terms",
+    "kind": "music",
+    "titleAz": "Musiqi sözlərinin çoxu italyancadır",
+    "textAz": "İngilis dilində musiqi terminlərinin çoxu italyan sözləridir: piano, forte, solo, tempo, opera, soprano. İtaliya musiqi tarixində böyük rol oynadığı üçün bu sözlər bütün dünyada işlənir.",
+    "en": "The song has a fast tempo.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-saxophone-sax",
+    "kind": "music",
+    "titleAz": "Saksofon adını ixtiraçıdan alıb",
+    "textAz": "«Saxophone» sözü alətin ixtiraçısı Adolphe Saxın soyadından gəlir. O, belçikalı musiqi aləti ustası idi. «Phone» isə yunanca səs deməkdir.",
+    "en": "Do you play the saxophone?",
+    "level": "A1"
+  },
+  {
+    "id": "fact-album-book",
+    "kind": "music",
+    "titleAz": "Album sözünün tarixi",
+    "textAz": "Əvvəllər «album» şəkil və ya marka yığmaq üçün kitaba deyilirdi. İlk vaxtlar bir neçə plastinkanı kitab formasında bir yerdə satırdılar, ad da buradan qalıb.",
+    "en": "Her new album comes out on Friday.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-gig-meaning",
+    "kind": "music",
+    "titleAz": "Gig musiqiçinin çıxışıdır",
+    "textAz": "Musiqiçilər canlı çıxışa, konserta «gig» deyirlər. Sonralar bu söz hər cür müvəqqəti iş üçün də işlənməyə başlayıb: «gig economy» belə yaranıb.",
+    "en": "We have a gig on Saturday.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-crotchet-quarter-note",
+    "kind": "music",
+    "titleAz": "Not müddətlərinin iki adı",
+    "textAz": "Amerikada notlar bütövün hissəsi ilə adlanır: «whole note» (bütöv), «half note» (yarım), «quarter note» (dörddə bir). Britaniyada eyni notlara «semibreve», «minim» və «crotchet» deyirlər.",
+    "en": "A crotchet is a quarter note.",
+    "level": "B1"
+  },
+  {
+    "id": "fact-rhythm-spelling",
+    "kind": "music",
+    "titleAz": "Rhythm sözündə sait hərf yoxdur",
+    "textAz": "«Rhythm» sözündə a, e, i, o, u hərflərinin heç biri yoxdur. Saitin yerini y hərfi tutur. Söz «ritm» deməkdir.",
+    "en": "I love the rhythm of this song.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-choir-sound",
+    "kind": "music",
+    "titleAz": "Choir sözünün oxunuşu",
+    "textAz": "«Choir» (xor) sözü «kvayr» kimi oxunur, yəni «ch» burada «k» səsi verir. Yazılışa baxıb bunu təxmin etmək çətindir. «Chorus» sözündə də eynidir.",
+    "en": "She sings in the school choir.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-tuning-440",
+    "kind": "music",
+    "titleAz": "Tuner və 440 Hz",
+    "textAz": "Notların hündürlüyü üçün geniş yayılmış standart belədir: A (la) notu 440 Hz tezliyində səslənməlidir. Tunerlərin çoxu bu standartı əsas götürür, bəzi orkestrlər isə alətləri bir az yuxarı kökləyir.",
+    "en": "Most orchestras tune to a standard pitch.",
+    "level": "B2"
+  },
+  {
+    "id": "fact-bug-moth",
+    "kind": "tech",
+    "titleAz": "Bug: həm böcək, həm xəta",
+    "textAz": "«Bug» ingiliscə böcək deməkdir, proqramçılar isə xətaya belə deyir. Bir dəfə kompüterin içində doğrudan da güvə tapılıb. Amma texniki nasazlığa bu sözü mühəndislər ondan xeyli əvvəl də işlədirdilər.",
+    "en": "There is a bug in my code.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-mouse-device",
+    "kind": "tech",
+    "titleAz": "Kompüter siçanı",
+    "textAz": "«Mouse» ingiliscə siçan deməkdir. Kompüter siçanı da buna görə belə adlanıb: ilk modellərdə kabel quyruğa oxşayırdı.",
+    "en": "I need a new mouse for my laptop.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-computer-person",
+    "kind": "tech",
+    "titleAz": "Computer əvvəl insan idi",
+    "textAz": "Kompüterlər yaranmamışdan əvvəl «computer» sözü hesablama işi ilə məşğul olan adama deyilirdi. Sonralar bu işi görən maşınlara da eyni adı verdilər.",
+    "en": "A computer used to be a person.",
+    "level": "B1"
+  },
+  {
+    "id": "fact-spam-sketch",
+    "kind": "tech",
+    "titleAz": "Spam adı haradan gəlir",
+    "textAz": "«Spam» əvvəlcə konserv ətinin adı idi. İngilis komediya qrupunun bir skeçində bu söz dönə-dönə təkrarlanırdı. İnternetdə ardı-arası kəsilməyən, istənilməyən məktublara da buna görə «spam» deməyə başladılar.",
+    "en": "My inbox is full of spam.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-bluetooth-king",
+    "kind": "tech",
+    "titleAz": "Bluetooth adını kraldan alıb",
+    "textAz": "«Bluetooth» adı vaxtilə Danimarkanı birləşdirmiş bir kralın ləqəbindən gəlir. Ləqəb ingiliscə «göy diş» deməkdir. Texnologiya da cihazları bir-birinə qoşur.",
+    "en": "My phone connects to the speaker by Bluetooth.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-algorithm-khwarizmi",
+    "kind": "tech",
+    "titleAz": "Algorithm sözü kimin adındandır",
+    "textAz": "«Algorithm» sözü orta əsrlərdə yaşamış alim əl-Xarəzminin adının latın variantından yaranıb. O, riyaziyyat kitabları ilə məşhurdur.",
+    "en": "The algorithm is named after a medieval scholar.",
+    "level": "B2"
+  },
+  {
+    "id": "fact-bit-byte",
+    "kind": "tech",
+    "titleAz": "Bit və byte",
+    "textAz": "«Bit» sözü «binary digit», yəni ikilik rəqəm ifadəsinin qısaldılmış formasıdır. «Byte» isə «bite» (tikə) sözündən götürülüb, amma «bit» ilə qarışmasın deyə y ilə yazılıb.",
+    "en": "A byte has eight bits.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-boot-bootstrap",
+    "kind": "tech",
+    "titleAz": "Boot və çəkmə bağı",
+    "textAz": "«Boot» kompüteri işə salmaq deməkdir. Söz «bootstrap», yəni çəkmə bağı sözündən gəlir. Kompüter az kodla özünü işə salıb qalanını özü yükləyir, sanki özünü öz çəkmə bağından qaldırır.",
+    "en": "My laptop takes a minute to boot.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-python-name",
+    "kind": "tech",
+    "titleAz": "Python adı ilandan gəlmir",
+    "textAz": "Python proqramlaşdırma dilinin adı ilandan götürülməyib. Yaradıcısı dilə sevdiyi ingilis komediya şousunun adını verib.",
+    "en": "Python is named after a British comedy show.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-silicon-valley",
+    "kind": "tech",
+    "titleAz": "Silicon Valley adı",
+    "textAz": "«Silicon Valley» Amerikanın Kaliforniya ştatındadır. Ad ingiliscə «silicon», yəni silisium sözündən gəlir, çünki kompüter çipləri silisiumdan hazırlanır. «Valley» isə vadi deməkdir.",
+    "en": "Many tech companies are in Silicon Valley.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-email-at-dot",
+    "kind": "tech",
+    "titleAz": "E-poçt ünvanını necə oxuyurlar",
+    "textAz": "İngiliscə e-poçt ünvanını oxuyanda @ işarəsinə «at», nöqtəyə isə «dot» deyirlər. Məsələn, ali@example.com «ali at example dot com» kimi oxunur.",
+    "en": "My email is ali at example dot com.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-hardware-software",
+    "kind": "tech",
+    "titleAz": "Hardware və software",
+    "textAz": "«Hardware» sözü əvvəlcə dəmir əşyalara, mıx və alətlərə deyilirdi. Sonra kompüterin fiziki hissələri üçün də işlənməyə başladı. «Software» isə onun əksi kimi sonradan yarandı.",
+    "en": "Hardware is the part you can touch.",
+    "level": "B1"
+  },
+  {
+    "id": "fact-cloud-diagram",
+    "kind": "tech",
+    "titleAz": "Cloud sözü sxemdən gəlir",
+    "textAz": "Mühəndislər şəbəkə sxemlərində internet hissəsini bulud şəkli ilə göstərirdilər, çünki orada nə olduğu vacib deyildi. «Cloud» (bulud) ifadəsi buradan yayılıb.",
+    "en": "I keep my photos in the cloud.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-qwerty-name",
+    "kind": "tech",
+    "titleAz": "QWERTY adı haradandır",
+    "textAz": "Klaviaturanın «QWERTY» adı yuxarı hərf cərgəsinin ilk altı hərfindən yaranıb: Q, W, E, R, T, Y. Bu düzülüş köhnə yazı maşınlarından qalıb.",
+    "en": "I type fast on a QWERTY keyboard.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-how-are-you",
+    "kind": "culture",
+    "titleAz": "How are you? salamlaşmadır",
+    "textAz": "İngiliscə danışanlar «How are you?» deyəndə çox vaxt əslində hal-əhval soruşmur, sadəcə salamlaşır. Adi cavab qısa olur: «Fine, thanks, and you?»",
+    "en": "Fine, thanks, and you?",
+    "level": "A1"
+  },
+  {
+    "id": "fact-weather-talk",
+    "kind": "culture",
+    "titleAz": "Söhbətə hava ilə başlayırlar",
+    "textAz": "Britaniyada tanımadığın adamla söhbətə çox vaxt havadan başlayırlar. Bu, ciddi mövzu deyil, sadəcə mehriban başlanğıcdır: «Nice weather, isn't it?»",
+    "en": "Nice weather today, isn't it?",
+    "level": "A2"
+  },
+  {
+    "id": "fact-sorry-uses",
+    "kind": "culture",
+    "titleAz": "Sorry həmişə üzr deyil",
+    "textAz": "İngiliscə «sorry» təkcə üzr istəmək üçün deyil. Kiməsə yaxınlaşıb nəsə soruşanda da «Sorry» deyirlər. Eşitmədiyini təkrar soruşmaq üçün isə sadəcə «Sorry?» deyirlər.",
+    "en": "Sorry, can you say that again?",
+    "level": "A2"
+  },
+  {
+    "id": "fact-tipping-us",
+    "kind": "culture",
+    "titleAz": "Amerikada çay pulu",
+    "textAz": "Amerikada restoranda ofisiantlara çay pulu qoymaq adətdir. Onların qazancının xeyli hissəsi bu puldan ibarətdir, ona görə qoymamaq kobud sayılır.",
+    "en": "Should I leave a tip?",
+    "level": "A2"
+  },
+  {
+    "id": "fact-thanksgiving",
+    "kind": "culture",
+    "titleAz": "Thanksgiving: ailə süfrəsi",
+    "textAz": "«Thanksgiving» Amerikada noyabrın dördüncü cümə axşamına düşür. Ad «təşəkkür etmək» deməkdir. Ailələr yığışıb süfrə açır, əsas yemək adətən hinduşka olur.",
+    "en": "We have turkey on Thanksgiving.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-halloween",
+    "kind": "culture",
+    "titleAz": "Halloween və trick or treat",
+    "textAz": "Halloween oktyabrın son gecəsinə düşür. Uşaqlar kostyum geyinib qapı-qapı gəzir və «Trick or treat!» deyir. Mənası belədir: şirniyyat ver, yoxsa sənə oyun çıxararıq.",
+    "en": "Trick or treat!",
+    "level": "A2"
+  },
+  {
+    "id": "fact-tea-with-milk",
+    "kind": "culture",
+    "titleAz": "Britaniyada çay südlə",
+    "textAz": "Britaniyada çayı çox vaxt süd qatıb içirlər. Bizdə isə çay adətən südsüz və armudu stəkanda olur.",
+    "en": "Tea with milk, please.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-mr-ms",
+    "kind": "culture",
+    "titleAz": "Mr, Mrs, Miss və Ms",
+    "textAz": "«Mr» kişiyə, «Mrs» ailəli qadına, «Miss» isə subay qadına müraciətdir. «Ms» ailə vəziyyətini göstərmir, ona görə iş yazışmalarında ən uyğun seçimdir. Hamısı soyadla işlənir: Ms Brown.",
+    "en": "Ms Brown is my teacher.",
+    "level": "A1"
+  },
+  {
+    "id": "fact-cheers-uses",
+    "kind": "culture",
+    "titleAz": "Cheers sözü nə deməkdir",
+    "textAz": "Britaniyada «cheers» badə qaldıranda deyilir. Gündəlik danışıqda isə «sağ ol» əvəzinə də işlənir, bəzən də sağollaşanda.",
+    "en": "Cheers for your help!",
+    "level": "A2"
+  },
+  {
+    "id": "fact-emergency-numbers",
+    "kind": "culture",
+    "titleAz": "Təcili xidmət nömrələri",
+    "textAz": "Təcili xidmət nömrəsi ölkədən ölkəyə fərqlənir. Amerikalılar 911, britaniyalılar isə 999 yığır. Səfərdən əvvəl bunu yadda saxlamaq yaxşıdır.",
+    "en": "Call 999 if it is an emergency.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-fahrenheit-us",
+    "kind": "culture",
+    "titleAz": "Amerikada temperatur Fahrenheit ilə",
+    "textAz": "Amerikada havanın istiliyini Selsi ilə yox, Fahrenheit ilə deyirlər. 32 dərəcə donma nöqtəsidir, 70 dərəcə isə təxminən 21 Selsi dərəcəsinə bərabərdir.",
+    "en": "It's seventy degrees outside.",
+    "level": "A2"
+  },
+  {
+    "id": "fact-drive-left",
+    "kind": "culture",
+    "titleAz": "Britaniyada hərəkət soldadır",
+    "textAz": "Britaniyada maşınlar yolun sol tərəfi ilə gedir, sükan isə maşının sağ tərəfində olur. Amerikada və bizdə hər şey əksinədir.",
+    "en": "In Britain, people drive on the left.",
+    "level": "A2"
+  }
+]

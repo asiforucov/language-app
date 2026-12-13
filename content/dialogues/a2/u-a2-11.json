@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dl-a2-11-1", "level": "A2", "unitId": "u-a2-11",
+    "scenarioAz": "Cümə günü səhər, təlimə bir neçə dəqiqə qalıb, iclas otağı. Kamran Emmadan təlimin qaydalarını soruşur.",
+    "scenarioEn": "Friday morning, a few minutes before the training, in the meeting room. Kamran asks Emma about the rules of the training.",
+    "setting": "meeting room",
+    "lines": [
+      { "id": "dl-a2-11-1-l1", "speaker": "emma", "en": "Kamran, the training starts at ten. Do you have your laptop?", "az": "Kamran, təlim saat onda başlayır. Noutbukun yanındadır?" },
+      { "id": "dl-a2-11-1-l2", "speaker": "kamran", "en": "Yes. Do I have to wear my badge too?", "az": "Hə. Giriş kartımı da taxmalıyam?", "chunkIds": ["ch-do-i-have-to"] },
+      { "id": "dl-a2-11-1-l3", "speaker": "emma", "en": "Yes, you do. Everybody must wear a badge.", "az": "Hə, taxmalısan. Hamı giriş kartı taxmalıdır." },
+      { "id": "dl-a2-11-1-l4", "speaker": "kamran", "en": "Do I have to take notes?", "az": "Qeyd aparmalıyam?", "chunkIds": ["ch-do-i-have-to"] },
+      { "id": "dl-a2-11-1-l5", "speaker": "emma", "en": "No, you don't have to. You get everything by email.", "az": "Yox, lazım deyil. Hər şeyi e-poçtla alırsan." },
+      { "id": "dl-a2-11-1-l6", "speaker": "kamran", "en": "Is there a quiz at the end?", "az": "Sonda qısa test var?" },
+      { "id": "dl-a2-11-1-l7", "speaker": "emma", "en": "Yes. You have to pass it. It's the rule.", "az": "Hə. Ondan keçməlisən. Qayda belədir.", "chunkIds": ["ch-its-the-rule"] },
+      { "id": "dl-a2-11-1-l8", "speaker": "kamran", "en": "And if I fail?", "az": "Bəs kəsilsəm?" },
+      { "id": "dl-a2-11-1-l9", "speaker": "emma", "en": "Then you have to do the training again. Ask Marcus.", "az": "Onda təlimi yenidən keçməlisən. Marcusdan soruş." },
+      { "id": "dl-a2-11-1-l10", "speaker": "kamran", "en": "Don't worry. I'm going to pass.", "az": "Narahat olma. Mən keçəcəyəm." }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a2-11-2", "level": "A2", "unitId": "u-a2-11",
+    "scenarioAz": "Cümə günü axşam, kafe. Hannah Kamrandan yeni işinin qaydalarını soruşur.",
+    "scenarioEn": "Friday evening in a cafe. Hannah asks Kamran about the rules at his new job.",
+    "setting": "cafe",
+    "lines": [
+      { "id": "dl-a2-11-2-l1", "speaker": "hannah", "en": "How was the security training, Kamran?", "az": "Təhlükəsizlik təlimi necə keçdi, Kamran?" },
+      { "id": "dl-a2-11-2-l2", "speaker": "kamran", "en": "Long, but good. Now I know the rules.", "az": "Uzun idi, amma yaxşı idi. İndi qaydaları bilirəm." },
+      { "id": "dl-a2-11-2-l3", "speaker": "hannah", "en": "Explain them to me!", "az": "Mənə izah et!" },
+      { "id": "dl-a2-11-2-l4", "speaker": "kamran", "en": "You must wear your badge. You must lock your screen. And you mustn't share your password.", "az": "Giriş kartını taxmalısan. Ekranı kilidləməlisən. Parolu isə heç kimlə paylaşmaq olmaz.", "chunkIds": ["ch-you-must-wear-your-badge", "ch-you-mustnt-share-your-password"] },
+      { "id": "dl-a2-11-2-l5", "speaker": "hannah", "en": "Do you have to wear a suit?", "az": "Kostyum geyinmək məcburidir?" },
+      { "id": "dl-a2-11-2-l6", "speaker": "kamran", "en": "No, I don't have to. Marcus wears jeans.", "az": "Yox, lazım deyil. Marcus cins şalvar geyinir." },
+      { "id": "dl-a2-11-2-l7", "speaker": "hannah", "en": "We have rules at the English Club too. Rule one: you must speak English.", "az": "«English Club» üçün də qaydalarımız var. Birinci qayda: ingiliscə danışmalısan." },
+      { "id": "dl-a2-11-2-l8", "speaker": "kamran", "en": "That is a hard rule!", "az": "Bu çətin qaydadır!" },
+      { "id": "dl-a2-11-2-l9", "speaker": "hannah", "en": "Rule two: you mustn't be afraid of mistakes. And you don't have to be perfect.", "az": "İkinci qayda: səhvlərdən qorxmaq olmaz. Üstəlik, mükəmməl olmaq lazım deyil." },
+      { "id": "dl-a2-11-2-l10", "speaker": "kamran", "en": "I like these rules! Sorry, I have to go now.", "az": "Bu qaydalar xoşuma gəlir! Bağışla, indi getməliyəm.", "chunkIds": ["ch-i-have-to-go"] }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

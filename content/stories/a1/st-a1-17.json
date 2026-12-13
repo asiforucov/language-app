@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-17", "level": "A1", "unitId": "u-a1-17", "episode": 17,
+  "titleEn": "Leyla's First Gig", "titleAz": "Leylanın ilk konserti",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Evening street in Baku; a small music club with a lit sign and a poster of Leyla's band on the wall; Kamran holds three tickets and smiles; Nene stands next to him with big headphones around her neck", "characters": ["kamran", "nene"], "mood": "excited", "altAz": "Axşamdır. Bakıda kiçik bir musiqi klubunun qarşısındayıq. Divarda Leylanın qrupunun afişası var. Kamran üç bilet tutub gülümsəyir, Nənə isə boynunda böyük qulaqlıqla onun yanında dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-17-p1", "speaker": "narrator", "en": "Last Saturday, Leyla had her first gig.", "az": "Keçən şənbə Leylanın ilk konserti oldu." },
+        { "id": "st-a1-17-p2", "speaker": "kamran", "en": "I bought three tickets. Nene came with me!", "az": "Üç bilet aldım. Nənə də mənimlə gəldi!" },
+        { "id": "st-a1-17-p3", "speaker": "narrator", "en": "They went to the club at seven.", "az": "Onlar saat yeddidə kluba getdilər." }
+      ]
+    },
+    {
+      "scene": { "setting": "Inside the small club: a low stage with a piano and a microphone, a loud crowd, Kamran and Nene sit on two chairs in the front; Leyla walks onto the stage with her guitar", "characters": ["leyla", "kamran", "nene"], "mood": "lively", "altAz": "Klubun içindədir. Kiçik səhnədə piano və mikrofon var, tamaşaçılar gurultu salır. Kamran və Nənə qabaqda iki stulda otururlar. Leyla gitarası ilə səhnəyə çıxır." },
+      "paragraphs": [
+        { "id": "st-a1-17-p4", "speaker": "narrator", "en": "The club was small and loud. They found two chairs in the front.", "az": "Klub kiçik və gurultulu idi. Onlar qabaqda iki stul tapdılar." },
+        { "id": "st-a1-17-p5", "speaker": "narrator", "en": "The concert began at eight. Leyla came on stage.", "az": "Konsert saat səkkizdə başladı. Leyla səhnəyə çıxdı." },
+        { "id": "st-a1-17-p6", "speaker": "leyla", "en": "Hello, Baku! This is my first gig!", "az": "Salam, Bakı! Bu mənim ilk konsertimdir!" }
+      ]
+    },
+    {
+      "scene": { "setting": "The stage: Leyla stands frozen at the microphone with wide eyes; in the front row Nene stands up and sings loudly; the crowd laughs", "characters": ["leyla", "nene", "kamran"], "mood": "funny", "altAz": "Səhnədir. Leyla mikrofonun qarşısında donub qalıb, gözləri iri-iri açılıb. Qabaqda Nənə ayağa qalxıb ucadan oxuyur, tamaşaçılar gülür." },
+      "paragraphs": [
+        { "id": "st-a1-17-p7", "speaker": "narrator", "en": "Leyla felt very nervous. She forgot the words!", "az": "Leyla çox həyəcanlandı. O, mahnının sözlərini unutdu!" },
+        { "id": "st-a1-17-p8", "speaker": "narrator", "en": "Then Nene stood up. She knew the song, and she sang!", "az": "Sonra Nənə ayağa qalxdı. O, mahnını bilirdi və oxudu!" },
+        { "id": "st-a1-17-p9", "speaker": "narrator", "en": "The crowd laughed and sang with Nene!", "az": "Tamaşaçılar güldü və Nənə ilə birlikdə oxudu!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Two small pictures: on the left, outside the club, Leyla hugs Nene and Kamran gives a thumbs up; on the right, at home, Nene writes a rap song at the kitchen table", "characters": ["leyla", "kamran", "nene"], "mood": "warm", "altAz": "İki kiçik şəkil var. Solda klubun qarşısında Leyla Nənəni qucaqlayır, Kamran isə başparmağını qaldırıb. Sağda evdə Nənə mətbəxdə stolun arxasında rep mahnısı yazır." },
+      "paragraphs": [
+        { "id": "st-a1-17-p10", "speaker": "leyla", "en": "Thanks, Nene! I forgot the words, but you didn't!", "az": "Sağ ol, Nənə! Mən sözləri unutdum, sən isə unutmadın!" },
+        { "id": "st-a1-17-p11", "speaker": "kamran", "en": "I'm proud of you, Leyla. We had a great time!", "az": "Səninlə fəxr edirəm, Leyla. Əla vaxt keçirdik!" },
+        { "id": "st-a1-17-p12", "speaker": "narrator", "en": "At home, Nene wrote a rap song. It was for the next gig!", "az": "Evdə Nənə rep mahnısı yazdı. Bu, növbəti konsert üçün idi!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-17-001", "ex-a1-17-027", "ex-a1-17-028"],
+  "newWordIds": ["w-come", "w-find", "w-begin", "w-feel", "w-forget", "w-gig", "w-stage", "w-crowd", "w-club", "w-proud"],
+  "targetForms": ["Leyla had her first gig", "I bought three tickets", "They went to the club", "They found two chairs", "The concert began at eight", "She forgot the words", "She knew the song", "We had a great time", "Nene wrote a rap song"]
+}

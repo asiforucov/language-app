@@ -1,0 +1,135 @@
+{
+  "id": "g-a1-like-ing",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "like + -ing: «çalmağı sevirəm»",
+  "titleEn": "like + -ing",
+  "summaryAz": "Azərbaycanca «çalmağı sevirəm» deyirik: feil -maq/-mək alır. İngiliscədə like, love və hate-dən sonra feil -ing alır: I like playing the piano.",
+  "discovery": {
+    "examples": [
+      { "en": "I like playing the piano.", "az": "Pianoda çalmağı sevirəm.", "highlight": ["like playing"] },
+      { "en": "I love listening to jazz.", "az": "Caza qulaq asmağı çox sevirəm.", "highlight": ["love listening"] },
+      { "en": "I don't like singing.", "az": "Mahnı oxumağı sevmirəm.", "highlight": ["like singing"] },
+      { "en": "Do you like dancing?", "az": "Rəqs etməyi sevirsən?", "highlight": ["like dancing"] }
+    ],
+    "questionAz": "like və love-dan sonra gələn feillərin sonuna bax. Hamısı eyni hərflərlə bitir. Azərbaycanca bu işi hansı şəkilçi görür?",
+    "answerAz": "Hamısı -ing ilə bitir: playing, listening, singing, dancing. Azərbaycanca bunu -maq/-mək («çalmağı», «oxumağı») edir. İngiliscədə: like / love / hate + feil + ing."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "Nəyi etməyi sevdiyini deyəndə like, love və hate-dən sonra feilin **-ing** formasını yazırıq: **I like playing the piano.** Azərbaycanca -maq/-mək («çalmağı») burada -ing olur."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "Əksər feillərdə sadəcə -ing əlavə et: play → **playing**, sing → **singing**, listen → **listening**.",
+        "e ilə bitən feildə e düşür: dance → **dancing**, write → **writing**.",
+        "Sual və inkar eyni qaydadır: **Do you like dancing?** **I don't like singing.**"
+      ]
+    },
+    {
+      "kind": "tip",
+      "textAz": "like və love-dan sonra to + feil də mümkündür: I like to play. İndi yalnız bir qaydanı öyrən: like + -ing."
+    },
+    {
+      "kind": "tip",
+      "textAz": "Musiqi alətindən əvvəl the deyirik: **play the piano**, **play the drums**. İdman adından əvvəl isə the yoxdur: **play tennis**."
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I like play the guitar** deyilmir. Azərbaycanca feil şəkilçi alır, ingiliscədə də şəkilçi lazımdır: **I like playing the guitar.**"
+    },
+    {
+      "kind": "warning",
+      "textAz": "**I like to singing** da deyilmir: to ilə -ing birgə işlənmir. Ya **I like singing**, ya **I like to sing**."
+    },
+    {
+      "kind": "example",
+      "en": "I don't like singing. I like dancing!",
+      "az": "Mahnı oxumağı sevmirəm. Rəqs etməyi sevirəm!",
+      "highlight": "like dancing"
+    }
+  ],
+  "forms": {
+    "caption": "feil + -ing",
+    "columns": ["Azərbaycanca", "Feil", "-ing forması", "Qayda"],
+    "rows": [
+      ["çalmaq", "play", "playing", "-ing əlavə et"],
+      ["mahnı oxumaq", "sing", "singing", "-ing əlavə et"],
+      ["dinləmək", "listen", "listening", "-ing əlavə et"],
+      ["rəqs etmək", "dance", "dancing", "e düşür"],
+      ["yazmaq", "write", "writing", "e düşür"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "Pianoda çalmağı sevirəm.",
+      "en": "I like playing the piano.",
+      "noteAz": "«çalmağı» -maq/-mək formasıdır. İngiliscədə bu işi -ing görür."
+    },
+    {
+      "az": "Mahnı oxumağı sevmirəm.",
+      "en": "I don't like singing.",
+      "noteAz": "İnkar eyni qaydadır: don't like + -ing."
+    },
+    {
+      "az": "Rəqs etməyi sevirsən?",
+      "en": "Do you like dancing?",
+      "noteAz": "Sualda da like-dan sonra -ing qalır: Do you like dancing?"
+    },
+    {
+      "az": "Musiqiyə qulaq asmağı çox sevirəm.",
+      "en": "I really love listening to music.",
+      "noteAz": "«Çox» sözü ingiliscədə feildən əvvəl gələn really-dir. «Qulaq asmaq» isə listen to deməkdir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I like play the guitar.",
+      "right": "I like playing the guitar.",
+      "whyAz": "like-dan sonra feil -ing alır.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "I like to singing.",
+      "right": "I like singing.",
+      "whyAz": "to ilə -ing birləşmir. Ya like singing, ya like to sing.",
+      "tag": "verb-pattern"
+    },
+    {
+      "wrong": "I like danceing.",
+      "right": "I like dancing.",
+      "whyAz": "e ilə bitən feildə -ing əlavə ediləndə e düşür.",
+      "tag": "spelling"
+    },
+    {
+      "wrong": "I very like jazz.",
+      "right": "I really like jazz.",
+      "whyAz": "Feildən əvvəl «çox» üçün really işlədilir, very yox.",
+      "tag": "intensifier"
+    },
+    {
+      "wrong": "I like listening music.",
+      "right": "I like listening to music.",
+      "whyAz": "listen-dən sonra to lazımdır. Azərbaycanca «musiqi dinləmək» deyirik, ingiliscədə isə listen to music.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "I play piano.",
+      "right": "I play the piano.",
+      "whyAz": "Musiqi aləti ilə the işlənir.",
+      "tag": "article"
+    }
+  ],
+  "related": ["g-a1-present-simple-questions", "g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a1-07-012",
+    "ex-a1-07-013",
+    "ex-a1-07-014",
+    "ex-a1-07-015",
+    "ex-a1-07-030",
+    "ex-a1-07-031"
+  ],
+  "taughtIn": ["u-a1-07"]
+}

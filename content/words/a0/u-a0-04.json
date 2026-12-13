@@ -1,0 +1,380 @@
+[
+  {
+    "id": "w-developer", "kind": "word", "lemma": "developer", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/dɪˈveləpər/", "uk": "/dɪˈveləpə/" },
+    "respellAz": { "us": "diˈvelıpır", "uk": "diˈvelıpı" },
+    "forms": { "plural": "developers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["proqramçı", "tərtibatçı"],
+        "examples": [
+          { "id": "eg-developer-1", "en": "I'm a developer.", "az": "Mən proqramçıyam.", "highlight": "developer", "cefr": "A0" },
+          { "id": "eg-developer-2", "en": "Are you a developer?", "az": "Sən proqramçısan?", "highlight": "developer", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["web developer", "software developer", "front-end developer"],
+    "family": ["develop", "development"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f4bb", "altAz": "noutbukda işləyən proqramçı" },
+    "cognate": "partial",
+    "noteAz": "Vurğu ikinci hecadadır: di-VE-lı-pır.",
+    "confusableWith": ["w-designer"],
+    "themes": ["it", "business", "people"],
+    "sources": [{ "source": "BSL" }, { "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-designer", "kind": "word", "lemma": "designer", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/dɪˈzaɪnər/", "uk": "/dɪˈzaɪnə/" },
+    "respellAz": { "us": "diˈzaynır", "uk": "diˈzaynı" },
+    "forms": { "plural": "designers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dizayner"],
+        "examples": [
+          { "id": "eg-designer-1", "en": "I'm a designer.", "az": "Mən dizaynerəm.", "highlight": "designer", "cefr": "A0" },
+          { "id": "eg-designer-2", "en": "You're a designer from Istanbul.", "az": "Sən İstanbuldan olan dizaynersən.", "highlight": "designer", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["web designer", "game designer", "graphic designer"],
+    "family": ["design"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f3a8", "altAz": "rəng palitrası olan dizayner" },
+    "cognate": "true",
+    "noteAz": "«g» oxunmur: di-ZAY-nır. s hərfi burada «z» kimi oxunur.",
+    "confusableWith": ["w-developer"],
+    "themes": ["it", "business", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-engineer", "kind": "word", "lemma": "engineer", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˌendʒɪˈnɪr/", "uk": "/ˌendʒɪˈnɪə/" },
+    "respellAz": { "us": "enciˈnir", "uk": "enciˈniə" },
+    "forms": { "plural": "engineers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mühəndis"],
+        "examples": [
+          { "id": "eg-engineer-1", "en": "I'm an engineer.", "az": "Mən mühəndisəm.", "highlight": "engineer", "cefr": "A0" },
+          { "id": "eg-engineer-2", "en": "You're an engineer from Berlin.", "az": "Sən Berlindən olan mühəndissən.", "highlight": "engineer", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["software engineer", "sound engineer", "civil engineer"],
+    "family": ["engineering"],
+    "image": { "kind": "emoji", "value": "2699", "altAz": "dişli çarx" },
+    "cognate": "false",
+    "noteAz": "Vurğu sondadır: en-ci-NİR. g hərfi burada «c» kimi oxunur.",
+    "themes": ["it", "business", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-tester", "kind": "word", "lemma": "tester", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈtestər/", "uk": "/ˈtestə/" },
+    "respellAz": { "us": "ˈtestır", "uk": "ˈtestı" },
+    "forms": { "plural": "testers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tester", "proqramı yoxlayan mütəxəssis"],
+        "examples": [
+          { "id": "eg-tester-1", "en": "I'm a tester.", "az": "Mən testerəm.", "highlight": "tester", "cefr": "A0" },
+          { "id": "eg-tester-2", "en": "Are you a tester?", "az": "Sən testersən?", "highlight": "tester", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["game tester", "software tester", "QA tester"],
+    "family": ["test"],
+    "image": { "kind": "emoji", "value": "1f50d", "altAz": "böyüdücü şüşə: yoxlama simvolu" },
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: TES-tır. Sonda -er «ır» kimi oxunur.",
+    "themes": ["it", "business", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-manager", "kind": "word", "lemma": "manager", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈmænɪdʒər/", "uk": "/ˈmænɪdʒə/" },
+    "respellAz": { "us": "ˈmənicır", "uk": "ˈmənicı" },
+    "forms": { "plural": "managers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["menecer", "rəhbər"],
+        "examples": [
+          { "id": "eg-manager-1", "en": "I'm a manager.", "az": "Mən menecerəm.", "highlight": "manager", "cefr": "A0" },
+          { "id": "eg-manager-2", "en": "You're a manager from London.", "az": "Sən Londondan olan menecersən.", "highlight": "manager", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["project manager", "product manager", "team manager"],
+    "family": ["manage", "management"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f4bc", "altAz": "diaqram lövhəsinin qarşısında dayanan ofis işçisi" },
+    "cognate": "partial",
+    "noteAz": "«g» burada «c» kimi oxunur: MƏ-ni-cır. «Menecer» kimi oxuma.",
+    "themes": ["business", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-architect", "kind": "word", "lemma": "architect", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈɑːrkɪtekt/", "uk": "/ˈɑːkɪtekt/" },
+    "respellAz": { "us": "ˈaarkitekt", "uk": "ˈaakitekt" },
+    "forms": { "plural": "architects" },
+    "senses": [
+      { "n": 1, "meaningAz": ["memar", "arxitektor"],
+        "examples": [
+          { "id": "eg-architect-1", "en": "I'm an architect.", "az": "Mən memaram.", "highlight": "architect", "cefr": "A0" },
+          { "id": "eg-architect-2", "en": "Are you an architect from Tbilisi?", "az": "Sən Tbilisidən olan memarsan?", "highlight": "architect", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["software architect", "cloud architect", "solutions architect"],
+    "family": ["architecture"],
+    "image": { "kind": "emoji", "value": "1f4d0", "altAz": "üçbucaqlı xətkeş" },
+    "cognate": "partial",
+    "noteAz": "«ch» burada «k» kimi oxunur: AAR-ki-tekt. Vurğu birinci hecadadır.",
+    "themes": ["it", "business", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-analyst", "kind": "word", "lemma": "analyst", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈænəlɪst/", "uk": "/ˈænəlɪst/" },
+    "respellAz": { "us": "ˈənılist" },
+    "forms": { "plural": "analysts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["analitik", "təhlilçi"],
+        "examples": [
+          { "id": "eg-analyst-1", "en": "I'm an analyst.", "az": "Mən analitikəm.", "highlight": "analyst", "cefr": "A0" },
+          { "id": "eg-analyst-2", "en": "You're an analyst, not a tester.", "az": "Sən analitiksən, tester deyilsən.", "highlight": "analyst", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["data analyst", "business analyst", "system analyst"],
+    "family": ["analyze", "analysis"],
+    "image": { "kind": "emoji", "value": "1f4ca", "altAz": "sütunlu diaqram" },
+    "cognate": "partial",
+    "noteAz": "İlk a hərfi «ə» kimi oxunur: Ə-nı-list. Vurğu birinci hecadadır.",
+    "themes": ["it", "business", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-musician", "kind": "word", "lemma": "musician", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/mjuˈzɪʃən/", "uk": "/mjuˈzɪʃən/" },
+    "respellAz": { "us": "myuˈzişın" },
+    "forms": { "plural": "musicians" },
+    "senses": [
+      { "n": 1, "meaningAz": ["musiqiçi"],
+        "examples": [
+          { "id": "eg-musician-1", "en": "I'm a musician.", "az": "Mən musiqiçiyəm.", "highlight": "musician", "cefr": "A0" },
+          { "id": "eg-musician-2", "en": "You're a musician from Baku.", "az": "Sən Bakıdan olan musiqiçisən.", "highlight": "musician", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["street musician", "jazz musician", "professional musician"],
+    "family": ["music", "musical"],
+    "image": { "kind": "emoji", "value": "1f3b8", "altAz": "gitara" },
+    "cognate": "partial",
+    "noteAz": "Vurğu ikinci hecadadır: myu-ZİŞ-ın. Sondakı -cian «şın» kimi oxunur.",
+    "themes": ["music", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-singer", "kind": "word", "lemma": "singer", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈsɪŋər/", "uk": "/ˈsɪŋə/" },
+    "respellAz": { "us": "ˈsiŋır", "uk": "ˈsiŋı" },
+    "forms": { "plural": "singers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["müğənni"],
+        "examples": [
+          { "id": "eg-singer-1", "en": "I'm a singer.", "az": "Mən müğənniyəm.", "highlight": "singer", "cefr": "A0" },
+          { "id": "eg-singer-2", "en": "You're a singer, Leyla!", "az": "Sən müğənnisən, Leyla!", "highlight": "singer", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["lead singer", "pop singer", "jazz singer"],
+    "family": ["sing", "song"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f3a4", "altAz": "mikrofonla oxuyan müğənni" },
+    "cognate": "false",
+    "noteAz": "«g» səsi eşidilmir, yalnız burun səsi ŋ var: SİŊ-ır. «Sin-qer» demə.",
+    "themes": ["music", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-drummer", "kind": "word", "lemma": "drummer", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈdrʌmər/", "uk": "/ˈdrʌmə/" },
+    "respellAz": { "us": "ˈdramır", "uk": "ˈdramı" },
+    "forms": { "plural": "drummers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["barabançı", "nağaraçı"],
+        "examples": [
+          { "id": "eg-drummer-1", "en": "I'm a drummer.", "az": "Mən barabançıyam.", "highlight": "drummer", "cefr": "A0" },
+          { "id": "eg-drummer-2", "en": "You're not a singer. You're a drummer.", "az": "Sən müğənni deyilsən. Sən barabançısan.", "highlight": "drummer", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["rock drummer", "jazz drummer"],
+    "family": ["drum", "drums"],
+    "image": { "kind": "emoji", "value": "1f941", "altAz": "baraban" },
+    "cognate": "false",
+    "noteAz": "«dr» birlikdə oxunur, arasına sait qoyma: DRA-mır. İki m bir səsdir.",
+    "themes": ["music", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-producer", "kind": "word", "lemma": "producer", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/prəˈduːsər/", "uk": "/prəˈdjuːsə/" },
+    "respellAz": { "us": "prıˈduusır", "uk": "prıˈdyuusı" },
+    "forms": { "plural": "producers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["prodüser"],
+        "examples": [
+          { "id": "eg-producer-1", "en": "I'm a producer.", "az": "Mən prodüserəm.", "highlight": "producer", "cefr": "A0" },
+          { "id": "eg-producer-2", "en": "Are you a producer from Paris?", "az": "Sən Parisdən olan prodüsersən?", "highlight": "producer", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["music producer", "film producer", "game producer"],
+    "family": ["produce", "product"],
+    "image": { "kind": "emoji", "value": "1f39b", "altAz": "səs pultunun düymələri" },
+    "cognate": "partial",
+    "noteAz": "Vurğu ikinci hecadadır: prı-DUU-sır.",
+    "themes": ["music", "business", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-doctor", "kind": "word", "lemma": "doctor", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈdɑːktər/", "uk": "/ˈdɒktə/" },
+    "respellAz": { "us": "ˈdaaktır", "uk": "ˈdoktı" },
+    "forms": { "plural": "doctors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həkim", "doktor"],
+        "examples": [
+          { "id": "eg-doctor-1", "en": "I'm a doctor.", "az": "Mən həkiməm.", "highlight": "doctor", "cefr": "A0" },
+          { "id": "eg-doctor-2", "en": "Are you a doctor?", "az": "Sən həkimsən?", "highlight": "doctor", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["family doctor", "see a doctor"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-2695-fe0f", "altAz": "stetoskoplu həkim" },
+    "cognate": "true",
+    "noteAz": "«c» burada «k» kimi oxunur: DAAK-tır. Vurğu birinci hecadadır.",
+    "themes": ["health", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-pilot", "kind": "word", "lemma": "pilot", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈpaɪlət/", "uk": "/ˈpaɪlət/" },
+    "respellAz": { "us": "ˈpaylıt" },
+    "forms": { "plural": "pilots" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pilot", "təyyarəçi"],
+        "examples": [
+          { "id": "eg-pilot-1", "en": "I'm a pilot.", "az": "Mən pilotam.", "highlight": "pilot", "cefr": "A0" },
+          { "id": "eg-pilot-2", "en": "You're a pilot from Rome.", "az": "Sən Romadan olan pilotsan.", "highlight": "pilot", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["airline pilot", "test pilot"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-2708-fe0f", "altAz": "pilot formasında insan" },
+    "cognate": "true",
+    "noteAz": "«i» burada «ay» kimi oxunur: PAY-lıt. «Pilot» kimi oxuma.",
+    "themes": ["travel", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-driver", "kind": "word", "lemma": "driver", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈdraɪvər/", "uk": "/ˈdraɪvə/" },
+    "respellAz": { "us": "ˈdrayvır", "uk": "ˈdrayvı" },
+    "forms": { "plural": "drivers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sürücü"],
+        "examples": [
+          { "id": "eg-driver-1", "en": "I'm a driver.", "az": "Mən sürücüyəm.", "highlight": "driver", "cefr": "A0" },
+          { "id": "eg-driver-2", "en": "You're a driver, not a pilot.", "az": "Sən sürücüsən, pilot deyilsən.", "highlight": "driver", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["taxi driver", "bus driver", "truck driver"],
+    "family": ["drive"],
+    "image": { "kind": "emoji", "value": "1f697", "altAz": "avtomobil" },
+    "cognate": "false",
+    "noteAz": "«dr» birlikdə oxunur, arasına sait qoyma: DRAY-vır.",
+    "themes": ["travel", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-actor", "kind": "word", "lemma": "actor", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈæktər/", "uk": "/ˈæktə/" },
+    "respellAz": { "us": "ˈəktır", "uk": "ˈəktı" },
+    "forms": { "plural": "actors" },
+    "senses": [
+      { "n": 1, "meaningAz": ["aktyor"],
+        "examples": [
+          { "id": "eg-actor-1", "en": "I'm an actor.", "az": "Mən aktyoram.", "highlight": "actor", "cefr": "A0" },
+          { "id": "eg-actor-2", "en": "Are you an actor?", "az": "Sən aktyorsan?", "highlight": "actor", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["film actor", "voice actor", "stage actor"],
+    "family": ["act", "action"],
+    "image": { "kind": "emoji", "value": "1f3ad", "altAz": "teatr maskaları" },
+    "cognate": "true",
+    "noteAz": "«a» hərfi «ə» kimi oxunur: ƏK-tır. Actor həm kişi, həm qadın üçün işlənir.",
+    "themes": ["film", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-writer", "kind": "word", "lemma": "writer", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ˈraɪtər/", "uk": "/ˈraɪtə/" },
+    "respellAz": { "us": "ˈraytır", "uk": "ˈraytı" },
+    "forms": { "plural": "writers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yazıçı", "müəllif"],
+        "examples": [
+          { "id": "eg-writer-1", "en": "I'm a writer.", "az": "Mən yazıçıyam.", "highlight": "writer", "cefr": "A0" },
+          { "id": "eg-writer-2", "en": "You're a writer from Paris.", "az": "Sən Parisdən olan yazıçısan.", "highlight": "writer", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["songwriter", "travel writer"],
+    "family": ["write", "writing"],
+    "image": { "kind": "emoji", "value": "270d", "altAz": "yazan əl" },
+    "cognate": "false",
+    "noteAz": "«w» oxunmur, söz r ilə başlayır: RAY-tır.",
+    "themes": ["culture", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-cook", "kind": "word", "lemma": "cook", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/kʊk/", "uk": "/kʊk/" },
+    "respellAz": { "us": "kuk" },
+    "forms": { "plural": "cooks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["aşpaz"],
+        "examples": [
+          { "id": "eg-cook-1", "en": "I'm a cook.", "az": "Mən aşpazam.", "highlight": "cook", "cefr": "A0" },
+          { "id": "eg-cook-2", "en": "You're a cook from Ganja.", "az": "Sən Gəncədən olan aşpazsan.", "highlight": "cook", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["head cook", "school cook"],
+    "family": ["cooking"],
+    "image": { "kind": "emoji", "value": "1f9d1-200d-1f373", "altAz": "aşpaz papaqlı, əlində qaşıq olan aşpaz" },
+    "cognate": "false",
+    "noteAz": "«oo» burada qısa «u» kimi oxunur: kuk. «Kuuk» demə.",
+    "themes": ["food", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  },
+  {
+    "id": "w-guide", "kind": "word", "lemma": "guide", "pos": "noun", "cefr": "A0",
+    "ipa": { "us": "/ɡaɪd/", "uk": "/ɡaɪd/" },
+    "respellAz": { "us": "qayd" },
+    "forms": { "plural": "guides" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bələdçi"],
+        "examples": [
+          { "id": "eg-guide-1", "en": "I'm a guide.", "az": "Mən bələdçiyəm.", "highlight": "guide", "cefr": "A0" },
+          { "id": "eg-guide-2", "en": "I'm a guide from Rome.", "az": "Mən Romadan olan bələdçiyəm.", "highlight": "guide", "cefr": "A0" }
+        ] }
+    ],
+    "collocations": ["tour guide", "mountain guide"],
+    "family": ["guidebook"],
+    "image": { "kind": "emoji", "value": "1f9ed", "altAz": "kompas" },
+    "cognate": "false",
+    "noteAz": "«u» oxunmur, g «q» kimi oxunur: qayd.",
+    "themes": ["travel", "people"],
+    "sources": [{ "source": "AUTHORED" }],
+    "introducedIn": "u-a0-04"
+  }
+]

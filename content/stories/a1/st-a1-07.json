@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-07", "level": "A1", "unitId": "u-a1-07", "episode": 7,
+  "titleEn": "Jazz or Rock?", "titleAz": "Caz, yoxsa rok?",
+  "characters": ["narrator", "kamran", "leyla", "nene"],
+  "pages": [
+    {
+      "scene": { "setting": "Living room in Baku, Saturday evening; Kamran sits on the sofa with his headphones around his neck; Leyla stands next to him with her arms crossed", "characters": ["kamran", "leyla"], "mood": "playful", "altAz": "Şənbə axşamıdır. Kamran qonaq otağında divanda oturub, qulaqlığı boynundadır. Leyla əllərini sinəsində çarpazlayıb yanında dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-07-p1", "speaker": "narrator", "en": "It's Saturday evening. Kamran and Leyla are at home.", "az": "Şənbə axşamıdır. Kamran və Leyla evdədirlər." },
+        { "id": "st-a1-07-p2", "speaker": "kamran", "en": "Leyla, do you like jazz?", "az": "Leyla, cazı sevirsən?" },
+        { "id": "st-a1-07-p3", "speaker": "leyla", "en": "No, I don't. Jazz is boring!", "az": "Xeyr, sevmirəm. Caz darıxdırıcıdır!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran holds a hand on his chest as if he is hurt; Leyla smiles and holds up a rock album", "characters": ["kamran", "leyla"], "mood": "funny", "altAz": "Kamran əlini ürəyinin üstünə qoyub incimiş kimi görünür. Leyla gülümsəyərək rok albomunu qaldırıb." },
+      "paragraphs": [
+        { "id": "st-a1-07-p4", "speaker": "kamran", "en": "Boring? I really love listening to jazz!", "az": "Darıxdırıcı? Mən caza qulaq asmağı çox sevirəm!" },
+        { "id": "st-a1-07-p5", "speaker": "leyla", "en": "I love rock! Do you like rock?", "az": "Mən roku çox sevirəm! Sən roku sevirsən?" },
+        { "id": "st-a1-07-p6", "speaker": "kamran", "en": "No, I don't. It's too loud!", "az": "Xeyr, sevmirəm. Çox gurultuludur!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran and Leyla look at each other and whisper; a faint beat comes through the open kitchen door", "characters": ["kamran", "leyla"], "mood": "curious", "altAz": "Kamranla Leyla bir-birinə baxıb pıçıldaşırlar. Mətbəxin açıq qapısından zəif bir ritm gəlir." },
+      "paragraphs": [
+        { "id": "st-a1-07-p7", "speaker": "kamran", "en": "Does Nene like jazz?", "az": "Nənə cazı sevir?" },
+        { "id": "st-a1-07-p8", "speaker": "leyla", "en": "No, she doesn't. Does she like rock?", "az": "Xeyr, sevmir. Roku sevir?" },
+        { "id": "st-a1-07-p9", "speaker": "kamran", "en": "No, she doesn't!", "az": "Xeyr, sevmir!" }
+      ]
+    },
+    {
+      "scene": { "setting": "Kitchen; Nene dances with a tea tray and big headphones on; Kamran and Leyla stand in the doorway with open mouths, then smile", "characters": ["kamran", "leyla", "nene"], "mood": "happy", "altAz": "Mətbəxdir. Nənə böyük qulaqlıqla çay nimçəsini tutub rəqs edir. Kamranla Leyla qapıda donub qalıblar, sonra gülümsəyirlər." },
+      "paragraphs": [
+        { "id": "st-a1-07-p10", "speaker": "narrator", "en": "Nene is in the kitchen, with big headphones. Her favorite music? Rap!", "az": "Nənə mətbəxdədir, böyük qulaqlıqla. Onun ən sevdiyi musiqi? Rep!" },
+        { "id": "st-a1-07-p11", "speaker": "leyla", "en": "Rap?! OK, Kamran. Jazz for you, rock for me.", "az": "Rep?! Yaxşı, Kamran. Caz sənin, rok mənim." },
+        { "id": "st-a1-07-p12", "speaker": "kamran", "en": "And rap for Nene!", "az": "Rep də Nənənin olsun!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-07-001", "ex-a1-07-027"],
+  "newWordIds": ["w-jazz", "w-rock", "w-rap", "w-love", "w-really", "w-boring", "w-loud", "w-favorite"],
+  "targetForms": ["Do you like", "Does she like", "No, I don't", "No, she doesn't", "love listening to"]
+}

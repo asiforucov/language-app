@@ -1,0 +1,587 @@
+[
+  {
+    "id": "w-ill", "kind": "word", "lemma": "ill", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ɪl/", "uk": "/ɪl/" },
+    "respellAz": { "us": "ill" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xəstə", "halı pis olan"], "usukNote": "Britaniyada «ill» ümumi xəstəlikdir. «I feel sick» isə ürək bulanmasıdır.",
+        "examples": [
+          { "id": "eg-ill-1", "en": "Kamran feels ill this morning.", "az": "Kamran bu səhər özünü pis hiss edir.", "highlight": "ill", "cefr": "A2" },
+          { "id": "eg-ill-2", "en": "Are you ill, Marcus? You look tired.", "az": "Xəstəsən, Marcus? Yorğun görünürsən.", "highlight": "ill", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["well"],
+    "collocations": ["feel ill", "look ill", "fall ill"],
+    "cognate": "false",
+    "noteAz": "«I feel ill» deyilir: «myself» yoxdur. Azərbaycanca «özümü» deyirik, ingiliscədə isə bu söz lazım deyil.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-headache", "kind": "word", "lemma": "headache", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈhedeɪk/", "uk": "/ˈhedeɪk/" },
+    "respellAz": { "us": "ˈhedeyk" },
+    "forms": { "plural": "headaches" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baş ağrısı"],
+        "examples": [
+          { "id": "eg-headache-1", "en": "I've got a headache. Do you have a painkiller?", "az": "Başım ağrıyır. Ağrıkəsicin var?", "highlight": "headache", "cefr": "A2" },
+          { "id": "eg-headache-2", "en": "Marcus has a headache after the long meeting.", "az": "Marcusun uzun iclasdan sonra başı ağrıyır.", "highlight": "headache", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["have a headache", "a bad headache", "get a headache"],
+    "cognate": "false",
+    "noteAz": "«Headache» sözündən əvvəl «a» yazılır: «I've got a headache». Azərbaycanca artikl yoxdur, ona görə «a» tez-tez unudulur.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-throat", "kind": "word", "lemma": "throat", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/θroʊt/", "uk": "/θrəʊt/" },
+    "respellAz": { "us": "θrout" },
+    "forms": { "plural": "throats" },
+    "senses": [
+      { "n": 1, "meaningAz": ["boğaz"],
+        "examples": [
+          { "id": "eg-throat-1", "en": "Hot tea with honey is good for a sore throat.", "az": "Ballı isti çay boğaz ağrısı üçün yaxşıdır.", "highlight": "throat", "cefr": "A2" },
+          { "id": "eg-throat-2", "en": "The doctor looks at Kamran's throat.", "az": "Həkim Kamranın boğazına baxır.", "highlight": "throat", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a sore throat", "my throat hurts", "look at the throat"],
+    "cognate": "false",
+    "noteAz": "«Th» səsini dilini dişlərinin arasına qoyub de: «θrout». «Throat» sözündə «oa» uzun «ou» kimi oxunur.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sore", "kind": "word", "lemma": "sore", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/sɔːr/", "uk": "/sɔː/" },
+    "respellAz": { "us": "soor", "uk": "soo" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ağrıyan", "ağrılı"],
+        "examples": [
+          { "id": "eg-sore-1", "en": "I've got a sore throat.", "az": "Boğazım ağrıyır.", "highlight": "sore", "cefr": "A2" },
+          { "id": "eg-sore-2", "en": "Kamran's nose is red and sore.", "az": "Kamranın burnu qızarıb və ağrıyır.", "highlight": "sore", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a sore throat", "feel sore", "red and sore"],
+    "cognate": "false",
+    "noteAz": "«Sore» ağrıyan yeri bildirir: «a sore throat». Feil olaraq «hurt» işlənir: «My throat hurts».",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-cough", "kind": "word", "lemma": "cough", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/kɔːf/", "uk": "/kɒf/" },
+    "respellAz": { "us": "koof", "uk": "kof" },
+    "forms": { "plural": "coughs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["öskürək"],
+        "examples": [
+          { "id": "eg-cough-1", "en": "I've got a bad cough.", "az": "Güclü öskürəyim var.", "highlight": "cough", "cefr": "A2" },
+          { "id": "eg-cough-2", "en": "This syrup is good for a cough.", "az": "Bu şərbət öskürək üçün yaxşıdır.", "highlight": "cough", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a bad cough", "cough syrup", "have a cough"],
+    "cognate": "false",
+    "noteAz": "«Cough» sözündə «ough» «of» kimi oxunur: «kof». Yazılışa yox, səsə güvən: «through» və «tough» başqa cür oxunur.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-sneeze", "kind": "word", "lemma": "sneeze", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/sniːz/", "uk": "/sniːz/" },
+    "respellAz": { "us": "sniiz" },
+    "forms": { "third": "sneezes", "ing": "sneezing", "past": "sneezed", "pp": "sneezed" },
+    "senses": [
+      { "n": 1, "meaningAz": ["asqırmaq"],
+        "examples": [
+          { "id": "eg-sneeze-1", "en": "Kamran sneezes three times.", "az": "Kamran üç dəfə asqırır.", "highlight": "sneezes", "cefr": "A2" },
+          { "id": "eg-sneeze-2", "en": "Please don't sneeze on my keyboard!", "az": "Zəhmət olmasa, klaviaturamın üstünə asqırma!", "highlight": "sneeze", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["sneeze three times", "start to sneeze", "sneeze and cough"],
+    "cognate": "false",
+    "noteAz": "Kimsə asqıranda ingiliscə «Bless you!» deyirlər. Azərbaycanca «Sağlam ol!» deyirik.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fever", "kind": "word", "lemma": "fever", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈfiːvər/", "uk": "/ˈfiːvə/" },
+    "respellAz": { "us": "ˈfiivır", "uk": "ˈfiivı" },
+    "forms": { "plural": "fevers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qızdırma"],
+        "examples": [
+          { "id": "eg-fever-1", "en": "Do you have a fever?", "az": "Qızdırman var?", "highlight": "fever", "cefr": "A2" },
+          { "id": "eg-fever-2", "en": "He has a fever, so he stays in bed.", "az": "Onun qızdırması var, ona görə yataqda qalır.", "highlight": "fever", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a high fever", "have a fever", "a fever and a cough"],
+    "cognate": "false",
+    "noteAz": "«Fever» hər yerdə başa düşülür. Britaniyada çox vaxt «I've got a temperature» da deyirlər.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-temperature", "kind": "word", "lemma": "temperature", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtemprətʃər/", "uk": "/ˈtemprətʃə/" },
+    "respellAz": { "us": "ˈtemprıçır", "uk": "ˈtemprıçı" },
+    "forms": { "plural": "temperatures" },
+    "senses": [
+      { "n": 1, "meaningAz": ["temperatur", "hava istiliyi"],
+        "examples": [
+          { "id": "eg-temperature-1", "en": "The temperature in London is twelve degrees.", "az": "Londonda temperatur on iki dərəcədir.", "highlight": "temperature", "cefr": "A2" },
+          { "id": "eg-temperature-2", "en": "What's the temperature today?", "az": "Bu gün temperatur neçə dərəcədir?", "highlight": "temperature", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["qızdırma (Britaniyada)"], "usukNote": "Britaniyada «I've got a temperature» qızdırmam var deməkdir.",
+        "examples": [
+          { "id": "eg-temperature-3", "en": "I've got a temperature. I feel hot.", "az": "Qızdırmam var. Özümü isti hiss edirəm.", "highlight": "temperature", "cefr": "A2" },
+          { "id": "eg-temperature-4", "en": "Have you got a temperature?", "az": "Qızdırman var?", "highlight": "temperature", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["the temperature today", "have a temperature", "take your temperature"],
+    "cognate": "true",
+    "noteAz": "Danışıqda «temperature» üç hecalı deyilir: «TEM-prı-çır». «Ra» hecası demək olar ki, eşidilmir.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-hurt", "kind": "word", "lemma": "hurt", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/hɜːrt/", "uk": "/hɜːt/" },
+    "respellAz": { "us": "hört", "uk": "höt" },
+    "forms": { "third": "hurts", "ing": "hurting", "past": "hurt", "pp": "hurt" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ağrımaq"],
+        "examples": [
+          { "id": "eg-hurt-1", "en": "My head hurts.", "az": "Başım ağrıyır.", "highlight": "hurts", "cefr": "A2" },
+          { "id": "eg-hurt-2", "en": "Where does it hurt?", "az": "Harada ağrıyır?", "highlight": "hurt", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["my head hurts", "it hurts here", "where does it hurt"],
+    "cognate": "false",
+    "noteAz": "«Hurt» qaydasız feildir: keçmiş zamanda da «hurt» qalır. «It hurts» ağrıyır deməkdir.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-head", "kind": "word", "lemma": "head", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/hed/", "uk": "/hed/" },
+    "respellAz": { "us": "hed" },
+    "forms": { "plural": "heads" },
+    "senses": [
+      { "n": 1, "meaningAz": ["baş"],
+        "examples": [
+          { "id": "eg-head-1", "en": "Marcus has a hat on his head.", "az": "Marcusun başında papaq var.", "highlight": "head", "cefr": "A2" },
+          { "id": "eg-head-2", "en": "Emma puts her hand on Kamran's head.", "az": "Emma əlini Kamranın başına qoyur.", "highlight": "head", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["my head hurts", "on his head", "a hat on your head"],
+    "cognate": "false",
+    "noteAz": "«Head» «hed» kimi oxunur, «had» isə «həd» kimi. Bu iki sözü qarışdırma.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-stomach", "kind": "word", "lemma": "stomach", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈstʌmək/", "uk": "/ˈstʌmək/" },
+    "respellAz": { "us": "ˈstamık" },
+    "forms": { "plural": "stomachs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qarın", "mədə"],
+        "examples": [
+          { "id": "eg-stomach-1", "en": "My stomach hurts after the pizza.", "az": "Pitsadan sonra qarnım ağrıyır.", "highlight": "stomach", "cefr": "A2" },
+          { "id": "eg-stomach-2", "en": "Marcus has a pain in his stomach.", "az": "Marcusun qarnında ağrı var.", "highlight": "stomach", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["my stomach hurts", "a pain in my stomach", "an empty stomach"],
+    "cognate": "false",
+    "noteAz": "«Stomach» sözündə «ch» «k» səsi verir: «STA-mık». Azərbaycanca həm «qarın», həm «mədə» deyirik.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-nose", "kind": "word", "lemma": "nose", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/noʊz/", "uk": "/nəʊz/" },
+    "respellAz": { "us": "nouz" },
+    "forms": { "plural": "noses" },
+    "senses": [
+      { "n": 1, "meaningAz": ["burun"],
+        "examples": [
+          { "id": "eg-nose-1", "en": "Kamran has a red nose.", "az": "Kamranın burnu qırmızıdır.", "highlight": "nose", "cefr": "A2" },
+          { "id": "eg-nose-2", "en": "My nose is running.", "az": "Burnum axır.", "highlight": "nose", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a runny nose", "a red nose", "my nose is running"],
+    "image": { "kind": "emoji", "value": "1f443", "altAz": "burun" },
+    "cognate": "false",
+    "noteAz": "«A runny nose» axan burun deməkdir: «I've got a runny nose». «Nose» «nouz» kimi oxunur.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dizzy", "kind": "word", "lemma": "dizzy", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈdɪzi/", "uk": "/ˈdɪzi/" },
+    "respellAz": { "us": "ˈdizzi" },
+    "forms": { "comp": "dizzier", "sup": "dizziest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["başı gicəllənən"],
+        "examples": [
+          { "id": "eg-dizzy-1", "en": "I feel dizzy. Can I sit down?", "az": "Başım gicəllənir. Otura bilərəm?", "highlight": "dizzy", "cefr": "A2" },
+          { "id": "eg-dizzy-2", "en": "Are you dizzy? Please sit down.", "az": "Başın gicəllənir? Zəhmət olmasa, otur.", "highlight": "dizzy", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["feel dizzy", "a bit dizzy", "sit down when you are dizzy"],
+    "cognate": "false",
+    "noteAz": "«Dizzy» sözündən əvvəl «feel» gəlir: «I feel dizzy». Azərbaycanca «başım gicəllənir» deyirik.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pain", "kind": "word", "lemma": "pain", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/peɪn/", "uk": "/peɪn/" },
+    "respellAz": { "us": "peyn" },
+    "forms": { "plural": "pains" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ağrı"],
+        "examples": [
+          { "id": "eg-pain-1", "en": "I've got a pain in my stomach.", "az": "Qarnımda ağrı var.", "highlight": "pain", "cefr": "A2" },
+          { "id": "eg-pain-2", "en": "Where is the pain?", "az": "Ağrı haradadır?", "highlight": "pain", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a pain in my stomach", "where is the pain", "a bad pain"],
+    "cognate": "false",
+    "noteAz": "«Pain» ağrıdır, «hurt» isə ağrımaqdır: «I've got a pain» və «It hurts».",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-rest", "kind": "word", "lemma": "rest", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rest/", "uk": "/rest/" },
+    "respellAz": { "us": "rest" },
+    "forms": { "third": "rests", "ing": "resting", "past": "rested", "pp": "rested" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dincəlmək", "istirahət etmək"],
+        "examples": [
+          { "id": "eg-rest-1", "en": "You should rest today.", "az": "Bu gün dincəlməlisən.", "highlight": "rest", "cefr": "A2" },
+          { "id": "eg-rest-2", "en": "Kamran rests in bed all day.", "az": "Kamran bütün gün yataqda dincəlir.", "highlight": "rests", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["get some rest", "rest in bed", "need a rest"],
+    "cognate": "false",
+    "noteAz": "«Rest» isim kimi də işlənir: «get some rest» bir az dincəlmək deməkdir.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pharmacist", "kind": "word", "lemma": "pharmacist", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈfɑːrməsɪst/", "uk": "/ˈfɑːməsɪst/" },
+    "respellAz": { "us": "ˈfaarmısist", "uk": "ˈfaamısist" },
+    "forms": { "plural": "pharmacists" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əczaçı"],
+        "examples": [
+          { "id": "eg-pharmacist-1", "en": "The pharmacist is very helpful.", "az": "Əczaçı çox köməksevərdir.", "highlight": "pharmacist", "cefr": "A2" },
+          { "id": "eg-pharmacist-2", "en": "Emma asks the pharmacist about the medicine.", "az": "Emma əczaçıdan dərman barədə soruşur.", "highlight": "pharmacist", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["pharmacy"],
+    "collocations": ["ask the pharmacist", "a helpful pharmacist", "see a pharmacist"],
+    "cognate": "partial",
+    "noteAz": "«Ph» «f» kimi oxunur: «FAAR-mı-sist». Vurğu birinci hecadadır. «Pharmacy» isə aptekdir.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-chemist", "kind": "word", "lemma": "chemist", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkemɪst/", "uk": "/ˈkemɪst/" },
+    "respellAz": { "us": "ˈkemist" },
+    "forms": { "plural": "chemists" },
+    "senses": [
+      { "n": 1, "meaningAz": ["aptek (Britaniyada)", "əczaçı (Britaniyada)"], "usukNote": "Amerikada aptekə çox vaxt «drugstore» və ya «pharmacy» deyirlər.",
+        "examples": [
+          { "id": "eg-chemist-1", "en": "Is there a chemist near here?", "az": "Buralarda aptek var?", "highlight": "chemist", "cefr": "A2" },
+          { "id": "eg-chemist-2", "en": "The chemist is on the corner.", "az": "Aptek döngədədir.", "highlight": "chemist", "cefr": "A2" }
+        ] }
+    ],
+    "synonyms": ["pharmacy"],
+    "collocations": ["the chemist's", "a chemist near here", "go to the chemist"],
+    "cognate": "partial",
+    "noteAz": "«Chemist» elmdə kimyaçı deməkdir. Britaniyada isə aptek və əczaçı da «chemist» adlanır.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-medicine", "kind": "word", "lemma": "medicine", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈmedɪsn/", "uk": "/ˈmedsn/" },
+    "respellAz": { "us": "ˈmedisn", "uk": "ˈmedsn" },
+    "forms": { "plural": "medicines" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dərman"],
+        "examples": [
+          { "id": "eg-medicine-1", "en": "Kamran takes his medicine after breakfast.", "az": "Kamran dərmanını səhər yeməyindən sonra içir.", "highlight": "medicine", "cefr": "A2" },
+          { "id": "eg-medicine-2", "en": "This medicine is for a cough.", "az": "Bu dərman öskürək üçündür.", "highlight": "medicine", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["take your medicine", "cough medicine", "a new medicine"],
+    "cognate": "false",
+    "noteAz": "Britaniyada «medicine» iki hecalı deyilir: «MED-sn». Amerikada isə üç hecalı: «MED-i-sin».",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tablet", "kind": "word", "lemma": "tablet", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtæblət/", "uk": "/ˈtæblət/" },
+    "respellAz": { "us": "ˈtəblıt" },
+    "forms": { "plural": "tablets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həb", "tablet (dərman)"],
+        "examples": [
+          { "id": "eg-tablet-1", "en": "Take one tablet three times a day.", "az": "Gündə üç dəfə bir həb qəbul edin.", "highlight": "tablet", "cefr": "A2" },
+          { "id": "eg-tablet-2", "en": "Kamran takes a tablet for his headache.", "az": "Kamran baş ağrısı üçün həb içir.", "highlight": "tablet", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["planşet (kompüter)"],
+        "examples": [
+          { "id": "eg-tablet-3", "en": "Kamran reads the news on his tablet.", "az": "Kamran xəbərləri planşetində oxuyur.", "highlight": "tablet", "cefr": "A2" },
+          { "id": "eg-tablet-4", "en": "Marcus's tablet is on the table.", "az": "Marcusun planşeti masanın üstündədir.", "highlight": "tablet", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["take a tablet", "a tablet a day", "read on a tablet"],
+    "image": { "kind": "emoji", "value": "1f48a", "altAz": "dərman həbi" },
+    "cognate": "true",
+    "noteAz": "«Tablet» həm həb, həm də planşet deməkdir. Mənanı cümlədən başa düşürsən.",
+    "themes": ["health", "it"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-syrup", "kind": "word", "lemma": "syrup", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈsɪrəp/", "uk": "/ˈsɪrəp/" },
+    "respellAz": { "us": "ˈsirıp" },
+    "forms": { "plural": "syrups" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şərbət (dərman)", "sirop"],
+        "examples": [
+          { "id": "eg-syrup-1", "en": "The pharmacist gives Kamran some cough syrup.", "az": "Əczaçı Kamrana öskürək şərbəti verir.", "highlight": "syrup", "cefr": "A2" },
+          { "id": "eg-syrup-2", "en": "Marcus takes one spoon of syrup after lunch.", "az": "Marcus nahardan sonra bir qaşıq şərbət içir.", "highlight": "syrup", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["cough syrup", "a spoon of syrup", "sweet syrup"],
+    "cognate": "partial",
+    "noteAz": "«Cough syrup» öskürək şərbətidir. «Syrup» sözündə «y» «i» səsi verir: «SİR-əp».",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-painkiller", "kind": "word", "lemma": "painkiller", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpeɪnkɪlər/", "uk": "/ˈpeɪnkɪlə/" },
+    "respellAz": { "us": "ˈpeynkilır", "uk": "ˈpeynkilı" },
+    "forms": { "plural": "painkillers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ağrıkəsici"],
+        "examples": [
+          { "id": "eg-painkiller-1", "en": "Marcus takes a painkiller and goes back to work.", "az": "Marcus ağrıkəsici içir və işə qayıdır.", "highlight": "painkiller", "cefr": "A2" },
+          { "id": "eg-painkiller-2", "en": "A painkiller helps with a headache.", "az": "Ağrıkəsici baş ağrısına kömək edir.", "highlight": "painkiller", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["take a painkiller", "a strong painkiller", "painkillers for a headache"],
+    "cognate": "false",
+    "noteAz": "«Pain» ağrı, «killer» isə öldürən deməkdir: ağrını yox edən dərman. Çox vaxt «painkillers» deyilir.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tissue", "kind": "word", "lemma": "tissue", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtɪʃuː/", "uk": "/ˈtɪʃuː/" },
+    "respellAz": { "us": "ˈtişuu" },
+    "forms": { "plural": "tissues" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kağız dəsmal"],
+        "examples": [
+          { "id": "eg-tissue-1", "en": "Can I have a tissue, please?", "az": "Bir kağız dəsmal ala bilərəm?", "highlight": "tissue", "cefr": "A2" },
+          { "id": "eg-tissue-2", "en": "Kamran has a big box of tissues.", "az": "Kamranın böyük bir kağız dəsmal qutusu var.", "highlight": "tissues", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a box of tissues", "a paper tissue", "a clean tissue"],
+    "cognate": "false",
+    "noteAz": "«Tissue» «TİŞ-u» kimi oxunur. Bu, burunu silmək üçün işlənən kağız dəsmaldır.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-prescription", "kind": "word", "lemma": "prescription", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/prɪˈskrɪpʃn/", "uk": "/prɪˈskrɪpʃn/" },
+    "respellAz": { "us": "priˈskripşn" },
+    "forms": { "plural": "prescriptions" },
+    "senses": [
+      { "n": 1, "meaningAz": ["resept"],
+        "examples": [
+          { "id": "eg-prescription-1", "en": "You need a prescription for this medicine.", "az": "Bu dərman üçün resept lazımdır.", "highlight": "prescription", "cefr": "A2" },
+          { "id": "eg-prescription-2", "en": "The doctor writes a prescription.", "az": "Həkim resept yazır.", "highlight": "prescription", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a prescription for", "write a prescription", "need a prescription"],
+    "cognate": "false",
+    "noteAz": "Vurğu ikinci hecadadır: pri-SKRIP-şn. Sözün sonu «-tion» yazılır, amma «şn» kimi oxunur.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-appointment", "kind": "word", "lemma": "appointment", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/əˈpɔɪntmənt/", "uk": "/əˈpɔɪntmənt/" },
+    "respellAz": { "us": "ıˈpoyntmınt" },
+    "forms": { "plural": "appointments" },
+    "senses": [
+      { "n": 1, "meaningAz": ["həkim qəbulu", "görüş vaxtı"],
+        "examples": [
+          { "id": "eg-appointment-1", "en": "I have a doctor's appointment at three.", "az": "Saat üçə həkimə yazılmışam.", "highlight": "appointment", "cefr": "A2" },
+          { "id": "eg-appointment-2", "en": "I'd like to make an appointment, please.", "az": "Qəbula yazılmaq istərdim, zəhmət olmasa.", "highlight": "appointment", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["make an appointment", "a doctor's appointment", "an appointment at three"],
+    "cognate": "false",
+    "noteAz": "«Appointment» əvvəlcədən razılaşdırılmış görüşdür. Vurğu ikinci hecadadır: ap-POINT-ment.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-symptom", "kind": "word", "lemma": "symptom", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈsɪmptəm/", "uk": "/ˈsɪmptəm/" },
+    "respellAz": { "us": "ˈsimptım" },
+    "forms": { "plural": "symptoms" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xəstəlik əlaməti", "əlamət"],
+        "examples": [
+          { "id": "eg-symptom-1", "en": "A sore throat is a symptom of a cold.", "az": "Boğaz ağrısı soyuqdəyməsinin əlamətidir.", "highlight": "symptom", "cefr": "A2" },
+          { "id": "eg-symptom-2", "en": "Kamran tells the pharmacist his symptoms.", "az": "Kamran əlamətlərini əczaçıya deyir.", "highlight": "symptoms", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["cold symptoms", "describe your symptoms", "a symptom of a cold"],
+    "cognate": "true",
+    "noteAz": "Vurğu birinci hecadadır: SIMP-tım. «Symptom» çox vaxt cəmdə işlənir: «symptoms».",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-flu", "kind": "word", "lemma": "flu", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/fluː/", "uk": "/fluː/" },
+    "respellAz": { "us": "fluu" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qrip"],
+        "examples": [
+          { "id": "eg-flu-1", "en": "Marcus has the flu, not a cold.", "az": "Marcus qrip olub, soyuqdəymə yox.", "highlight": "flu", "cefr": "A2" },
+          { "id": "eg-flu-2", "en": "Do you have the flu or a cold?", "az": "Qrip olmusan, yoxsa soyuqdəymə?", "highlight": "flu", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["have the flu", "the flu and a cold", "flu symptoms"],
+    "cognate": "false",
+    "noteAz": "«Flu» «influenza» sözünün qısaltmasıdır. Çox vaxt «the flu» deyilir.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-recover", "kind": "word", "lemma": "recover", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rɪˈkʌvər/", "uk": "/rɪˈkʌvə/" },
+    "respellAz": { "us": "riˈkavır", "uk": "riˈkavı" },
+    "forms": { "third": "recovers", "ing": "recovering", "past": "recovered", "pp": "recovered" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sağalmaq", "özünə gəlmək"],
+        "examples": [
+          { "id": "eg-recover-1", "en": "Marcus recovers quickly after a cold.", "az": "Marcus soyuqdəymədən sonra tez sağalır.", "highlight": "recovers", "cefr": "A2" },
+          { "id": "eg-recover-2", "en": "You will recover soon.", "az": "Tezliklə sağalacaqsan.", "highlight": "recover", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["recover quickly", "recover from a cold", "recover soon"],
+    "cognate": "false",
+    "noteAz": "Vurğu ikinci hecadadır: ri-KAV-ır. Danışıqda «get better» də deyirlər.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-healthy", "kind": "word", "lemma": "healthy", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈhelθi/", "uk": "/ˈhelθi/" },
+    "respellAz": { "us": "ˈhelθi" },
+    "forms": { "comp": "healthier", "sup": "healthiest" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sağlam", "faydalı (yemək haqqında)"],
+        "examples": [
+          { "id": "eg-healthy-1", "en": "Kamran is young and healthy.", "az": "Kamran gənc və sağlamdır.", "highlight": "healthy", "cefr": "A2" },
+          { "id": "eg-healthy-2", "en": "Vegetables are healthy food.", "az": "Tərəvəz faydalı yeməkdir.", "highlight": "healthy", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["ill"],
+    "collocations": ["healthy food", "stay healthy", "young and healthy"],
+    "cognate": "false",
+    "noteAz": "«Healthy» sözü «health» (sağlamlıq) sözündən yaranıb. «θ» səsini dilini dişlərinin arasına qoyub de.",
+    "themes": ["health", "food"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-ambulance", "kind": "word", "lemma": "ambulance", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈæmbjələns/", "uk": "/ˈæmbjələns/" },
+    "respellAz": { "us": "ˈəmbyılıns" },
+    "forms": { "plural": "ambulances" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təcili yardım"],
+        "examples": [
+          { "id": "eg-ambulance-1", "en": "The ambulance is coming.", "az": "Təcili yardım gəlir.", "highlight": "ambulance", "cefr": "A2" },
+          { "id": "eg-ambulance-2", "en": "Please call an ambulance!", "az": "Zəhmət olmasa, təcili yardım çağırın!", "highlight": "ambulance", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["call an ambulance", "an ambulance is coming", "in an ambulance"],
+    "image": { "kind": "emoji", "value": "1f691", "altAz": "təcili yardım maşını" },
+    "cognate": "partial",
+    "noteAz": "Vurğu birinci hecadadır: ƏM-byı-lıns. Təcili yardım çağıranda «Call an ambulance!» deyirlər.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-thermometer", "kind": "word", "lemma": "thermometer", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/θərˈmɑːmɪtər/", "uk": "/θəˈmɒmɪtə/" },
+    "respellAz": { "us": "θırˈmaamitır", "uk": "θıˈmomitı" },
+    "forms": { "plural": "thermometers" },
+    "senses": [
+      { "n": 1, "meaningAz": ["termometr"],
+        "examples": [
+          { "id": "eg-thermometer-1", "en": "The thermometer says thirty-eight degrees.", "az": "Termometr otuz səkkiz dərəcə göstərir.", "highlight": "thermometer", "cefr": "A2" },
+          { "id": "eg-thermometer-2", "en": "Do you have a thermometer?", "az": "Termometrin var?", "highlight": "thermometer", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["use a thermometer", "the thermometer says", "a thermometer in the bathroom"],
+    "image": { "kind": "emoji", "value": "1f321", "altAz": "termometr" },
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: thı-MOM-i-tı. Sözün əvvəlindəki «th» səsini dilini dişlərinin arasına qoyub de.",
+    "themes": ["health", "daily"],
+    "introducedIn": "u-a2-12",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

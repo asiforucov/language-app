@@ -1,0 +1,42 @@
+{
+  "id": "st-a1-18", "level": "A1", "unitId": "u-a1-18", "episode": 18,
+  "titleEn": "Where Is the File?", "titleAz": "Fayl haradadır?",
+  "characters": ["narrator", "kamran", "leyla", "nene", "hannah"],
+  "pages": [
+    {
+      "scene": { "setting": "Kamran's room in Baku, evening; Kamran sits at his desk with a laptop; Leyla stands next to him with a cup of tea", "characters": ["kamran", "leyla"], "mood": "curious", "altAz": "Axşamdır. Kamran öz otağında stolun arxasında noutbukla oturub. Leyla çay stəkanı ilə onun yanında dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-18-p1", "speaker": "narrator", "en": "Kamran finished the test task. Now he needs to write an email to Hannah.", "az": "Kamran test tapşırığını bitirdi. İndi Hannah üçün e-poçt yazmalıdır." },
+        { "id": "st-a1-18-p2", "speaker": "kamran", "en": "Leyla, can you help me? My English isn't very good.", "az": "Leyla, mənə kömək edə bilərsən? İngiliscəm çox yaxşı deyil." },
+        { "id": "st-a1-18-p3", "speaker": "leyla", "en": "Sure! I can help you. Write the subject first.", "az": "Əlbəttə! Sənə kömək edə bilərəm. Əvvəlcə mövzunu yaz." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; the laptop shows a new email; Leyla sits next to Kamran and points at the screen; Nene stands at the door with her arms crossed", "characters": ["kamran", "leyla", "nene"], "mood": "busy", "altAz": "Eyni otaqdır. Noutbukda yeni e-poçt görünür. Leyla Kamranın yanında oturub və ekranı göstərir. Nənə qapıda qollarını çarpazlayıb dayanıb." },
+      "paragraphs": [
+        { "id": "st-a1-18-p4", "speaker": "narrator", "en": "Leyla sits next to him. Nene stands at the door. She is watching them.", "az": "Leyla onun yanında oturur. Nənə qapıda dayanıb. O, onları izləyir." },
+        { "id": "st-a1-18-p5", "speaker": "kamran", "en": "Dear Hannah, thank you for your email. The test task is attached. I hope you like it. Best regards, Kamran", "az": "Hörmətli Hannah, e-poçtunuza görə təşəkkür edirəm. Test tapşırığı əlavədədir. Ümid edirəm, xoşunuza gələr. Hörmətlə, Kamran" }
+      ]
+    },
+    {
+      "scene": { "setting": "Same desk; Kamran clicks Send; the screen shows a new reply from Hannah; Kamran's eyes are wide and Leyla covers her mouth with her hand", "characters": ["kamran", "leyla", "hannah"], "mood": "surprised", "altAz": "Kamran «Send» düyməsini basır. Ekranda Hannahdan yeni cavab görünür. Kamranın gözləri böyüyüb, Leyla isə əli ilə ağzını örtüb." },
+      "paragraphs": [
+        { "id": "st-a1-18-p6", "speaker": "narrator", "en": "Kamran clicks Send. Two minutes later, Hannah replies.", "az": "Kamran «Send» düyməsini basır. İki dəqiqə sonra Hannah cavab yazır." },
+        { "id": "st-a1-18-p7", "speaker": "hannah", "en": "Hi Kamran! Thanks for your email. But I can't see the attachment.", "az": "Salam, Kamran! E-poçtuna görə sağ ol. Amma əlavə faylı görmürəm." },
+        { "id": "st-a1-18-p8", "speaker": "kamran", "en": "No, no! I didn't attach it!", "az": "Yox, yox! Faylı əlavə etməmişəm!" },
+        { "id": "st-a1-18-p9", "speaker": "leyla", "en": "Don't worry! Attach it and send it again.", "az": "Narahat olma! Onu əlavə et və yenidən göndər." }
+      ]
+    },
+    {
+      "scene": { "setting": "Same room; Kamran clicks the paperclip icon and picks the file; Leyla gives him a thumbs up; Nene smiles at the door; the laptop shows a message from Hannah", "characters": ["kamran", "leyla", "nene", "hannah"], "mood": "warm", "altAz": "Kamran skrepka işarəsinə basıb faylı seçir. Leyla ona baş barmağını göstərir. Nənə qapıda gülümsəyir. Ekranda Hannahdan yeni mesaj var." },
+      "paragraphs": [
+        { "id": "st-a1-18-p10", "speaker": "narrator", "en": "Kamran attaches the file. He sends it to her again.", "az": "Kamran faylı əlavə edir. Onu yenidən ona göndərir." },
+        { "id": "st-a1-18-p11", "speaker": "hannah", "en": "I can see it now. Thanks, Kamran! Can I call you on Friday?", "az": "İndi görürəm. Sağ ol, Kamran! Cümə günü sənə zəng edə bilərəm?" },
+        { "id": "st-a1-18-p12", "speaker": "leyla", "en": "Say yes! And next time, attach it first!", "az": "«Hə» de! Növbəti dəfə isə əvvəlcə faylı əlavə et!" }
+      ]
+    }
+  ],
+  "questionIds": ["ex-a1-18-001", "ex-a1-18-028", "ex-a1-18-029"],
+  "newWordIds": ["w-test", "w-task", "w-sure", "w-subject", "w-dear", "w-thank", "w-attachment", "w-hope", "w-click", "w-reply", "w-attach"],
+  "targetForms": ["can you help me", "I can help you", "next to him", "watching them", "Dear Hannah", "thank you for your email", "I hope you like it", "I can't see the attachment", "I didn't attach it", "send it to her", "Can I call you on Friday"]
+}

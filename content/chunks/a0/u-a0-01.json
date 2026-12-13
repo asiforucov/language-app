@@ -1,0 +1,84 @@
+[
+  {
+    "id": "ch-hello", "kind": "chunk", "text": "Hello, Kamran!", "meaningAz": "Salam, Kamran!",
+    "function": "greeting", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "name", "examples": ["Kamran", "Leyla"] }],
+    "examples": [
+      { "id": "eg-ch-hello-1", "en": "Hello, Leyla!", "az": "Salam, Leyla!", "highlight": "Hello" },
+      { "id": "eg-ch-hello-2", "en": "Hello, Leyla! Hi, Kamran!", "az": "Salam, Leyla! Salam, Kamran!", "highlight": "Hello" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a0-01"
+  },
+  {
+    "id": "ch-hi-there", "kind": "chunk", "text": "Hi there!", "meaningAz": "Salam!",
+    "function": "greeting", "register": "informal", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-hi-there-1", "en": "Hi there, Leyla!", "az": "Salam, Leyla!", "highlight": "Hi there" },
+      { "id": "eg-ch-hi-there-2", "en": "Hi there, everyone!", "az": "Hamıya salam!", "highlight": "Hi there" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a0-01", "ipaHint": "haɪ ðer"
+  },
+  {
+    "id": "ch-bye", "kind": "chunk", "text": "Bye, Leyla!", "meaningAz": "Hələlik, Leyla!",
+    "function": "farewell", "register": "informal", "cefr": "A0",
+    "slots": [{ "name": "name", "examples": ["Leyla", "Kamran"] }],
+    "examples": [
+      { "id": "eg-ch-bye-1", "en": "Bye, Kamran!", "az": "Hələlik, Kamran!", "highlight": "Bye" },
+      { "id": "eg-ch-bye-2", "en": "Bye, Leyla! See you!", "az": "Hələlik, Leyla! Görüşərik!", "highlight": "Bye" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a0-01"
+  },
+  {
+    "id": "ch-see-you", "kind": "chunk", "text": "See you!", "meaningAz": "Görüşərik!",
+    "function": "farewell", "register": "informal", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-see-you-1", "en": "See you, Leyla!", "az": "Görüşərik, Leyla!", "highlight": "See you" },
+      { "id": "eg-ch-see-you-2", "en": "Bye! See you!", "az": "Hələlik! Görüşərik!", "highlight": "See you" }
+    ],
+    "themes": ["people", "daily"], "introducedIn": "u-a0-01", "ipaHint": "siː juː"
+  },
+  {
+    "id": "ch-good-evening", "kind": "chunk", "text": "Good evening.", "meaningAz": "Axşamın xeyir.",
+    "function": "greeting", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-good-evening-1", "en": "Good evening, Leyla.", "az": "Axşamın xeyir, Leyla.", "highlight": "Good evening" },
+      { "id": "eg-ch-good-evening-2", "en": "Hello! Good evening.", "az": "Salam! Axşamın xeyir.", "highlight": "Good evening" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a0-01", "ipaHint": "ɡʊd ˈiːvnɪŋ"
+  },
+  {
+    "id": "ch-good-night", "kind": "chunk", "text": "Good night.", "meaningAz": "Gecən xeyrə.",
+    "function": "farewell", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-good-night-1", "en": "Good night, Kamran.", "az": "Gecən xeyrə, Kamran.", "highlight": "Good night" },
+      { "id": "eg-ch-good-night-2", "en": "Good night! See you!", "az": "Gecən xeyrə! Görüşərik!", "highlight": "Good night" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a0-01", "ipaHint": "ɡʊd ˈnaɪt"
+  },
+  {
+    "id": "ch-yes-no", "kind": "chunk", "text": "Yes or no?", "meaningAz": "Hə, yoxsa yox?",
+    "function": "ask-yes-no", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-yes-no-1", "en": "English? Yes or no?", "az": "İngiliscə? Hə, yoxsa yox?", "highlight": "Yes or no" },
+      { "id": "eg-ch-yes-no-2", "en": "Yes or no, Kamran?", "az": "Hə, yoxsa yox, Kamran?", "highlight": "Yes or no" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-01"
+  },
+  {
+    "id": "ch-abc", "kind": "chunk", "text": "A, B, C!", "meaningAz": "A, B, C! Əlifbanın ilk üç hərfi.",
+    "function": "alphabet", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-abc-1", "en": "A, B, C, D, E!", "az": "A, B, C, D, E! Oxunuşu: ey, bii, sii, dii, ii.", "highlight": "A, B, C" }
+    ],
+    "themes": ["study"], "introducedIn": "u-a0-01", "ipaHint": "eɪ biː siː"
+  },
+  {
+    "id": "ch-very-good", "kind": "chunk", "text": "Very good!", "meaningAz": "Çox yaxşı!",
+    "function": "praise", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-ch-very-good-1", "en": "Very good, Kamran!", "az": "Çox yaxşı, Kamran!", "highlight": "Very good" },
+      { "id": "eg-ch-very-good-2", "en": "Yes! Very good!", "az": "Bəli! Çox yaxşı!", "highlight": "Very good" }
+    ],
+    "themes": ["daily", "study"], "introducedIn": "u-a0-01", "ipaHint": "ˈveri ɡʊd"
+  }
+]

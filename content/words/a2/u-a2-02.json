@@ -1,0 +1,584 @@
+[
+  {
+    "id": "w-reservation", "kind": "word", "lemma": "reservation", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˌrɛzərˈveɪʃən/", "uk": "/ˌrɛzəˈveɪʃən/" },
+    "respellAz": { "us": "rezırˈveyşın" },
+    "forms": { "plural": "reservations" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rezervasiya"],
+        "usukNote": "Britaniyada çox vaxt «booking» da deyirlər: «I've got a booking.»",
+        "examples": [
+          { "id": "eg-reservation-1", "en": "I've got a reservation for three nights.", "az": "Üç gecəlik rezervasiyam var.", "highlight": "reservation", "cefr": "A2" },
+          { "id": "eg-reservation-2", "en": "Kamran has got a reservation at a small hotel.", "az": "Kamranın kiçik bir oteldə rezervasiyası var.", "highlight": "reservation", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["make a reservation", "a reservation for two nights", "have a reservation"],
+    "cognate": "true",
+    "noteAz": "Səs «z» kimidir, amma yazılışda s var: re-s-er-va-tion. Vurğu üçüncü hecadadır.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-reception", "kind": "word", "lemma": "reception", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/rɪˈsɛpʃən/", "uk": "/rɪˈsɛpʃən/" },
+    "respellAz": { "us": "riˈsepşın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qəbul masası", "resepşn"],
+        "usukNote": "Amerikada çox vaxt «front desk» deyirlər.",
+        "examples": [
+          { "id": "eg-reception-1", "en": "Ask at reception, please.", "az": "Zəhmət olmasa, qəbul masasında soruşun.", "highlight": "reception", "cefr": "A2" },
+          { "id": "eg-reception-2", "en": "The lift is next to reception.", "az": "Lift qəbul masasının yanındadır.", "highlight": "reception", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["at reception", "call reception", "reception desk"],
+    "image": { "kind": "emoji", "value": "1f6ce", "altAz": "qəbul masasındakı zəng" },
+    "cognate": "partial",
+    "noteAz": "Vurğu ikinci hecadadır: re-CEP-tion. «At reception» deyəndə the işlənmir.",
+    "themes": ["travel", "business"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lobby", "kind": "word", "lemma": "lobby", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈlɑːbi/", "uk": "/ˈlɒbi/" },
+    "respellAz": { "us": "ˈlaabi" },
+    "forms": { "plural": "lobbies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["lobbi", "otelin giriş zalı"],
+        "examples": [
+          { "id": "eg-lobby-1", "en": "Kamran waits in the hotel lobby.", "az": "Kamran otelin lobbisində gözləyir.", "highlight": "lobby", "cefr": "A2" },
+          { "id": "eg-lobby-2", "en": "The lobby has got a big sofa.", "az": "Lobbidə böyük divan var.", "highlight": "lobby", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["hotel lobby", "in the lobby", "wait in the lobby"],
+    "cognate": "true",
+    "noteAz": "Lobby otelin giriş zalıdır. Qəbul masası adətən orada olur.",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-single", "kind": "word", "lemma": "single", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈsɪŋɡəl/", "uk": "/ˈsɪŋɡəl/" },
+    "respellAz": { "us": "ˈsiŋqıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təkadamlıq", "tək"],
+        "examples": [
+          { "id": "eg-single-1", "en": "I'd like a single room, please.", "az": "Təkadamlıq otaq istərdim, zəhmət olmasa.", "highlight": "single", "cefr": "A2" },
+          { "id": "eg-single-2", "en": "Have you got a single room for tonight?", "az": "Bu gecə üçün təkadamlıq otağınız var?", "highlight": "single", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a single room", "a single bed", "single or double"],
+    "antonyms": ["double"],
+    "cognate": "false",
+    "noteAz": "single room bir nəfərlikdir. İki nəfərlik otaq double room adlanır.",
+    "themes": ["travel", "home"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-available", "kind": "word", "lemma": "available", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/əˈveɪləbəl/", "uk": "/əˈveɪləbəl/" },
+    "respellAz": { "us": "ıˈveylıbıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["boş", "əlçatan"],
+        "examples": [
+          { "id": "eg-available-1", "en": "Is a single room available tonight?", "az": "Bu gecə boş təkadamlıq otaq var?", "highlight": "available", "cefr": "A2" },
+          { "id": "eg-available-2", "en": "Is the Wi-Fi available in the lobby?", "az": "Lobbidə Wi-Fi var?", "highlight": "available", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a room is available", "available tonight", "not available"],
+    "cognate": "false",
+    "noteAz": "Otel üçün available «boş» deməkdir: Is a room available? = Boş otaq var?",
+    "themes": ["travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-guest", "kind": "word", "lemma": "guest", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ɡɛst/", "uk": "/ɡɛst/" },
+    "respellAz": { "us": "gest" },
+    "forms": { "plural": "guests" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qonaq", "otel qonağı"],
+        "examples": [
+          { "id": "eg-guest-1", "en": "The hotel has got twenty guests tonight.", "az": "Bu gecə otelin iyirmi qonağı var.", "highlight": "guests", "cefr": "A2" },
+          { "id": "eg-guest-2", "en": "Wi-Fi is free for hotel guests.", "az": "Otel qonaqları üçün Wi-Fi pulsuzdur.", "highlight": "guests", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["hotel guest", "a guest room", "welcome guests"],
+    "cognate": "false",
+    "noteAz": "guest həm otel qonağı, həm də evə gələn qonaqdır.",
+    "themes": ["travel", "people"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lift", "kind": "word", "lemma": "lift", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/lɪft/", "uk": "/lɪft/" },
+    "respellAz": { "us": "lift" },
+    "forms": { "plural": "lifts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["lift"],
+        "usukNote": "Amerikada «elevator» deyirlər, bu sözü artıq bilirsən.",
+        "examples": [
+          { "id": "eg-lift-1", "en": "Take the lift, please.", "az": "Zəhmət olmasa, liftlə qalxın.", "highlight": "lift", "cefr": "A2" },
+          { "id": "eg-lift-2", "en": "The lift isn't working today.", "az": "Lift bu gün işləmir.", "highlight": "lift", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["take the lift", "the lift is broken", "next to the lift"],
+    "synonyms": ["elevator"],
+    "image": { "kind": "emoji", "value": "1f6d7", "altAz": "lift: yuxarı və aşağı oxlar" },
+    "cognate": "true",
+    "noteAz": "Azərbaycanca da «lift» deyirik. Amerikada eyni şeyə elevator deyirlər.",
+    "themes": ["travel", "home"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-view", "kind": "word", "lemma": "view", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/vjuː/", "uk": "/vjuː/" },
+    "respellAz": { "us": "vyuu" },
+    "forms": { "plural": "views" },
+    "senses": [
+      { "n": 1, "meaningAz": ["mənzərə", "görünüş"],
+        "examples": [
+          { "id": "eg-view-1", "en": "The window has a view of the park.", "az": "Pəncərədən parka mənzərə açılır.", "highlight": "view", "cefr": "A2" },
+          { "id": "eg-view-2", "en": "I'd like a room with a view, please.", "az": "Mənzərəli otaq istərdim, zəhmət olmasa.", "highlight": "view", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a room with a view", "a view of the park", "a lovely view"],
+    "image": { "kind": "emoji", "value": "1f304", "altAz": "dağların üstündə günəş doğur" },
+    "cognate": "false",
+    "noteAz": "Pəncərədən görünən mənzərədir: a room with a view.",
+    "themes": ["travel", "nature"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-wi-fi", "kind": "word", "lemma": "Wi-Fi", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈwaɪfaɪ/", "uk": "/ˈwaɪfaɪ/" },
+    "respellAz": { "us": "ˈwayfay" },
+    "senses": [
+      { "n": 1, "meaningAz": ["Wi-Fi", "simsiz internet"],
+        "examples": [
+          { "id": "eg-wi-fi-1", "en": "Has the room got Wi-Fi?", "az": "Otaqda Wi-Fi var?", "highlight": "Wi-Fi", "cefr": "A2" },
+          { "id": "eg-wi-fi-2", "en": "The Wi-Fi is free in the lobby.", "az": "Lobbidə Wi-Fi pulsuzdur.", "highlight": "Wi-Fi", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["free Wi-Fi", "Wi-Fi password", "Wi-Fi in the room"],
+    "image": { "kind": "emoji", "value": "1f4f6", "altAz": "siqnal çubuqları" },
+    "cognate": "true",
+    "noteAz": "Wi-Fi «wayfay» kimi oxunur. W və F böyük hərfdir, arada defis var.",
+    "themes": ["travel", "it"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-password", "kind": "word", "lemma": "password", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpæswɜːrd/", "uk": "/ˈpɑːswɜːd/" },
+    "respellAz": { "us": "ˈpəswörd" },
+    "forms": { "plural": "passwords" },
+    "senses": [
+      { "n": 1, "meaningAz": ["parol"],
+        "examples": [
+          { "id": "eg-password-1", "en": "What's the Wi-Fi password?", "az": "Wi-Fi parolu nədir?", "highlight": "password", "cefr": "A2" },
+          { "id": "eg-password-2", "en": "The password is on the key card.", "az": "Parol açar kartının üstündədir.", "highlight": "password", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["Wi-Fi password", "a new password", "the password is"],
+    "image": { "kind": "emoji", "value": "1f510", "altAz": "açarlı kilid" },
+    "cognate": "false",
+    "noteAz": "password bir sözdür: pass + word. Vurğu birinci hecadadır.",
+    "themes": ["it", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-towel", "kind": "word", "lemma": "towel", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtaʊəl/", "uk": "/ˈtaʊəl/" },
+    "respellAz": { "us": "ˈtauıl" },
+    "forms": { "plural": "towels" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dəsmal", "hamam dəsmalı"],
+        "examples": [
+          { "id": "eg-towel-1", "en": "Can I have another towel, please?", "az": "Bir dəsmal da ala bilərəm, zəhmət olmasa?", "highlight": "towel", "cefr": "A2" },
+          { "id": "eg-towel-2", "en": "The towels are in the bathroom.", "az": "Dəsmallar hamamdadır.", "highlight": "towels", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a clean towel", "an extra towel", "bath towel"],
+    "cognate": "false",
+    "noteAz": "Hamam dəsmalı da, əl dəsmalı da towel deyilir. «Another towel» = bir dəsmal da.",
+    "themes": ["home", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pillow", "kind": "word", "lemma": "pillow", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpɪloʊ/", "uk": "/ˈpɪləʊ/" },
+    "respellAz": { "us": "ˈpilou" },
+    "forms": { "plural": "pillows" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yastıq"],
+        "examples": [
+          { "id": "eg-pillow-1", "en": "The pillows are on the bed.", "az": "Yastıqlar çarpayının üstündədir.", "highlight": "pillows", "cefr": "A2" },
+          { "id": "eg-pillow-2", "en": "I need an extra pillow, please.", "az": "Mənə əlavə yastıq lazımdır, zəhmət olmasa.", "highlight": "pillow", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["an extra pillow", "pillow and blanket", "on the pillow"],
+    "cognate": "false",
+    "noteAz": "Yazılışda iki l var: pillow. Oxunuşu «pilou» kimidir.",
+    "themes": ["home", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-blanket", "kind": "word", "lemma": "blanket", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈblæŋkɪt/", "uk": "/ˈblæŋkɪt/" },
+    "respellAz": { "us": "ˈbləŋkit" },
+    "forms": { "plural": "blankets" },
+    "senses": [
+      { "n": 1, "meaningAz": ["ədyal", "yorğan"],
+        "examples": [
+          { "id": "eg-blanket-1", "en": "It's cold. I need a blanket.", "az": "Soyuqdur. Mənə ədyal lazımdır.", "highlight": "blanket", "cefr": "A2" },
+          { "id": "eg-blanket-2", "en": "Kamran's bed has got two blankets.", "az": "Kamranın çarpayısında iki ədyal var.", "highlight": "blankets", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["an extra blanket", "a warm blanket", "under a blanket"],
+    "cognate": "false",
+    "noteAz": "blanket isti ədyaldır. «Extra blanket» = əlavə ədyal.",
+    "themes": ["home", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-kettle", "kind": "word", "lemma": "kettle", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈkɛtəl/", "uk": "/ˈkɛtəl/" },
+    "respellAz": { "us": "ˈketıl" },
+    "forms": { "plural": "kettles" },
+    "senses": [
+      { "n": 1, "meaningAz": ["elektrik çaydanı", "çaydan"],
+        "examples": [
+          { "id": "eg-kettle-1", "en": "The room has got a kettle and two cups.", "az": "Otaqda çaydan və iki fincan var.", "highlight": "kettle", "cefr": "A2" },
+          { "id": "eg-kettle-2", "en": "I'd like a cup of tea. Is there a kettle?", "az": "Bir fincan çay istərdim. Çaydan var?", "highlight": "kettle", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["an electric kettle", "a kettle in the room", "kettle and tea bags"],
+    "cognate": "false",
+    "noteAz": "Britaniya otellərində otaqda çox vaxt kettle və çay paketləri olur.",
+    "themes": ["home", "food"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-heater", "kind": "word", "lemma": "heater", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈhiːtər/", "uk": "/ˈhiːtə/" },
+    "respellAz": { "us": "ˈhiitır" },
+    "forms": { "plural": "heaters" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qızdırıcı"],
+        "examples": [
+          { "id": "eg-heater-1", "en": "The heater is on the wall.", "az": "Qızdırıcı divardadır.", "highlight": "heater", "cefr": "A2" },
+          { "id": "eg-heater-2", "en": "The heater in my room isn't working.", "az": "Otağımdakı qızdırıcı işləmir.", "highlight": "heater", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["turn on the heater", "a broken heater", "the heater isn't working"],
+    "cognate": "false",
+    "noteAz": "heater istilik verən cihazdır. Vurğu birinci hecadadır: HEA-ter.",
+    "themes": ["home", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-broken", "kind": "word", "lemma": "broken", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈbroʊkən/", "uk": "/ˈbrəʊkən/" },
+    "respellAz": { "us": "ˈbroukın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xarab", "sınıq"],
+        "examples": [
+          { "id": "eg-broken-1", "en": "The lift is broken.", "az": "Lift xarabdır.", "highlight": "broken", "cefr": "A2" },
+          { "id": "eg-broken-2", "en": "My laptop is broken.", "az": "Noutbukum xarabdır.", "highlight": "broken", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a broken heater", "a broken lift", "broken glass"],
+    "cognate": "false",
+    "noteAz": "broken «xarab» və «sınıq» deməkdir. Aparat işləmirsə: It's broken.",
+    "themes": ["daily", "home"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-repair", "kind": "word", "lemma": "repair", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/rɪˈpɛr/", "uk": "/rɪˈpɛə/" },
+    "respellAz": { "us": "riˈper" },
+    "forms": { "third": "repairs", "ing": "repairing", "past": "repaired", "pp": "repaired" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təmir etmək"],
+        "examples": [
+          { "id": "eg-repair-1", "en": "Can you repair the heater, please?", "az": "Qızdırıcını təmir edə bilərsiniz, zəhmət olmasa?", "highlight": "repair", "cefr": "A2" },
+          { "id": "eg-repair-2", "en": "They're repairing the lift today.", "az": "Lifti bu gün təmir edirlər.", "highlight": "repairing", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["repair the heater", "repair a phone", "repair the lift"],
+    "synonyms": ["fix"],
+    "cognate": "false",
+    "noteAz": "repair və fix eyni mənadadır. repair bir az rəsmi səslənir.",
+    "themes": ["home", "daily"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-freezing", "kind": "word", "lemma": "freezing", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈfriːzɪŋ/", "uk": "/ˈfriːzɪŋ/" },
+    "respellAz": { "us": "ˈfriiziŋ" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dondurucu soyuq", "çox soyuq"],
+        "examples": [
+          { "id": "eg-freezing-1", "en": "It's freezing in my room!", "az": "Otağımda dondurucu soyuqdur!", "highlight": "freezing", "cefr": "A2" },
+          { "id": "eg-freezing-2", "en": "The window is open, so the room is freezing.", "az": "Pəncərə açıqdır, ona görə otaq dondurucu soyuqdur.", "highlight": "freezing", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["it's freezing", "freezing cold", "a freezing room"],
+    "synonyms": ["very cold"],
+    "image": { "kind": "emoji", "value": "1f976", "altAz": "soyuqdan donan sifət" },
+    "cognate": "false",
+    "noteAz": "freezing cold sözündən güclüdür: cold, sonra freezing.",
+    "themes": ["daily", "nature"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-noise", "kind": "word", "lemma": "noise", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/nɔɪz/", "uk": "/nɔɪz/" },
+    "respellAz": { "us": "noyz" },
+    "forms": { "plural": "noises" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səs-küy"],
+        "examples": [
+          { "id": "eg-noise-1", "en": "The noise is loud at night.", "az": "Gecələr səs-küy güclüdür.", "highlight": "noise", "cefr": "A2" },
+          { "id": "eg-noise-2", "en": "I can't sleep because of the noise.", "az": "Səs-küyə görə yata bilmirəm.", "highlight": "noise", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a lot of noise", "loud noise", "complain about the noise"],
+    "family": ["noisy"],
+    "cognate": "false",
+    "noteAz": "noise istənilməyən güclü səsdir. Xoş səsə sound, musiqiyə music deyirik.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-noisy", "kind": "word", "lemma": "noisy", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈnɔɪzi/", "uk": "/ˈnɔɪzi/" },
+    "respellAz": { "us": "ˈnoyzi" },
+    "senses": [
+      { "n": 1, "meaningAz": ["səs-küylü"],
+        "examples": [
+          { "id": "eg-noisy-1", "en": "My room is noisy at night.", "az": "Otağım gecələr səs-küylüdür.", "highlight": "noisy", "cefr": "A2" },
+          { "id": "eg-noisy-2", "en": "The street is very noisy.", "az": "Küçə çox səs-küylüdür.", "highlight": "noisy", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a noisy room", "a noisy street", "very noisy"],
+    "antonyms": ["quiet"],
+    "family": ["noise"],
+    "confusableWith": ["w-quiet"],
+    "cognate": "false",
+    "noteAz": "noisy sözünün əksi quiet sözüdür: a quiet room, a noisy room.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dirty", "kind": "word", "lemma": "dirty", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈdɜːrti/", "uk": "/ˈdɜːti/" },
+    "respellAz": { "us": "ˈdörti" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çirkli"],
+        "examples": [
+          { "id": "eg-dirty-1", "en": "The towels are dirty.", "az": "Dəsmallar çirklidir.", "highlight": "dirty", "cefr": "A2" },
+          { "id": "eg-dirty-2", "en": "This table is dirty.", "az": "Bu masa çirklidir.", "highlight": "dirty", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["dirty towels", "a dirty room", "dirty windows"],
+    "antonyms": ["clean"],
+    "cognate": "false",
+    "noteAz": "dirty sözünün əksi clean sözüdür. Otaq və ya dəsmal çirkli olanda belə deyirik.",
+    "themes": ["home", "daily"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-comfortable", "kind": "word", "lemma": "comfortable", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈkʌmftərbəl/", "uk": "/ˈkʌmftəbəl/" },
+    "respellAz": { "us": "ˈkamftırbıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["rahat"],
+        "examples": [
+          { "id": "eg-comfortable-1", "en": "Is the bed comfortable?", "az": "Çarpayı rahatdır?", "highlight": "comfortable", "cefr": "A2" },
+          { "id": "eg-comfortable-2", "en": "The sofa in the lobby is very comfortable.", "az": "Lobbidəki divan çox rahatdır.", "highlight": "comfortable", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a comfortable bed", "a comfortable room", "very comfortable"],
+    "antonyms": ["uncomfortable"],
+    "cognate": "partial",
+    "noteAz": "Yazılışda uzundur, oxunuşda üç hecadır: «KAMF-tər-bəl». Vurğu birinci hecadadır.",
+    "themes": ["home", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tiny", "kind": "word", "lemma": "tiny", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈtaɪni/", "uk": "/ˈtaɪni/" },
+    "respellAz": { "us": "ˈtayni" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çox kiçik", "balaca"],
+        "examples": [
+          { "id": "eg-tiny-1", "en": "The bathroom is tiny.", "az": "Hamam çox kiçikdir.", "highlight": "tiny", "cefr": "A2" },
+          { "id": "eg-tiny-2", "en": "The room is tiny, but the bed is big.", "az": "Otaq çox kiçikdir, amma çarpayı böyükdür.", "highlight": "tiny", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a tiny room", "a tiny bathroom", "tiny but lovely"],
+    "synonyms": ["very small"],
+    "antonyms": ["big"],
+    "cognate": "false",
+    "noteAz": "tiny çox kiçik şeydir. Adi kiçik üçün small deyirik.",
+    "themes": ["home", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-lovely", "kind": "word", "lemma": "lovely", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈlʌvli/", "uk": "/ˈlʌvli/" },
+    "respellAz": { "us": "ˈlavli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gözəl", "çox xoş"],
+        "examples": [
+          { "id": "eg-lovely-1", "en": "What a lovely room!", "az": "Nə gözəl otaqdır!", "highlight": "lovely", "cefr": "A2" },
+          { "id": "eg-lovely-2", "en": "The view is lovely.", "az": "Mənzərə çox gözəldir.", "highlight": "lovely", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a lovely room", "a lovely view", "lovely and warm"],
+    "synonyms": ["nice"],
+    "cognate": "false",
+    "noteAz": "Britaniyada lovely çox işlənən gündəlik sözdür: a lovely room, a lovely cup of tea.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-extra", "kind": "word", "lemma": "extra", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈɛkstrə/", "uk": "/ˈɛkstrə/" },
+    "respellAz": { "us": "ˈekstrı" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əlavə"],
+        "examples": [
+          { "id": "eg-extra-1", "en": "We need an extra key card.", "az": "Bizə əlavə açar kartı lazımdır.", "highlight": "extra", "cefr": "A2" },
+          { "id": "eg-extra-2", "en": "Breakfast is extra.", "az": "Səhər yeməyi əlavə ödənişlidir.", "highlight": "extra", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["an extra blanket", "an extra pillow", "extra towels"],
+    "synonyms": ["additional"],
+    "cognate": "true",
+    "noteAz": "extra isimdən əvvəl gəlir: an extra pillow. Əlavə pul haqqında da deyilir: It's extra.",
+    "themes": ["travel", "daily"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-helpful", "kind": "word", "lemma": "helpful", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈhɛlpfəl/", "uk": "/ˈhɛlpfəl/" },
+    "respellAz": { "us": "ˈhelpfıl" },
+    "senses": [
+      { "n": 1, "meaningAz": ["köməksevər", "faydalı"],
+        "examples": [
+          { "id": "eg-helpful-1", "en": "The receptionist is very helpful.", "az": "Resepsionist çox köməksevərdir.", "highlight": "helpful", "cefr": "A2" },
+          { "id": "eg-helpful-2", "en": "Thanks, that's very helpful.", "az": "Sağ ol, bu çox faydalıdır.", "highlight": "helpful", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["very helpful", "a helpful person", "helpful advice"],
+    "family": ["help"],
+    "antonyms": ["unhelpful"],
+    "cognate": "false",
+    "noteAz": "helpful = help + ful: kömək edən və ya fayda verən.",
+    "themes": ["people", "daily"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bring", "kind": "word", "lemma": "bring", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/brɪŋ/", "uk": "/brɪŋ/" },
+    "respellAz": { "us": "briŋ" },
+    "forms": { "third": "brings", "ing": "bringing", "past": "brought", "pp": "brought" },
+    "senses": [
+      { "n": 1, "meaningAz": ["gətirmək"],
+        "examples": [
+          { "id": "eg-bring-1", "en": "Can you bring me a towel, please?", "az": "Mənə dəsmal gətirə bilərsiniz, zəhmət olmasa?", "highlight": "bring", "cefr": "A2" },
+          { "id": "eg-bring-2", "en": "He brings an extra blanket and a hot tea.", "az": "O, əlavə ədyal və isti çay gətirir.", "highlight": "brings", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["bring me a towel", "bring a blanket", "bring tea"],
+    "confusableWith": ["w-take"],
+    "cognate": "false",
+    "noteAz": "bring bura gətirmək deməkdir. Oraya aparmaq isə take deyilir.",
+    "themes": ["daily", "travel"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bother", "kind": "word", "lemma": "bother", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˈbɑːðər/", "uk": "/ˈbɒðə/" },
+    "respellAz": { "us": "ˈbaaðır" },
+    "forms": { "third": "bothers", "ing": "bothering", "past": "bothered", "pp": "bothered" },
+    "senses": [
+      { "n": 1, "meaningAz": ["narahat etmək", "əziyyət vermək"],
+        "examples": [
+          { "id": "eg-bother-1", "en": "Sorry to bother you, but I've got a problem.", "az": "Sizi narahat etdiyim üçün üzr istəyirəm, amma bir problemim var.", "highlight": "bother", "cefr": "A2" },
+          { "id": "eg-bother-2", "en": "The noise bothers the guests.", "az": "Səs-küy qonaqları narahat edir.", "highlight": "bothers", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["sorry to bother you", "bother the guests"],
+    "cognate": "false",
+    "noteAz": "bother sözündə «th» səsi «ð» kimidir: dilin ucu dişlərin arasında olur.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-complain", "kind": "word", "lemma": "complain", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/kəmˈpleɪn/", "uk": "/kəmˈpleɪn/" },
+    "respellAz": { "us": "kımˈpleyn" },
+    "forms": { "third": "complains", "ing": "complaining", "past": "complained", "pp": "complained" },
+    "senses": [
+      { "n": 1, "meaningAz": ["şikayət etmək"],
+        "examples": [
+          { "id": "eg-complain-1", "en": "I don't want to complain, but my room is freezing.", "az": "Şikayət etmək istəmirəm, amma otağım dondurucu soyuqdur.", "highlight": "complain", "cefr": "A2" },
+          { "id": "eg-complain-2", "en": "Guests often complain about the noise.", "az": "Qonaqlar çox vaxt səs-küydən şikayət edirlər.", "highlight": "complain", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["complain about the noise", "don't want to complain"],
+    "cognate": "false",
+    "noteAz": "complain about + isim: complain about the noise. «About» sözünü unutma.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-unfortunately", "kind": "word", "lemma": "unfortunately", "pos": "adv", "cefr": "A2",
+    "ipa": { "us": "/ʌnˈfɔːrtʃənətli/", "uk": "/ʌnˈfɔːtʃənətli/" },
+    "respellAz": { "us": "anˈfoorçınıtli" },
+    "senses": [
+      { "n": 1, "meaningAz": ["təəssüf ki"],
+        "examples": [
+          { "id": "eg-unfortunately-1", "en": "Unfortunately, the lift is broken.", "az": "Təəssüf ki, lift xarabdır.", "highlight": "Unfortunately", "cefr": "A2" },
+          { "id": "eg-unfortunately-2", "en": "Unfortunately, we haven't got another room tonight.", "az": "Təəssüf ki, bu gecə başqa otağımız yoxdur.", "highlight": "Unfortunately", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["unfortunately, we haven't got", "unfortunately, not today"],
+    "cognate": "false",
+    "noteAz": "Cümlənin əvvəlində yazılır, sonra vergül gəlir. Vurğu ikinci hecadadır.",
+    "themes": ["daily"],
+    "introducedIn": "u-a2-02",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

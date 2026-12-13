@@ -1,0 +1,134 @@
+{
+  "id": "g-a1-prepositions-place",
+  "kind": "grammar",
+  "cefr": "A1",
+  "titleAz": "Yer sözləri: in, on, under, next to",
+  "titleEn": "Prepositions of place",
+  "summaryAz": "Azərbaycanca yer «-da/-də» şəkilçisi və «üstündə, altında, yanında» kimi sözlərlə deyilir. İngiliscədə yer sözü isimdən əvvəl gəlir: on the table.",
+  "discovery": {
+    "examples": [
+      { "en": "The phone is on the table.", "az": "Telefon masanın üstündədir.", "highlight": ["on"] },
+      { "en": "The keys are in the bag.", "az": "Açarlar çantadadır.", "highlight": ["in"] },
+      { "en": "The box is under the bed.", "az": "Qutu çarpayının altındadır.", "highlight": ["under"] },
+      { "en": "The chair is next to the desk.", "az": "Stul iş masasının yanındadır.", "highlight": ["next to"] }
+    ],
+    "questionAz": "Azərbaycanca yer sözü isimdən sonra gəlir: «masanın üstündə». İngiliscə cümlələrdə on, in, under, next to haradadır?",
+    "answerAz": "İsimdən əvvəl: on the table, in the bag, under the bed. İsim dəyişmir, yer sözü ayrıca dayanır. Azərbaycanca isə şəkilçi isimə əlavə olunur: masa → masada."
+  },
+  "rule": [
+    {
+      "kind": "p",
+      "textAz": "İngiliscədə yer sözü (**preposition**) isimdən **əvvəl** dayanır: **on the table**. Azərbaycanca «masanın üstündə» deyirik: söz isimdən sonra gəlir."
+    },
+    {
+      "kind": "list",
+      "itemsAz": [
+        "**in**: içində. in the bag, in the box",
+        "**on**: üstündə. on the table, on the wall",
+        "**under**: altında. under the bed, under the chair",
+        "**next to**: yanında. next to the desk",
+        "**between**: arasında. between the sofa and the bed",
+        "**behind**: arxasında. behind the sofa",
+        "**in front of**: qarşısında. in front of the door"
+      ]
+    },
+    {
+      "kind": "p",
+      "textAz": "Əşyanın harada olduğunu **Where is…?** ilə soruşuruq. Cavab: **It's** + yer sözü + yer: **It's under the bed.** Çoxluqda: **Where are my keys? They're in the bag.**"
+    },
+    {
+      "kind": "tip",
+      "textAz": "Əşya səthin üstündədirsə **on**, içindədirsə **in** işlənir. Azərbaycanca ikisi də «-da/-də» ilə deyilir: «masada», «çantada»."
+    },
+    {
+      "kind": "warning",
+      "textAz": "«Masada» ingiliscə **on the table** olur. **In the table** deyilmir: bu, «masanın içində» deməkdir."
+    },
+    {
+      "kind": "warning",
+      "textAz": "«Evdə» ingiliscə **at home** olur. **In home** deyilmir və home-dan əvvəl the yazılmır."
+    },
+    {
+      "kind": "example",
+      "en": "Where is my phone? It's under the bed.",
+      "az": "Telefonum haradadır? Çarpayının altındadır.",
+      "highlight": "under"
+    }
+  ],
+  "forms": {
+    "caption": "Yer sözləri",
+    "columns": ["", "Azərbaycanca", "Nümunə"],
+    "rows": [
+      ["in", "içində", "in the bag"],
+      ["on", "üstündə", "on the table"],
+      ["under", "altında", "under the bed"],
+      ["next to", "yanında", "next to the desk"],
+      ["between", "arasında", "between the sofa and the bed"],
+      ["behind", "arxasında", "behind the sofa"],
+      ["in front of", "qarşısında", "in front of the door"]
+    ]
+  },
+  "azContrast": [
+    {
+      "az": "masanın üstündə",
+      "en": "on the table",
+      "noteAz": "Azərbaycanca yer sözü isimdən sonra gəlir. İngiliscədə isimdən əvvəl gəlir: on + the table."
+    },
+    {
+      "az": "çarpayının altında",
+      "en": "under the bed",
+      "noteAz": "«-ın altında» ingiliscədə ayrıca söz olur: under. İsmin özü dəyişmir."
+    },
+    {
+      "az": "çantada",
+      "en": "in the bag",
+      "noteAz": "«-da/-də» ingiliscədə in, on və at ola bilər. Əşya içindədirsə in işlənir."
+    },
+    {
+      "az": "Evdəyəm.",
+      "en": "I'm at home.",
+      "noteAz": "Sabit ifadədir: at home. «In home» deyilmir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "My phone is in the table.",
+      "right": "My phone is on the table.",
+      "whyAz": "Telefon masanın üstündədir, ona görə on. in «içində» deməkdir.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "I'm in home.",
+      "right": "I'm at home.",
+      "whyAz": "«Evdə» sabit ifadədir: at home.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "The phone is the table on.",
+      "right": "The phone is on the table.",
+      "whyAz": "Azərbaycanca yer sözü isimdən sonra gəlir. İngiliscədə isə isimdən əvvəl dayanmalıdır.",
+      "tag": "word-order"
+    },
+    {
+      "wrong": "It's in front the door.",
+      "right": "It's in front of the door.",
+      "whyAz": "in front of üç sözdür: of buraxılmır.",
+      "tag": "preposition"
+    },
+    {
+      "wrong": "The lamp is next the sofa.",
+      "right": "The lamp is next to the sofa.",
+      "whyAz": "next to iki sözdür: to buraxılmır.",
+      "tag": "preposition"
+    }
+  ],
+  "related": ["g-a1-there-is-are", "g-a1-be-present"],
+  "testYourselfIds": [
+    "ex-a1-04-007",
+    "ex-a1-04-008",
+    "ex-a1-04-009",
+    "ex-a1-04-011",
+    "ex-a1-04-012"
+  ],
+  "taughtIn": ["u-a1-04"]
+}

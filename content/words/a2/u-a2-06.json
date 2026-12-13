@@ -1,0 +1,634 @@
+[
+  {
+    "id": "w-food", "kind": "word", "lemma": "food", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/fuːd/", "uk": "/fuːd/" },
+    "respellAz": { "us": "fuud" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yemək", "qida"],
+        "examples": [
+          { "id": "eg-food-1", "en": "The food here is delicious.", "az": "Buradakı yemək çox dadlıdır.", "highlight": "food", "cefr": "A2" },
+          { "id": "eg-food-2", "en": "Kamran likes British food.", "az": "Kamran Britaniya mətbəxini sevir.", "highlight": "food", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["British food", "fast food", "good food"],
+    "image": { "kind": "emoji", "value": "1f372", "altAz": "qazanda yemək" },
+    "cognate": "false",
+    "noteAz": "«Food» adətən sayılmayan isimdir: «a food» yox, «some food» deyirik.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-british", "kind": "word", "lemma": "British", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈbrɪtɪʃ/", "uk": "/ˈbrɪtɪʃ/" },
+    "respellAz": { "us": "ˈbritiş" },
+    "senses": [
+      { "n": 1, "meaningAz": ["Britaniyaya aid", "britaniyalı"],
+        "examples": [
+          { "id": "eg-british-1", "en": "Fish and chips is a British dish.", "az": "Balıq və kartof fri Britaniya xörəyidir.", "highlight": "British", "cefr": "A2" },
+          { "id": "eg-british-2", "en": "Hannah is British. She lives in London.", "az": "Hannah britaniyalıdır. O, Londonda yaşayır.", "highlight": "British", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["British food", "a British pub", "British English"],
+    "cognate": "partial",
+    "noteAz": "«British» Böyük Britaniyaya aiddir. «English» isə ingilis dilinə və İngiltərəyə aiddir.",
+    "themes": ["culture", "food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-starter", "kind": "word", "lemma": "starter", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈstɑːrtər/", "uk": "/ˈstɑːtə/" },
+    "respellAz": { "us": "ˈstaartır", "uk": "ˈstaatı" },
+    "forms": { "plural": "starters" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qəlyanaltı", "ilk yemək"],
+        "usukNote": "Amerikada «appetizer» deyirlər.",
+        "examples": [
+          { "id": "eg-starter-1", "en": "The soup is a good starter.", "az": "Şorba ilk yemək kimi yaxşıdır.", "highlight": "starter", "cefr": "A2" },
+          { "id": "eg-starter-2", "en": "Emma never orders a starter.", "az": "Emma heç vaxt ilk yemək sifariş vermir.", "highlight": "starter", "cefr": "A2" }
+        ] }
+    ],
+    "synonyms": ["appetizer"],
+    "collocations": ["soup as a starter", "a starter and a main course", "order a starter"],
+    "cognate": "false",
+    "noteAz": "Vurğu birinci hecadadır: START-er. Menyuda bu bölmə çox vaxt «Starters» adlanır.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-main-course", "kind": "word", "lemma": "main course", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˌmeɪn ˈkɔːrs/", "uk": "/ˌmeɪn ˈkɔːs/" },
+    "respellAz": { "us": "meyn ˈkoors", "uk": "meyn ˈkoos" },
+    "forms": { "plural": "main courses" },
+    "senses": [
+      { "n": 1, "meaningAz": ["əsas yemək", "ikinci yemək"],
+        "examples": [
+          { "id": "eg-main-course-1", "en": "For the main course, I'd like the chicken pie.", "az": "Əsas yemək üçün toyuqlu piroq istərdim.", "highlight": "main course", "cefr": "A2" },
+          { "id": "eg-main-course-2", "en": "The main course comes after the starter.", "az": "Əsas yemək ilk yeməkdən sonra gəlir.", "highlight": "main course", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["for the main course", "starter and main course", "a big main course"],
+    "cognate": "false",
+    "noteAz": "Menyuda üç bölmə olur: «Starters», «Mains» və «Desserts». «Mains» sözü «main courses» deməkdir.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dessert", "kind": "word", "lemma": "dessert", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/dɪˈzɜːrt/", "uk": "/dɪˈzɜːt/" },
+    "respellAz": { "us": "diˈzört", "uk": "diˈzöt" },
+    "forms": { "plural": "desserts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["desert", "şirin yemək"],
+        "usukNote": "Britaniyada çox vaxt «pudding» də deyirlər: «What's for pudding?»",
+        "examples": [
+          { "id": "eg-dessert-1", "en": "Marcus always has dessert.", "az": "Marcus həmişə desert yeyir.", "highlight": "dessert", "cefr": "A2" },
+          { "id": "eg-dessert-2", "en": "Do you want a dessert, Kamran?", "az": "Desert istəyirsən, Kamran?", "highlight": "dessert", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a chocolate dessert", "dessert menu", "have dessert"],
+    "image": { "kind": "emoji", "value": "1f370", "altAz": "tort dilimi" },
+    "cognate": "true",
+    "noteAz": "Vurğu ikinci hecadadır: di-ZERT. Yazılışda iki «s» var: des-sert.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-dish", "kind": "word", "lemma": "dish", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/dɪʃ/", "uk": "/dɪʃ/" },
+    "respellAz": { "us": "diş" },
+    "forms": { "plural": "dishes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xörək", "yemək"],
+        "examples": [
+          { "id": "eg-dish-1", "en": "This dish comes with potatoes and vegetables.", "az": "Bu xörəyin yanında kartof və tərəvəz verilir.", "highlight": "dish", "cefr": "A2" },
+          { "id": "eg-dish-2", "en": "Nene makes a lovely dish with rice.", "az": "Nənə düyü ilə gözəl bir xörək bişirir.", "highlight": "dish", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a vegetarian dish", "a main dish", "a hot dish"],
+    "image": { "kind": "emoji", "value": "1f37d", "altAz": "boşqab, çəngəl və bıçaq" },
+    "falseFriend": { "trapAz": "diş", "noteAz": "«Dish» «diş» kimi səslənir, amma dişlə əlaqəsi yoxdur: xörək deməkdir." },
+    "cognate": "false",
+    "noteAz": "«Dish» həm bişmiş xörək, həm də qab deməkdir: «wash the dishes» qabları yumaq.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-portion", "kind": "word", "lemma": "portion", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈpɔːrʃn/", "uk": "/ˈpɔːʃn/" },
+    "respellAz": { "us": "ˈpoorşn", "uk": "ˈpooşn" },
+    "forms": { "plural": "portions" },
+    "senses": [
+      { "n": 1, "meaningAz": ["porsiya", "bir hissə"],
+        "examples": [
+          { "id": "eg-portion-1", "en": "The portions are big here.", "az": "Buranın porsiyaları böyükdür.", "highlight": "portions", "cefr": "A2" },
+          { "id": "eg-portion-2", "en": "A small portion of chips, please.", "az": "Zəhmət olmasa, kiçik bir porsiya kartof fri.", "highlight": "portion", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a big portion", "a small portion", "a portion of chips"],
+    "cognate": "true",
+    "noteAz": "«Portion» «porsiya» ilə eyni mənadadır. Sondakı «-tion» «şn» kimi oxunur: ˈpoorşn.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-meal", "kind": "word", "lemma": "meal", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/miːl/", "uk": "/miːl/" },
+    "respellAz": { "us": "miil" },
+    "forms": { "plural": "meals" },
+    "senses": [
+      { "n": 1, "meaningAz": ["yemək", "yemək vaxtı"],
+        "examples": [
+          { "id": "eg-meal-1", "en": "Breakfast is my favorite meal.", "az": "Səhər yeməyi mənim sevimli yeməyimdir.", "highlight": "meal", "cefr": "A2" },
+          { "id": "eg-meal-2", "en": "The meal was delicious. Thank you!", "az": "Yemək çox dadlı idi. Sağ olun!", "highlight": "meal", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a big meal", "have a meal", "enjoy your meal"],
+    "confusableWith": ["w-food"],
+    "cognate": "false",
+    "noteAz": "«Meal» bir oturumda yeyilən yeməkdir: səhər, nahar və ya şam yeməyi. «Food» isə yeməyin ümumi adıdır.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fish", "kind": "word", "lemma": "fish", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/fɪʃ/", "uk": "/fɪʃ/" },
+    "respellAz": { "us": "fiş" },
+    "forms": { "plural": "fish" },
+    "senses": [
+      { "n": 1, "meaningAz": ["balıq"],
+        "examples": [
+          { "id": "eg-fish-1", "en": "I'd like the fish, please.", "az": "Zəhmət olmasa, balıq istərdim.", "highlight": "fish", "cefr": "A2" },
+          { "id": "eg-fish-2", "en": "There is fresh fish at the market.", "az": "Bazarda təzə balıq var.", "highlight": "fish", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["fish and chips", "fresh fish", "fish soup"],
+    "image": { "kind": "emoji", "value": "1f41f", "altAz": "balıq" },
+    "cognate": "false",
+    "noteAz": "«Fish» cəmdə də dəyişmir: «one fish», «two fish».",
+    "themes": ["food", "nature"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-chips", "kind": "word", "lemma": "chips", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/tʃɪps/", "uk": "/tʃɪps/" },
+    "respellAz": { "us": "çips" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kartof fri", "qızardılmış kartof"],
+        "usukNote": "Britaniyada «chips» qalın qızardılmış kartofdur, Amerikada ona «fries» deyirlər. Paketdəki çips Britaniyada «crisps», Amerikada «chips» adlanır.",
+        "examples": [
+          { "id": "eg-chips-1", "en": "Do you want chips with your fish?", "az": "Balığın yanında kartof fri istəyirsən?", "highlight": "chips", "cefr": "A2" },
+          { "id": "eg-chips-2", "en": "In America, we say fries, not chips.", "az": "Amerikada «fries» deyirik, «chips» yox.", "highlight": "chips", "cefr": "A2" }
+        ] }
+    ],
+    "synonyms": ["fries"],
+    "collocations": ["fish and chips", "a portion of chips", "hot chips"],
+    "image": { "kind": "emoji", "value": "1f35f", "altAz": "kartof fri" },
+    "cognate": "false",
+    "noteAz": "«Chips» adətən cəm işlənir: «The chips are hot.» Sonda «ps» səsi eşidilir.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-chicken", "kind": "word", "lemma": "chicken", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈtʃɪkɪn/", "uk": "/ˈtʃɪkɪn/" },
+    "respellAz": { "us": "ˈçikin" },
+    "forms": { "plural": "chickens" },
+    "senses": [
+      { "n": 1, "meaningAz": ["toyuq", "toyuq əti"],
+        "examples": [
+          { "id": "eg-chicken-1", "en": "The chicken pie is very good.", "az": "Toyuqlu piroq çox dadlıdır.", "highlight": "chicken", "cefr": "A2" },
+          { "id": "eg-chicken-2", "en": "Nene cooks chicken with rice.", "az": "Nənə düyü ilə toyuq bişirir.", "highlight": "chicken", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["chicken pie", "roast chicken", "chicken soup"],
+    "image": { "kind": "emoji", "value": "1f357", "altAz": "toyuq budu" },
+    "cognate": "false",
+    "noteAz": "«Chicken» həm quşdur, həm də yemək. Yemək mənasında sayılmır: «some chicken».",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-steak", "kind": "word", "lemma": "steak", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/steɪk/", "uk": "/steɪk/" },
+    "respellAz": { "us": "steyk" },
+    "forms": { "plural": "steaks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["steyk", "qalın ət dilimi"],
+        "examples": [
+          { "id": "eg-steak-1", "en": "I'd like a steak with chips.", "az": "Kartof fri ilə steyk istərdim.", "highlight": "steak", "cefr": "A2" },
+          { "id": "eg-steak-2", "en": "Marcus orders a steak every Friday.", "az": "Marcus hər cümə steyk sifariş verir.", "highlight": "steak", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["steak and chips", "a big steak", "steak with vegetables"],
+    "image": { "kind": "emoji", "value": "1f969", "altAz": "ət dilimi" },
+    "cognate": "partial",
+    "noteAz": "«Steak» «steyk» kimi oxunur: «ea» burada «ey» səsidir, «great» sözündəki kimi.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pie", "kind": "word", "lemma": "pie", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/paɪ/", "uk": "/paɪ/" },
+    "respellAz": { "us": "pay" },
+    "forms": { "plural": "pies" },
+    "senses": [
+      { "n": 1, "meaningAz": ["piroq", "içi doldurulmuş xəmir yeməyi"],
+        "examples": [
+          { "id": "eg-pie-1", "en": "I'd like the chicken pie, please.", "az": "Zəhmət olmasa, toyuqlu piroq istərdim.", "highlight": "pie", "cefr": "A2" },
+          { "id": "eg-pie-2", "en": "Hannah eats a vegetable pie.", "az": "Hannah tərəvəzli piroq yeyir.", "highlight": "pie", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["chicken pie", "apple pie", "vegetable pie"],
+    "image": { "kind": "emoji", "value": "1f967", "altAz": "piroq" },
+    "cognate": "false",
+    "noteAz": "«Pie» «ay» səsi ilə oxunur. «Pay» (ödəmək) isə «ey» səsi ilə oxunur: «pey».",
+    "themes": ["food"],
+    "confusableWith": ["w-pay"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-roast", "kind": "word", "lemma": "roast", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/roʊst/", "uk": "/rəʊst/" },
+    "respellAz": { "us": "roust" },
+    "forms": { "plural": "roasts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["sobada bişmiş ət", "qızardılmış ət"],
+        "examples": [
+          { "id": "eg-roast-1", "en": "On Sunday, many families have a roast.", "az": "Bazar günü bir çox ailə sobada bişmiş ət yeyir.", "highlight": "roast", "cefr": "A2" },
+          { "id": "eg-roast-2", "en": "The roast comes with potatoes and vegetables.", "az": "Sobada bişmiş ətin yanında kartof və tərəvəz verilir.", "highlight": "roast", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["Sunday roast", "roast chicken", "roast potatoes"],
+    "image": { "kind": "emoji", "value": "1f356", "altAz": "sümüklü ət" },
+    "cognate": "false",
+    "noteAz": "«Sunday roast» Britaniyada bazar günü yeyilən ənənəvi nahardır: ət, kartof və tərəvəz.",
+    "themes": ["food", "culture"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-potato", "kind": "word", "lemma": "potato", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/pəˈteɪtoʊ/", "uk": "/pəˈteɪtəʊ/" },
+    "respellAz": { "us": "pıˈteytou" },
+    "forms": { "plural": "potatoes" },
+    "senses": [
+      { "n": 1, "meaningAz": ["kartof"],
+        "examples": [
+          { "id": "eg-potato-1", "en": "Chips are made from potatoes.", "az": "Kartof fri kartofdan hazırlanır.", "highlight": "potatoes", "cefr": "A2" },
+          { "id": "eg-potato-2", "en": "I'd like roast potatoes with my chicken.", "az": "Toyuğun yanında sobada bişmiş kartof istərdim.", "highlight": "potatoes", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["roast potatoes", "potato soup", "potatoes and vegetables"],
+    "image": { "kind": "emoji", "value": "1f954", "altAz": "kartof" },
+    "cognate": "false",
+    "noteAz": "Cəm forması «potatoes» olur: sonda «-es» yazılır.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-vegetable", "kind": "word", "lemma": "vegetable", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈvɛdʒtəbəl/", "uk": "/ˈvedʒtəbl/" },
+    "respellAz": { "us": "ˈvectıbıl", "uk": "ˈvectıbl" },
+    "forms": { "plural": "vegetables" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tərəvəz"],
+        "examples": [
+          { "id": "eg-vegetable-1", "en": "Eat your vegetables!", "az": "Tərəvəzini ye!", "highlight": "vegetables", "cefr": "A2" },
+          { "id": "eg-vegetable-2", "en": "Hannah is vegetarian, so she eats vegetables every day.", "az": "Hannah vegetariandır, ona görə hər gün tərəvəz yeyir.", "highlight": "vegetables", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["fresh vegetables", "vegetable pie", "vegetable soup"],
+    "image": { "kind": "emoji", "value": "1f955", "altAz": "yerkökü" },
+    "cognate": "false",
+    "noteAz": "Yazılışda dörd heca görünür, deyilişdə üç heca var: «ˈvectıbıl». Ortadakı «e» səssizdir.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-recommend", "kind": "word", "lemma": "recommend", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/ˌrɛkəˈmɛnd/", "uk": "/ˌrekəˈmend/" },
+    "respellAz": { "us": "rekıˈmend" },
+    "forms": { "third": "recommends", "ing": "recommending", "past": "recommended", "pp": "recommended" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tövsiyə etmək", "məsləhət görmək"],
+        "examples": [
+          { "id": "eg-recommend-1", "en": "I recommend the soup.", "az": "Şorbanı tövsiyə edirəm.", "highlight": "recommend", "cefr": "A2" },
+          { "id": "eg-recommend-2", "en": "Marcus recommends the fish and chips.", "az": "Marcus balıq və kartof fri yeməyini tövsiyə edir.", "highlight": "recommends", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["recommend a restaurant", "recommend the soup", "recommend a book"],
+    "cognate": "false",
+    "noteAz": "Yazılışda bir «c», iki «m» var: «recommend». Vurğu üçüncü hecadadır: rec-om-MEND.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-advice", "kind": "word", "lemma": "advice", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ədˈvaɪs/", "uk": "/ədˈvaɪs/" },
+    "respellAz": { "us": "ıdˈvays" },
+    "senses": [
+      { "n": 1, "meaningAz": ["məsləhət"],
+        "examples": [
+          { "id": "eg-advice-1", "en": "Can I ask you for some advice?", "az": "Səndən bir məsləhət istəyə bilərəm?", "highlight": "advice", "cefr": "A2" },
+          { "id": "eg-advice-2", "en": "Nene gives good advice about food.", "az": "Nənə yemək haqqında yaxşı məsləhət verir.", "highlight": "advice", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["ask for advice", "good advice", "some advice"],
+    "cognate": "false",
+    "noteAz": "«Advice» sayılmayan isimdir: «some advice». «An advice» və «advices» deyilmir.",
+    "themes": ["daily", "people"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-vegetarian", "kind": "word", "lemma": "vegetarian", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˌvɛdʒəˈtɛriən/", "uk": "/ˌvedʒəˈteəriən/" },
+    "respellAz": { "us": "vecıˈteriın", "uk": "vecıˈteəriın" },
+    "senses": [
+      { "n": 1, "meaningAz": ["vegetarian", "ət yeməyən"],
+        "examples": [
+          { "id": "eg-vegetarian-1", "en": "Hannah is vegetarian, so she doesn't eat chicken or fish.", "az": "Hannah vegetariandır, ona görə toyuq da, balıq da yemir.", "highlight": "vegetarian", "cefr": "A2" },
+          { "id": "eg-vegetarian-2", "en": "Is this dish vegetarian?", "az": "Bu xörək vegetariandır?", "highlight": "vegetarian", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a vegetarian dish", "vegetarian food", "I'm vegetarian"],
+    "cognate": "true",
+    "noteAz": "«Vegetarian» ət və balıq yeməyən adamdır. Vurğu üçüncü hecadadır: ve-ge-TAR-i-an.",
+    "themes": ["food", "people"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-allergic", "kind": "word", "lemma": "allergic", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/əˈlɜːrdʒɪk/", "uk": "/əˈlɜːdʒɪk/" },
+    "respellAz": { "us": "ıˈlörcik", "uk": "ıˈlöcik" },
+    "senses": [
+      { "n": 1, "meaningAz": ["allergiyası olan"],
+        "examples": [
+          { "id": "eg-allergic-1", "en": "Marcus is allergic to nuts.", "az": "Marcusun qoz-fındığa allergiyası var.", "highlight": "allergic", "cefr": "A2" },
+          { "id": "eg-allergic-2", "en": "Are you allergic to fish?", "az": "Balığa allergiyan var?", "highlight": "allergic", "cefr": "A2" }
+        ] }
+    ],
+    "family": ["allergy"],
+    "collocations": ["allergic to nuts", "allergic to fish", "very allergic"],
+    "cognate": "partial",
+    "noteAz": "«Allergic» sözündən sonra «to» gəlir: «allergic to nuts». Azərbaycanca isə «-a/-ə» şəkilçisi işlədirik.",
+    "themes": ["health", "food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-nut", "kind": "word", "lemma": "nut", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/nʌt/", "uk": "/nʌt/" },
+    "respellAz": { "us": "nat" },
+    "forms": { "plural": "nuts" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qoz-fındıq", "fındıq, qoz"],
+        "examples": [
+          { "id": "eg-nut-1", "en": "This cake has nuts in it.", "az": "Bu tortun içində qoz-fındıq var.", "highlight": "nuts", "cefr": "A2" },
+          { "id": "eg-nut-2", "en": "Nene sends nuts and honey from Baku.", "az": "Nənə Bakıdan qoz-fındıq və bal göndərir.", "highlight": "nuts", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["allergic to nuts", "a bag of nuts", "nuts and honey"],
+    "image": { "kind": "emoji", "value": "1f95c", "altAz": "fıstıq" },
+    "cognate": "false",
+    "noteAz": "«Nut» «nat» kimi oxunur: «u» burada qısa «a» səsi verir.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-spicy", "kind": "word", "lemma": "spicy", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/ˈspaɪsi/", "uk": "/ˈspaɪsi/" },
+    "respellAz": { "us": "ˈspaysi" },
+    "senses": [
+      { "n": 1, "meaningAz": ["acı", "ədviyyatlı"],
+        "examples": [
+          { "id": "eg-spicy-1", "en": "I don't like spicy food.", "az": "Acı yemək xoşuma gəlmir.", "highlight": "spicy", "cefr": "A2" },
+          { "id": "eg-spicy-2", "en": "Is the soup spicy?", "az": "Şorba acıdır?", "highlight": "spicy", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["spicy food", "very spicy", "spicy soup"],
+    "cognate": "false",
+    "noteAz": "«Spicy» ədviyyatlı, acı yemək deməkdir. «Hot» isə çox vaxt temperaturu bildirir.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-taste", "kind": "word", "lemma": "taste", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/teɪst/", "uk": "/teɪst/" },
+    "respellAz": { "us": "teyst" },
+    "forms": { "third": "tastes", "ing": "tasting", "past": "tasted", "pp": "tasted" },
+    "senses": [
+      { "n": 1, "meaningAz": ["dadına baxmaq", "dadı olmaq"],
+        "examples": [
+          { "id": "eg-taste-1", "en": "It tastes great!", "az": "Dadı əladır!", "highlight": "tastes", "cefr": "A2" },
+          { "id": "eg-taste-2", "en": "Can I taste the soup?", "az": "Şorbanın dadına baxa bilərəm?", "highlight": "taste", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["taste good", "taste great", "taste the soup"],
+    "cognate": "false",
+    "noteAz": "«Taste» sözündən sonra sifət işlənir: «It tastes good.» «Tastes well» deyilmir.",
+    "themes": ["food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-full", "kind": "word", "lemma": "full", "pos": "adj", "cefr": "A2",
+    "ipa": { "us": "/fʊl/", "uk": "/fʊl/" },
+    "respellAz": { "us": "ful" },
+    "senses": [
+      { "n": 1, "meaningAz": ["tox", "doymuş"],
+        "examples": [
+          { "id": "eg-full-1", "en": "No dessert, thanks. I'm full.", "az": "Desert lazım deyil, sağ ol. Doydum.", "highlight": "full", "cefr": "A2" },
+          { "id": "eg-full-2", "en": "Kamran is full after the fish and chips.", "az": "Kamran balıq və kartof fridən sonra toxdur.", "highlight": "full", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["dolu"],
+        "examples": [
+          { "id": "eg-full-3", "en": "The restaurant is full today.", "az": "Restoran bu gün doludur.", "highlight": "full", "cefr": "A2" },
+          { "id": "eg-full-4", "en": "The pub is full of people.", "az": "Pab adamla doludur.", "highlight": "full", "cefr": "A2" }
+        ] }
+    ],
+    "antonyms": ["empty", "hungry"],
+    "collocations": ["I'm full", "a full table", "full of people"],
+    "cognate": "false",
+    "noteAz": "«Full» iki mənalıdır: «tox» (I'm full) və «dolu» (a full room). Qısa «u» ilə oxunur: «ful».",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-tip", "kind": "word", "lemma": "tip", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/tɪp/", "uk": "/tɪp/" },
+    "respellAz": { "us": "tip" },
+    "forms": { "plural": "tips" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çay pulu", "bəxşiş"],
+        "examples": [
+          { "id": "eg-tip-1", "en": "We leave a small tip for the waiter.", "az": "Ofisiant üçün kiçik çay pulu qoyuruq.", "highlight": "tip", "cefr": "A2" },
+          { "id": "eg-tip-2", "en": "Marcus always leaves a tip.", "az": "Marcus həmişə çay pulu qoyur.", "highlight": "tip", "cefr": "A2" }
+        ] },
+      { "n": 2, "meaningAz": ["kiçik məsləhət", "faydalı məsləhət"],
+        "examples": [
+          { "id": "eg-tip-3", "en": "Here is a tip: ask about the special.", "az": "Sənə kiçik bir məsləhət: günün yeməyi barədə soruş.", "highlight": "tip", "cefr": "A2" },
+          { "id": "eg-tip-4", "en": "Hannah gives Kamran a good tip about the Tube.", "az": "Hannah Kamrana metro haqqında yaxşı məsləhət verir.", "highlight": "tip", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["leave a tip", "a small tip", "a good tip"],
+    "cognate": "false",
+    "noteAz": "«Tip» iki mənalıdır: restoranda çay pulu və kiçik məsləhət.",
+    "themes": ["money", "food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-service", "kind": "word", "lemma": "service", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/ˈsɜːrvɪs/", "uk": "/ˈsɜːvɪs/" },
+    "respellAz": { "us": "ˈsörvis", "uk": "ˈsövis" },
+    "senses": [
+      { "n": 1, "meaningAz": ["xidmət", "xidmət haqqı"],
+        "examples": [
+          { "id": "eg-service-1", "en": "The service in this restaurant is friendly.", "az": "Bu restoranda xidmət mehribandır.", "highlight": "service", "cefr": "A2" },
+          { "id": "eg-service-2", "en": "Is service included in the bill?", "az": "Xidmət haqqı hesaba daxildir?", "highlight": "service", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["good service", "friendly service", "service is included"],
+    "cognate": "partial",
+    "noteAz": "Hesabda «service charge» yazılıbsa, xidmət haqqı artıq daxildir. «Service» sayılmayan isimdir.",
+    "themes": ["money", "food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-split", "kind": "word", "lemma": "split", "pos": "verb", "cefr": "A2",
+    "ipa": { "us": "/splɪt/", "uk": "/splɪt/" },
+    "respellAz": { "us": "split" },
+    "forms": { "third": "splits", "ing": "splitting", "past": "split", "pp": "split" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bölmək", "bölüşmək"],
+        "examples": [
+          { "id": "eg-split-1", "en": "Let's split the bill in two.", "az": "Hesabı ikiyə bölək.", "highlight": "split", "cefr": "A2" },
+          { "id": "eg-split-2", "en": "We split the pizza between four people.", "az": "Pitsanı dörd nəfər arasında böldük.", "highlight": "split", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["split the bill", "split a pizza", "split in two"],
+    "cognate": "false",
+    "noteAz": "«Split» qaydasız feildir: «split → split → split». Üç forması eynidir.",
+    "themes": ["money", "food"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-pub", "kind": "word", "lemma": "pub", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/pʌb/", "uk": "/pʌb/" },
+    "respellAz": { "us": "pab" },
+    "forms": { "plural": "pubs" },
+    "senses": [
+      { "n": 1, "meaningAz": ["pab", "içki və yemək verilən Britaniya məkanı"],
+        "examples": [
+          { "id": "eg-pub-1", "en": "The team has lunch at a pub on Friday.", "az": "Komanda cümə günü pabda nahar edir.", "highlight": "pub", "cefr": "A2" },
+          { "id": "eg-pub-2", "en": "In a pub, you order at the bar.", "az": "Pabda sifarişi bar piştaxtasında verirsən.", "highlight": "pub", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a British pub", "pub food", "a pub lunch"],
+    "cognate": "partial",
+    "noteAz": "Britaniyada «pub» içki və yemək verilən məkandır. Orada çox vaxt sifarişi barda verirsən.",
+    "themes": ["food", "culture"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-bar", "kind": "word", "lemma": "bar", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/bɑːr/", "uk": "/bɑː/" },
+    "respellAz": { "us": "baar", "uk": "baa" },
+    "forms": { "plural": "bars" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bar piştaxtası", "bar"],
+        "examples": [
+          { "id": "eg-bar-1", "en": "Order at the bar, then sit down.", "az": "Sifarişi bar piştaxtasında ver, sonra otur.", "highlight": "bar", "cefr": "A2" },
+          { "id": "eg-bar-2", "en": "Marcus is at the bar with Emma.", "az": "Marcus Emma ilə bar piştaxtasının yanındadır.", "highlight": "bar", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["at the bar", "go to the bar", "a long bar"],
+    "cognate": "true",
+    "noteAz": "Pabda «at the bar» sifariş verdiyin piştaxta deməkdir.",
+    "themes": ["food", "culture"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-fork", "kind": "word", "lemma": "fork", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/fɔːrk/", "uk": "/fɔːk/" },
+    "respellAz": { "us": "foork", "uk": "fook" },
+    "forms": { "plural": "forks" },
+    "senses": [
+      { "n": 1, "meaningAz": ["çəngəl"],
+        "examples": [
+          { "id": "eg-fork-1", "en": "Could I have a fork, please?", "az": "Zəhmət olmasa, bir çəngəl ala bilərəm?", "highlight": "fork", "cefr": "A2" },
+          { "id": "eg-fork-2", "en": "Kamran eats his fish with a fork.", "az": "Kamran balığı çəngəllə yeyir.", "highlight": "fork", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["knife and fork", "a clean fork", "an extra fork"],
+    "cognate": "false",
+    "noteAz": "«Knife and fork» sabit ifadədir: ingiliscədə əvvəl bıçaq, sonra çəngəl deyirlər.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-knife", "kind": "word", "lemma": "knife", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/naɪf/", "uk": "/naɪf/" },
+    "respellAz": { "us": "nayf" },
+    "forms": { "plural": "knives" },
+    "senses": [
+      { "n": 1, "meaningAz": ["bıçaq"],
+        "examples": [
+          { "id": "eg-knife-1", "en": "Can I have a knife and fork?", "az": "Bıçaq və çəngəl ala bilərəm?", "highlight": "knife", "cefr": "A2" },
+          { "id": "eg-knife-2", "en": "The knife is on the table.", "az": "Bıçaq masanın üstündədir.", "highlight": "knife", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["knife and fork", "a clean knife", "a big knife"],
+    "cognate": "false",
+    "noteAz": "«Knife» sözündə «k» yazılır, deyilmir: «nayf». Cəmi «knives» olur.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  },
+  {
+    "id": "w-spoon", "kind": "word", "lemma": "spoon", "pos": "noun", "cefr": "A2",
+    "ipa": { "us": "/spuːn/", "uk": "/spuːn/" },
+    "respellAz": { "us": "spuun" },
+    "forms": { "plural": "spoons" },
+    "senses": [
+      { "n": 1, "meaningAz": ["qaşıq"],
+        "examples": [
+          { "id": "eg-spoon-1", "en": "You eat soup with a spoon.", "az": "Şorbanı qaşıqla yeyirsən.", "highlight": "spoon", "cefr": "A2" },
+          { "id": "eg-spoon-2", "en": "Nene has a big spoon in the kitchen.", "az": "Nənənin mətbəxdə böyük qaşığı var.", "highlight": "spoon", "cefr": "A2" }
+        ] }
+    ],
+    "collocations": ["a big spoon", "a spoon of honey", "soup spoon"],
+    "image": { "kind": "emoji", "value": "1f944", "altAz": "qaşıq" },
+    "cognate": "false",
+    "noteAz": "«Spoon» «spuun» kimi oxunur: «oo» burada uzun «uu» səsidir.",
+    "themes": ["food", "daily"],
+    "introducedIn": "u-a2-06",
+    "sources": [{ "source": "AUTHORED" }]
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "dl-a0-03-1",
+    "level": "A0",
+    "unitId": "u-a0-03",
+    "scenarioAz": "Bakı küçəsində. Leyla ətrafdakı şeyləri göstərib Kamrandan nə olduqlarını soruşur.",
+    "scenarioEn": "A street in Baku. Leyla points at things and asks Kamran what they are.",
+    "setting": "street",
+    "lines": [
+      {
+        "id": "dl-a0-03-1-l1",
+        "speaker": "leyla",
+        "en": "What is this?",
+        "az": "Bu nədir?",
+        "chunkIds": ["ch-what-is-this"]
+      },
+      {
+        "id": "dl-a0-03-1-l2",
+        "speaker": "kamran",
+        "en": "It's a taxi.",
+        "az": "Taksidir.",
+        "chunkIds": ["ch-its-a"]
+      },
+      {
+        "id": "dl-a0-03-1-l3",
+        "speaker": "leyla",
+        "en": "And what is that?",
+        "az": "Bəs o nədir?",
+        "chunkIds": ["ch-what-is-that"]
+      },
+      {
+        "id": "dl-a0-03-1-l4",
+        "speaker": "kamran",
+        "en": "That is a hotel.",
+        "az": "O, oteldir.",
+        "chunkIds": ["ch-that-is-a"]
+      },
+      {
+        "id": "dl-a0-03-1-l5",
+        "speaker": "leyla",
+        "en": "Is it a bank?",
+        "az": "Bu bankdır?",
+        "chunkIds": ["ch-is-it-a"]
+      },
+      {
+        "id": "dl-a0-03-1-l6",
+        "speaker": "kamran",
+        "en": "No, it isn't.",
+        "az": "Xeyr, deyil.",
+        "chunkIds": ["ch-no-it-isnt"]
+      },
+      {
+        "id": "dl-a0-03-1-l7",
+        "speaker": "leyla",
+        "en": "Is it a hotel?",
+        "az": "Bu oteldir?",
+        "chunkIds": ["ch-is-it-a"]
+      },
+      {
+        "id": "dl-a0-03-1-l8",
+        "speaker": "kamran",
+        "en": "Yes, it is!",
+        "az": "Bəli, elədir!",
+        "chunkIds": ["ch-yes-it-is"]
+      }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  },
+  {
+    "id": "dl-a0-03-2",
+    "level": "A0",
+    "unitId": "u-a0-03",
+    "scenarioAz": "Leylanın musiqi studiyasında. Kamran şeylərin nə olduğunu soruşur.",
+    "scenarioEn": "Leyla's music studio. Kamran asks what things are.",
+    "setting": "music studio",
+    "lines": [
+      {
+        "id": "dl-a0-03-2-l1",
+        "speaker": "kamran",
+        "en": "Look at that!",
+        "az": "Bir ona bax!",
+        "chunkIds": ["ch-look-at-that"]
+      },
+      {
+        "id": "dl-a0-03-2-l2",
+        "speaker": "kamran",
+        "en": "What is that?",
+        "az": "O nədir?",
+        "chunkIds": ["ch-what-is-that"]
+      },
+      {
+        "id": "dl-a0-03-2-l3",
+        "speaker": "leyla",
+        "en": "That is a piano.",
+        "az": "O, pianodur.",
+        "chunkIds": ["ch-that-is-a"]
+      },
+      {
+        "id": "dl-a0-03-2-l4",
+        "speaker": "kamran",
+        "en": "And what is this?",
+        "az": "Bəs bu nədir?",
+        "chunkIds": ["ch-what-is-this"]
+      },
+      {
+        "id": "dl-a0-03-2-l5",
+        "speaker": "leyla",
+        "en": "This is an album.",
+        "az": "Bu albomdur.",
+        "chunkIds": ["ch-this-is-an"]
+      },
+      { "id": "dl-a0-03-2-l6", "speaker": "kamran", "en": "Is it music?", "az": "Bu musiqidir?" },
+      {
+        "id": "dl-a0-03-2-l7",
+        "speaker": "leyla",
+        "en": "Yes, it is!",
+        "az": "Bəli, elədir!",
+        "chunkIds": ["ch-yes-it-is"]
+      },
+      {
+        "id": "dl-a0-03-2-l8",
+        "speaker": "kamran",
+        "en": "I know this!",
+        "az": "Bunu bilirəm!",
+        "chunkIds": ["ch-i-know-this"]
+      }
+    ],
+    "roleplay": { "learnerSpeaker": "kamran" }
+  }
+]

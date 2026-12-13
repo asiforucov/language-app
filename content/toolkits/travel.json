@@ -1,0 +1,260 @@
+{
+  "id": "tk-travel",
+  "theme": "travel",
+  "titleAz": "Səyahət ingiliscəsi",
+  "titleEn": "Travel English",
+  "descriptionAz": "Xaricə səyahət edəndə lazım olan ifadələr: aeroport, otel, nəqliyyat, yol soruşmaq, restoran, alış-veriş, aptek və həkim, təcili hallar, pul, tanışlıq, telefon və görməli yerlər. Dinlə, məşq et və kartlarına əlavə et.",
+  "sections": [
+    {
+      "id": "tk-travel-airport",
+      "titleAz": "Aeroportda",
+      "titleEn": "At the airport",
+      "descriptionAz": "Qeydiyyatdan keçəndə, qapını axtaranda, pasport nəzarətindən keçəndə və baqajı götürəndə lazım olur.",
+      "unitIds": ["u-a0-03", "u-a0-08"],
+      "phrases": [
+        { "id": "tk-travel-airport-01", "en": "Here's my passport.", "az": "Buyurun, pasportum.", "level": "A1" },
+        { "id": "tk-travel-airport-02", "en": "Where is the toilet?", "az": "Tualet haradadır?", "level": "A1", "noteAz": "ABŞ-da bunun əvəzinə adətən «restroom» və ya «bathroom» deyirlər." },
+        { "id": "tk-travel-airport-03", "en": "I'd like a window seat, please.", "az": "Pəncərənin yanında yer istərdim, zəhmət olmasa.", "level": "A1", "noteAz": "Xahiş edəndə «I want» yox, «I'd like» de: birincisi kobud səslənir." },
+        { "id": "tk-travel-airport-04", "en": "Where is the check-in desk?", "az": "Qeydiyyat masası haradadır?", "level": "A2" },
+        { "id": "tk-travel-airport-05", "en": "I have one bag to check in.", "az": "Bir baqaj təhvil verəcəyəm.", "level": "A2" },
+        { "id": "tk-travel-airport-06", "en": "I only have hand luggage.", "az": "Yalnız əl yüküm var.", "level": "A2", "noteAz": "ABŞ-da çox vaxt «carry-on» deyirlər." },
+        { "id": "tk-travel-airport-07", "en": "Which gate does my flight leave from?", "az": "Reysim hansı qapıdan qalxır?", "level": "A2" },
+        { "id": "tk-travel-airport-08", "en": "What time does boarding start?", "az": "Təyyarəyə minmə saat neçədə başlayır?", "level": "A2" },
+        { "id": "tk-travel-airport-09", "en": "Where is passport control?", "az": "Pasport nəzarəti haradadır?", "level": "A2", "noteAz": "ABŞ-da bunun əvəzinə çox vaxt «immigration» deyirlər." },
+        { "id": "tk-travel-airport-10", "en": "I'm here on holiday.", "az": "Tətilə gəlmişəm.", "level": "A2", "noteAz": "ABŞ-da tətil üçün «vacation» deyirlər, «holiday» isə orada çox vaxt bayram günü deməkdir." },
+        { "id": "tk-travel-airport-11", "en": "Where can I collect my luggage?", "az": "Baqajımı haradan götürə bilərəm?", "level": "A2", "noteAz": "Lövhələrdə ABŞ-da «baggage claim», Britaniyada isə «baggage reclaim» yazılır." },
+        { "id": "tk-travel-airport-12", "en": "My luggage hasn't arrived.", "az": "Baqajım gəlib çatmayıb.", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-travel-hotel",
+      "titleAz": "Otel",
+      "titleEn": "Hotel",
+      "descriptionAz": "Otağa yerləşəndə, otaqda problem olanda və otaqdan çıxanda lazım olur.",
+      "unitIds": ["u-a0-03", "u-a1-04"],
+      "phrases": [
+        { "id": "tk-travel-hotel-01", "en": "I have a reservation. My name is Kamran.", "az": "Rezervasiyam var. Adım Kamrandır.", "level": "A1", "noteAz": "Britaniyada «reservation» əvəzinə çox vaxt «booking» deyirlər." },
+        { "id": "tk-travel-hotel-02", "en": "What time is breakfast?", "az": "Səhər yeməyi saat neçədədir?", "level": "A1" },
+        { "id": "tk-travel-hotel-03", "en": "Is there a lift?", "az": "Lift var?", "level": "A1", "noteAz": "ABŞ-da «lift» əvəzinə «elevator» deyirlər." },
+        { "id": "tk-travel-hotel-04", "en": "Do you have any rooms available?", "az": "Boş otaq var?", "level": "A2" },
+        { "id": "tk-travel-hotel-05", "en": "Is breakfast included?", "az": "Səhər yeməyi qiymətə daxildir?", "level": "A2" },
+        { "id": "tk-travel-hotel-06", "en": "Which floor is my room on?", "az": "Otağım hansı mərtəbədədir?", "level": "A2", "noteAz": "Britaniyada giriş mərtəbəsi «ground floor», onun üstündəki mərtəbə «first floor» adlanır; ABŞ-da isə giriş mərtəbəsinin özü «first floor» sayılır." },
+        { "id": "tk-travel-hotel-07", "en": "What time is check-out?", "az": "Otaqdan çıxış saat neçədədir?", "level": "A2" },
+        { "id": "tk-travel-hotel-08", "en": "Can I leave my luggage here?", "az": "Baqajımı burada saxlaya bilərəm?", "level": "A2" },
+        { "id": "tk-travel-hotel-09", "en": "My key card doesn't work.", "az": "Açar kartım işləmir.", "level": "A2" },
+        { "id": "tk-travel-hotel-10", "en": "There's no hot water in my room.", "az": "Otağımda isti su yoxdur.", "level": "A2" },
+        { "id": "tk-travel-hotel-11", "en": "The air conditioning isn't working.", "az": "Kondisioner işləmir.", "level": "A2" },
+        { "id": "tk-travel-hotel-12", "en": "Could I have an extra towel, please?", "az": "Bir dəsmal da gətirərsiniz, zəhmət olmasa?", "level": "A2", "register": "formal" }
+      ]
+    },
+    {
+      "id": "tk-travel-transport",
+      "titleAz": "Nəqliyyat",
+      "titleEn": "Getting around",
+      "descriptionAz": "Taksi tutanda, bilet alanda, avtobusa, qatara və ya metroya minəndə lazım olur.",
+      "unitIds": ["u-a0-03", "u-a0-07"],
+      "phrases": [
+        { "id": "tk-travel-transport-01", "en": "Where is the metro station?", "az": "Metro stansiyası haradadır?", "level": "A1", "noteAz": "Londonda çox vaxt «tube» və ya «underground», ABŞ-da isə «subway» deyirlər." },
+        { "id": "tk-travel-transport-02", "en": "Does this bus go to the airport?", "az": "Bu avtobus aeroporta gedir?", "level": "A1" },
+        { "id": "tk-travel-transport-03", "en": "One ticket to the city centre, please.", "az": "Şəhər mərkəzinə bir bilet, zəhmət olmasa.", "level": "A1", "noteAz": "Britaniyada «centre», ABŞ-da «center» yazılır; orada çox vaxt «downtown» da deyirlər." },
+        { "id": "tk-travel-transport-04", "en": "Stop here, please.", "az": "Burada saxlayın, zəhmət olmasa.", "level": "A1" },
+        { "id": "tk-travel-transport-05", "en": "Where can I get a taxi?", "az": "Taksini haradan tuta bilərəm?", "level": "A2" },
+        { "id": "tk-travel-transport-06", "en": "Can you take me to this address?", "az": "Məni bu ünvana apara bilərsiniz?", "level": "A2", "register": "formal" },
+        { "id": "tk-travel-transport-07", "en": "How much is it to the airport?", "az": "Aeroporta gediş neçəyədir?", "level": "A2" },
+        { "id": "tk-travel-transport-08", "en": "How long does it take?", "az": "Bu nə qədər vaxt aparır?", "level": "A2" },
+        { "id": "tk-travel-transport-09", "en": "A return ticket, please.", "az": "Gediş-gəliş bileti, zəhmət olmasa.", "level": "A2", "noteAz": "ABŞ-da «return ticket» əvəzinə «round-trip ticket» deyirlər." },
+        { "id": "tk-travel-transport-10", "en": "What time does the next train leave?", "az": "Növbəti qatar saat neçədə yola düşür?", "level": "A2" },
+        { "id": "tk-travel-transport-11", "en": "Is this seat taken?", "az": "Bu yer tutulub?", "level": "A2", "noteAz": "Cavabda «No» yerin boş olduğunu, «Yes» isə tutulduğunu bildirir." },
+        { "id": "tk-travel-transport-12", "en": "Excuse me, I'm getting off here.", "az": "Bağışlayın, mən burada düşürəm.", "level": "A2" }
+      ]
+    },
+    {
+      "id": "tk-travel-directions",
+      "titleAz": "Yol soruşmaq",
+      "titleEn": "Asking for directions",
+      "descriptionAz": "Yolunu azanda, ünvan axtaranda və yol göstərənin sözlərini anlamaq istəyəndə lazım olur.",
+      "unitIds": ["u-a1-04"],
+      "phrases": [
+        { "id": "tk-travel-directions-01", "en": "Excuse me, where is the station?", "az": "Bağışlayın, vağzal haradadır?", "level": "A1" },
+        { "id": "tk-travel-directions-02", "en": "I'm lost.", "az": "Yolumu azmışam.", "level": "A1" },
+        { "id": "tk-travel-directions-03", "en": "Is it far from here?", "az": "Buradan uzaqdır?", "level": "A1" },
+        { "id": "tk-travel-directions-04", "en": "Go straight ahead.", "az": "Düz gedin.", "level": "A1" },
+        { "id": "tk-travel-directions-05", "en": "How do I get to the museum?", "az": "Muzeyə necə gedə bilərəm?", "level": "A2" },
+        { "id": "tk-travel-directions-06", "en": "Can you show me on the map?", "az": "Xəritədə göstərə bilərsiniz?", "level": "A2", "register": "formal" },
+        { "id": "tk-travel-directions-07", "en": "Sorry, I'm not from here.", "az": "Bağışlayın, mən buralı deyiləm.", "level": "A2" },
+        { "id": "tk-travel-directions-08", "en": "Turn left at the traffic lights.", "az": "İşıqforda sola dönün.", "level": "A2" },
+        { "id": "tk-travel-directions-09", "en": "Take the second street on the right.", "az": "Sağdakı ikinci küçəyə dönün.", "level": "A2" },
+        { "id": "tk-travel-directions-10", "en": "It's opposite the hotel.", "az": "Otelin qarşısındadır.", "level": "A2", "noteAz": "ABŞ-da «opposite» əvəzinə çox vaxt «across from» deyirlər." },
+        { "id": "tk-travel-directions-11", "en": "It's a ten-minute walk.", "az": "Piyada on dəqiqəlik yoldur.", "level": "A2" },
+        { "id": "tk-travel-directions-12", "en": "You can't miss it.", "az": "Tapmamaq mümkün deyil.", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-travel-food",
+      "titleAz": "Restoran və kafe",
+      "titleEn": "Restaurants and cafes",
+      "descriptionAz": "Masa tutanda, sifariş verəndə, yeməkdə problem olanda və hesabı istəyəndə lazım olur.",
+      "unitIds": ["u-a1-09"],
+      "phrases": [
+        { "id": "tk-travel-food-01", "en": "A table for two, please.", "az": "İki nəfərlik masa, zəhmət olmasa.", "level": "A1" },
+        { "id": "tk-travel-food-02", "en": "A glass of water, please.", "az": "Bir stəkan su, zəhmət olmasa.", "level": "A1" },
+        { "id": "tk-travel-food-03", "en": "Can I see the menu, please?", "az": "Menyuya baxa bilərəm, zəhmət olmasa?", "level": "A1" },
+        { "id": "tk-travel-food-04", "en": "I'd like the chicken, please.", "az": "Toyuq istərdim, zəhmət olmasa.", "level": "A1" },
+        { "id": "tk-travel-food-05", "en": "I'm vegetarian.", "az": "Mən vegetarianam.", "level": "A1" },
+        { "id": "tk-travel-food-06", "en": "Is this dish spicy?", "az": "Bu yemək acıdır?", "level": "A2" },
+        { "id": "tk-travel-food-07", "en": "I'm allergic to nuts.", "az": "Qoz-fındığa allergiyam var.", "level": "A2", "noteAz": "Vurğu dəyişir: «allergy» sözündə birinci, «allergic» sözündə isə ikinci hecədədir." },
+        { "id": "tk-travel-food-08", "en": "What do you recommend?", "az": "Nə məsləhət görürsünüz?", "level": "A2", "register": "formal" },
+        { "id": "tk-travel-food-09", "en": "I'd like a coffee to take away, please.", "az": "Bir qəhvə istərdim, özümlə aparacağam.", "level": "A2", "noteAz": "ABŞ-da «to take away» əvəzinə «to go» deyirlər." },
+        { "id": "tk-travel-food-10", "en": "This isn't what I ordered.", "az": "Mən bunu sifariş etməmişdim.", "level": "A2" },
+        { "id": "tk-travel-food-11", "en": "Could we have the bill, please?", "az": "Hesabı gətirərsiniz, zəhmət olmasa?", "level": "A2", "register": "formal", "noteAz": "ABŞ-da «bill» əvəzinə çox vaxt «check» deyirlər." },
+        { "id": "tk-travel-food-12", "en": "Is service included?", "az": "Xidmət haqqı daxildir?", "level": "A2", "noteAz": "ABŞ-da bəxşiş hesaba daxil deyil və adətən 15-20 faiz verilir, Britaniyada isə xidmət haqqı çox vaxt hesaba əlavə olunur." }
+      ]
+    },
+    {
+      "id": "tk-travel-shopping",
+      "titleAz": "Alış-veriş",
+      "titleEn": "Shopping",
+      "descriptionAz": "Mağazada qiyməti soruşanda, ölçüyə baxanda, endirim istəyəndə və ödəniş edəndə lazım olur.",
+      "unitIds": ["u-a1-10"],
+      "phrases": [
+        { "id": "tk-travel-shopping-01", "en": "How much is this?", "az": "Bu neçəyədir?", "level": "A1" },
+        { "id": "tk-travel-shopping-02", "en": "It's too expensive.", "az": "Bu çox bahadır.", "level": "A1" },
+        { "id": "tk-travel-shopping-03", "en": "What time do you close?", "az": "Saat neçəyədək açıqdır?", "level": "A1" },
+        { "id": "tk-travel-shopping-04", "en": "Can I have a bag, please?", "az": "Bir paket ala bilərəm, zəhmət olmasa?", "level": "A1" },
+        { "id": "tk-travel-shopping-05", "en": "I'm just looking, thank you.", "az": "Sadəcə baxıram, təşəkkür edirəm.", "level": "A2" },
+        { "id": "tk-travel-shopping-06", "en": "Do you have this in a bigger size?", "az": "Bunun daha böyük ölçüsü var?", "level": "A2" },
+        { "id": "tk-travel-shopping-07", "en": "Where can I try this on?", "az": "Bunu harada geyinib baxa bilərəm?", "level": "A2" },
+        { "id": "tk-travel-shopping-08", "en": "Do you have anything cheaper?", "az": "Daha ucuz nəsə var?", "level": "A2" },
+        { "id": "tk-travel-shopping-09", "en": "Is there a discount on this?", "az": "Bunun endirimi var?", "level": "A2" },
+        { "id": "tk-travel-shopping-10", "en": "I'll take it.", "az": "Bunu götürürəm.", "level": "A2" },
+        { "id": "tk-travel-shopping-11", "en": "Can I have a receipt, please?", "az": "Qəbz ala bilərəm, zəhmət olmasa?", "level": "A2", "noteAz": "«Receipt» sözündə p oxunmur: ri-SİT." },
+        { "id": "tk-travel-shopping-12", "en": "Where can I buy souvenirs?", "az": "Suvenirləri haradan ala bilərəm?", "level": "A2" }
+      ]
+    },
+    {
+      "id": "tk-travel-health",
+      "titleAz": "Aptek və həkim",
+      "titleEn": "Pharmacy and doctor",
+      "descriptionAz": "Özünü pis hiss edəndə, aptekdə dərman axtaranda və ya həkimə müraciət edəndə lazım olur.",
+      "phrases": [
+        { "id": "tk-travel-health-01", "en": "I have a headache.", "az": "Başım ağrıyır.", "level": "A1" },
+        { "id": "tk-travel-health-02", "en": "I have a stomach ache.", "az": "Qarnım ağrıyır.", "level": "A1" },
+        { "id": "tk-travel-health-03", "en": "It hurts here.", "az": "Burası ağrıyır.", "level": "A1" },
+        { "id": "tk-travel-health-04", "en": "Is there a pharmacy near here?", "az": "Yaxınlıqda aptek var?", "level": "A1", "noteAz": "Britaniyada çox vaxt «chemist's», ABŞ-da isə «drugstore» deyirlər." },
+        { "id": "tk-travel-health-05", "en": "I don't feel well.", "az": "Özümü pis hiss edirəm.", "level": "A2" },
+        { "id": "tk-travel-health-06", "en": "I have a fever.", "az": "Qızdırmam var.", "level": "A2", "noteAz": "Britaniyada çox vaxt «I have a temperature» deyirlər." },
+        { "id": "tk-travel-health-07", "en": "I feel sick.", "az": "Ürəyim bulanır.", "level": "A2", "noteAz": "Britaniyada «sick» ürək bulanması, «ill» isə ümumi xəstəlik deməkdir; ABŞ-da «sick» ikisini də bildirir." },
+        { "id": "tk-travel-health-08", "en": "I'm allergic to penicillin.", "az": "Penisilinə allergiyam var.", "level": "A2" },
+        { "id": "tk-travel-health-09", "en": "Do you have anything for a cold?", "az": "Soyuqdəymə üçün dərman var?", "level": "A2" },
+        { "id": "tk-travel-health-10", "en": "How many times a day should I take it?", "az": "Bunu gündə neçə dəfə içməliyəm?", "level": "A2" },
+        { "id": "tk-travel-health-11", "en": "Do I need a prescription?", "az": "Resept lazımdır?", "level": "A2" },
+        { "id": "tk-travel-health-12", "en": "Is there a doctor who speaks English?", "az": "İngiliscə danışan həkim var?", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-travel-emergencies",
+      "titleAz": "Təcili hallar",
+      "titleEn": "Emergencies",
+      "descriptionAz": "Təhlükə olanda, əşya itəndə və ya xəstələnəndə lazım olur; qısa cümlələri telefonun ekranında göstərmək də olar.",
+      "unitIds": ["u-a0-08"],
+      "phrases": [
+        { "id": "tk-travel-emergencies-01", "en": "Help!", "az": "Kömək edin!", "level": "A1" },
+        { "id": "tk-travel-emergencies-02", "en": "I need help.", "az": "Mənə kömək lazımdır.", "level": "A1" },
+        { "id": "tk-travel-emergencies-03", "en": "I need a doctor.", "az": "Mənə həkim lazımdır.", "level": "A1" },
+        { "id": "tk-travel-emergencies-04", "en": "Please call an ambulance.", "az": "Zəhmət olmasa, təcili yardım çağırın.", "level": "A1" },
+        { "id": "tk-travel-emergencies-05", "en": "Please call the police.", "az": "Zəhmət olmasa, polisi çağırın.", "level": "A1", "noteAz": "Təcili xidmət nömrəsi: ABŞ-da 911, Britaniyada 999, Avropa İttifaqında 112." },
+        { "id": "tk-travel-emergencies-06", "en": "Leave me alone!", "az": "Məni rahat buraxın!", "level": "A2" },
+        { "id": "tk-travel-emergencies-07", "en": "Someone stole my bag.", "az": "Çantamı oğurlayıblar.", "level": "A2" },
+        { "id": "tk-travel-emergencies-08", "en": "I've lost my passport.", "az": "Pasportumu itirmişəm.", "level": "A2" },
+        { "id": "tk-travel-emergencies-09", "en": "Where is the police station?", "az": "Polis bölməsi haradadır?", "level": "A2" },
+        { "id": "tk-travel-emergencies-10", "en": "Does anyone here speak English?", "az": "Burada ingiliscə danışan var?", "level": "A2" },
+        { "id": "tk-travel-emergencies-11", "en": "There's been an accident.", "az": "Qəza baş verib.", "level": "B1" },
+        { "id": "tk-travel-emergencies-12", "en": "I need to contact my embassy.", "az": "Səfirliyimlə əlaqə saxlamalıyam.", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-travel-money",
+      "titleAz": "Pul, bank və kart",
+      "titleEn": "Money, banks and cards",
+      "descriptionAz": "Valyuta dəyişəndə, bankomatdan pul çıxaranda, kartla ödəyəndə və ya hesabda səhv görəndə lazım olur.",
+      "unitIds": ["u-a0-05", "u-a1-10"],
+      "phrases": [
+        { "id": "tk-travel-money-01", "en": "My card doesn't work.", "az": "Kartım işləmir.", "level": "A1" },
+        { "id": "tk-travel-money-02", "en": "Can I pay by card here?", "az": "Burada kartla ödəmək olar?", "level": "A1" },
+        { "id": "tk-travel-money-03", "en": "I'd like to pay in cash.", "az": "Nağd ödəmək istəyirəm.", "level": "A2" },
+        { "id": "tk-travel-money-04", "en": "Where is the nearest ATM?", "az": "Ən yaxın bankomat haradadır?", "level": "A2", "noteAz": "Britaniyada çox vaxt «cash machine» və ya «cashpoint» deyirlər." },
+        { "id": "tk-travel-money-05", "en": "Where can I change money?", "az": "Pulu haradan dəyişə bilərəm?", "level": "A2" },
+        { "id": "tk-travel-money-06", "en": "What's the exchange rate today?", "az": "Bu gün məzənnə neçədir?", "level": "A2" },
+        { "id": "tk-travel-money-07", "en": "I'd like to change two hundred manat into euros.", "az": "İki yüz manatı avroya dəyişmək istəyirəm.", "level": "A2" },
+        { "id": "tk-travel-money-08", "en": "Is there a fee?", "az": "Komissiya var?", "level": "A2" },
+        { "id": "tk-travel-money-09", "en": "Do you have any change?", "az": "Xırda pul var?", "level": "A2", "noteAz": "Burada «change» xırda pul deməkdir, dəyişiklik yox." },
+        { "id": "tk-travel-money-10", "en": "The ATM kept my card.", "az": "Bankomat kartımı qaytarmadı.", "level": "A2" },
+        { "id": "tk-travel-money-11", "en": "I think there's a mistake on the bill.", "az": "Məncə, hesabda səhv var.", "level": "B1" },
+        { "id": "tk-travel-money-12", "en": "I've lost my card. Can you block it?", "az": "Kartımı itirmişəm. Onu bloklaya bilərsiniz?", "level": "B1", "register": "formal" }
+      ]
+    },
+    {
+      "id": "tk-travel-smalltalk",
+      "titleAz": "Yeni insanlarla tanışlıq",
+      "titleEn": "Meeting people",
+      "descriptionAz": "Səyahət zamanı başqa turistlərlə və ya yerli insanlarla söhbət edəndə lazım olur.",
+      "unitIds": ["u-a1-01", "u-a0-04"],
+      "phrases": [
+        { "id": "tk-travel-smalltalk-01", "en": "Where are you from?", "az": "Haralısan?", "level": "A1" },
+        { "id": "tk-travel-smalltalk-02", "en": "I'm from Baku.", "az": "Mən Bakılıyam.", "level": "A1" },
+        { "id": "tk-travel-smalltalk-03", "en": "My English isn't very good.", "az": "İngilis dilim o qədər də yaxşı deyil.", "level": "A1" },
+        { "id": "tk-travel-smalltalk-04", "en": "Is this your first time here?", "az": "Buraya ilk dəfə gəlirsən?", "level": "A2" },
+        { "id": "tk-travel-smalltalk-05", "en": "How long are you staying?", "az": "Burada nə qədər qalırsan?", "level": "A2" },
+        { "id": "tk-travel-smalltalk-06", "en": "I'm here for two weeks.", "az": "İki həftəliyə gəlmişəm.", "level": "A2" },
+        { "id": "tk-travel-smalltalk-07", "en": "I love this city!", "az": "Bu şəhəri çox sevirəm!", "level": "A2" },
+        { "id": "tk-travel-smalltalk-08", "en": "Do you want to get a coffee?", "az": "Qəhvə içək?", "level": "A2", "register": "informal" },
+        { "id": "tk-travel-smalltalk-09", "en": "It was nice meeting you.", "az": "Tanış olduğumuza şad oldum.", "level": "A2", "noteAz": "Ayrılanda «Nice to meet you» yox, «It was nice meeting you» deyilir." },
+        { "id": "tk-travel-smalltalk-10", "en": "Have a good trip!", "az": "Səfərin xeyirli olsun!", "level": "A2" },
+        { "id": "tk-travel-smalltalk-11", "en": "Sorry, I didn't catch that.", "az": "Bağışla, tam eşitmədim.", "level": "B1", "noteAz": "Burada «catch» «tutmaq» deyil, «eşidib anlamaq» deməkdir." },
+        { "id": "tk-travel-smalltalk-12", "en": "Let's keep in touch.", "az": "Əlaqə saxlayaq.", "level": "B1" }
+      ]
+    },
+    {
+      "id": "tk-travel-phone-and-wifi",
+      "titleAz": "Telefon və Wi-Fi",
+      "titleEn": "Phone and Wi-Fi",
+      "descriptionAz": "İnternet axtaranda, telefonun şarjı bitəndə, SİM-kart alanda və ya yaxınlarınla əlaqə saxlayanda lazım olur.",
+      "unitIds": ["u-a0-02", "u-a1-04"],
+      "phrases": [
+        { "id": "tk-travel-phone-and-wifi-01", "en": "What's the Wi-Fi password?", "az": "Wi-Fi parolu nədir?", "level": "A1" },
+        { "id": "tk-travel-phone-and-wifi-02", "en": "Is there Wi-Fi here?", "az": "Burada Wi-Fi var?", "level": "A1" },
+        { "id": "tk-travel-phone-and-wifi-03", "en": "The Wi-Fi isn't working.", "az": "Wi-Fi işləmir.", "level": "A2" },
+        { "id": "tk-travel-phone-and-wifi-04", "en": "Can I charge my phone here?", "az": "Telefonumu burada şarj edə bilərəm?", "level": "A2" },
+        { "id": "tk-travel-phone-and-wifi-05", "en": "My battery is almost dead.", "az": "Telefonumun şarjı bitmək üzrədir.", "level": "A2" },
+        { "id": "tk-travel-phone-and-wifi-06", "en": "I have no signal.", "az": "Telefonum şəbəkə tutmur.", "level": "A2" },
+        { "id": "tk-travel-phone-and-wifi-07", "en": "Where can I buy a SIM card?", "az": "SİM-kartı haradan ala bilərəm?", "level": "A2" },
+        { "id": "tk-travel-phone-and-wifi-08", "en": "Can I use your phone, please?", "az": "Telefonunuzdan zəng edə bilərəm, zəhmət olmasa?", "level": "A2", "register": "formal" },
+        { "id": "tk-travel-phone-and-wifi-09", "en": "Can you send me your location?", "az": "Lokasiyanı mənə göndərə bilərsən?", "level": "A2" },
+        { "id": "tk-travel-phone-and-wifi-10", "en": "I'm on my way.", "az": "Yoldayam.", "level": "A2" },
+        { "id": "tk-travel-phone-and-wifi-11", "en": "I'd like a SIM card with data, please.", "az": "İnternet paketi olan SİM-kart istərdim, zəhmət olmasa.", "level": "B1" },
+        { "id": "tk-travel-phone-and-wifi-12", "en": "I'll text you when I arrive.", "az": "Çatanda sənə yazacağam.", "level": "B1", "noteAz": "«When» sözündən sonra gələcək zaman üçün «will» işlənmir: «when I arrive»." }
+      ]
+    },
+    {
+      "id": "tk-travel-sightseeing",
+      "titleAz": "Görməli yerlər",
+      "titleEn": "Sightseeing",
+      "descriptionAz": "Muzey, ekskursiya və ya konsert üçün bilet alanda, məlumat soruşanda və şəkil çəkdirəndə lazım olur.",
+      "unitIds": ["u-a0-07"],
+      "phrases": [
+        { "id": "tk-travel-sightseeing-01", "en": "Two tickets, please.", "az": "İki bilet, zəhmət olmasa.", "level": "A1" },
+        { "id": "tk-travel-sightseeing-02", "en": "How much is a ticket?", "az": "Bilet neçəyədir?", "level": "A1" },
+        { "id": "tk-travel-sightseeing-03", "en": "What time does the museum open?", "az": "Muzey saat neçədə açılır?", "level": "A1" },
+        { "id": "tk-travel-sightseeing-04", "en": "Can I take photos here?", "az": "Burada şəkil çəkmək olar?", "level": "A1" },
+        { "id": "tk-travel-sightseeing-05", "en": "Where is the tourist information office?", "az": "Turizm informasiya mərkəzi haradadır?", "level": "A2" },
+        { "id": "tk-travel-sightseeing-06", "en": "Do you have a map of the city?", "az": "Şəhərin xəritəsi var?", "level": "A2" },
+        { "id": "tk-travel-sightseeing-07", "en": "Is there a guided tour?", "az": "Bələdçi ilə ekskursiya var?", "level": "A2" },
+        { "id": "tk-travel-sightseeing-08", "en": "Is it free to enter?", "az": "Giriş pulsuzdur?", "level": "A2" },
+        { "id": "tk-travel-sightseeing-09", "en": "Are there any concerts this weekend?", "az": "Bu həftə sonu konsert var?", "level": "A2" },
+        { "id": "tk-travel-sightseeing-10", "en": "Could you take a photo of us, please?", "az": "Bizi şəkilə çəkərsiniz, zəhmət olmasa?", "level": "A2", "register": "formal" },
+        { "id": "tk-travel-sightseeing-11", "en": "What's worth seeing here?", "az": "Burada nəyə baxmağa dəyər?", "level": "B1", "noteAz": "«Worth» sözündən sonra feil -ing ilə gəlir: worth seeing." },
+        { "id": "tk-travel-sightseeing-12", "en": "Is there an audio guide in English?", "az": "İngilis dilində audio bələdçi var?", "level": "B1" }
+      ]
+    }
+  ]
+}

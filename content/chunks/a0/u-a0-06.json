@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ch-open-the-door", "kind": "chunk", "text": "Open the door, please.", "meaningAz": "Zəhmət olmasa, qapını aç.",
+    "function": "ask-open", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "əşya", "examples": ["the door", "the window", "the file"] }],
+    "examples": [
+      { "id": "eg-open-the-door-1", "en": "Open the window, please.", "az": "Zəhmət olmasa, pəncərəni aç.", "highlight": "Open" },
+      { "id": "eg-open-the-door-2", "en": "Open the file, please.", "az": "Zəhmət olmasa, faylı aç.", "highlight": "Open" }
+    ],
+    "themes": ["home", "daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-close-the-door", "kind": "chunk", "text": "Close the door, please.", "meaningAz": "Zəhmət olmasa, qapını bağla.",
+    "function": "ask-close", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "əşya", "examples": ["the door", "the window", "the file"] }],
+    "examples": [
+      { "id": "eg-close-the-door-1", "en": "Close the window, please.", "az": "Zəhmət olmasa, pəncərəni bağla.", "highlight": "Close" },
+      { "id": "eg-close-the-door-2", "en": "Close the file, please.", "az": "Zəhmət olmasa, faylı bağla.", "highlight": "Close" }
+    ],
+    "themes": ["home", "daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-what-is-it", "kind": "chunk", "text": "What is it?", "meaningAz": "Bu nədir?",
+    "function": "ask-what", "register": "neutral", "cefr": "A0",
+    "examples": [
+      { "id": "eg-what-is-it-1", "en": "What is it? It's a bed.", "az": "Bu nədir? Bu, çarpayıdır.", "highlight": "What is it" },
+      { "id": "eg-what-is-it-2", "en": "What is it? It's a mirror.", "az": "Bu nədir? Bu, güzgüdür.", "highlight": "What is it" }
+    ],
+    "themes": ["home", "daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-this-is-my", "kind": "chunk", "text": "This is my key.", "meaningAz": "Bu, mənim açarımdır.",
+    "function": "claim-thing", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "əşya", "examples": ["key", "bed", "chair"] }],
+    "examples": [
+      { "id": "eg-this-is-my-1", "en": "This is my bed.", "az": "Bu, mənim çarpayımdır.", "highlight": "This is my" },
+      { "id": "eg-this-is-my-2", "en": "This is my chair.", "az": "Bu, mənim stulumdur.", "highlight": "This is my" }
+    ],
+    "themes": ["home", "daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-i-have-a-bag", "kind": "chunk", "text": "I have a bag.", "meaningAz": "Mənim çantam var.",
+    "function": "say-have", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "əşya", "examples": ["a bag", "a key", "an album"] }],
+    "examples": [
+      { "id": "eg-i-have-a-bag-1", "en": "I have a key.", "az": "Mənim açarım var.", "highlight": "I have a" },
+      { "id": "eg-i-have-a-bag-2", "en": "I have an album.", "az": "Mənim albomum var.", "highlight": "I have an" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-i-have-two-keys", "kind": "chunk", "text": "I have two keys.", "meaningAz": "Mənim iki açarım var.",
+    "function": "say-have-many", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "say və əşya", "examples": ["two keys", "three books", "five boxes"] }],
+    "examples": [
+      { "id": "eg-i-have-two-keys-1", "en": "I have three books.", "az": "Mənim üç kitabım var.", "highlight": "three books" },
+      { "id": "eg-i-have-two-keys-2", "en": "You have two bags.", "az": "Sənin iki çantan var.", "highlight": "two bags" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-one-chair-two-chairs", "kind": "chunk", "text": "One chair, two chairs.", "meaningAz": "Bir stul, iki stul.",
+    "function": "count-things", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "əşya", "examples": ["chair", "key", "box"] }],
+    "examples": [
+      { "id": "eg-one-chair-two-chairs-1", "en": "One key, three keys.", "az": "Bir açar, üç açar.", "highlight": "three keys" },
+      { "id": "eg-one-chair-two-chairs-2", "en": "One box, two boxes.", "az": "Bir qutu, iki qutu.", "highlight": "two boxes" }
+    ],
+    "themes": ["home", "daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-a-table-and-two-chairs", "kind": "chunk", "text": "A table and two chairs.", "meaningAz": "Bir masa və iki stul.",
+    "function": "list-things", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "əşyalar", "examples": ["a table and two chairs", "a bed and a sofa"] }],
+    "examples": [
+      { "id": "eg-a-table-and-two-chairs-1", "en": "A bed and two chairs.", "az": "Bir çarpayı və iki stul.", "highlight": "two chairs" },
+      { "id": "eg-a-table-and-two-chairs-2", "en": "A key and two books.", "az": "Bir açar və iki kitab.", "highlight": "two books" }
+    ],
+    "themes": ["home", "daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-is-this-your", "kind": "chunk", "text": "Is this your bag?", "meaningAz": "Bu sənin çantandır?",
+    "function": "ask-owner", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "əşya", "examples": ["bag", "pen", "ticket"] }],
+    "examples": [
+      { "id": "eg-is-this-your-1", "en": "Is this your pen?", "az": "Bu sənin qələmindir?", "highlight": "Is this your" },
+      { "id": "eg-is-this-your-2", "en": "Is this your ticket?", "az": "Bu sənin biletindir?", "highlight": "Is this your" }
+    ],
+    "themes": ["daily"], "introducedIn": "u-a0-06"
+  },
+  {
+    "id": "ch-two-tickets-please", "kind": "chunk", "text": "Two tickets, please.", "meaningAz": "İki bilet, zəhmət olmasa.",
+    "function": "order-things", "register": "neutral", "cefr": "A0",
+    "slots": [{ "name": "say və əşya", "examples": ["two tickets", "three coffees", "two sandwiches"] }],
+    "examples": [
+      { "id": "eg-two-tickets-please-1", "en": "Three coffees, please.", "az": "Üç qəhvə, zəhmət olmasa.", "highlight": "Three coffees" },
+      { "id": "eg-two-tickets-please-2", "en": "Two sandwiches, please.", "az": "İki sendviç, zəhmət olmasa.", "highlight": "Two sandwiches" }
+    ],
+    "themes": ["daily", "travel"], "introducedIn": "u-a0-06"
+  }
+]

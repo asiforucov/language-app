@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ch-have-you-finished-it-yet", "kind": "chunk", "text": "Have you finished it yet?", "meaningAz": "Onu artıq bitirmisən?",
+    "function": "ask-if-its-done", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "what", "examples": ["it", "the report", "the home page"] }],
+    "examples": [
+      { "id": "eg-have-you-finished-it-yet-1", "en": "Have you finished the report yet?", "az": "Hesabatı artıq bitirmisən?", "highlight": "Have you finished" },
+      { "id": "eg-have-you-finished-it-yet-2", "en": "Has Marcus finished the tests yet?", "az": "Marcus testləri artıq bitirib?", "highlight": "Has Marcus finished" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-not-yet", "kind": "chunk", "text": "Not yet.", "meaningAz": "Hələ yox.",
+    "function": "say-not-yet", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-not-yet-1", "en": "Have you finished? Not yet.", "az": "Bitirmisən? Hələ yox.", "highlight": "Not yet" },
+      { "id": "eg-not-yet-2", "en": "Is it ready? No, not yet.", "az": "Hazırdır? Yox, hələ yox.", "highlight": "not yet" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-ive-already-finished-it", "kind": "chunk", "text": "I've already finished it.", "meaningAz": "Mən onu artıq bitirmişəm.",
+    "function": "say-its-already-done", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "third form", "examples": ["finished", "sent", "written"] }],
+    "examples": [
+      { "id": "eg-ive-already-finished-it-1", "en": "I've already sent the report to Emma.", "az": "Hesabatı artıq Emmaya göndərmişəm.", "highlight": "I've already sent" },
+      { "id": "eg-ive-already-finished-it-2", "en": "She's already finished her tasks.", "az": "O, tapşırıqlarını artıq bitirib.", "highlight": "She's already finished" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-ive-just-sent-it", "kind": "chunk", "text": "I've just sent it.", "meaningAz": "Onu indicə göndərmişəm.",
+    "function": "say-you-just-did-it", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "third form", "examples": ["sent", "finished", "started"] }],
+    "examples": [
+      { "id": "eg-ive-just-sent-it-1", "en": "I've just sent you the link.", "az": "Linki sənə indicə göndərmişəm.", "highlight": "I've just sent" },
+      { "id": "eg-ive-just-sent-it-2", "en": "We've just started the demo.", "az": "Demonu indicə başlamışıq.", "highlight": "We've just started" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-im-still-working-on-it", "kind": "chunk", "text": "I'm still working on it.", "meaningAz": "Hələ də üstündə işləyirəm.",
+    "function": "say-work-continues", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "task", "examples": ["it", "the play button", "the search page"] }],
+    "examples": [
+      { "id": "eg-im-still-working-on-it-1", "en": "I'm still working on the play button.", "az": "«Play» düyməsi üzərində hələ də işləyirəm.", "highlight": "I'm still working on" },
+      { "id": "eg-im-still-working-on-it-2", "en": "Marcus is still working on the bug.", "az": "Marcus hələ də xəta üzərində işləyir.", "highlight": "is still working on" }
+    ],
+    "themes": ["business", "it"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-its-almost-done", "kind": "chunk", "text": "It's almost done.", "meaningAz": "Demək olar ki, hazırdır.",
+    "function": "say-nearly-finished", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-its-almost-done-1", "en": "Don't worry, the page is almost done.", "az": "Narahat olma, səhifə demək olar ki, hazırdır.", "highlight": "almost done" },
+      { "id": "eg-its-almost-done-2", "en": "It's almost done. Five more minutes!", "az": "Demək olar ki, hazırdır. Daha beş dəqiqə!", "highlight": "It's almost done" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-the-deadline-is-on-friday", "kind": "chunk", "text": "The deadline is on Friday.", "meaningAz": "Son tarix cümə günüdür.",
+    "function": "say-the-deadline", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "day", "examples": ["Friday", "Monday", "Thursday"] }],
+    "examples": [
+      { "id": "eg-the-deadline-is-on-friday-1", "en": "The deadline is on Friday at five.", "az": "Son tarix cümə günü saat beşdir.", "highlight": "The deadline is on" },
+      { "id": "eg-the-deadline-is-on-friday-2", "en": "Emma says the deadline is on Thursday.", "az": "Emma deyir ki, son tarix cümə axşamıdır.", "highlight": "the deadline is on" }
+    ],
+    "themes": ["business"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-i-havent-started-yet", "kind": "chunk", "text": "I haven't started yet.", "meaningAz": "Hələ başlamamışam.",
+    "function": "say-you-havent-started", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "third form", "examples": ["started", "finished", "sent"] }],
+    "examples": [
+      { "id": "eg-i-havent-started-yet-1", "en": "I haven't started the search page yet.", "az": "Axtarış səhifəsinə hələ başlamamışam.", "highlight": "haven't started" },
+      { "id": "eg-i-havent-started-yet-2", "en": "Emma hasn't sent the list yet.", "az": "Emma siyahını hələ göndərməyib.", "highlight": "hasn't sent" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-is-it-ready-yet", "kind": "chunk", "text": "Is it ready yet?", "meaningAz": "Artıq hazırdır?",
+    "function": "ask-if-ready", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-is-it-ready-yet-1", "en": "Is the report ready yet?", "az": "Hesabat artıq hazırdır?", "highlight": "ready yet" },
+      { "id": "eg-is-it-ready-yet-2", "en": "Is lunch ready yet? I'm hungry!", "az": "Nahar artıq hazırdır? Acam!", "highlight": "ready yet" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-already-that-was-fast", "kind": "chunk", "text": "Already? That was fast!", "meaningAz": "Artıq? Çox tez oldu!",
+    "function": "react-to-quick-work", "register": "informal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-already-that-was-fast-1", "en": "You finished the page already? That was fast!", "az": "Səhifəni artıq bitirmisən? Çox tez oldu!", "highlight": "already? That was fast" },
+      { "id": "eg-already-that-was-fast-2", "en": "Already? I haven't started yet!", "az": "Artıq? Mən hələ başlamamışam!", "highlight": "Already" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-im-stuck-on-this-bug", "kind": "chunk", "text": "I'm stuck on this bug.", "meaningAz": "Bu xətada ilişib qalmışam.",
+    "function": "say-you-need-help", "register": "neutral", "cefr": "A2",
+    "slots": [{ "name": "problem", "examples": ["this bug", "the play button", "the search page"] }],
+    "examples": [
+      { "id": "eg-im-stuck-on-this-bug-1", "en": "I'm stuck on the search page.", "az": "Axtarış səhifəsində ilişib qalmışam.", "highlight": "I'm stuck on" },
+      { "id": "eg-im-stuck-on-this-bug-2", "en": "Are you stuck, Kamran?", "az": "İlişib qalmısan, Kamran?", "highlight": "Are you stuck" }
+    ],
+    "themes": ["business", "it"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-what-have-you-done-so-far", "kind": "chunk", "text": "What have you done so far?", "meaningAz": "İndiyə qədər nə etmisən?",
+    "function": "ask-for-progress", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-what-have-you-done-so-far-1", "en": "What have you done so far, Kamran?", "az": "İndiyə qədər nə etmisən, Kamran?", "highlight": "What have you done so far" },
+      { "id": "eg-what-have-you-done-so-far-2", "en": "What has Marcus done so far?", "az": "Marcus indiyə qədər nə edib?", "highlight": "done so far" }
+    ],
+    "themes": ["business"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-so-far-so-good", "kind": "chunk", "text": "So far, so good.", "meaningAz": "Hələlik hər şey yaxşıdır.",
+    "function": "say-progress-is-fine", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-so-far-so-good-1", "en": "How is the sprint? So far, so good.", "az": "Sprint necə gedir? Hələlik hər şey yaxşıdır.", "highlight": "So far, so good" },
+      { "id": "eg-so-far-so-good-2", "en": "Is the page fast? So far, so good!", "az": "Səhifə sürətlidir? Hələlik yaxşıdır!", "highlight": "So far, so good" }
+    ],
+    "themes": ["business", "daily"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-well-done", "kind": "chunk", "text": "Well done!", "meaningAz": "Afərin!",
+    "function": "praise-good-work", "register": "neutral", "cefr": "A2",
+    "examples": [
+      { "id": "eg-well-done-1", "en": "You finished early. Well done!", "az": "Tez bitirmisən. Afərin!", "highlight": "Well done" },
+      { "id": "eg-well-done-2", "en": "Well done, team! The demo was great.", "az": "Afərin, komanda! Demo əla idi.", "highlight": "Well done" }
+    ],
+    "themes": ["business", "people"], "introducedIn": "u-a2-08"
+  },
+  {
+    "id": "ch-have-you-eaten-yet", "kind": "chunk", "text": "Have you eaten yet?", "meaningAz": "Yemək yemisən?",
+    "function": "ask-if-someone-has-eaten", "register": "informal", "cefr": "A2",
+    "examples": [
+      { "id": "eg-have-you-eaten-yet-1", "en": "Have you eaten yet, Kamran?", "az": "Yemək yemisən, Kamran?", "highlight": "Have you eaten yet" },
+      { "id": "eg-have-you-eaten-yet-2", "en": "Not yet. I'm very hungry!", "az": "Hələ yox. Çox acam!", "highlight": "Not yet" }
+    ],
+    "themes": ["daily", "people"], "introducedIn": "u-a2-08"
+  }
+]
